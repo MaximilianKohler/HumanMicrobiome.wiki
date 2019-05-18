@@ -1,4 +1,4 @@
-Welcome to the HumanMicrobiome wiki!
+Welcome to the Human Microbiome wiki!
 
 Testing a port from https://old.reddit.com/r/HumanMicrobiome/wiki/index
 
