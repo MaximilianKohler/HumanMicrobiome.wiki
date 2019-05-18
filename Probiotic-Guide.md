@@ -6,11 +6,15 @@
 
 If you find this overwhelming, just try the probiotics in the "recommendations" section one at a time, while minimizing fermented food intake. If your main problem is constipation [bb536 is getting good results](https://archive.is/zGN9v), and there are others listed in the "prospects" section below. If you've tried a variety with poor results perhaps try adding phages. 
 
+**Outline**:
+
 * [[Intro|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#intro]]
 * [[Strain identifiers|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#strain-identifiers]]
 * [[Spore formers and soil-based|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#spore-formers-soil-based-bacteria]]
 * [[Variability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#variability]]
 * [[Recommendations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#recommendations]]
+* [[High CFU counts, multi-strain probiotics, fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#high-cfu-counts-multi-strain-probiotics-home-ferments-like-sauerkraut-yogurt-and-kefir]]
+
 
 **Since some people are still having trouble, here are the main takeaways**:
 
@@ -250,7 +254,7 @@ I took this [1000mg pure MOS](https://store.ifsmed.com/Mannan-Oligosaccharides-p
 
 ---
 
-#Some additional citations/info:
+# Some additional citations/info:
 
 I'd recommend the book "The Art of Fermentation" to learn about fermented foods. 
 
