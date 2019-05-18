@@ -283,20 +283,20 @@ The microbiome is a developing area. New discoveries are constant. The above inf
 ---
 
 
-
+&#x200B;
 
 
 # List of source of strains:
 
 **EDIT**: *here's a project with a list of strains that /u/markus_naslund has started*: https://old.reddit.com/r/HumanMicrobiome/comments/aceyab/commercially_available_probiotic_strain_database/
 
-&#x200B;
+
 
 You can ~~PM me~~ use the [issues tab](https://github.com/MaximilianKohler/HumanMicrobiome/issues) for additions so I can keep this updated. If google will not tell you the source you'll have to contact the company and ask. The **vast majority are food-sourced so it might be easier to just keep a list of human-sourced**. 
 
 >We have to keep in mind that there is a difference between strains sourced from human stool (which may be transient environmental microbes) and strains sourced from the intestinal wall (which are more likely to be host native). Then we have to keep in mind that not every human-sourced probiotic will be beneficial, or significantly so. Which is why I primarily focus on FMT, and wait till there are proven benefits for new/old strains and simply list the main ones here. 
 
-# Human-sourced:
+## Human-sourced:
 
 * **Culturelle (L.GG)**: https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29
 
@@ -319,7 +319,7 @@ You can ~~PM me~~ use the [issues tab](https://github.com/MaximilianKohler/Human
 
 
 
-# Food-sourced:
+## Food-sourced:
 
 * VSL#3: https://vsl3.com/faq/ - from what I can tell, the only thing unique about this product is the high CFU count. The strains weren't even identified/studied till 02/2018: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192452
 
@@ -328,7 +328,7 @@ You can ~~PM me~~ use the [issues tab](https://github.com/MaximilianKohler/Human
 
 
 
-# Unknown source:
+## Unknown source:
 
 Reuteri pearls: https://archive.is/luQNi
 
