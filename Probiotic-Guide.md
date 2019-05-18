@@ -282,6 +282,10 @@ The microbiome is a developing area. New discoveries are constant. The above inf
 
 ---
 
+
+
+
+
 # List of source of strains:
 
 **EDIT**: *here's a project with a list of strains that /u/markus_naslund has started*: https://old.reddit.com/r/HumanMicrobiome/comments/aceyab/commercially_available_probiotic_strain_database/
