@@ -6,7 +6,7 @@
 
 If you find this overwhelming, just try the probiotics in the "recommendations" section one at a time, while minimizing fermented food intake. If your main problem is constipation [bb536 is getting good results](https://archive.is/zGN9v), and there are others listed in the "prospects" section below. If you've tried a variety with poor results perhaps try adding phages. 
 
-**Outline**:
+## Outline:
 
 * [[Intro|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#intro]]
 * [[Strain identifiers|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#strain-identifiers]]
@@ -14,6 +14,8 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 * [[Variability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#variability]]
 * [[Recommendations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#recommendations]]
 * [[High CFU counts, multi-strain probiotics, fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#high-cfu-counts-multi-strain-probiotics-home-ferments-like-sauerkraut-yogurt-and-kefir]]
+* [[Additional citations/info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#some-additional-citationsinfo]]
+* [[List of source of strains|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#list-of-source-of-strains]]
 
 
 **Since some people are still having trouble, here are the main takeaways**:
