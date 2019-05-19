@@ -269,7 +269,7 @@ Donor poops in ziplock bag
 
 Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended (so stool doesn't get stuck) turkey baster:
 
-![wide-ended turkey baster]((https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
+![wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
 
 Look at an image of the colon:
 
