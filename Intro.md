@@ -63,7 +63,7 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
   * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
   * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
   * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Origins]]
-  * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+  * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#systemic-more-systemic-impacts-of-the-gut-microbiome]]
 
 
 
@@ -1467,6 +1467,6 @@ More studies showing long-term negative affects here:  https://old.reddit.com/r/
 
 
 
-
+&#x200B;
 
 
