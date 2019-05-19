@@ -1,14 +1,10 @@
-&#x200B;
-
-*For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* 
-
-[sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
+*For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
 
 **If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
 
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
 
-![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=400)
+![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=600)
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
@@ -31,14 +27,28 @@ See this testing section for examples of current status/limitations of detecting
   * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
   * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#schizophrenia-and-bipolar-disorder]]
 
-* [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
-* [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
-* [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
-* [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Intestinal-Permeability]]
-* [[Translocation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Translocation]]
-* [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Maternity]]
-* [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
-* [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+
+* Misc:
+  * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
+  * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
+  * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
+  * [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Intestinal-Permeability]]
+  * [[Translocation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Translocation]]
+  * [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Maternity]]
+  * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
+  * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
