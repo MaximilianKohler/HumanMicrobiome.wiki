@@ -14,7 +14,7 @@ Fungus from the intestinal mucosa can affect lung health. With this observation,
 
 Investigating Colonization of the Healthy Adult Gastrointestinal Tract by Fungi (2018): https://doi.org/10.1128/mSphere.00092-18 - study shows that fungi (candida) do not colonize the gut, and instead come from diet/environment via mouth. And the conclusion I see is that it's a matter of missing microbes allowing candida to flourish in the gut. It also says "*levels of Candida albicans in stool were dramatically reduced by more frequent cleaning of teeth*".
 
-That is also supported by this study from a few months ago which suggested that it's dysbiosis of the gut allowing oral bacteria to proliferate in the gut and cause problems: https://old.reddit.com/r/HumanMicrobiome/comments/79cmhv/evidence_found_of_oral_bacteria_contributing_to/
+That is also supported by this study from a few months ago which suggested that it's dysbiosis of the gut allowing oral bacteria to proliferate in the gut and cause problems: https://archive.fo/ubM0e
 
 Review, 2018: The mammalian mycobiome: A complex system in a dynamic relationship with the host https://onlinelibrary.wiley.com/doi/full/10.1002/wsbm.1438 "healthy mice are generally resistant to C. albicans colonization in the gut, but this resistance is lost upon broad-spectrum antibiotics treatment"
 
