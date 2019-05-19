@@ -63,7 +63,7 @@ In the UK you can use https://www.medichecks.com.
 **Soft stools** seem to be from one or more of:
 
 1. A low quality gut microbiome that lacks certain microbes needed in the digestion of certain foods. Or lacks certain microbes that control/limit others. 
-2. A pathogen that feeds off certain food items (iron for example: https://old.reddit.com/r/HumanMicrobiome/comments/8c4x2h/no_effects_without_causes_the_iron_dysregulation/), and thus causes soft stools & other problems when eating those foods. 
+2. A pathogen that feeds off certain food items ([iron for example](https://archive.fo/9Tjco)), and thus causes soft stools & other problems when eating those foods. 
 3. Temporary stomach upset from either mild food poisoning or poor hygiene/sanitary practices. 
 
 &#x200B;
