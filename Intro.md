@@ -567,7 +567,7 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 
-## More systemic impacts of the gut microbiome:
+## Systemic (more systemic impacts of the gut microbiome):
 
 /r/HumanMicrobiome/wiki/systemic
 
