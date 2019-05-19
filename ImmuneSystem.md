@@ -1,9 +1,9 @@
 
-* [[Impact of immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem]]
-* [[Impact of gut microbiome on immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem]]
+* [[Impact of immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-immune-system]]
+* [[Impact of gut microbiome on immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-gut-microbiome-on-immune-system]]
 * [[Vaccines|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#Vaccines]]
-  * [[Gut microbiome influence on vaccines|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem]]
-  * [[Impact of vaccines on the microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem]]
+  * [[Gut microbiome influence on vaccines|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#gut-microbiome-influence-on-vaccines]]
+  * [[Impact of vaccines on the microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-vaccines-on-the-microbiome]]
 
 
 
