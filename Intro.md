@@ -641,7 +641,7 @@ Gut Microbiome Associates With Lifetime Cardiovascular Disease Risk Profile Amon
 
 
 
-**Atherosclerosis**: 
+### Atherosclerosis: 
 
 Commensal Microbe-specific Activation of B2 Cell Subsets Contributes to Atherosclerosis Development Independently of Lipid Metabolism: http://www.sciencedirect.com/science/article/pii/S2352396416304911 
 
@@ -651,7 +651,7 @@ Bacterial butyrate prevents atherosclerosis by maintaining gut barrier function 
 
 
 
-**Stroke and transient ischemic attack**: 
+### Stroke and transient ischemic attack: 
 
 Review, 2016: The Gut Microbiome as Therapeutic Target in Central Nervous System Diseases: Implications for Stroke: https://link.springer.com/article/10.1007/s13311-016-0475-x - "Transplantation of balanced microbiota after cerebral ischemia improved stroke outcome"
 
@@ -664,7 +664,7 @@ Microbiota Dysbiosis Controls the Neuroinflammatory Response after Stroke (2016)
 Dysbiosis of Gut Microbiota With Reduced Trimethylamine‐N‐Oxide Level in Patients With Large‐Artery Atherosclerotic Stroke or Transient Ischemic Attack: http://jaha.ahajournals.org/content/4/11/e002699 
 
 
-**Heart failure**: 
+### Heart failure: 
 
 Review, 2018: The gut microbiome and heart failure https://journals.lww.com/co-cardiology/Abstract/publishahead/The_gut_microbiome_and_heart_failure.99129.aspx "exact mechanisms of action remain unclear; investigating the gut microbiome as a potential strategy for clinical intervention is highly warranted"
 
@@ -683,14 +683,14 @@ Heart failure: Destroying gut bacteria could improve outcomes. Gut microbiota de
 
 
 
-**Cholesterol**: 
+### Cholesterol: 
 
 Bacteria pill is 'better than statins' in the war on cholesterol, say researchers. Trials of the new treatment showed cholesterol falling 37% in patients who were suffering from harmfully high levels in their system: http://www.mirror.co.uk/science/bacteria-pill-better-statins-war-7841790 
 
 A link has been discovered between bacteria in the gut and body weight, triglyceride and good cholesterol levels. Researchers identified 34 specific digestive tract microorganism species that influence weight and lipid metabolism: https://www.sciencedaily.com/releases/2015/09/150910164220.htm 
 
 
-**Blood pressure**: 
+### Blood pressure: 
 
 Review, 2017: "In this review, we compile the recent findings and hypotheses describing the interplay between the microbiome and blood pressure": http://journal.frontiersin.org/article/10.3389/fped.2017.00138/full 
 
