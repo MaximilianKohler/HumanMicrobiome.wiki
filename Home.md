@@ -24,6 +24,10 @@ Welcome to the Human Microbiome wiki!
   * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
 * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
+* [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
+  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
+
+
 
 # General:
 
@@ -329,6 +333,48 @@ Directlabs.com has a variety of tests: https://www.directlabs.com/pop/OrderTests
 
 [This](https://archive.is/OK57W) is essentially the best input you can expect to get from sharing your results. 
 
+
+---
+
+# Viruses:
+
+The Intestinal Virome and Immunity (2018): https://doi.org/10.4049/jimmunol.1800631 
+
+
+
+## Bacteriophages (phages):
+
+Review, 2018: Beyond Bacteria: Bacteriophage-Eukaryotic Host Interactions Reveal Emerging Paradigms of Health and Disease https://www.frontiersin.org/articles/10.3389/fmicb.2018.01394/full - "Phages may be naturally internalized into eukaryotic cells. As phages are significant reservoirs of genetic diversity and considering phages are capable of entering eukaryotic cells, this raises questions about the possibility of bidirectional trans-kingdom gene exchange between phages and their animal hosts."
+
+Potential for harm: Review, 2018: Bacteriophages as New Human Viral Pathogens: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6027513/ "We suggest that bacterial viruses have different ways to directly and indirectly interact with eukaryotic cells and proteins, leading to human diseases"
+
+Healthy human gut phageome identified (2016): http://www.pnas.org/content/113/37/10400.abstract 
+
+Review, 2017: Phages in the Human Body: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00566/full
+
+Review, 2017: Bacteriophages in the human gut: our fellow travelers throughout life and potential biomarkers of heath or disease. Phages are the largest part of the human microbiome: http://www.sciencedirect.com/science/article/pii/S0168170217302149 
+
+Review, 2017: The human intestinal virome in health and disease: http://onlinelibrary.wiley.com/doi/10.1111/apt.14280/full 
+
+Review, 2017: Bacteriophages in the gastrointestinal tract and their implications: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5553654/
+
+[Source of phages doesn't seem to matter. Phages obtained from sewer have beneficial effects](http://acsh.org/news/2016/09/26/cocktail-wild-viruses-treats-bacterial-wound-infections-mice-10220).
+
+Phages vs antibiotics: "[*The upside and downside to using phage therapy is that the viruses are extremely specific. The upside is that phage will only kill a very specific type of bacterium, whereas antibiotics lay waste to many different bacteria, including friendly ones. The downside is that the phage are too specific*](http://acsh.org/news/2016/09/26/cocktail-wild-viruses-treats-bacterial-wound-infections-mice-10220)."
+
+Addressing superbug resistance with phage therapy. "The study is significant because it is the first time bacteriophage therapy has been used in the USA to treat a patient who had an antibiotic-resistant, blood stream infection." (Aug 2017) https://medicalxpress.com/news/2017-08-superbug-resistance-phage-therapy.html
+
+Great article on the current (Nov 2017) status in the US of the use of phages for fighting an infectious disease: http://www.cidrap.umn.edu/news-perspective/2017/11/save-life-doctors-turn-bacteria-killing-viruses | Another from Nov 2017 about a separate occurrence: https://www.statnews.com/2017/11/28/phage-therapy-mallory-smith/ | Another from Dec 2017: https://motherboard.vice.com/en_us/article/9kdbqa/bacteriophages-phage-therapy-antibiotic-resistant-bacteria (the video on the page has even more). 
+
+Phages are an important component of FMT success [[1](https://archive.is/gY07m)]. 
+
+Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice: https://www.sciencedaily.com/releases/2015/12/151214130811.htm
+
+The Virus That Could Cure Alzheimer’s, Parkinson’s, and More: http://www.pbs.org/wgbh/nova/next/body/phage-alzheimers-cure/
+
+Phage therapy via clinics ($1k-4k) or supplements ($30-200) - [link](https://archive.fo/SFcmH#selection-2230.0-2241.12). 
+
+Phage supplements in the US: https://archive.fo/hF4y8
 
 
 
