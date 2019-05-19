@@ -1,8 +1,8 @@
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#General]]
 * [[Placental microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Placental-microbiome]]
-  * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/For]]
-  * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Against]]
+  * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#For]]
+  * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Against]]
 
 # General:
 
