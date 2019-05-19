@@ -23,7 +23,7 @@ Welcome to the Human Microbiome wiki!
 * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
   * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Candida]]
 * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#probiotics]]
-
+* [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
 
 # General:
 
@@ -252,6 +252,83 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida
 # Probiotics:
 
 https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+
+
+---
+
+# Testing:
+
+# Testing:
+
+Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
+
+This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional or 16s commercial testing. 
+
+Till mid 2016 they were only able to culture an estimated 1% of gut microbes: https://archive.is/JnStd – http://www.nature.com/nature/journal/v533/n7604/full/nature17645.html 
+
+Only 35 to 65% of molecular species detected by sequencing have representative strains in culture (Apr 2017): http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1320468 
+
+8/21/2017 Stanford study using shotgun sequencing says we still don't know 99% of human microbes: https://archive.is/wgucb 
+
+9/16/2017 From an international database of more than 1,500 metagenomes, the UQ team reconstructed the individual genomes of 7,280 new bacteria and 623 new archaea. Of these microorganisms, roughly a third were unlike anything scientists had seen before, warranting the creation of 17 new bacterial phylums and three new achaeal phylums. https://futurism.com/scientists-just-discovered-organisms-that-are-distinct-from-any-life-forms-known-to-science/ 
+
+10/2/2017 NIH Microbiome Project Triples Number of Previously Identified Bacterial Genes: https://www.genengnews.com/gen-news-highlights/nih-microbiome-project-triples-number-of-previously-identified-bacterial-genes/81255000 
+
+3/19/2018 Researchers have used artificial intelligence (AI) to discover nearly 6,000 previously unknown species of virus https://www.nature.com/articles/d41586-018-03358-3 
+
+3/21/2018 Sanguibacter massiliensis sp. nov., Actinomyces minihominis sp. nov., Clostridium minihomine sp. nov., Neobittarella massiliensis gen. nov., and Miniphocibacter massiliensis gen. nov., new bacterial species isolated by culturomics from human stool samples https://www.sciencedirect.com/science/article/pii/S2052297518300222 
+
+4/4/2018 Researchers have discovered more than 200 previously unknown viruses in a category whose members cause illnesses such as influenza and haemorrhagic fevers. https://www.nature.com/articles/d41586-018-04102-7 
+
+4/30/2018: About half of all oral bacteria are uncultivable https://www.frontiersin.org/articles/10.3389/fphys.2018.00342/full
+
+1-Mar-2018: How reliable is diagnostic testing for Zika? Almost two thirds of all laboratories showed false-positive or false-negative results. https://www.eurekalert.org/pub_releases/2018-03/gcfi-hri030118.php
+
+1/17/2019: Thousands Of New Microbiome Species Found Living on the Human Body. The researchers estimate one of the new species is the seventh most prevalent intestinal microbe in the human microbiome http://blogs.discovermagazine.com/d-brief/2019/01/17/population-human-microbiome-new-species-western 
+
+2/04/2019: More than 100 new gut bacteria discovered in human microbiome https://www.sciencedaily.com/releases/2019/02/190204114602.htm. A human gut bacterial genome and culture collection for improved metagenomic analyses https://www.nature.com/articles/s41587-018-0009-7
+
+2/11/2019: Almost 2000 unknown bacteria discovered in the human gut https://www.ebi.ac.uk/about/news/press-releases/2000-unknown-gut-bacteria-discovered. A new genomic blueprint of the human gut microbiota https://www.nature.com/articles/s41586-019-0965-1
+
+2/11/2019: "Given that bacterial functions are conserved across taxonomic groups, we propose that studying microbial functioning may be more productive than a purely taxonomic approach" https://www.frontiersin.org/articles/10.3389/fpsyt.2019.00034/full
+
+2/27/2019: "Current gold standard sequencing procedures do not permit the determination of taxa abundances per gram of stool, but only provide proportional information on the fraction of the microbiota belonging to a particular genus in the sequenced library. Changes in total microbial density in faecal samples might be a key feature of a dysbiotic ecosystem and therefore a crucial element in microbiome-based diagnostics. Amplicon sequencing provides no information on metabolic potential, and library preparation biases exaggerate the relative abundance of dominant taxa" https://www.tandfonline.com/doi/full/10.1080/17843286.2019.1583782
+
+"It's not enough to study the composition, or the increase or decrease of a species. We also have to understand how the microbiota sense us, and how they change their 'behavior' accordingly." https://www.eurekalert.org/pub_releases/2019-05/asfm-hsb051019.php
+
+
+---
+
+Current (2018) commercial testing (16s) has **very** limited value. Here's a [great write up by a microbiologist about it](https://archive.is/gUXqF). More: [[1](https://doi.org/10.1007/s10620-018-5299-6)][[2](https://www.darkdaily.com/at-home-microbiology-tests-trigger-concerns-about-scientific-value-and-impact-from-microbiologists-and-clinical-laboratory-scientists-1016)][[3](https://www.technologyreview.com/s/603900/gut-check-scientists-are-wary-of-at-home-microbiome-tests/)][[4](https://doi.org/10.3945/ajcn.117.156380)]. A [real life example](https://archive.fo/qnuRs). Another [researcher/professor in the field agreeing](https://archive.is/YS2ds). Excellent [podcast that supports and gets into the details](https://archive.fo/6OfAd).
+
+A major factor is also that most testing is only for bacteria, but it's looking like phages might be more important. There's also fungi and archaea. 
+
+Commercial tests are currently using 16s sequencing, which is mostly only accurate to the genus level. Data at this level is not especially useful [[1](https://archive.is/O39RL)][[2](https://archive.is/Np2Im)][[3](https://archive.is/mrkdX)][[4](https://archive.is/j3g8d)][[5](http://www.biorxiv.org/content/early/2017/08/15/176677)][[6](https://www.nature.com/articles/nm.4517)]. 
+
+Here are a few articles questioning the accuracy of these tests: [[1](https://mrheisenbug.wordpress.com/2014/04/24/dear-american-gut-ubiome-you-have-some-explaining-to-do)][[2](https://www.sciencenews.org/article/big-data-studies-come-replication-challenges )][[3](https://www.sciencenews.org/blog/gory-details/here%E2%80%99s-poop-getting-your-gut-microbiome-analyzed)]
+
+Here are [examples of the same stool sample sequenced by two different companies, showing different results](https://archive.is/ZNanA). 
+
+Nonsensical results like [this](https://archive.is/VVfpa) are common. And [this paper](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full) explains why. Essentially, many people's stools are not uniform, thus depending on which part of the stool you sample, you'll get different results. Thus homogenizing the stool prior to sampling will give more consistent results, but also changes the proportions of the results. This is likely a major problem with uBiome for instance, who use a swab method rather than whole stool. 
+
+Various companies that do it: ubiome, genova, American Gut, viome, uBiota, biocollective, doctor's data, bioscreen. Here's a [comparison of the different microbes each test for](https://cfsremission.files.wordpress.com/2018/04/comparelabs.pdf).
+
+Analysis of Viome: https://microbiomedigest.com/2019/04/25/a-review-of-the-recent-viome-preprint/
+
+Here's an [example report from ubiome's $90 explorer kit](https://imgur.com/gallery/rYUjR). And an [example \(and discussion\) of their SmartGut kit](https://archive.fo/qnuRs) that goes through a doctor. 
+
+Here's an [example report from BioScreen](https://archive.is/6uljJ), which goes through a doctor and seems a little more useful.
+
+Here's an [example report from Biocollective.com](https://www.scribd.com/document/353870827/16s-Stool-Results-Biocollective-2016).
+
+Example report from [Genova's GI Effects](http://www.smartnutrition.co.uk/wp-content/uploads/2014/10/Smart-Nutrition-GI-Effects-Microbial-Ecology-Sample-Report1.pdf). 
+
+Example report from [Diagnostic Solutions GI Map](https://www.diagnosticsolutionslab.com/tests/gi-map): https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf - this one seems very useful. 
+
+Directlabs.com has a variety of tests: https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx - The "Comprehensive Digestive Stool Analysis 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful one from them. 
+
+[This](https://archive.is/OK57W) is essentially the best input you can expect to get from sharing your results. 
+
 
 
 
