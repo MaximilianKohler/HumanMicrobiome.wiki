@@ -54,8 +54,8 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
 
 
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
-  * [[Bile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Bile]]
-  * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
+  * [[Bile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile]]
+  * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT]]
   * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics]]
   * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ImmuneSystem]]
   * [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability]]
