@@ -68,7 +68,7 @@ Lead [[1](http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00401)][[2](https
 
 PCBs [[1](https://www.sciencedirect.com/science/article/pii/S0269749118304299)]. 
 
-Pesticides: Organophosphates [[1](/r/news/comments/518zxg/us_beekeepers_fear_for_livelihoods_as_antizika/d7adbd7/)][[2](https://academic.oup.com/toxsci/article-abstract/doi/10.1093/toxsci/kfx053/3091241/Organophosphate-Diazinon-Altered-Quorum-Sensing)][[3](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1134-6)]. Glyphosate [[1](https://www.sciencedirect.com/science/article/pii/S0892036218300254)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312745/),[3](http://www.mdpi.com/2076-3271/6/2/29/htm)]. [Subchronic low-dose 2,4-D](https://www.nature.com/articles/s41598-019-40776-3).
+Pesticides: Organophosphates [[1](https://archive.fo/zldaP#selection-793.0-793.1)][[2](https://academic.oup.com/toxsci/article-abstract/doi/10.1093/toxsci/kfx053/3091241/Organophosphate-Diazinon-Altered-Quorum-Sensing)][[3](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1134-6)]. Glyphosate [[1](https://www.sciencedirect.com/science/article/pii/S0892036218300254)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312745/),[3](http://www.mdpi.com/2076-3271/6/2/29/htm)]. [Subchronic low-dose 2,4-D](https://www.nature.com/articles/s41598-019-40776-3).
 
 Plastic: Polystyrene microplastics [[1](https://doi.org/10.1016/j.scitotenv.2018.03.051)][[2](https://doi.org/10.1016/j.scitotenv.2018.08.353)]. BPA [[1](http://msystems.asm.org/content/2/5/e00093-17)][[2](http://journals.sagepub.com/doi/abs/10.1177/1535370218782139)][[3](https://medicalxpress.com/news/2018-07-bpa-factor-inflammatory-bowel-disease.html)]. 
 
@@ -93,13 +93,13 @@ Tributyltin (TBT) [[1](https://www.sciencedirect.com/science/article/pii/S138266
 
 IV vs oral, which is more harmful: https://archive.is/9QV89
 
-Many studies showing long-term damage: https://old.reddit.com/r/HumanMicrobiome/wiki/intro#wiki_more_effects_of_antibiotics.3A
+Many studies showing long-term damage: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics
 
-Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): /r/HumanMicrobiome/comments/85qi1g
+Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
 
 More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on
 
-Why your doctor’s advice to take all your antibiotics may be wrong: /r/HumanMicrobiome/comments/6pz1n2 
+Why your doctor’s advice to take all your antibiotics may be wrong: https://archive.fo/qikfW
 
 In a lab, researchers created three new antibiotics that kill C. difficile by preventing the expression of bacterial genes that are important for its survival. This approach — called antisense therapy — allows the drug to kill only C. difficile, unlike many antibiotics that kill multiple forms of bacteria. (2018): http://news.psu.edu/story/523890/2018/06/06/research/killing-bacteria-silencing-genes-may-be-alternative-antibiotics
 
@@ -111,7 +111,7 @@ In a lab, researchers created three new antibiotics that kill C. difficile by pr
 
 Peptides are [created by gut bacteria](https://www.ncbi.nlm.nih.gov/pubmed/22583565), as well as [by eukaryotic hosts during symbiotic interactions with bacteria](http://www.cell.com/trends/microbiology/fulltext/S0966-842X\(17\)30095-1). 
 
-AMPs are involved in aging: https://old.reddit.com/r/HumanMicrobiome/wiki/aging#wiki_peptides.3A
+AMPs are involved in aging: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Peptides
 
 Antimicrobial Peptides Vs. Antibiotics: http://biorxiv.org/content/early/2017/05/23/138107 
 
@@ -150,7 +150,7 @@ Same phenomena in packrats: Woodrats lost their ability to eat toxic creosote bu
 
 Anti-inflammatory effects of a dietary intervention were not related to changes in gut microbiota composition during the intervention, but were correlated with microbiota composition at baseline (2018): https://nutritionj.biomedcentral.com/articles/10.1186/s12937-018-0381-7 "Role of whole grains versus fruits and vegetables in reducing subclinical inflammation and promoting gastrointestinal health in individuals affected by overweight and obesity: a randomized controlled trial."
 
-Benefits of fasting and the ketogenic diet are dependent on the gut microbiome, and the benefits can be transferred via FMT [[1](https://old.reddit.com/r/HumanMicrobiome/comments/8lwzmg/gut_bacteria_play_critical_role_in_antiseizure/)][[2](https://old.reddit.com/r/HumanMicrobiome/comments/8psmna/intermittent_fasting_confers_protection_in_cns/)][[3](https://link.springer.com/article/10.1007%2Fs13311-019-00719-2)]. 
+Benefits of fasting and the ketogenic diet are dependent on the gut microbiome, and the benefits can be transferred via FMT [[1](https://archive.fo/pPlUR)][[2](https://archive.fo/EJk8V)][[3](https://link.springer.com/article/10.1007%2Fs13311-019-00719-2)]. 
 
 "effects of individual differences outweighed the effect of experimental diets" https://doi.org/10.1128/mBio.01604-18
 
@@ -172,9 +172,9 @@ Western diet regulates immune status and the response to LPS-driven sepsis indep
 
 Fiber intake is associated with gut microbial diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended[[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)][[6](https://www.ncbi.nlm.nih.gov/pubmed/28219317)]. **However**, since fiber feeds a broad range of microbes it can feed problematic ones as well. Thus "person to person variation" reigns supreme. One study showed that **removing fiber** from the diet improved all constipation symptoms and **increased BM frequency**[[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3435786/)]! 
 
-**Iron** [may be feeding pathogens in some people](https://old.reddit.com/r/HumanMicrobiome/comments/8c4x2h). Experiment with removing iron rich foods/supplements from your diet. 
+**Iron** [may be feeding pathogens in some people](https://archive.fo/9Tjco). Experiment with removing iron rich foods/supplements from your diet. 
 
-See also https://old.reddit.com/r/HumanMicrobiome/wiki/prebiotics and "obesity & diet" section of the intro page:https://old.reddit.com/r/HumanMicrobiome/wiki/intro.
+See also https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics and "obesity & diet" section of the intro page:https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet
 
 
 
@@ -182,9 +182,9 @@ See also https://old.reddit.com/r/HumanMicrobiome/wiki/prebiotics and "obesity &
 
 ## Whole food > processed:
 
-Purified/processed fibers are not adequate (in regards to protecting mucus barrier)[[1](https://old.reddit.com/r/Prebiotics/comments/5e7ywr),[2](https://old.reddit.com/r/Microbiome/comments/5dm1dx),[3](https://old.reddit.com/r/Microbiome/comments/5e3vi6)]. And supplementing a low fiber/carb diet with prebiotics can actually have detrimental affects[[1](https://old.reddit.com/r/Prebiotics/comments/5jyr0g//)].  
+Purified/processed fibers are not adequate (in regards to protecting mucus barrier)[[1](https://archive.fo/qzDo3),[2](https://archive.fo/WsVSz),[3](https://archive.fo/2ITWJ)]. And supplementing a low fiber/carb diet with prebiotics can actually have detrimental affects[[1](https://archive.fo/v5FwS)].  
 
-Whole grains > brans & refined grains [[1](https://old.reddit.com/r/Prebiotics/comments/5ofv6d)][[2](http://www.councilchronicle.com/gut-microbiota-whole-grains/26629/)].
+Whole grains > brans & refined grains [[1](https://archive.fo/RGPG5)][[2](http://www.councilchronicle.com/gut-microbiota-whole-grains/26629/)].
 
 Gut microbiota and systemic inflammation changes after bread consumption. Systemic inflammation was only detected after industrial bread consumption. Healthy bread properties seem to depend on its ingredients and manufacture process [[1](http://www.sciencedirect.com/science/article/pii/S1756464617300968)].
 
@@ -192,9 +192,9 @@ Gut microbiota and systemic inflammation changes after bread consumption. System
 
 ## Variation from person to person:
 
-There is a very significant variation from person to person (depending on their unique gut microbiota) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](http://press.endocrine.org/doi/10.1210/jc.2016-2786)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://old.reddit.com/r/HumanMicrobiome/comments/6z38n0)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)]. 
+There is a very significant variation from person to person (depending on their unique gut microbiota) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](http://press.endocrine.org/doi/10.1210/jc.2016-2786)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://archive.fo/Lqv44)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)]. 
 
-[One-size-fits-all is a size that fits no one](https://old.reddit.com/r/HumanMicrobiome/comments/6kzeav). Excerpts from the foreword from the book "Primal Body, Primal Mind".
+[One-size-fits-all is a size that fits no one](https://archive.fo/pXPIu). Excerpts from the foreword from the book "Primal Body, Primal Mind".
 
 [What you eat will protect you from flu — but only if you have the right gut bacteria.](http://coach.nine.com.au/2017/08/04/10/58/flu-virus-immune-system-gut-microbiome-bacteria)
 
@@ -210,7 +210,7 @@ Bacterial community response to cruciferous vegetables was individual-specific (
 
 "In the human study, two distinct and inverse responses to tart cherry consumption were associated with initial levels of Bacteroides" (2018): https://www.sciencedirect.com/science/article/pii/S0955286317307143
 
-Age is an important factor in this variation of responses to diet [[1](http://www.mdpi.com/2072-6643/10/7/929/htm)][[2](https://old.reddit.com/r/AdvancedFitness/comments/5ffapq)][[3](http://www.sciencedirect.com/science/article/pii/S0045653517309207)]. As is sex [[1](https://doi.org/10.3389/fmicb.2018.02236)]. 
+Age is an important factor in this variation of responses to diet [[1](http://www.mdpi.com/2072-6643/10/7/929/htm)][[2](https://archive.fo/q0uJb)][[3](http://www.sciencedirect.com/science/article/pii/S0045653517309207)]. As is sex [[1](https://doi.org/10.3389/fmicb.2018.02236)]. 
 
 **Elimination diets** are extremely useful to figure out exactly what is good and bad for you. Establish a baseline by starting out with a liquid (milk, 100% fruit/vegetable juice, broth, water, etc.) you know you tolerate well, then add in one food at a time to see how it makes you feel. Do not ignore the impact of spices when doing this! Many of them are officially prebiotics, and nearly all of them have phytochemicals like antioxidants, flavonoids, carotenoids, and polyphenols, which either feed bacteria or cause specific shifts in the gut microbiome that may be beneficial/detrimental to various people. 
 
