@@ -19,10 +19,10 @@ Welcome to the Human Microbiome wiki!
   * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#whole-food--processed]]
   * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#variation-from-person-to-person]]
   * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#protein--fat]]
-  * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Prebiotics]]
+  * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics]]
 * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
-  * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Candida]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#probiotics]]
+  * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
+* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
 
 # General:
