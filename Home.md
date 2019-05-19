@@ -10,22 +10,22 @@ Welcome to the Human Microbiome wiki!
 
 ## On this page:
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#General]]
   * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Things-which-are-detrimental]]
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Antibiotics]]
 * [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Antimicrobial-peptides]]
 * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Diet]]
-  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#impacts--limitations]]
-  * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#whole-food--processed]]
-  * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#variation-from-person-to-person]]
-  * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#protein--fat]]
+  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Impacts--limitations]]
+  * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Whole-food--processed]]
+  * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Variation-from-person-to-person]]
+  * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Protein--fat]]
   * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics]]
 * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
   * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/probiotics]]
+* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
 * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
-  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#bacteriophages-phages]]
+  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Bacteriophages-phages]]
 
 
 
