@@ -24,7 +24,7 @@
 
 # Screening:
 
-FMT screening questionnaire: https://old.reddit.com/r/HumanMicrobiome/wiki/fmtquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
+FMT screening questionnaire: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
 European consensus guidelines tests: http://gut.bmj.com/content/66/4/569#boxed-text-3 
 
@@ -49,7 +49,7 @@ In the UK you can use https://www.medichecks.com.
 * Nearly anything wrong with a donor can be transferred via FMT. 
 * Donors often misjudge their stool quality. So you probably want to get a daily sample for a few days in a row before using any of it, just to judge the quality and consistency yourself. If a person is having unstable stools it's probably not safe. 
 
-Soft stools seem to be from one or more of:
+**Soft stools** seem to be from one or more of:
 
 1. A low quality gut microbiome that lacks certain microbes needed in the digestion of certain foods. Or lacks certain microbes that control/limit others. 
 2. A pathogen that feeds off certain food items (iron for example: https://old.reddit.com/r/HumanMicrobiome/comments/8c4x2h/no_effects_without_causes_the_iron_dysregulation/), and thus causes soft stools & other problems when eating those foods. 
@@ -57,7 +57,7 @@ Soft stools seem to be from one or more of:
 
 &#x200B;
 
-I had no idea how important stool consistency was coming into this, but it seems high quality donors have identical stools, while low quality donor's stools are heterogeneous, thus it's one of the major ways to judge stool quality. This [Anna Karenina hypothesis](https://old.reddit.com/r/HumanMicrobiome/comments/6w43a7/a_grand_unified_theory_of_unhealthy_microbiomes/) supports this. As do the majority of case reports I've seen. 
+I had no idea how important **stool consistency** was coming into this, but it seems high quality donors have identical stools, while low quality donor's stools are heterogeneous, thus it's one of the major ways to judge stool quality. This [Anna Karenina hypothesis](https://old.reddit.com/r/HumanMicrobiome/comments/6w43a7/a_grand_unified_theory_of_unhealthy_microbiomes/) supports this. As do the majority of case reports I've seen. 
  
 This [2017 study](https://www.gastrojournal.org/article/S0016-5085\(17\)32233-3/pdf) saying otherwise is only for c.diff (which requires much less strict donor criteria). And it's quite likely (looking at the donor criteria) that studies like that lacked high quality donors, so they may have only been comparing average/low quality donors with each other. Also I believe it is a matter of "the highest quality donors all have type 3 stools, but not every type 3 stool donor is high quality". 
 
@@ -148,32 +148,9 @@ For IBD: "My colleagues and I have now followed a small number of IBD patients u
 
 &#x200B;
 
+---
 
-
-## Top down/oral procedure:
-
-Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com//dp/B00F9EZQJC), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
-
-For me it seems like with quick release methods, taking small amounts *(maybe 10-15 capsules depending on their size, 1oz or less)* on an empty stomach *(2-3 hours after a meal and 1/2-1 hour before a meal)* first thing in the morning with lots of water is more effective than taking it with a meal. Even when the meals contained prebiotics. This is likely due to various digestive system secretions triggered by meals *(including large amounts of stool)*. Enteric coated capsules could be better but I haven't tried them. 
-
-Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
-
-
-
-
-### How to:
-
-Donor poops in ziplock bag, then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe like this](https://www.amazon.com/gp/product/B01LWX4FEC) seems to be the best way. You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
-
-Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
-
-If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
-
-&#x200B;
-
-
-
-### * Before the procedure:
+### Before the procedure:
 
 Depending on the condition, it **might** be helpful to take an **antibiotic** *(for at least a few days, but they're typically prescribed for 1-2 weeks I believe)* in order to clear out the current microbes so the new ones have an easier time to establish themselves [[1](http://gut.bmj.com/content/66/4/569#sec-25)][[2](http://www.nature.com/mi/journal/vaop/ncurrent/full/mi2016123a.html)][[3](https://doi.org/10.1093/cid/cix511)][[4](http://journal.frontiersin.org/article/10.3389/fmicb.2017.01208/full)][[5](https://doi.org/10.1016/j.cell.2018.08.047)]. But [the evidence for most conditions isn't here yet, and antibiotics can have various detrimental side effects](/r/HumanMicrobiome/comments/6j4lo6//djbk1ze). 
 
@@ -206,7 +183,7 @@ Taking a bunch of multi-strain probiotics prior did not seem to have any benefit
 
 
 
-### * Diet:
+### Diet:
 
 Diet of both the donor and recipient plays an important role[[1](http://www.sciencedirect.com/science/article/pii/S1756464616304418)], but the details are not 100% established yet. Some factors are nitrogen/protein content [[1](/r/AdvancedFitness/comments/5ezi19),[2](/r/Microbiome/comments/5es4ua)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416303612)], [bile production](/r/Microbiome/comments/5fzcoj), [age](/r/AdvancedFitness/comments/5ffapq), and in general fiber intake is associated with diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended [[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)], but as with everything, person-to-person variation reigns supreme. Purified/processed fibers are not adequate[[1](/r/Microbiome/comments/5dm1dx),[2](/r/Prebiotics/comments/5dm1qr)].
 
@@ -220,9 +197,36 @@ In cases of bile acid metabolism issues (which can cause a variety of things inc
 
 &#x200B;
 
+---
+
+## Top down/oral procedure:
+
+Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com//dp/B00F9EZQJC), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
+
+For me it seems like with quick release methods, taking small amounts *(maybe 10-15 capsules depending on their size, 1oz or less)* on an empty stomach *(2-3 hours after a meal and 1/2-1 hour before a meal)* first thing in the morning with lots of water is more effective than taking it with a meal. Even when the meals contained prebiotics. This is likely due to various digestive system secretions triggered by meals *(including large amounts of stool)*. Enteric coated capsules could be better but I haven't tried them. 
+
+Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
 
-### * **The best enema-only** procedure *(possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system)* is:
+
+
+### How to:
+
+Donor poops in ziplock bag, then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe like this](https://www.amazon.com/gp/product/B01LWX4FEC) seems to be the best way. You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
+
+Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
+
+If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
+
+&#x200B;
+
+
+
+---
+
+
+
+### The best enema-only procedure *(possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system)* is:
 
 Donor poops in ziplock bag, distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with [wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg) (so stool doesn't get stuck). Look at an [image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg, and/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
 
