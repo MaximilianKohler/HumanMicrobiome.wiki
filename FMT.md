@@ -47,7 +47,7 @@ If you cannot find a participating doctor, the tests can be ordered directly (ha
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
-Thepowerofpoop.com recommends [Direct Labs](https://thepowerofpoop.com/epatients/fecal-transplant-pathology-tests/) - the "Labs for Fecal Diversity Tests Only" aren't that useful in my opinion (see the "testing" section of this wiki). The "[Comprehensive Digestive Stool Analysis](https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx) 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful directlabs test. 
+Thepowerofpoop.com recommends [Direct Labs](https://thepowerofpoop.com/epatients/fecal-transplant-pathology-tests/) - the "Labs for Fecal Diversity Tests Only" aren't that useful in my opinion (see the "[testing](https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing)" section of this wiki). The "[Comprehensive Digestive Stool Analysis](https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx) 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful directlabs test. 
 
 In the UK you can use https://www.medichecks.com. 
 
