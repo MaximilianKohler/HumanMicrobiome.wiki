@@ -54,6 +54,7 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
 
 
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
+  * [[Bile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Bile]]
   * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
   * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
   * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
@@ -1214,7 +1215,11 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 ---
 
+## Bile:
 
+[Bile is a major player in shaping the gut microbiome and its influence on various disease states](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile). Bile acid metabolism & absorption is also a gut-microbe-mediated process. 
+
+---
 
 ## Fecal Microbiota Transplants (FMT):
 
