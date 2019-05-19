@@ -14,7 +14,7 @@ Welcome to the Human Microbiome wiki!
   * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Things-which-are-detrimental]]
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antibiotics]]
 * [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antimicrobial-peptides]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Diet]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
 
@@ -108,4 +108,116 @@ Antimicrobial Peptides Vs. Antibiotics: http://biorxiv.org/content/early/2017/05
 Spider peptides battle superbugs and cancer - Gomesin, an antimicrobial peptide (AMP) from a spider, can function as an antibiotic, and it also has anticancer activity. Australian scientists synthesized new versions that were 10 times better at killing most bacteria than previously reported: https://www.acs.org/content/acs/en/pressroom/presspacs/2017/acs-presspac-august-9-2017/spider-peptides-battle-superbugs-and-cancer.html
 
 Review, 2018: Role of antimicrobial peptides in controlling symbiotic bacterial populations: https://sci-hub.tw/http://pubs.rsc.org/en/Content/ArticleLanding/2018/NP/C7NP00056A#!divAbstract 
+
+
+
+# Diet:
+
+***"What we eat becomes who we are."***
+
+These studies explain the impacts and limitations of diet on shaping the gut microbiome:
+
+Influence of early life exposure, host genetics and diet on the mouse gut microbiome and metabolome (2016): http://www.nature.com/articles/nmicrobiol2016221
+
+Macronutrient differences impact western gut microbiome, but not Hadza gut microbiomes (Jeff Leach 2018): https://youtu.be/tjLW_DaQ9qI?t=2305
+
+Diabetes-Associated Alterations in the Cecal Microbiome and Metabolome are Independent of Diet or Environment in the UC Davis Type 2-Diabetes Mellitus Rat Model (2018): https://www.physiology.org/doi/abs/10.1152/ajpendo.00203.2018
+
+Obesity-Linked Gut Microbiome Dysbiosis Associated with Derangements in Gut Permeability and Intestinal Cellular Homeostasis Independent of Diet (mice, 2018): https://dx.doi.org/10.1155%2F2018%2F3462092
+
+Diet matters less than evolutionary relationships in shaping gut microbiome. Study is the largest published comparative dataset of non-human primate gut microbiomes to date. https://www.eurekalert.org/pub_releases/2018-07/nu-dml073018.php | Evolutionary trends in host physiology outweigh dietary niche in structuring primate gut microbiomes (2018): https://www.nature.com/articles/s41396-018-0175-0
+
+Diet-induced extinctions in the gut microbiota compound over generations (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850918 - but reintroducing the food (fiber in this instance) does not return the microbes. 
+
+"So why can’t we supplement our diet with short-chain fatty acids? The ecosystem that produces the acids may be as important as the acids themselves. Trials testing prebiotics: only individuals who already harbored a baseline diversity benefited from these dietary interventions. Those whose microbial communities were too impoverished didn’t—or couldn’t—respond to the new diet. They seemed to lack the ability. You can eat all the fiber you want (unless your food is contaminated with feces) and you’ll never re-acquire microbes like H. pylori. The only way to restore such microbes may be to deliberately reintroduce them." http://nautil.us//issue/30/identity/how-the-western-diet-has-derailed-our-evolution
+
+Many koalas could only eat certain species of eucalyptus. But after FMT from other koalas who were able to eat other species, it allowed them to also digest it (2018): https://www.sciencemag.org/news/2018/06/fecal-transplants-might-help-save-vulnerable-koalas
+
+Same phenomena in packrats: Woodrats lost their ability to eat toxic creosote bushes after antibiotics killed their gut microbes. Woodrats that never ate the plants were able to do so after receiving fecal transplants with microbes from creosote-eaters https://archive.unews.utah.edu/news_releases/fecal-transplants-let-packrats-eat-poison/
+
+Anti-inflammatory effects of a dietary intervention were not related to changes in gut microbiota composition during the intervention, but were correlated with microbiota composition at baseline (2018): https://nutritionj.biomedcentral.com/articles/10.1186/s12937-018-0381-7 "Role of whole grains versus fruits and vegetables in reducing subclinical inflammation and promoting gastrointestinal health in individuals affected by overweight and obesity: a randomized controlled trial."
+
+Benefits of fasting and the ketogenic diet are dependent on the gut microbiome, and the benefits can be transferred via FMT [[1](https://old.reddit.com/r/HumanMicrobiome/comments/8lwzmg/gut_bacteria_play_critical_role_in_antiseizure/)][[2](https://old.reddit.com/r/HumanMicrobiome/comments/8psmna/intermittent_fasting_confers_protection_in_cns/)][[3](https://link.springer.com/article/10.1007%2Fs13311-019-00719-2)]. 
+
+"effects of individual differences outweighed the effect of experimental diets" https://doi.org/10.1128/mBio.01604-18
+
+Diet can impact bacteria's phage production [[1](https://doi.org/10.1016/j.chom.2018.11.016)]. 
+
+Influence of short-term changes in dietary sulfur on the relative abundances of intestinal sulfate-reducing bacteria (Feb 2019): https://doi.org/10.1080/19490976.2018.1559682 "we could not detect a change with dietary treatments. These observations are consistent with re-analysis of two previously published dietary intervention studies"
+
+---
+
+Review, 2017: Gut microbiota functions: metabolism of nutrients and other food components: https://link.springer.com/article/10.1007%2Fs00394-017-1445-8). 
+
+Review, 2018: Mechanisms by which gut microorganisms influence food sensitivities https://www.nature.com/articles/s41575-018-0064-z
+
+Western diet regulates immune status and the response to LPS-driven sepsis independent of diet-associated microbiome (2019): https://www.pnas.org/content/116/9/3688 "suggesting that diet may be directly regulating innate immunity"
+
+[Resistant starches](https://www.precisionnutrition.com/all-about-resistant-starch) can be a powerful tool. 
+
+[The role of short-chain fatty acids](https://medium.com/@thryve/the-role-of-short-chain-fatty-acids-41fa3f14409f), by Jun Kim Ph.D.
+
+Fiber intake is associated with gut microbial diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended[[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)][[6](https://www.ncbi.nlm.nih.gov/pubmed/28219317)]. **However**, since fiber feeds a broad range of microbes it can feed problematic ones as well. Thus "person to person variation" reigns supreme. One study showed that **removing fiber** from the diet improved all constipation symptoms and **increased BM frequency**[[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3435786/)]! 
+
+**Iron** [may be feeding pathogens in some people](https://old.reddit.com/r/HumanMicrobiome/comments/8c4x2h). Experiment with removing iron rich foods/supplements from your diet. 
+
+See also https://old.reddit.com/r/HumanMicrobiome/wiki/prebiotics and "obesity & diet" section of the intro page:https://old.reddit.com/r/HumanMicrobiome/wiki/intro.
+
+
+
+---
+
+**Whole food > processed**:
+
+Purified/processed fibers are not adequate (in regards to protecting mucus barrier)[[1](https://old.reddit.com/r/Prebiotics/comments/5e7ywr),[2](https://old.reddit.com/r/Microbiome/comments/5dm1dx),[3](https://old.reddit.com/r/Microbiome/comments/5e3vi6)]. And supplementing a low fiber/carb diet with prebiotics can actually have detrimental affects[[1](https://old.reddit.com/r/Prebiotics/comments/5jyr0g//)].  
+
+Whole grains > brans & refined grains [[1](https://old.reddit.com/r/Prebiotics/comments/5ofv6d)][[2](http://www.councilchronicle.com/gut-microbiota-whole-grains/26629/)].
+
+Gut microbiota and systemic inflammation changes after bread consumption. Systemic inflammation was only detected after industrial bread consumption. Healthy bread properties seem to depend on its ingredients and manufacture process [[1](http://www.sciencedirect.com/science/article/pii/S1756464617300968)].
+
+---
+
+**Variation from person to person**:
+
+There is a very significant variation from person to person (depending on their unique gut microbiota) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](http://press.endocrine.org/doi/10.1210/jc.2016-2786)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://old.reddit.com/r/HumanMicrobiome/comments/6z38n0)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)]. 
+
+[One-size-fits-all is a size that fits no one](https://old.reddit.com/r/HumanMicrobiome/comments/6kzeav). Excerpts from the foreword from the book "Primal Body, Primal Mind".
+
+[What you eat will protect you from flu — but only if you have the right gut bacteria.](http://coach.nine.com.au/2017/08/04/10/58/flu-virus-immune-system-gut-microbiome-bacteria)
+
+BBC Two: [firm links between a person’s individual response to food, and to the gut bacteria that they have](http://www.bbc.co.uk/programmes/articles/2lw8qKp7NFf7N7mhbXmsY34/why-do-some-people-put-on-weight-and-not-others-and-can-we-change-it).
+
+Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic Responses to High Fructose Consumption in Mice (2018): https://doi.org/10.1101/439786
+
+Review, 2018: The Effect of Gluten-Free Diet on Health and the Gut Microbiota Cannot Be Extrapolated from One Population to Others https://www.mdpi.com/2072-6643/10/10/1421/htm "This argument is primarily based on the highly individualized pattern of gut microbial composition and metabolic activity in each person, the variability of the gut microbiota over time and the plethora of factors associated with this variation"
+
+TMAO is a bacterial metabolite linked to heart disease. It is produced by gut bacteria after eating meat (dietary l-carnitine). But vegetarians can lack the bacteria that make TMAO, so their levels don't increase after eating meat. The same effect can be reproduced using antibiotics. http://stm.sciencemag.org/content/5/183/183ec75
+
+Bacterial community response to cruciferous vegetables was individual-specific (2009): Human Gut Bacterial Communities Are Altered by Addition of Cruciferous Vegetables to a Controlled Fruit- and Vegetable-Free Diet https://academic.oup.com/jn/article/139/9/1685/4670531
+
+"In the human study, two distinct and inverse responses to tart cherry consumption were associated with initial levels of Bacteroides" (2018): https://www.sciencedirect.com/science/article/pii/S0955286317307143
+
+Age is an important factor in this variation of responses to diet [[1](http://www.mdpi.com/2072-6643/10/7/929/htm)][[2](https://old.reddit.com/r/AdvancedFitness/comments/5ffapq)][[3](http://www.sciencedirect.com/science/article/pii/S0045653517309207)]. As is sex [[1](https://doi.org/10.3389/fmicb.2018.02236)]. 
+
+**Elimination diets** are extremely useful to figure out exactly what is good and bad for you. Establish a baseline by starting out with a liquid (milk, 100% fruit/vegetable juice, broth, water, etc.) you know you tolerate well, then add in one food at a time to see how it makes you feel. Do not ignore the impact of spices when doing this! Many of them are officially prebiotics, and nearly all of them have phytochemicals like antioxidants, flavonoids, carotenoids, and polyphenols, which either feed bacteria or cause specific shifts in the gut microbiome that may be beneficial/detrimental to various people. 
+
+Be **extremely** skeptical of suggestions that detrimental impacts are actually a good thing because they represent "die off/herx". This is probably one of the top most widespread & dangerous pieces of misinformation. If you are not seeing significant improvements from baseline after dipping below baseline from a hypothesized bad reaction from harmful microbes dying off, then you are likely simply harming yourself. Any genuine [herx reaction](https://en.wikipedia.org/wiki/Jarisch%E2%80%93Herxheimer_reaction#Signs_and_symptoms) should also be very temporary (1-2 days). 
+
+---
+
+**Protein & fat**:
+
+[Rat study] Nitrogen availability (protein intake) is a main factor in shaping the gut microbiome & health. Low protein, high carb diet associated with beneficial health markers: [[1](https://archive.is/xrC0v),[2](https://archive.is/YI4zg)]
+
+Low protein diet is recommended based on the evidence that excessive protein intake adversely affect health [[1](https://www.ncbi.nlm.nih.gov/pubmed/28215168)][[2](http://www.mdpi.com/2072-6643/10/3/337/htm)][[3](https://www.mdpi.com/2072-6643/11/3/514)].
+
+Worse inflammatory profile in omnivores than in vegetarians associates with the gut microbiota composition: https://dmsjournal.biomedcentral.com/articles/10.1186/s13098-017-0261-x
+
+In general, fermentation metabolites from carbohydrates and associated phenolic compounds have beneficial effects; by the contrary protein derived fermentation products are detrimental for health [[1](https://www.sciencedirect.com/science/article/pii/S2214799317300577)]. 
+
+There's a big difference between types/sources of fats & proteins [[1](https://www.sciencedirect.com/science/article/pii/S0963996918305829)][[2](http://www.molmetab.com/article/S2212-8778\(16\)30189-2/pdf)][[3](https://www.mdpi.com/2072-6643/11/2/418/htm)]. The body processes them differently, thus they have very different impacts on weight and gut microbiome. [Soy oil vs coconut oil](https://doi.org/10.1186/s12864-018-5202-z). 
+
+[Dietary protein sources differentially affect microbiota, mTOR activity and transcription of mTOR signaling pathways in the small intestine](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0188282) [mice]. 2018 review: "effects of high protein diet on the gut were dependent on the protein source (i.e. from plant or animal sources)" https://doi.org/10.1016/j.clnu.2018.09.016
+
+
 
