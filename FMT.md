@@ -271,6 +271,8 @@ Distilled/filtered water or saline is added, mix gently (so as not to oxygenate 
 
 ![wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
 
+Use lube. 
+
 Look at an image of the colon:
 
 ![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/300px-Blausen_0603_LargeIntestine_Anatomy.png) 
