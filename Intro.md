@@ -15,7 +15,7 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
 ## Table of Contents:
 
 * [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#general-articles]]
-* [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#aginglongevity]]
+* [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging]]
 * [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#brain-function]]
   * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#adhd]]
   * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#alzheimers]]
@@ -115,7 +115,7 @@ Fantastic site for keeping up with the latest literature; run by Stanford resear
 
 # Aging/longevity:
 
- https://old.reddit.com/r/humanmicrobiome/wiki/aging
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging
 
 
 
