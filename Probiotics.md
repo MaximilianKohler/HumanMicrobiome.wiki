@@ -8,7 +8,7 @@
 * [[Harms/safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Harmssafety]]
 * [[Fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Fermented-foods]]
   * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Benefits]]
-* [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
+  * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
 * [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
   * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
   * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
