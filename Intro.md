@@ -1,6 +1,6 @@
 # Intro
 
-Click the "[wiki](https://old.reddit.com/r/HumanMicrobiome/wiki/)" tab above to go back to main page. 
+
 
 &#x200B;
 
@@ -8,7 +8,7 @@ Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics
 
 &#x200B;
 
-*For feedback, edits, contributions, suggestions, etc. please use the current stickied meta thread.* 
+*For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* 
 
 [sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
 
@@ -18,10 +18,21 @@ Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics
 
 &#x200B;
 
-Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques: https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=869 - this means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
+Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
+
+![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=869)
+
+This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
 See this testing section for examples of current status/limitations of detecting & identifying human microbes: https://old.reddit.com/r/HumanMicrobiome/wiki/index#wiki_testing.3A
 
+---
+
+## Outline:
+
+* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
+* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
+* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
 ---
 
 # General articles:
