@@ -2,6 +2,24 @@
 
 ---
 
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
+* [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mechanisms]]
+  * [[Interplay with immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Interplay-with-immune-system]]
+* [[Harms/safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Harmssafety]]
+* [[Fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Fermented-foods]]
+  * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Benefits]]
+* [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
+* [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
+  * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
+  * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
+  * [[Lactose tolerance|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Lactose-tolerance]]
+  * [[Mental health|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mental-health]]
+  * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Vagina]]
+  * [[Weight|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Weight]]
+  * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Other]]
+* [[Strain-specific|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Strain-specific]]
+
+
 # General:
 
 Intro/guide for probiotic supplementation: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide - additional links here.
@@ -283,41 +301,6 @@ Lacto-Freedom's Proprietary L. acidophilus strain claims to end lactose intolera
 
 
 
-## Vagina:
-
-Evidence-based mixture containing Lactobacillus strains (acidophilus GLA-14 and rhamnosus HN001) and lactoferrin to prevent recurrent bacterial vaginosis: a double blind, placebo controlled, randomised clinical trial (Dec 2018) https://www.wageningenacademic.com/doi/abs/10.3920/BM2018.0075 "symptoms were significantly improved"
-
-Efficacy of Lactobacillus Rhamnosus GR-1 and of Lactobacillus Reuteri RC-14 in the treatment and prevention of vaginoses and bacterial vaginitis relapses (2008): https://www.ncbi.nlm.nih.gov/pubmed/18854803 "results showed that 92% of the enrolled patients benefited from the treatment". 46 patients, taken orally. 
-
-Lactobacillus rhamnosus GR-1 and L. reuteri RC-14 to prevent or cure bacterial vaginosis among women with HIV. (2010): https://www.ncbi.nlm.nih.gov/pubmed/20801446 "Supplementation of probiotic L. rhamnosus GR-1 and L. reuteri RC-14 did **not** enhance the cure of BV among women living with HIV, but may prevent the condition among this population." 65 women. 
-
-The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
-
-Ingestion of yogurt containing Lactobacillus acidophilus as prophylaxis for candidal vaginitis (1992): https://www.ncbi.nlm.nih.gov/pubmed/1736766 "Daily ingestion of 8 ounces of yogurt containing Lactobacillus acidophilus decreased both candidal colonization and infection"
-
-Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "intravaginal application of commercial yoghurt; result was favorable; may be preferable to any other treatment"
-
-Ingestion of yogurt containing Lactobacillus acidophilus compared with pasteurized yogurt as prophylaxis for recurrent candidal vaginitis and bacterial vaginosis (1996): https://www.ncbi.nlm.nih.gov/pubmed/8930233 "We concluded that daily ingestion of 150 mL of yogurt, enriched with live L acidophilus, was associated with an increased prevalence of colonization of the rectum and vagina by the bacteria, and this ingestion of yogurt may have reduced episodes of BV"
-
-
-
-
-
-
-## Weight:
-
-Probiotic With or Without Fiber Controls Body Fat Mass, Associated With Serum Zonulin, in Overweight and Obese Adults—Randomized Controlled Trial: http://www.sciencedirect.com/science/article/pii/S2352396416304972
-
-The administration of Lactobacillus gasseri was shown to decrease fat mass (visceral and subcutaneous) and body mass index in obese and type 2 diabetic patients[71]. In a double blind randomized study, the administration of Lactobacillus spp. was shown to preserve insulin sensitivity, whereas it decreased in the placebo group[72]. Amar et al. conducted a 1-month probiotic treatment with Bifidobacterium animalis (strain B420), which resulted in decreased bacterial translocation and improved insulin sensitivity, suggesting that certain probiotic interventions can reverse the adverse metabolic phenotype induced by a high-fat diet[30]. http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
-
-Probiotic supplementation (VSL#3) **increases** obesity with no detectable effects on liver fat or gut microbiota in obese Hispanic adolescents: a 16-week, randomized, placebo-controlled trial (2018): https://www.ncbi.nlm.nih.gov/pubmed/29493105
-
-Bifidobacteria attenuate the development of metabolic disorders, with inter- and intra-species differences (2018) "B. adolescentis Z25 displayed an outstanding ability to alleviate metabolic syndrome, including glucose and lipid metabolism disorders, tissue damage and gut microbiota dysbiosis" http://pubs.rsc.org/en/content/articlelanding/2018/fo/c8fo00100f/unauth#!divAbstract
-
-
-
-
-
 
 ## Mental health:
 
@@ -389,6 +372,41 @@ Effect of probiotic and prebiotic vs placebo on psychological outcomes in patien
 
 
 Where to buy: http://naturalfactors.com/product/calmbiotic (**NO potato starch**) -http://www.lifeextension.com/Vitamins-Supplements/item02000/FLORASSIST-Mood (contains potato starch) -  https://www.xymogen.com/formulas/products/102 (contains potato starch) - https://innovixlabs.com/products/mood-probiotic/ (contains potato starch). I'd recommend trying the product without potato starch first. 
+
+
+
+
+## Vagina:
+
+Evidence-based mixture containing Lactobacillus strains (acidophilus GLA-14 and rhamnosus HN001) and lactoferrin to prevent recurrent bacterial vaginosis: a double blind, placebo controlled, randomised clinical trial (Dec 2018) https://www.wageningenacademic.com/doi/abs/10.3920/BM2018.0075 "symptoms were significantly improved"
+
+Efficacy of Lactobacillus Rhamnosus GR-1 and of Lactobacillus Reuteri RC-14 in the treatment and prevention of vaginoses and bacterial vaginitis relapses (2008): https://www.ncbi.nlm.nih.gov/pubmed/18854803 "results showed that 92% of the enrolled patients benefited from the treatment". 46 patients, taken orally. 
+
+Lactobacillus rhamnosus GR-1 and L. reuteri RC-14 to prevent or cure bacterial vaginosis among women with HIV. (2010): https://www.ncbi.nlm.nih.gov/pubmed/20801446 "Supplementation of probiotic L. rhamnosus GR-1 and L. reuteri RC-14 did **not** enhance the cure of BV among women living with HIV, but may prevent the condition among this population." 65 women. 
+
+The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
+
+Ingestion of yogurt containing Lactobacillus acidophilus as prophylaxis for candidal vaginitis (1992): https://www.ncbi.nlm.nih.gov/pubmed/1736766 "Daily ingestion of 8 ounces of yogurt containing Lactobacillus acidophilus decreased both candidal colonization and infection"
+
+Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "intravaginal application of commercial yoghurt; result was favorable; may be preferable to any other treatment"
+
+Ingestion of yogurt containing Lactobacillus acidophilus compared with pasteurized yogurt as prophylaxis for recurrent candidal vaginitis and bacterial vaginosis (1996): https://www.ncbi.nlm.nih.gov/pubmed/8930233 "We concluded that daily ingestion of 150 mL of yogurt, enriched with live L acidophilus, was associated with an increased prevalence of colonization of the rectum and vagina by the bacteria, and this ingestion of yogurt may have reduced episodes of BV"
+
+
+
+
+
+
+## Weight:
+
+Probiotic With or Without Fiber Controls Body Fat Mass, Associated With Serum Zonulin, in Overweight and Obese Adults—Randomized Controlled Trial: http://www.sciencedirect.com/science/article/pii/S2352396416304972
+
+The administration of Lactobacillus gasseri was shown to decrease fat mass (visceral and subcutaneous) and body mass index in obese and type 2 diabetic patients[71]. In a double blind randomized study, the administration of Lactobacillus spp. was shown to preserve insulin sensitivity, whereas it decreased in the placebo group[72]. Amar et al. conducted a 1-month probiotic treatment with Bifidobacterium animalis (strain B420), which resulted in decreased bacterial translocation and improved insulin sensitivity, suggesting that certain probiotic interventions can reverse the adverse metabolic phenotype induced by a high-fat diet[30]. http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
+
+Probiotic supplementation (VSL#3) **increases** obesity with no detectable effects on liver fat or gut microbiota in obese Hispanic adolescents: a 16-week, randomized, placebo-controlled trial (2018): https://www.ncbi.nlm.nih.gov/pubmed/29493105
+
+Bifidobacteria attenuate the development of metabolic disorders, with inter- and intra-species differences (2018) "B. adolescentis Z25 displayed an outstanding ability to alleviate metabolic syndrome, including glucose and lipid metabolism disorders, tissue damage and gut microbiota dysbiosis" http://pubs.rsc.org/en/content/articlelanding/2018/fo/c8fo00100f/unauth#!divAbstract
+
 
 
 
