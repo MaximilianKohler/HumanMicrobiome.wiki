@@ -197,12 +197,18 @@ More in probiotic-specific page: old.reddit.com/r/HumanMicrobiome/wiki/probiotic
 
 
 
+---
+
+
 
 
 ## ADHD:
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
 
+
+
+---
 
 
 
@@ -576,6 +582,9 @@ Trans-maternal Helicobacter pylori exposure reduces allergic airway inflammation
 
 
 
+---
+
+
 
 
 
@@ -601,6 +610,9 @@ The role of gut microbiota in lupus: what we know in 2018? https://doi.org/10.10
 Disordered intestinal microbes are associated with the activity of Systemic Lupus Erythematosus (Mar 2019): http://www.clinsci.org/content/early/2019/03/13/CS20180841 "SLE patients, especially the active patients, show an obvious dysbiosis in gut microbiota and its related metabolic pathways. Furthermore, the random forest models are able to diagnose SLE and predict disease activity."
 
 
+
+
+---
 
 
 
@@ -638,6 +650,9 @@ Gut Microbiome Associates With Lifetime Cardiovascular Disease Risk Profile Amon
 
 
 
+---
+
+
 
 
 
@@ -648,6 +663,9 @@ Commensal Microbe-specific Activation of B2 Cell Subsets Contributes to Atherosc
 An Interleukin-23-Interleukin-22 Axis Regulates Intestinal Microbial Homeostasis to Protect from Diet-Induced Atherosclerosis (2018): https://doi.org/10.1016/j.immuni.2018.09.011
 
 Bacterial butyrate prevents atherosclerosis by maintaining gut barrier function in mice. Interactions between Roseburia intestinalis and diet modulate atherogenesis in a murine model (Nov 2018) https://www.gutmicrobiotaforhealth.com/en/bacterial-butyrate-prevents-atherosclerosis-by-maintaining-gut-barrier-function-in-mice/ 
+
+
+---
 
 
 
@@ -662,6 +680,9 @@ Commensal microbiota affects ischemic stroke outcome by regulating intestinal γ
 Microbiota Dysbiosis Controls the Neuroinflammatory Response after Stroke (2016): http://www.jneurosci.org/content/36/28/7428.long
 
 Dysbiosis of Gut Microbiota With Reduced Trimethylamine‐N‐Oxide Level in Patients With Large‐Artery Atherosclerotic Stroke or Transient Ischemic Attack: http://jaha.ahajournals.org/content/4/11/e002699 
+
+
+---
 
 
 ### Heart failure: 
@@ -683,11 +704,17 @@ Heart failure: Destroying gut bacteria could improve outcomes. Gut microbiota de
 
 
 
+---
+
+
 ### Cholesterol: 
 
 Bacteria pill is 'better than statins' in the war on cholesterol, say researchers. Trials of the new treatment showed cholesterol falling 37% in patients who were suffering from harmfully high levels in their system: http://www.mirror.co.uk/science/bacteria-pill-better-statins-war-7841790 
 
 A link has been discovered between bacteria in the gut and body weight, triglyceride and good cholesterol levels. Researchers identified 34 specific digestive tract microorganism species that influence weight and lipid metabolism: https://www.sciencedaily.com/releases/2015/09/150910164220.htm 
+
+
+---
 
 
 ### Blood pressure: 
@@ -698,6 +725,9 @@ Critical Role of the Interaction Gut Microbiota – Sympathetic Nervous System i
 
 
 
+
+
+---
 
 
 
@@ -740,6 +770,9 @@ More: /r/HumanMicrobiome/wiki/cancer
 
 
 
+---
+
+
 
 ## CFS/ME: 
 
@@ -773,6 +806,9 @@ Changes in Gut and Plasma Microbiome following Exercise Challenge in Myalgic Enc
 
 
 
+---
+
+
 ## Celiac: 
 
 Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinctly Affect Gluten Breakdown and Immunogenicity (2016): http://www.sciencedirect.com/science/article/pii/S0016508516347138
@@ -790,6 +826,9 @@ Who Has the Guts for Gluten? (2013): https://www.nytimes.com/2013/02/24/opinion/
 
 
 
+---
+
+
 ## C.Diff: 
 
 Antibiotics disrupt the beneficial bacteria found in the gut and make patients more likely to get C. difficile: http://www.cavalierdaily.com/article/2016/08/u-va-researchers-make-important-discovery-about-dangerous-bacteria
@@ -798,12 +837,18 @@ Antibiotics disrupt the beneficial bacteria found in the gut and make patients m
 
 
 
+---
+
+
 ## Diabetes:
 
 /r/diabetes/comments/6qr87q
 
 
 
+
+
+---
 
 
 ## Hormones:
@@ -825,6 +870,9 @@ Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In 
 Researchers find, correct a cause of rhino infertility. Gut microbes in the female southern white rhino metabolize phytoestrogens, estrogenlike plant compounds, in a way that reduces fertility (Apr 2019) https://www.gazettextra.com/news/nation_world/researchers-find-correct-a-cause-of-rhino-infertility/article_4f99d9e8-f949-516a-a39f-52e101e60ab6.html
 
 
+
+
+---
 
 
 
@@ -851,6 +899,9 @@ Gut microbiota associated with HIV infection is significantly enriched in bacter
 
 Low nadir CD4+ T-cell counts predict gut dysbiosis in HIV-1 infection (2018): https://doi.org/10.1038/s41385-018-0083-7 "low nadir CD4+ T-cell counts, rather than HIV-1 serostatus per se, predict the presence of gut dysbiosis in HIV-1 infected subjects. Such dysbiosis does not display obvious HIV-specific features; instead, it shares many similarities with other diseases featuring gut inflammation" 
 
+
+
+---
 
 
 ## IBD:
@@ -881,6 +932,9 @@ Breakdown products from microcin B17, a well-known toxin produced by E. coli, se
 
 
 
+---
+
+
 
 ## Crohns: 
 
@@ -901,6 +955,9 @@ Case Western Reserve-Led International Team Identifies Fungus in Humans for Firs
 A role for bacterial urease in gut dysbiosis and Crohn’s disease. Bacterial (E. coli) enzyme (urease) reconfigures the entire gut microbiome and worsens immune-mediated colitis: https://www.sciencedaily.com/releases/2017/11/171115144142.htm
 
 
+
+
+---
 
 
 ## Ulcerative Colitis:
@@ -925,6 +982,9 @@ Microbiome profiling reveals associations with ulcerative colitis severity, trea
 
 Gut mucosal virome alterations in ulcerative colitis (Mar 2019): https://gut.bmj.com/content/early/2019/03/05/gutjnl-2018-318131 "We demonstrated for the first time that UC is characterised by substantial alterations of the mucosa virobiota with functional distortion. Enrichment of Caudovirales bacteriophages, increased phage/bacteria virulence functions and loss of viral-bacterial correlations in the UC mucosa highlight that mucosal virome may play an important role in UC pathogenesis"
 
+
+
+---
 
 
 
@@ -962,6 +1022,9 @@ Norwegian medical researchers have shown that the intestines of IBS patients do 
 
 **Removing fiber** from diet decreases constipation symptoms and increases BM frequency (2012): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3435786/
 
+
+
+---
 
 
 
@@ -1003,6 +1066,9 @@ Intestinal Microbiota Distinguish Gout Patients from Healthy Humans: http://www.
 
 
 
+---
+
+
 
 ## Kidney:
 
@@ -1025,6 +1091,9 @@ Review, 2016: Gut hormones and gut microbiota: implications for kidney function 
 Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure after meals https://www.quantamagazine.org/how-bacteria-help-regulate-blood-pressure-20171130/
 
 
+
+
+---
 
 
 
@@ -1073,6 +1142,9 @@ Genetically Obese Human Gut Microbiota Induces Liver Steatosis in Germ-Free Mice
 
 
 
+---
+
+
 
 ## Microbiota Control of Malaria, Dengue, and Zika: 
 
@@ -1085,6 +1157,9 @@ Microbiota Control of Malaria Transmission: http://dx.doi.org/10.1016/j.pt.2015.
 Composition of the gut microbiota modulates the severity of malaria: http://www.pnas.org/content/113/8/2235 
 
 
+
+
+---
 
 
 
