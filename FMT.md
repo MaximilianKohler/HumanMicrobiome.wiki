@@ -156,9 +156,7 @@ Lower-only is possibly inferior to capsules because it only gets the colon, whic
 
 With the oral route, some people have concerns about stomach acids & bile killing off sensitive microbes before they make it to the colon. But [this study](https://jamanetwork.com/journals/jama/article-abstract/2664458) showed that for c.diff, capsules are equally effective as colonoscopy procedures. The 2017 ASU Autism study also tested both routes and found no difference. Personally I found that with certain donors it seemed that rectal was more effective. And others have reported that oral seemed more effective for them. So I would recommend trying both routes if possible. [I later experimented with upper vs lower and discovered that lower-only was incomplete](https://old.reddit.com/r/fecaltransplant/comments/acw7kt/experiment_with_enema_only_vs_topdownoralcapsules).
 
-[March 2019 review of FMT for c.diff in Germany](https://journals.sagepub.com/doi/10.1177/2050640619839918) shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference:
-
-![chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3?wid=150)
+[March 2019 review of FMT for c.diff in Germany](https://journals.sagepub.com/doi/10.1177/2050640619839918) shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference. [Chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3.jpeg).
 
 For worries about SIBO see the SIBO section below. 
 
@@ -241,7 +239,15 @@ Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
 ### How to:
 
-Donor poops in ziplock bag, then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe like this](https://www.amazon.com/gp/product/B01LWX4FEC) seems to be the best way. You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
+Donor poops in ziplock bag:
+
+![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg)
+
+Then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe](https://www.amazon.com/gp/product/B01LWX4FEC) like this seems to be the best way:
+
+![syringe](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL1500_.jpg)
+
+You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
 
 Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
 
@@ -257,7 +263,23 @@ If you can stomach it you can skip the capsules and just straight up swallow the
 
 ### Lower route:
 
-Donor poops in ziplock bag, distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with [wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg) (so stool doesn't get stuck). Look at an [image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg, and/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
+Donor poops in ziplock bag
+
+![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg)
+
+Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended (so stool doesn't get stuck) turkey baster:
+
+![wide-ended turkey baster]((https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
+
+Look at an image of the colon:
+
+![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) 
+
+to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: 
+
+![positions](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg)
+
+And/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use Imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
 
 Regarding how long to stay in each position while trying to get it to flow through the whole colon depends on a variety of factors, including how much liquid you've added, whether your colon is cleared out, whether a person has structural defects in their colon, etc.. I generally do the retention enema after a BM (when colon is most empty) and use about 3-5 turkey basters worth (each baster is about 1.75 fl oz/52ml) and can feel the liquid flow into the top of my colon within ~10 seconds of being up side down on inversion table. In other cases you might have to lie on your right side for ~15 minutes. 
 
