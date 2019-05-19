@@ -1,22 +1,22 @@
-#Intro
+# Intro
 
 Click the "[wiki](https://old.reddit.com/r/HumanMicrobiome/wiki/)" tab above to go back to main page. 
 
--
+&#x200B;
 
 Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics 
 
--
+&#x200B;
 
 *For feedback, edits, contributions, suggestions, etc. please use the current stickied meta thread.* 
 
 [sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
 
--
+&#x200B;
 
 **If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
 
--
+&#x200B;
 
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques: https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=869 - this means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
@@ -24,7 +24,7 @@ See this testing section for examples of current status/limitations of detecting
 
 ---
 
-#General articles:
+# General articles:
 
 Fantastic microbiome 101 podcast by Yale: https://soundcloud.com/yaleuniversity/microbiome-episode-i || Other parts of series (not as good/accurate): https://archive.is/LPh4d 
 
@@ -65,7 +65,7 @@ Fantastic site for keeping up with the latest literature; run by Stanford resear
 
 
 
-#Aging/longevity:
+# Aging/longevity:
 
 /r/humanmicrobiome/wiki/aging
 
@@ -75,7 +75,7 @@ Fantastic site for keeping up with the latest literature; run by Stanford resear
 ---
 
 
-#Brain function:
+# Brain function:
 
 Gut bacteria produce and consume neurotransmitters: https://archive.is/IU5e3 - https://www.sciencedirect.com/science/article/pii/S0006899318301501 - Along with gasotransmitters that affect our brain, mind and behavior: https://archive.is/zeo4s || As do gut fungi: http://www.mdpi.com/2076-2607/6/1/22/htm
 
@@ -103,7 +103,7 @@ Gut microbiome populations are associated with structure-specific changes in whi
 
 "Although the results cannot prove causality, these findings provide evidence for the involvement of infections and the immune system in the etiology of a wide range of mental disorders in children and adolescents" https://theconversation.com/how-childhood-infections-and-antibiotics-may-increase-risks-of-mental-illness-110965 A Nationwide Study in Denmark of the Association Between Treated Infections and the Subsequent Risk of Treated Mental Disorders in Children and Adolescents (Dec 2018). 
 
--
+&#x200B;
 
 Review, 2018: Microbiome—The Missing Link in the Gut-Brain Axis: Focus on Its Role in Gastrointestinal and Mental Health https://www.mdpi.com/2077-0383/7/12/521/htm "mounting data that gut microbiota is the source of a number of neuroactive and immunocompetent substances, which shape the structure and function of brain regions involved in the control of emotions, cognition, and physical activity"
 
@@ -145,14 +145,14 @@ Microbiota and host determinants of behavioural phenotype in maternally separate
 
 Zika, Herpes, and West Nile viruses damage adult brains: https://www.invisiverse.com/news/viruses-might-cause-brain-changes-learning-problems-0177641/ - https://www.washingtonpost.com/news/to-your-health/wp/2017/11/07/new-evidence-of-brain-damage-from-west-nile-virus-scientists-say/ - http://www.pbs.org/wgbh/nova/next/body/zika-might-cause-brain-damage-in-adults-too/ - http://www.cell.com/cell-stem-cell/pdf/S1934-5909(16)30252-1.pdf - https://www.sciencedaily.com/releases/2017/07/170710122959.htm
 
-More in probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics
+More in probiotic-specific page: old.reddit.com/r/HumanMicrobiome/wiki/probiotics
 
 
 
 
 
 
-##ADHD:
+## ADHD:
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
 
@@ -160,7 +160,7 @@ ADHD-originating in the gut? The emergence of a new explanatory model (2018): ht
 
 
 
-##Alzheimer’s:
+## Alzheimer’s:
 
 Review, Mar 2019: The Role of Gut Microbiota in Pathogenesis of Alzheimer's Disease https://onlinelibrary.wiley.com/doi/abs/10.1111/jam.14264
 
@@ -201,7 +201,7 @@ Gut microbiome alterations in Alzheimer’s disease (2017). https://www.nature.c
 ---
 
 
-##Autism:
+## Autism:
 
 Review, 2019: Crosstalk Between the Microbiome and Gestational Immunity in Autism-Related Disorders https://www.liebertpub.com/doi/full/10.1089/dna.2019.4653 "recent findings identify the immune system as a link between gut microbiota and the brain in neurodevelopmental disorders, and suggest that targeting the microbiome and maternal immune responses during gestation may offer strategies to limit autism development in at-risk pregnancies"
 
@@ -229,7 +229,7 @@ ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https
 ---
 
 
-##Depression and anxiety:
+## Depression and anxiety:
 
 Review, 2018: Gut microbiome and depression: what we know and what we need to know: https://www.degruyter.com/view/j/revneuro.ahead-of-print/revneuro-2017-0072/revneuro-2017-0072.xml
 
@@ -257,7 +257,7 @@ Effects of intestinal microbiota on anxiety-like behavior (2011): http://www.ncb
 ---
 
 
-##Dementia:
+## Dementia:
 
 Review, 2018: Gut microbiota, cognitive frailty and dementia in older individuals: a systematic review https://www.dovepress.com/gut-microbiota-cognitive-frailty-and-dementia-in-older-individuals-a-s-peer-reviewed-fulltext-article-CIA "Gut microbiota modulation of cognitive function represents a promising area of research for identifying novel preventive and treatment strategies against dementia"
 
@@ -272,7 +272,7 @@ Gastrointestinal tract microbiota are directly linked to dementia pathogenesis t
 
 ---
 
-##Multiple sclerosis (MS):
+## Multiple sclerosis (MS):
 
 Review, 2018: The Gut Microbiome and Multiple Sclerosis - "We propose considering the gut microbiome as the major environmental risk factor for CNS demyelinating disease" http://perspectivesinmedicine.cshlp.org/content/early/2018/01/08/cshperspect.a029017
 
@@ -310,7 +310,7 @@ Fecal microbiota transplantation associated with 10 years of stability in a pati
 ---
 
 
-##Parkinsons:
+## Parkinsons:
 
 Review, 2019: The impact of indigenous microbes on Parkinson's disease https://doi.org/10.1016/j.nbd.2019.03.014 "the gastrointestinal microbiome influences every organ system in the body; there is growing appreciation for the roles of both gastrointestinal function and its resident microbes within this disease state"
 
@@ -347,7 +347,7 @@ Gut Microbiota Regulate Motor Deficits and Neuroinflammation in a Model of Parki
 ---
 
 
-##PTSD:
+## PTSD:
 
 PTSD could be prevented with gut microbes (2016): http://www.medicalnewstoday.com/articles/309600.php
 
@@ -359,7 +359,7 @@ Role of gut microbiome in posttraumatic stress disorder. The bacteria in your gu
 ---
 
 
-##Schizophrenia and bipolar disorder:
+## Schizophrenia and bipolar disorder:
 
 Review, 2019: The gut microbiota promotes the pathogenesis of schizophrenia via multiple pathways https://www.sciencedirect.com/science/article/pii/S0006291X19303675
 
@@ -386,7 +386,7 @@ Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): htt
 
 
 
-#Fecal Microbiota Transplants (FMT):
+# Fecal Microbiota Transplants (FMT):
 
 /r/HumanMicrobiome/wiki/index
 
@@ -395,7 +395,7 @@ Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): htt
 ---
 
 
-#Genetics:
+# Genetics:
 
 Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/wiki/genetics
 
@@ -407,7 +407,7 @@ Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/w
 
 
 
-#Immune system:
+# Immune system:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
 
@@ -415,7 +415,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
 ---
 
 
-#Intestinal Permeability:
+# Intestinal Permeability:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
 
@@ -423,7 +423,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
 ---
 
 
-#Translocation:
+# Translocation:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 
@@ -432,7 +432,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 ---
 
 
-#Maternity:
+# Maternity:
 
 /r/HumanMicrobiome/wiki/maternity
 
@@ -443,7 +443,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 
 
 
-#Mechanisms:
+# Mechanisms:
 
 **Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
 
@@ -510,7 +510,7 @@ Gut microbes seem to influence miRNAs in the amygdala and the prefrontal cortex:
 Eukaryotic/host miRNAs play a role in the replication/propagation of viruses, affect life-cycles & infection pathways: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00824/full 
 More virus-host genome interactions: https://doi.org/10.1101/142604
 
--
+&#x200B;
 
 Bacterium orchestrates gastric epithelial stem cells and gland homeostasis: https://medicalxpress.com/news/2017-08-stem-cells-link-bacteria-cancer.html 
 
@@ -534,7 +534,7 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 
-##More systemic impacts of the gut microbiome:
+## More systemic impacts of the gut microbiome:
 
 /r/HumanMicrobiome/wiki/systemic
 
@@ -542,7 +542,7 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 
-#Obesity & diet:
+# Obesity & diet:
 
 Gut flora manipulate (through the vagus nerve) their host's eating patterns & cravings, behavior & mood, taste receptors, and more: https://motherboard.vice.com/en_us/article/ezvbjp/gut-bacteria-controls-your-brain
 
@@ -643,7 +643,7 @@ Diet-induced extinctions in the gut microbiota compound over generations (2016):
 ---
 
 
-#Origins:
+# Origins:
 
 /r/HumanMicrobiome/wiki/origins
 
@@ -653,7 +653,7 @@ Diet-induced extinctions in the gut microbiota compound over generations (2016):
 ---
 
 
-#Other studies & articles:
+# Other studies & articles:
 
 Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
 
@@ -667,7 +667,7 @@ Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.na
 ---
 
 
-##Allergy:
+## Allergy:
 
 Review, 2018: Microbiome and Allergic Diseases https://www.frontiersin.org/articles/10.3389/fimmu.2018.01584/full "Recent research points to a central role of the microbiome"
 
@@ -712,7 +712,7 @@ Trans-maternal Helicobacter pylori exposure reduces allergic airway inflammation
 
 
 
-##Autoimmunity:
+## Autoimmunity:
 
 Re-framing the Theory of Autoimmunity in the Era of the Microbiome: Persistent Pathogens, Autoantibodies, and Molecular Mimicry (2018): http://www.discoverymedicine.com/Amy-D-Proal/2018/06/autoimmunity-in-era-of-microbiome-persistent-pathogens-autoantibodies-molecular-mimicry/ - The theory of autoimmunity was developed at a time when the human body was regarded as largely sterile. Antibodies in patients with chronic inflammatory disease could consequently not be tied to persistent human pathogens. The concept of the "autoantibody" was created to reconcile this phenomenon. This calls for a paradigm shift in autoimmune disease treatment. 
 
@@ -739,7 +739,7 @@ Disordered intestinal microbes are associated with the activity of Systemic Lupu
 
 
 
-##Cardiovascular: 
+## Cardiovascular: 
 
 Review, 2018: Role of gut microbiota in chronic low‐grade inflammation as potential driver for atherosclerotic cardiovascular disease: a systematic review of human studies https://doi.org/10.1111/obr.12750
 
@@ -834,7 +834,7 @@ Critical Role of the Interaction Gut Microbiota – Sympathetic Nervous System i
 
 
 
-##Cancer:
+## Cancer:
 
 Review, 2018: The Complex Interplay between Chronic Inflammation, the Microbiome, and Cancer: Understanding Disease Progression and What We Can Do to Prevent It. "To date, microbes can be linked to almost every cancer, including colon, pancreatic, gastric, and even prostate." http://www.mdpi.com/2072-6694/10/3/83/htm 
 
@@ -874,7 +874,7 @@ More: /r/HumanMicrobiome/wiki/cancer
 
 
 
-##CFS/ME: 
+## CFS/ME: 
 
 Review, 2018: Myalgic Encephalomyelitis/Chronic Fatigue Syndrome in the Era of the Human Microbiome: Persistent Pathogens Drive Chronic Symptoms by Interfering With Host Metabolism, Gene Expression, and Immunity https://doi.org/10.3389/fped.2018.00373
 
@@ -906,7 +906,7 @@ Changes in Gut and Plasma Microbiome following Exercise Challenge in Myalgic Enc
 
 
 
-##Celiac: 
+## Celiac: 
 
 Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinctly Affect Gluten Breakdown and Immunogenicity (2016): http://www.sciencedirect.com/science/article/pii/S0016508516347138
 
@@ -923,7 +923,7 @@ Who Has the Guts for Gluten? (2013): https://www.nytimes.com/2013/02/24/opinion/
 
 
 
-##C.Diff: 
+## C.Diff: 
 
 Antibiotics disrupt the beneficial bacteria found in the gut and make patients more likely to get C. difficile: http://www.cavalierdaily.com/article/2016/08/u-va-researchers-make-important-discovery-about-dangerous-bacteria
 
@@ -931,7 +931,7 @@ Antibiotics disrupt the beneficial bacteria found in the gut and make patients m
 
 
 
-##Diabetes:
+## Diabetes:
 
 /r/diabetes/comments/6qr87q
 
@@ -939,7 +939,7 @@ Antibiotics disrupt the beneficial bacteria found in the gut and make patients m
 
 
 
-##Hormones:
+## Hormones:
 
 Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
 
@@ -961,7 +961,7 @@ Researchers find, correct a cause of rhino infertility. Gut microbes in the fema
 
 
 
-##HIV: 
+## HIV: 
 
 Review, 2018: Gut microbiota in diabetes and HIV: Inflammation is the link https://www.ebiomedicine.com/article/S2352-3964(18)30512-7/fulltext 
 
@@ -986,7 +986,7 @@ Low nadir CD4+ T-cell counts predict gut dysbiosis in HIV-1 infection (2018): ht
 
 
 
-##IBD:
+## IBD:
 
 Recent Research on Fecal Microbiota Transplantation in Inflammatory Bowel Disease Patients (Q&A with Monika Fischer, MD. Gastroenterol Hepatol, Jan 2019) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6423689/ | Similar one from 2018 with one of the authors: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
@@ -1015,7 +1015,7 @@ Breakdown products from microcin B17, a well-known toxin produced by E. coli, se
 
 
 
-##Crohns: 
+## Crohns: 
 
 Malassezia (skin fungus) Is Associated with Crohn’s Disease and Exacerbates Colitis in Mouse Models (Mar 2019) https://www.sciencedirect.com/science/article/pii/S1931312819300459 "Collectively, these results suggest that targeting specific commensal fungi may be a therapeutic strategy for IBD"
 
@@ -1036,7 +1036,7 @@ A role for bacterial urease in gut dysbiosis and Crohn’s disease. Bacterial (E
 
 
 
-##Ulcerative Colitis:
+## Ulcerative Colitis:
 
 Fecal Transplants Effective: http://www.hcplive.com/medical-news/fecal-transplants-effective-for-healing-ulcerative-colitis 
 
@@ -1061,7 +1061,7 @@ Gut mucosal virome alterations in ulcerative colitis (Mar 2019): https://gut.bmj
 
 
 
-##IBS: 
+## IBS: 
 
 Numerous studies & reviews: 
 
@@ -1069,7 +1069,7 @@ https://old.reddit.com/r/ibs/search?q=author%3Amaximiliankohler&restrict_sr=on&s
 
 https://old.reddit.com/r/ibs/comments/8hwqed/a_list_of_studies_i_believe_to_be_important_for/ - https://archive.li/xlft2
 
--
+&#x200B;
 
 A Review of Microbiota and Irritable Bowel Syndrome: Future in Therapies (2018). Summary of dysbiosis findings in IBS (Table 1): https://link.springer.com/article/10.1007%2Fs12325-018-0673-5#Sec3 - "There is growing evidence indicating that fermentable oligosaccharides, disaccharides, monosaccharides and polyols (FODMAPs) may result in bloating, pain and other IBS symptoms in approximately 70% of IBS patients" 
 
@@ -1098,7 +1098,7 @@ Norwegian medical researchers have shown that the intestines of IBS patients do 
 
 
 
-##Inflammation & arthritis: 
+## Inflammation & arthritis: 
 
 Gut bacteria can cause, predict and prevent rheumatoid arthritis (2016): http://www.eurekalert.org/pub_releases/2016-07/mc-sgb071116.php 
 
@@ -1137,7 +1137,7 @@ Intestinal Microbiota Distinguish Gout Patients from Healthy Humans: http://www.
 
 
 
-##Kidney:
+## Kidney:
 
 Review, 2019: Immunity, microbiota and kidney disease https://www.nature.com/articles/s41581-019-0118-7
 
@@ -1161,7 +1161,7 @@ Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure 
 
 
 
-##Liver:
+## Liver:
 
 Review, 2019: Indoles: metabolites produced by intestinal bacteria capable of controlling liver disease manifestation https://onlinelibrary.wiley.com/doi/full/10.1111/joim.12892
 
@@ -1187,7 +1187,7 @@ Probiotics Prevent Autoimmune-Related Liver Injury. A recent study examined the 
 
 Gut pathobionts as triggers for liver diseases (2019): https://www.nature.com/articles/s41564-019-0388-7
 
--
+&#x200B;
 
 **FMT**:
 
@@ -1207,7 +1207,7 @@ Genetically Obese Human Gut Microbiota Induces Liver Steatosis in Germ-Free Mice
 
 
 
-##Microbiota Control of Malaria, Dengue, and Zika: 
+## Microbiota Control of Malaria, Dengue, and Zika: 
 
 Bacteria Block Mosquitoes from Transmitting Zika, Brazilian Study Says. Wolbachia bacteria have already been used to control dengue: http://www.scientificamerican.com/article/bacteria-block-mosquitoes-from-transmitting-zika-brazilian-study-says/ 
 
@@ -1221,7 +1221,7 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 
 
-##More effects of antibiotics:
+## More effects of antibiotics:
 
 Review, 2018: Fire in the Forest: Adverse Effects of Antibiotics on the Healthy Human Gut Microbiome http://www.ijmedrev.com/article_76662.html "Short-term antibiotic treatment is able to change the richness and diversity of species into a long-term dysbiotic state"
 
@@ -1279,7 +1279,7 @@ In antibiotics-treated mice, serotonin, tryptophan hydroxylase 1, and secondary 
 
 Depletion of the gut microbiome by antibiotics impairs the body's ability to eliminate toxins like [arsenic](https://www.nature.com/articles/s41467-018-07803-9) and [mercury](https://www.ncbi.nlm.nih.gov/pubmed/7342686).
 
--
+&#x200B;
 
 **Damage immune system**:
 
@@ -1295,11 +1295,11 @@ This mouse study suggests FMT may not completely restore immune function damaged
 
 "Although the results cannot prove causality, these findings provide evidence for the involvement of infections and the immune system in the etiology of a wide range of mental disorders in children and adolescents" https://theconversation.com/how-childhood-infections-and-antibiotics-may-increase-risks-of-mental-illness-110965 A Nationwide Study in Denmark of the Association Between Treated Infections and the Subsequent Risk of Treated Mental Disorders in Children and Adolescents (Dec 2018).
 
--
+&#x200B;
 
 Association between prior antibiotic therapy and subsequent risk of community-acquired infections: a systematic review (2017): https://academic.oup.com/jac/advance-article-abstract/doi/10.1093/jac/dkx374/4629206 
 
--
+&#x200B;
 
 More studies showing long-term negative affects here: /r/HumanMicrobiome/wiki/maternity and by using the "antibiotics" flair in the sidebar. 
 
@@ -1310,7 +1310,7 @@ More studies showing long-term negative affects here: /r/HumanMicrobiome/wiki/ma
 
 
 
-##Skin:
+## Skin:
 
 /r/HumanMicrobiome/wiki/skin
 
@@ -1318,7 +1318,7 @@ More studies showing long-term negative affects here: /r/HumanMicrobiome/wiki/ma
 
 ---
 
-##Urobiome
+## Urobiome
 
 Urinary tract & bladder: https://old.reddit.com/r/HumanMicrobiome/wiki/urobiome
 
@@ -1327,7 +1327,7 @@ Urinary tract & bladder: https://old.reddit.com/r/HumanMicrobiome/wiki/urobiome
 ---
 
 
-##Vagina:
+## Vagina:
 
 Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/5tRE6#selection-793.0-793.1
 
@@ -1336,7 +1336,7 @@ Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/5tRE6#selection-793
 ---
 
 
-#Misc:
+# Misc:
 
 Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
 
