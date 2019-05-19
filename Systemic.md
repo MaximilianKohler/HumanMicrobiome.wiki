@@ -1,6 +1,6 @@
 
 * [[Gut microbiome's systemic impacts|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#gut-microbiomes-systemic-impacts]]
-* [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#ADHD]]
+* [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
 
