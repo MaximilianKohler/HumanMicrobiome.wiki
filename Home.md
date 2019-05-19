@@ -6,3 +6,6 @@ Welcome to the Human Microbiome wiki!
 
 * [Probiotic guide](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide). 
 
+* [Fecal Microbiota Transplants](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT)
+  * [FMT questionnaire](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire)
+
