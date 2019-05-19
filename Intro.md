@@ -54,7 +54,7 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
 
 
 
-* Misc:
+* [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
   * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
   * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
   * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
@@ -428,6 +428,116 @@ Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): htt
 
 
 
+---
+
+
+# Obesity & diet:
+
+Gut flora manipulate (through the vagus nerve) their host's eating patterns & cravings, behavior & mood, taste receptors, and more: https://motherboard.vice.com/en_us/article/ezvbjp/gut-bacteria-controls-your-brain
+
+Recent data show a link between the diversity and richness of gut microbiota and the way we store fat, how we regulate digestion hormones and blood glucose levels, and even what types of food we prefer: /r/HumanMicrobiome/comments/6to7kb
+
+Review, 2012: Impact of the Gut Microbiota on the Development of Obesity: Current Concepts: http://www.nature.com/ajgsup/journal/v1/n1/full/ajgsup20125a.html
+
+Review, 2016: Treating Obesity and Metabolic Syndrome with Fecal Microbiota Transplantation https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045147/
+
+Review, 2017: Fecal microbiota transplantation in metabolic syndrome: History, present and future http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1293224
+
+Review, 2018: Gut Microbes and Health: A Focus on the Mechanisms Linking Microbes, Obesity, and Related Disorders: https://onlinelibrary.wiley.com/doi/abs/10.1002/oby.22175
+
+Review, 2018: Insights into the role of gut microbiota in obesity: pathogenesis, mechanisms, and therapeutic perspectives: https://link.springer.com/article/10.1007%2Fs13238-018-0546-3
+
+Review, 2018: Importance of gut microbiota in obesity https://www.nature.com/articles/s41430-018-0306-8 "the increase in fat mass is not only due to a more efficient harvest of energy, but also the microbiota participates in changes in endotoxemia, bowel permeability, insulin resistance, hormonal environment, expression of genes regulating lipogenesis, interaction with bile acids, as well as changes in the proportion of brown adipose tissue, and effects associated with the use of drugs such as metformin"
+
+Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic Responses to High Fructose Consumption in Mice (2018): https://doi.org/10.1101/439786
+
+A single genetic change in gut bacteria alters host metabolism via microbial enzymes impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
+
+Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
+
+Adenovirus 36 and Obesity: An Overview (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517116/ 
+
+The Inhibitory Innate Immune Sensor NLRP12 Maintains a Threshold against Obesity by Regulating Gut Microbiota Homeostasis (2018): https://doi.org/10.1016/j.chom.2018.08.009
+
+Host genotype affects the abundance of taxa associated with metabolic disease. Gut microbiota affects susceptibility to diet-induced metabolic disease. The gut microbiome modulates insulin secretion: http://www.cell.com/cell-reports/abstract/S2211-1247(17)30119-5
+
+Long term but not short term exposure to obesity related microbiota promotes host insulin resistance (2018): https://www.nature.com/articles/s41467-018-07146-5
+
+Study Links BMI, Lipid Levels to Gut Microbes. http://www.hcplive.com/medical-news/new-study-links-bmi-lipid-levels-to-gut-microbes || Including fungal mycobiota: http://www.nature.com/articles/srep14600
+
+Fat and thin people have different gut bacteria: https://doi.org/10.1002/oby.22320 - https://www.sciencedaily.com/releases/2016/09/160920130825.htm - https://www.sciencedaily.com/releases/2016/09/160926221634.htm
+
+Heritable components of the human fecal microbiome are associated with visceral fat: http://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1052-7 | Maternal prepregnancy obesity may imprint a selective gut microbial composition during late infancy with distinct functional performances: https://link.springer.com/article/10.1007/s13105-017-0577-x
+
+Gut bacteria can help to predict how the body will respond to fatty foods. Chemical signatures from gut bacteria which show up in urine can be used to predict how the body will respond to a 'junk' diet. https://www.eurekalert.org/pub_releases/2017-07/icl-gbc070417.php
+
+Doctors call for fecal transplant regulation after seeing unexpected results (obesity transfer in people): http://stirling-westrup-tt.blogspot.com/2015/06/tt-ns-3024-doctors-call-for-faecal.html - http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant#4 - http://ofid.oxfordjournals.org/content/2/1/ofv004.full
+
+Transfer of Obesity via the Gut Microbiome is Mediated Specifically through Suppression of Non-Aerobic Resting Metabolism: http://www.fasebj.org/content/29/1_Supplement/857.2.short || They found it wasn't just the bacteria that could produce this effect. Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice: https://www.sciencedaily.com/releases/2015/12/151214130811.htm
+
+When researchers in China took a strain of E. cloacae (B29) from the gut of a volunteer who weighed in at 385 pounds and transplanted it into germ-free mice, the rodents themselves then became obese compared to similar mice fed an identical diet, but without the E. cloacae: http://www.ubiomeblog.com/the-surprising-connection-between-you-and-a-giant-panda/ - http://www.nature.com/ismej/journal/v7/n4/full/ismej2012153a.html
+
+Dietary modulation of gut microbiota contributes to alleviation of both genetic and simple obesity in children: https://archive.is/zRg8p
+
+Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
+
+Cross-talk between Akkermansia muciniphila and intestinal epithelium controls diet-induced obesity http://www.pnas.org/content/110/22/9066.short 
+
+A purified membrane protein from Akkermansia muciniphila or the pasteurized bacterium improves metabolism in obese and diabetic mice: http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4236.html
+
+An intestinal microbiota-farnesoid X receptor axis modulates metabolic disease. Mice lacking expression of FXR in the intestine were resistant to (High Fat Diet)HFD-induced obesity, insulin resistance and NAFLD thus confirming that intestinal FXR is involved in the potentiation of metabolic disease: http://www.gastrojournal.org/article/S0016-5085(16)35038-7/pdf
+Gut microbiota, FXR, and bile acids as regulators of host metabolism: http://diabetes.diabetesjournals.org/content/66/3/571.long
+
+Dual-specificity phosphatase 6 deficiency regulates gut microbiome and transcriptome response against diet-induced obesity in mice: http://www.nature.com/articles/nmicrobiol2016220
+
+Short Chain Fatty Acids Prevent High-fat-diet-induced Obesity in Mice by Regulating G Protein-coupled Receptors and Gut Microbiota: http://www.nature.com/articles/srep37589
+
+Dietary fat and gut microbiota interactions determine diet-induced obesity in mice (& difference between animal fat & vegetable fat) http://www.molmetab.com/article/S2212-8778(16)30189-2/pdf 
+
+TED talk by microbiome researcher (obesity part around 11:30): https://www.youtube.com/watch?v=i-icXZ2tMRM
+
+Freeze-dried poop pills being tested for obesity treatment: http://arstechnica.com/science/2016/01/freeze-dried-poop-pills-being-tested-for-obesity-treatment/
+
+The gut microbiota affects calorie harvest and energy homeostasis. Germ-free mice have 40% less total body fat than conventional mice although they ingest 29% more calories than their conventionally raised littermates. Fecal microbiota transplanted from conventionally raised mice to germ-free mice triggered a 57 % increase in the amount of body fat and a dramatic increase in hepatic triglyceride levels and insulin resistance without modifying the amount of food consumed: http://genomemedicine.biomedcentral.com/articles/10.1186/s13073-016-0303-2 || Germ-free lab mice also suffer various problems: https://archive.is/1Rxak - https://www.clinicalkey.com/#!/content/playContent/1-s2.0-S0306452216305127
+
+Children who take antibiotics gain weight faster: https://archive.is/pqE1t - http://www.jpeds.com/article/S0022-3476(16)30375-4/fulltext - http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0245-y || Also seen in feed animals (along with pro & pre biotics): http://www.sciencedirect.com/science/article/pii/S0882401015301881 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4924569/
+
+Testosterone disruptor effect and gut microbiome perturbation in mice: Early life exposure to doxycycline (Jan 2019): https://www.sciencedirect.com/science/article/pii/S0045653519301110 "Early-life exposure to low-dose of doxycycline associates with increased risk of obesity."
+
+Effect of diet soda on gut bacteria: http://www.npr.org/blogs/thesalt/2014/09/17/349270927/diet-soda-may-alter-our-gut-microbes-and-the-risk-of-diabetes – http://www.prevention.com/health/diabetes/artificial-sweeteners-diet-soda-affect-gut-bacteria-and-weight-gain 
+
+Artificial sweeteners induce glucose intolerance by altering the gut microbiota: http://www.nature.com/nature/journal/v514/n7521/full/nature13793.html | And block enzyme activity: https://www.eurekalert.org/pub_releases/2016-11/mgh-amp112216.php
+Artificial Sweeteners May Change Our Gut Bacteria in Dangerous Ways: https://www.scientificamerican.com/article/artificial-sweeteners-may-change-our-gut-bacteria-in-dangerous-ways/ 
+
+Changes in the microbiome may contribute to cognitive changes associated with eating a Western diet: https://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/55795/MagnussonKathyBiomedicalSciencesRelationshipsBetweenDietRelatedChanges.pdf
+
+Effects of Gut Microbes on Nutrient Absorption and Energy Regulation: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601187/ 
+
+Starving our Microbial Self: The Deleterious Consequences of a Diet Deficient in Microbiota-Accessible Carbohydrates: http://www.cell.com/cell-metabolism/abstract/S1550-4131%2814%2900311-8
+
+The Effect of Diet on the Human Gut Microbiome: A Metagenomic Analysis in Humanized Gnotobiotic Mice: http://stm.sciencemag.org/content/1/6/6ra14.long
+
+Diet rapidly and reproducibly alters the human gut microbiome: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957428/
+
+Review, 2017: Influence of diet on the gut microbiome and implications for human health https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385025/
+
+Resistant starch alters intestinal microbiota: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0146406 - https://carcin.oxfordjournals.org/content/early/2016/02/18/carcin.bgw019.abstract?sid=c46f200d-7651-4b92-acec-92f27ffa18dc
+
+Fast food fever: reviewing the impacts of the Western diet on immunity. Dietary impact on the gut microbiome and the mechanisms by which our poor dietary choices are encoded into our gut, our genes, and are passed to our offspring: http://www.ncbi.nlm.nih.gov/pubmed/24939238
+
+Diet-induced extinctions in the gut microbiota compound over generations (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850918/
+
+
+---
+
+
+# Misc:
+
+Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
+
+
+Google drive study archive – "substantial emerging literature on intestinal overgrowth, gut barrier permeability, endotoxemia, systemic inflammation, and chronic disease": https://archive.is/hdxjn
+
 
 ---
 
@@ -580,6 +690,16 @@ A single genetic change in gut bacteria alters host metabolism via bacterial enz
 Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898)][[2](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058671)]. 
 
 
+---
+
+
+# Origins:
+
+/r/HumanMicrobiome/wiki/origins
+
+
+---
+
 
 ## Systemic (more systemic impacts of the gut microbiome):
 
@@ -588,111 +708,6 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 
-
-# Obesity & diet:
-
-Gut flora manipulate (through the vagus nerve) their host's eating patterns & cravings, behavior & mood, taste receptors, and more: https://motherboard.vice.com/en_us/article/ezvbjp/gut-bacteria-controls-your-brain
-
-Recent data show a link between the diversity and richness of gut microbiota and the way we store fat, how we regulate digestion hormones and blood glucose levels, and even what types of food we prefer: /r/HumanMicrobiome/comments/6to7kb
-
-Review, 2012: Impact of the Gut Microbiota on the Development of Obesity: Current Concepts: http://www.nature.com/ajgsup/journal/v1/n1/full/ajgsup20125a.html
-
-Review, 2016: Treating Obesity and Metabolic Syndrome with Fecal Microbiota Transplantation https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045147/
-
-Review, 2017: Fecal microbiota transplantation in metabolic syndrome: History, present and future http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1293224
-
-Review, 2018: Gut Microbes and Health: A Focus on the Mechanisms Linking Microbes, Obesity, and Related Disorders: https://onlinelibrary.wiley.com/doi/abs/10.1002/oby.22175
-
-Review, 2018: Insights into the role of gut microbiota in obesity: pathogenesis, mechanisms, and therapeutic perspectives: https://link.springer.com/article/10.1007%2Fs13238-018-0546-3
-
-Review, 2018: Importance of gut microbiota in obesity https://www.nature.com/articles/s41430-018-0306-8 "the increase in fat mass is not only due to a more efficient harvest of energy, but also the microbiota participates in changes in endotoxemia, bowel permeability, insulin resistance, hormonal environment, expression of genes regulating lipogenesis, interaction with bile acids, as well as changes in the proportion of brown adipose tissue, and effects associated with the use of drugs such as metformin"
-
-Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic Responses to High Fructose Consumption in Mice (2018): https://doi.org/10.1101/439786
-
-A single genetic change in gut bacteria alters host metabolism via microbial enzymes impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
-
-Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
-
-Adenovirus 36 and Obesity: An Overview (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517116/ 
-
-The Inhibitory Innate Immune Sensor NLRP12 Maintains a Threshold against Obesity by Regulating Gut Microbiota Homeostasis (2018): https://doi.org/10.1016/j.chom.2018.08.009
-
-Host genotype affects the abundance of taxa associated with metabolic disease. Gut microbiota affects susceptibility to diet-induced metabolic disease. The gut microbiome modulates insulin secretion: http://www.cell.com/cell-reports/abstract/S2211-1247(17)30119-5
-
-Long term but not short term exposure to obesity related microbiota promotes host insulin resistance (2018): https://www.nature.com/articles/s41467-018-07146-5
-
-Study Links BMI, Lipid Levels to Gut Microbes. http://www.hcplive.com/medical-news/new-study-links-bmi-lipid-levels-to-gut-microbes || Including fungal mycobiota: http://www.nature.com/articles/srep14600
-
-Fat and thin people have different gut bacteria: https://doi.org/10.1002/oby.22320 - https://www.sciencedaily.com/releases/2016/09/160920130825.htm - https://www.sciencedaily.com/releases/2016/09/160926221634.htm
-
-Heritable components of the human fecal microbiome are associated with visceral fat: http://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1052-7 | Maternal prepregnancy obesity may imprint a selective gut microbial composition during late infancy with distinct functional performances: https://link.springer.com/article/10.1007/s13105-017-0577-x
-
-Gut bacteria can help to predict how the body will respond to fatty foods. Chemical signatures from gut bacteria which show up in urine can be used to predict how the body will respond to a 'junk' diet. https://www.eurekalert.org/pub_releases/2017-07/icl-gbc070417.php
-
-Doctors call for fecal transplant regulation after seeing unexpected results (obesity transfer in people): http://stirling-westrup-tt.blogspot.com/2015/06/tt-ns-3024-doctors-call-for-faecal.html - http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant#4 - http://ofid.oxfordjournals.org/content/2/1/ofv004.full
-
-Transfer of Obesity via the Gut Microbiome is Mediated Specifically through Suppression of Non-Aerobic Resting Metabolism: http://www.fasebj.org/content/29/1_Supplement/857.2.short || They found it wasn't just the bacteria that could produce this effect. Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice: https://www.sciencedaily.com/releases/2015/12/151214130811.htm
-
-When researchers in China took a strain of E. cloacae (B29) from the gut of a volunteer who weighed in at 385 pounds and transplanted it into germ-free mice, the rodents themselves then became obese compared to similar mice fed an identical diet, but without the E. cloacae: http://www.ubiomeblog.com/the-surprising-connection-between-you-and-a-giant-panda/ - http://www.nature.com/ismej/journal/v7/n4/full/ismej2012153a.html
-
-Dietary modulation of gut microbiota contributes to alleviation of both genetic and simple obesity in children: https://archive.is/zRg8p
-
-Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
-
-Cross-talk between Akkermansia muciniphila and intestinal epithelium controls diet-induced obesity http://www.pnas.org/content/110/22/9066.short 
-
-A purified membrane protein from Akkermansia muciniphila or the pasteurized bacterium improves metabolism in obese and diabetic mice: http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4236.html
-
-An intestinal microbiota-farnesoid X receptor axis modulates metabolic disease. Mice lacking expression of FXR in the intestine were resistant to (High Fat Diet)HFD-induced obesity, insulin resistance and NAFLD thus confirming that intestinal FXR is involved in the potentiation of metabolic disease: http://www.gastrojournal.org/article/S0016-5085(16)35038-7/pdf
-Gut microbiota, FXR, and bile acids as regulators of host metabolism: http://diabetes.diabetesjournals.org/content/66/3/571.long
-
-Dual-specificity phosphatase 6 deficiency regulates gut microbiome and transcriptome response against diet-induced obesity in mice: http://www.nature.com/articles/nmicrobiol2016220
-
-Short Chain Fatty Acids Prevent High-fat-diet-induced Obesity in Mice by Regulating G Protein-coupled Receptors and Gut Microbiota: http://www.nature.com/articles/srep37589
-
-Dietary fat and gut microbiota interactions determine diet-induced obesity in mice (& difference between animal fat & vegetable fat) http://www.molmetab.com/article/S2212-8778(16)30189-2/pdf 
-
-TED talk by microbiome researcher (obesity part around 11:30): https://www.youtube.com/watch?v=i-icXZ2tMRM
-
-Freeze-dried poop pills being tested for obesity treatment: http://arstechnica.com/science/2016/01/freeze-dried-poop-pills-being-tested-for-obesity-treatment/
-
-The gut microbiota affects calorie harvest and energy homeostasis. Germ-free mice have 40% less total body fat than conventional mice although they ingest 29% more calories than their conventionally raised littermates. Fecal microbiota transplanted from conventionally raised mice to germ-free mice triggered a 57 % increase in the amount of body fat and a dramatic increase in hepatic triglyceride levels and insulin resistance without modifying the amount of food consumed: http://genomemedicine.biomedcentral.com/articles/10.1186/s13073-016-0303-2 || Germ-free lab mice also suffer various problems: https://archive.is/1Rxak - https://www.clinicalkey.com/#!/content/playContent/1-s2.0-S0306452216305127
-
-Children who take antibiotics gain weight faster: https://archive.is/pqE1t - http://www.jpeds.com/article/S0022-3476(16)30375-4/fulltext - http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0245-y || Also seen in feed animals (along with pro & pre biotics): http://www.sciencedirect.com/science/article/pii/S0882401015301881 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4924569/
-
-Testosterone disruptor effect and gut microbiome perturbation in mice: Early life exposure to doxycycline (Jan 2019): https://www.sciencedirect.com/science/article/pii/S0045653519301110 "Early-life exposure to low-dose of doxycycline associates with increased risk of obesity."
-
-Effect of diet soda on gut bacteria: http://www.npr.org/blogs/thesalt/2014/09/17/349270927/diet-soda-may-alter-our-gut-microbes-and-the-risk-of-diabetes – http://www.prevention.com/health/diabetes/artificial-sweeteners-diet-soda-affect-gut-bacteria-and-weight-gain 
-
-Artificial sweeteners induce glucose intolerance by altering the gut microbiota: http://www.nature.com/nature/journal/v514/n7521/full/nature13793.html | And block enzyme activity: https://www.eurekalert.org/pub_releases/2016-11/mgh-amp112216.php
-Artificial Sweeteners May Change Our Gut Bacteria in Dangerous Ways: https://www.scientificamerican.com/article/artificial-sweeteners-may-change-our-gut-bacteria-in-dangerous-ways/ 
-
-Changes in the microbiome may contribute to cognitive changes associated with eating a Western diet: https://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/55795/MagnussonKathyBiomedicalSciencesRelationshipsBetweenDietRelatedChanges.pdf
-
-Effects of Gut Microbes on Nutrient Absorption and Energy Regulation: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601187/ 
-
-Starving our Microbial Self: The Deleterious Consequences of a Diet Deficient in Microbiota-Accessible Carbohydrates: http://www.cell.com/cell-metabolism/abstract/S1550-4131%2814%2900311-8
-
-The Effect of Diet on the Human Gut Microbiome: A Metagenomic Analysis in Humanized Gnotobiotic Mice: http://stm.sciencemag.org/content/1/6/6ra14.long
-
-Diet rapidly and reproducibly alters the human gut microbiome: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957428/
-
-Review, 2017: Influence of diet on the gut microbiome and implications for human health https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5385025/
-
-Resistant starch alters intestinal microbiota: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0146406 - https://carcin.oxfordjournals.org/content/early/2016/02/18/carcin.bgw019.abstract?sid=c46f200d-7651-4b92-acec-92f27ffa18dc
-
-Fast food fever: reviewing the impacts of the Western diet on immunity. Dietary impact on the gut microbiome and the mechanisms by which our poor dietary choices are encoded into our gut, our genes, and are passed to our offspring: http://www.ncbi.nlm.nih.gov/pubmed/24939238
-
-Diet-induced extinctions in the gut microbiota compound over generations (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850918/
-
-
-
----
-
-
-# Origins:
-
-/r/HumanMicrobiome/wiki/origins
 
 
 
@@ -1380,12 +1395,3 @@ Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/5tRE6#selection-793
 
 
 
----
-
-
-# Misc:
-
-Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
-
-
-Google drive study archive – "substantial emerging literature on intestinal overgrowth, gut barrier permeability, endotoxemia, systemic inflammation, and chronic disease": https://archive.is/hdxjn
