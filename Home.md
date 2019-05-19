@@ -15,6 +15,12 @@ Welcome to the Human Microbiome wiki!
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antibiotics]]
 * [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antimicrobial-peptides]]
 * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Diet]]
+  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
 
@@ -95,7 +101,7 @@ In a lab, researchers created three new antibiotics that kill C. difficile by pr
 
 
 
-
+---
 
 # Antimicrobial peptides:
 
@@ -110,10 +116,13 @@ Spider peptides battle superbugs and cancer - Gomesin, an antimicrobial peptide 
 Review, 2018: Role of antimicrobial peptides in controlling symbiotic bacterial populations: https://sci-hub.tw/http://pubs.rsc.org/en/Content/ArticleLanding/2018/NP/C7NP00056A#!divAbstract 
 
 
+---
 
 # Diet:
 
 ***"What we eat becomes who we are."***
+
+## Impacts & limitations:
 
 These studies explain the impacts and limitations of diet on shaping the gut microbiome:
 
@@ -167,7 +176,7 @@ See also https://old.reddit.com/r/HumanMicrobiome/wiki/prebiotics and "obesity &
 
 ---
 
-**Whole food > processed**:
+## Whole food > processed:
 
 Purified/processed fibers are not adequate (in regards to protecting mucus barrier)[[1](https://old.reddit.com/r/Prebiotics/comments/5e7ywr),[2](https://old.reddit.com/r/Microbiome/comments/5dm1dx),[3](https://old.reddit.com/r/Microbiome/comments/5e3vi6)]. And supplementing a low fiber/carb diet with prebiotics can actually have detrimental affects[[1](https://old.reddit.com/r/Prebiotics/comments/5jyr0g//)].  
 
@@ -177,7 +186,7 @@ Gut microbiota and systemic inflammation changes after bread consumption. System
 
 ---
 
-**Variation from person to person**:
+## Variation from person to person:
 
 There is a very significant variation from person to person (depending on their unique gut microbiota) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](http://press.endocrine.org/doi/10.1210/jc.2016-2786)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://old.reddit.com/r/HumanMicrobiome/comments/6z38n0)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)]. 
 
@@ -205,7 +214,7 @@ Be **extremely** skeptical of suggestions that detrimental impacts are actually 
 
 ---
 
-**Protein & fat**:
+## Protein & fat:
 
 [Rat study] Nitrogen availability (protein intake) is a main factor in shaping the gut microbiome & health. Low protein, high carb diet associated with beneficial health markers: [[1](https://archive.is/xrC0v),[2](https://archive.is/YI4zg)]
 
