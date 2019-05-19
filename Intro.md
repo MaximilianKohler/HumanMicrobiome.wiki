@@ -1,9 +1,3 @@
-# Intro
-
-
-
-&#x200B;
-
 Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics 
 
 &#x200B;
@@ -30,9 +24,37 @@ See this testing section for examples of current status/limitations of detecting
 
 ## Outline:
 
-* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
-* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
-* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro/_edit#general-articles]]
+* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#general-articles]]
+* [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#aginglongevity]]
+* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#brain-function]]
+  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#adhd]]
+  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#alzheimers]]
+  * [[Autism|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autism]]
+  * [[Depression and anxiety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Depression-and-anxiety]]
+  * [[Dementia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Dementia]]
+  * [[Multiple sclerosis (MS)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#multiple-sclerosis-ms]]
+  * [[Parkinsons|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Parkinsons]]
+  * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+  * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#schizophrenia-and-bipolar-disorder]]
+
+* [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
+* [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
+* [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
+* [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Intestinal-Permeability]]
+* [[Translocation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Translocation]]
+* [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Maternity]]
+* [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
+* [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+
+
+
 ---
 
 # General articles:
