@@ -28,19 +28,31 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
   * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#schizophrenia-and-bipolar-disorder]]
 
 * [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet]]
+* [[Other conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions]]
+  * [[Allergy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy]]
+  * [[Autoimmunity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autoimmunity]]
+  * [[Cardiovascular|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cardiovascular]]
+  * [[Cancer|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cancer]]
+  * [[CFS/ME|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME]]
+  * [[Celiac|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Celiac]]
+  * [[C.Diff|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CDiff]]
+  * [[Diabetes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Diabetes]]
+  * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
+  * [[HIV|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#HIV]]
+  * [[IBD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBD]]
+    * [[Crohns|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Crohns]]
+    * [[Ulcerative Colitis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Ulcerative-Colitis]]
+  * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBS]]
+  * [[Inflammation & arthritis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Inflammation--arthritis]]
+  * [[Kidney|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney]]
+  * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver]]
+  * [[Microbiota Control of Malaria, Dengue, and Zika|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika]]
+  * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
+  * [[Skin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Skin]]
+  * [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Urobiome]]
+  * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina]]
 
 
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 
 * Misc:
   * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
@@ -53,12 +65,7 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
   * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Origins]]
   * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+
 
 
 
@@ -693,7 +700,7 @@ Diet-induced extinctions in the gut microbiota compound over generations (2016):
 ---
 
 
-# Other studies & articles:
+# Other conditions:
 
 Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
 
