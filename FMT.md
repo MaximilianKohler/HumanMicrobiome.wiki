@@ -22,14 +22,11 @@
 * [[Scientific info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Scientific-info]]
   * [[Methodology/procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Methodologyprocedure]]
   * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
-  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+  * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
+* [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
+* [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#SIBO]]
+* [[FMT Clinics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#FMT-Clinics]]
 
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 
 
 ---
@@ -285,9 +282,7 @@ Guidelines: The use of faecal microbiota transplant as treatment for recurrent o
 Review, Feb 2019: Clinical Review on the Utility of Fecal Microbiota Transplantation in Immunocompromised Patients. Present literature weighs in favor of FMT in immunocompromised patients, with an acceptable adverse effect profile and minimal risk of infectious adverse events: https://link.springer.com/article/10.1007%2Fs11894-019-0677-6
 
 
----
 
-&#x200B;
 
 ## Methodology/procedure:
 
@@ -340,7 +335,7 @@ This 2014 review highlights one or more studies that found the opposite: efficac
 
 Purified fecal matter had lower rates of adverse events vs crude fecal matter. No significant difference in the rate of clinical response or clinical remission between the two groups of different methods. (2018): https://link.springer.com/article/10.1007%2Fs12325-018-0800-3 The Safety of Fecal Microbiota Transplantation for Crohn’s Disease: Findings from A Long-Term Study
 
----
+
 
 
 
