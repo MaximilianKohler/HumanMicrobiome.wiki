@@ -120,6 +120,16 @@ To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or di
 
 &#x200B;
 
+---
+
+## Treatment length:
+
+Length is unknown and depends on the condition being treated, procedure quality, and donor quality. For some conditions like IBS, as little as one enema has been reported to be effective. For the recent ASU autism study [[1](https://autism.asu.edu/),[2](http://www.readcube.com/articles/10.1186/s40168-016-0225-7)] daily oral FMTs were done over a period of 10 weeks, and gradual improvements were seen throughout, which suggests that 10 weeks or longer might be necessary in some cases. However, there were many procedure & donor deficiencies in their study, so treatment length should decrease if one is able to rectify those deficiencies. 
+
+---
+
+&#x200B;
+
 
 ## Upper vs lower routes:
 
@@ -234,20 +244,13 @@ Regarding how long to stay in each position while trying to get it to flow throu
 
 
 
-&#x200B;
-
-
-
-* **Treatment length:**
-
-Length is unknown and depends on the condition being treated, procedure quality, and donor quality. For some conditions like IBS, as little as one enema has been reported to be effective. For the recent ASU autism study [[1](https://autism.asu.edu/),[2](http://www.readcube.com/articles/10.1186/s40168-016-0225-7)] daily oral FMTs were done over a period of 10 weeks, and gradual improvements were seen throughout, which suggests that 10 weeks or longer might be necessary in some cases. However, there were many procedure & donor deficiencies in their study, so treatment length should decrease if one is able to rectify those deficiencies. 
 
 
 ---
 
 &#x200B;
 
-##Scientific info:
+## Scientific info:
 
 Wide benefit from fecal transplants (2015): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
 
