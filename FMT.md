@@ -158,7 +158,7 @@ With the oral route, some people have concerns about stomach acids & bile killin
 
 [March 2019 review of FMT for c.diff in Germany](https://journals.sagepub.com/doi/10.1177/2050640619839918) shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference:
 
-![chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3.jpeg?size=150)
+![chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3?wid=150)
 
 For worries about SIBO see the SIBO section below. 
 
