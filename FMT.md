@@ -20,9 +20,9 @@
 
 ---
 
-&#x200B;
 
-## Screening:
+
+# Screening:
 
 FMT screening questionnaire: https://old.reddit.com/r/HumanMicrobiome/wiki/fmtquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
@@ -40,7 +40,7 @@ In the UK you can use https://www.medichecks.com.
 
 &#x200B;
 
-**A few things to keep in mind when looking for a donor**:
+### A few things to keep in mind when looking for a donor:
 
 * The gut microbiome is heritable and gets passed down generationally. Including dysbiosis, pathogens, and extinctions from poor diet and antimicrobials. A child with no lifetime antimicrobial use may not actually have an intact, disease resistant gut microbiome, but rather they may have just not yet been exposed to an infectious pathogen that necessitated an antimicrobial. 
 * Relatives can often have "pre disease" states of dysbiosis [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5247345/)][[2](https://gut.bmj.com/content/34/3/354)]. Meaning they have dysbiosis themselves but not yet enough to trigger the disease of the family member that needs the transplant. So contrary to common misinformation, relatives are often not ideal. 
@@ -52,9 +52,7 @@ In the UK you can use https://www.medichecks.com.
 Soft stools seem to be from one or more of:
 
 1. A low quality gut microbiome that lacks certain microbes needed in the digestion of certain foods. Or lacks certain microbes that control/limit others. 
-
 2. A pathogen that feeds off certain food items (iron for example: https://old.reddit.com/r/HumanMicrobiome/comments/8c4x2h/no_effects_without_causes_the_iron_dysregulation/), and thus causes soft stools & other problems when eating those foods. 
-
 3. Temporary stomach upset from either mild food poisoning or poor hygiene/sanitary practices. 
 
 &#x200B;
@@ -74,13 +72,13 @@ See the "impact factors" section under "scientific info" heading for more on don
 
 &#x200B;
 
-2018 detailed experiences & lessons from 8 different donors: https://old.reddit.com/r/HumanMicrobiome/comments/8sv31e
+[2018 detailed experiences & lessons from 8 different donors](https://old.reddit.com/r/HumanMicrobiome/comments/8sv31e)
 
 ---
 
 &#x200B;
 
-## Procedure:
+# Procedure:
 
 Check out the video on this page for a good overview of ASU's recent FMT study, which was one of the best I've seen: https://autism.asu.edu/ - they used both oral and rectal routes. 
 
@@ -123,7 +121,11 @@ To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or di
 &#x200B;
 
 
-* **"Top down", upper, oral vs lower, rectal routes:**
+## Upper vs lower routes:
+
+*Upper, also known as "top down" or oral, can be done directly, or via capsules, or via naso tube.* 
+
+*Lower/rectal route, can be done via retention enema, or colonoscopy.* 
 
 With the oral route, some people have concerns about stomach acids & bile killing off sensitive microbes before they make it to the colon. But [this study](https://jamanetwork.com/journals/jama/article-abstract/2664458) showed that for c.diff, capsules are equally effective as colonoscopy procedures. The 2017 ASU Autism study also tested both routes and found no difference. Personally I found that with certain donors it seemed that rectal was more effective. And others have reported that oral seemed more effective for them. So I would recommend trying both routes if possible. [I later experimented with upper vs lower and discovered that lower-only was incomplete](https://old.reddit.com/r/fecaltransplant/comments/acw7kt/experiment_with_enema_only_vs_topdownoralcapsules).
 
@@ -133,7 +135,7 @@ For worries about SIBO see the SIBO section below.
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
-**Regarding safety**: 
+### Regarding safety: 
 
 https://archive.is/JRWmc - https://archive.is/0fNsW
 
@@ -148,7 +150,7 @@ For IBD: "My colleagues and I have now followed a small number of IBD patients u
 
 
 
-* **Top down/oral procedure**:
+## Top down/oral procedure:
 
 Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com//dp/B00F9EZQJC), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
 
@@ -159,7 +161,7 @@ Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
 
 
-**How to:**
+### How to:
 
 Donor poops in ziplock bag, then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe like this](https://www.amazon.com/gp/product/B01LWX4FEC) seems to be the best way. You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
 
@@ -171,7 +173,7 @@ If you can stomach it you can skip the capsules and just straight up swallow the
 
 
 
-* **Before the procedure**:
+### * Before the procedure:
 
 Depending on the condition, it **might** be helpful to take an **antibiotic** *(for at least a few days, but they're typically prescribed for 1-2 weeks I believe)* in order to clear out the current microbes so the new ones have an easier time to establish themselves [[1](http://gut.bmj.com/content/66/4/569#sec-25)][[2](http://www.nature.com/mi/journal/vaop/ncurrent/full/mi2016123a.html)][[3](https://doi.org/10.1093/cid/cix511)][[4](http://journal.frontiersin.org/article/10.3389/fmicb.2017.01208/full)][[5](https://doi.org/10.1016/j.cell.2018.08.047)]. But [the evidence for most conditions isn't here yet, and antibiotics can have various detrimental side effects](/r/HumanMicrobiome/comments/6j4lo6//djbk1ze). 
 
@@ -204,7 +206,7 @@ Taking a bunch of multi-strain probiotics prior did not seem to have any benefit
 
 
 
-* **Diet**:
+### * Diet:
 
 Diet of both the donor and recipient plays an important role[[1](http://www.sciencedirect.com/science/article/pii/S1756464616304418)], but the details are not 100% established yet. Some factors are nitrogen/protein content [[1](/r/AdvancedFitness/comments/5ezi19),[2](/r/Microbiome/comments/5es4ua)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416303612)], [bile production](/r/Microbiome/comments/5fzcoj), [age](/r/AdvancedFitness/comments/5ffapq), and in general fiber intake is associated with diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended [[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)], but as with everything, person-to-person variation reigns supreme. Purified/processed fibers are not adequate[[1](/r/Microbiome/comments/5dm1dx),[2](/r/Prebiotics/comments/5dm1qr)].
 
@@ -220,7 +222,7 @@ In cases of bile acid metabolism issues (which can cause a variety of things inc
 
 
 
-* **The best enema-only** procedure *(possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system)* is:
+### * **The best enema-only** procedure *(possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system)* is:
 
 Donor poops in ziplock bag, distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with [wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg) (so stool doesn't get stuck). Look at an [image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg, and/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
 
