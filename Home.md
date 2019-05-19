@@ -1,8 +1,8 @@
 Welcome to the Human Microbiome wiki!
 
-[About, and related forums](https://github.com/MaximilianKohler/HumanMicrobiome). 
+* [About, and related forums](https://github.com/MaximilianKohler/HumanMicrobiome). 
 
-[Intro](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro). 
+* [Intro page](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro). 
 
-[Probiotic guide](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide). 
+* [Probiotic guide](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide). 
 
