@@ -156,7 +156,9 @@ Lower-only is possibly inferior to capsules because it only gets the colon, whic
 
 With the oral route, some people have concerns about stomach acids & bile killing off sensitive microbes before they make it to the colon. But [this study](https://jamanetwork.com/journals/jama/article-abstract/2664458) showed that for c.diff, capsules are equally effective as colonoscopy procedures. The 2017 ASU Autism study also tested both routes and found no difference. Personally I found that with certain donors it seemed that rectal was more effective. And others have reported that oral seemed more effective for them. So I would recommend trying both routes if possible. [I later experimented with upper vs lower and discovered that lower-only was incomplete](https://old.reddit.com/r/fecaltransplant/comments/acw7kt/experiment_with_enema_only_vs_topdownoralcapsules).
 
-March 2019 review of FMT for c.diff in Germany shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference: https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3.jpeg - https://journals.sagepub.com/doi/10.1177/2050640619839918 
+[March 2019 review of FMT for c.diff in Germany](https://journals.sagepub.com/doi/10.1177/2050640619839918) shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference:
+
+![chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3.jpeg)
 
 For worries about SIBO see the SIBO section below. 
 
