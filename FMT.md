@@ -267,7 +267,7 @@ Donor poops in ziplock bag
 
 ![ziplock bag](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
 
-Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended (so stool doesn't get stuck) turkey baster:
+Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended *(so stool doesn't get stuck)* turkey baster:
 
 ![wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
 
