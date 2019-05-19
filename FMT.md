@@ -19,12 +19,18 @@
   * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
   * [[Upper route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-route]]
   * [[Lower route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#lower-route]]
-  * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
+* [[Scientific info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Scientific-info]]
+  * [[Methodology/procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Methodologyprocedure]]
+  * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
+  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+  * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+
 
 ---
 
@@ -264,7 +270,7 @@ Regarding how long to stay in each position while trying to get it to flow throu
 
 &#x200B;
 
-## Scientific info:
+# Scientific info:
 
 Wide benefit from fecal transplants (2015): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
 
@@ -283,7 +289,7 @@ Review, Feb 2019: Clinical Review on the Utility of Fecal Microbiota Transplanta
 
 &#x200B;
 
-### Methodology/procedure:
+## Methodology/procedure:
 
 FMT methodology has major impact. FMT with patient's own feces results in significant changes. Possibly due to exposure to aerobic conditions. High rate of adverse events in this group: http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext 
 
@@ -299,7 +305,7 @@ Impact of Different Fecal Processing Methods (homogenization & freezing) on Asse
 
 &#x200B;
 
-*Freezing:*
+### Freezing:
 
 Effects of the long-term storage of human fecal microbiota samples collected in RNAlater (2019): https://www.nature.com/articles/s41598-018-36953-5 "Overall, long-term stool storage at -80?°C had only limited effects on the microbiota composition of human feces" 
 
@@ -320,9 +326,9 @@ Is frozen fecal microbiota transplantation as effective as fresh fecal microbiot
 
 For IBD: "my colleagues and I used both fresh and frozen stool in our study, and both types seemed to work" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
-&#x200B;
 
-*Dose:*
+
+### Dose:
 
 This 2017 review comments on a C. diff study where a small dose (few capsules) was as effective as much larger doses: http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1316447 - this is in line with my own experiences. 
 
@@ -336,7 +342,7 @@ Purified fecal matter had lower rates of adverse events vs crude fecal matter. N
 
 ---
 
-&#x200B;
+
 
 ### Frequency:
 
@@ -346,9 +352,9 @@ For UC/IBD: "As for the frequency of FMT administration, once a week seemed to w
 
 ---
 
-&#x200B;
 
-### Impact factors:
+
+## Impact factors:
 
 Donor species richness determines FMT success for IBD (2015): https://doi.org/10.1093/ecco-jcc/jjv203 | The taxonomic composition of the donor intestinal microbiota is a major factor influencing the efficacy of faecal microbiota transplantation in therapy refractory ulcerative colitis (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14387/abstract
 
@@ -386,9 +392,9 @@ According to their safety publications, OpenBiome has at least 1 donor with a 10
 
 ---
 
-&#x200B;
 
-### Outcomes:
+
+## Outcomes:
 
 FMT changes to gut microbiome last long-term [[1](https://doi.org/10.1186/s12916-016-0698-z)][[2](https://medicalxpress.com/news/2017-06-donor-microbes-persist-years-fecal.html)][[3](https://www.sciencenews.org/article/gut-microbes-autism-symptoms)]
 
