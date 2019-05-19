@@ -56,14 +56,14 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
   * [[Bile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Bile]]
   * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#fecal-microbiota-transplants-fmt]]
-  * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Genetics]]
-  * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Immune-system]]
-  * [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Intestinal-Permeability]]
-  * [[Translocation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Translocation]]
-  * [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Maternity]]
+  * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics]]
+  * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ImmuneSystem]]
+  * [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability]]
+  * [[Translocation and Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation]]
+  * [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity]]
   * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
   * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
-  * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Origins]]
+  * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins]]
   * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#systemic-more-systemic-impacts-of-the-gut-microbiome]]
 
 
