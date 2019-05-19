@@ -28,13 +28,13 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 * Any rules that exist are vague, and people have to experiment for themselves due to major person-to-person variation [[1](https://doi.org/10.1016/j.cell.2018.08.041)][[2](https://www.mdpi.com/2072-6643/11/3/547)]. 
 * Try the most backed/studied human-sourced probiotics first. Strains have host-specific effects, so you can't expect to get the same results of an animal study [[1](https://medicalxpress.com/news/2018-06-reveals-proof-probiotics-ease-anxiety.html)][[2](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1669-4)]. 
 * Fermented foods are generally quite oversold and can have detrimental effects. They are also not interchangeable with probiotics, except for ones sourced from fermented foods, like Garden Of Life products. 
-* Fermented foods and multi-strain probiotics may hinder, rather than help, recovery after antibiotics [[1](https://old.reddit.com/r/HumanMicrobiome/comments/9dkkt4/dual_studies_raise_questions_on_benefits_of/e5i8kxc)]. Though **some** probiotics are proven to help prevent antibiotic associated diarrhea [[1](https://doi.org/10.1111/apt.13344)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601687/)], or help restore the gut microbiome after perturbation [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156804/)]. 
+* Fermented foods and multi-strain probiotics may hinder, rather than help, recovery after antibiotics [[1](https://archive.fo/wc6GW)]. Though **some** probiotics are proven to help prevent antibiotic associated diarrhea [[1](https://doi.org/10.1111/apt.13344)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601687/)], or help restore the gut microbiome after perturbation [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156804/)]. 
 * Not every probiotic needs to be refrigerated, and just because one does doesn't mean it's better than one that doesn't. 
 * There is also widespread misinformation about needing to take prebiotics with probiotics in order for them to be effective. This is false. Probiotics can be effective on their own, and general/random prebiotics may be counterproductive since they will usually feed a wide range of microbes rather than the specific one(s) being targeted. Finding a prebiotic that only feeds the specific targeted bacteria can be difficult. 
 * If a probiotic/microbe isn't making it through the digestive system/juices it likely hasn't evolved to be host/human-native. Not every "probiotic" belongs/thrives in humans. 
 * Take before, or with a meal. 
 
-Citations & more info: https://old.reddit.com/r/HumanMicrobiome/wiki/probiotics
+Citations & more info: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
 
 # Intro:
 
@@ -64,7 +64,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3424311/#S8title - Older one from 2
 
 https://www.optibacprobiotics.co.uk/live-cultures/probiotics-database
 
-Spreadsheet by /u/just_some_gal https://old.reddit.com/r/HumanMicrobiome/comments/anjtpj/has_anyone_identified_a_comprehensive_resource/efuaxj6/
+Spreadsheet by /u/just_some_gal https://archive.fo/NcpWo
 
 
 
@@ -82,7 +82,7 @@ A major downside is that you can't find a single product with a bunch of differe
 
 Just a **warning** that some [spore-forming bacteria like these soil-based ones](http://www.thecandidadiet.com/soil-based-organisms) in [Prescript-Assist](https://web.archive.org/web/20151225100606/http://www.amazon.com/Prescript-Assist-Probiotic-B0049NW9UI-Prescript-Assist/dp/B00JB2GOFI), are very risky since they can take over the gut. I've had [extremely severe detrimental affects ^((additional citations included)^)](https://archive.fo/lC93l) from this one, and haven't yet been able to get rid of it. 
 
-Additional citations against SBOs on the probiotic wiki page: https://old.reddit.com/r/HumanMicrobiome/wiki/probiotics 
+Additional citations against SBOs on the probiotic wiki page: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics 
 
 
 
@@ -94,7 +94,7 @@ Environmentally sourced microbes are very different from host-derived [[1](https
 
 
 
-Currently [the science shows the beneficial microbes are the ones given to us in the womb, during birth, and from breast feeding & early healthy diet](/r/HumanMicrobiome/wiki/maternity). It's very probable that these microbes prevent other commensal microbes from doing us harm. So there is risk with just introducing random microbes that are "typically found in the gut"[[1](https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health)][[2](http://dx.doi.org/10.1016/j.chom.2016.09.016)].
+Currently [the science shows the beneficial microbes are the ones given to us in the womb, during birth, and from breast feeding & early healthy diet](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity). It's very probable that these microbes prevent other commensal microbes from doing us harm. So there is risk with just introducing random microbes that are "typically found in the gut"[[1](https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health)][[2](http://dx.doi.org/10.1016/j.chom.2016.09.016)].
 
 
 
@@ -130,7 +130,7 @@ This 2017 study showed that two different batches of VSL#3 had remarkably differ
 
 
 
-**Synbiotics**: [Taking probiotics with the same meal as synergistic prebiotics can boost their power and change the effect the prebiotics would otherwise have](https://old.reddit.com/r/Prebiotics/comments/64ryq4/very_different_results_from_taking_prebiotics/). 
+**Synbiotics**: [Taking probiotics with the same meal as synergistic prebiotics can boost their power and change the effect the prebiotics would otherwise have](https://archive.fo/ytICC). 
 
 
 
@@ -138,7 +138,7 @@ This 2017 study showed that two different batches of VSL#3 had remarkably differ
 
 With this in mind, I have a history of a lot of different antibiotics (along with CFS, IBS-D and others). By far the largest benefits I've seen *(boosts to energy, brain function, strength, skin, sleep & dreams, sex drive, happiness, anti-diarrheal, etc.)* have been from [s.boulardii](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3296087/) ([Jarrow's brand with MOS](http://www.jarrow.com/product/265/Saccharomyces_Boulardii_MOS)), which is the only fungal probiotic on the market that I know of. Many of the benefits seemed to come from/with improvements to intestinal permeability [[1](https://doi.org/10.2147/CEG.S181590)], and possibly immune function [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5384743/)]. 
 
-I have also benefited largely from [this phage product](https://old.reddit.com/r/HumanMicrobiome/comments/6n76p9//dk7a2k4). Make sure to get one that has no other additives or ingredients. I recommend taking phages separately from bacterial probiotics because they seem to change the impacts of other products. I take them alone with juice/water and s.boulardii, first thing in the morning. And they seem to have good anti-diarrheal/antibacterial effects. 
+I have also benefited largely from [this phage product](https://archive.fo/Q4kUO). Make sure to get one that has no other additives or ingredients. I recommend taking phages separately from bacterial probiotics because they seem to change the impacts of other products. I take them alone with juice/water and s.boulardii, first thing in the morning. And they seem to have good anti-diarrheal/antibacterial effects. 
 
 
 
@@ -150,7 +150,7 @@ Reuteri and b.infantis are species found in breast milk.  Lactobacillus GG is th
 
 
 
-Culturelle + [mushrooms are synergistic](https://old.reddit.com/r/Prebiotics/comments/64ryq4/very_different_results_from_taking_prebiotics/) so I'd take them in the same meal.
+Culturelle + [mushrooms are synergistic](https://archive.fo/ytICC) so I'd take them in the same meal.
 
 Align & Bimuno are synergistic so you could take them together in another meal. 
 
@@ -202,7 +202,7 @@ I would recommend introducing each product one at a time (for a few days each) s
 
 **This is the "anti-constipation" or "disruptor/bulldozer" category**. The primary mode of "anti-constipation" effects is increasing stool frequency and softness. This can be accompanied with other unwanted side effects though, such as bloating & gas. So these are not necessarily a "cure for constipation". 
 
-Similar to the soil bacteria **warning,** I have not only found these to typically be harmful to myself, but I've seen a number of reports of people taking these multi-strain, high CFU count products and reporting that it caused them "[SIBO](https://old.reddit.com/r/HumanMicrobiome/comments/8as82e/sibo_valid_term_or_misnomer_based_on_incorrect/)", fatigue, and other detrimental side effects. However, just like with the soil bacteria products, some people will benefit from these and it's not completely known who or why. See the (incomplete) "harmful impacts" section here: https://old.reddit.com/r/HumanMicrobiome/wiki/probiotics
+Similar to the soil bacteria **warning,** I have not only found these to typically be harmful to myself, but I've seen a number of reports of people taking these multi-strain, high CFU count products and reporting that it caused them "[SIBO](https://archive.fo/mXDok)", fatigue, and other detrimental side effects. However, just like with the soil bacteria products, some people will benefit from these and it's not completely known who or why. See the (incomplete) "harmful impacts" section here: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
 
 
 
@@ -218,7 +218,7 @@ The benefits of fermented foods are typically **WAY** [oversold by health advoca
 
 This environment created by the microbial metabolites, **decreases the diversity** of the end product (from the whole food beginning to the fermented food end) [[1](https://www.sciencedirect.com/science/article/pii/S0168160518302757)]. Gut microbiome diversity is generally considered good. 
 
-The **primary evidence** I've seen for fermented foods is for certain yogurts being beneficial for **vaginal health**: https://old.reddit.com/r/HumanMicrobiome/wiki/probiotics#wiki_vagina.3A.
+The **primary evidence** I've seen for fermented foods is for certain yogurts being beneficial for **vaginal health**: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Vagina.
 
 
 
@@ -282,7 +282,7 @@ The recommendations for neonates are essentially the same as adults: https://www
 
 
 
-Attempting to extend/boost probiotics with home ferments part 1: https://archive.is/Y6Ku3. Part 2: https://archive.is/goMOR (tldr: failed). [More info](https://old.reddit.com/r/HumanMicrobiome/comments/8u6vtu/tips_on_growing_lactobacillus_reuteri_more/e1e58kv/). [[How-to with yogurt](https://archive.fo/9gijH#selection-1599.11-1603.0)].
+Attempting to extend/boost probiotics with home ferments part 1: https://archive.is/Y6Ku3. Part 2: https://archive.is/goMOR (tldr: failed). [More info](https://archive.fo/lCfjh). [[How-to with yogurt](https://archive.fo/9gijH#selection-1599.11-1603.0)].
 
 
 
@@ -300,7 +300,7 @@ The microbiome is a developing area. New discoveries are constant. The above inf
 
 # List of source of strains:
 
-**EDIT**: *here's a project with a list of strains that /u/markus_naslund has started*: https://old.reddit.com/r/HumanMicrobiome/comments/aceyab/commercially_available_probiotic_strain_database/
+**EDIT**: *here's a project with a list of strains that /u/markus_naslund has started*: https://archive.fo/PqdLp
 
 
 
