@@ -1252,7 +1252,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem
 
 ## Intestinal Permeability:
 
-https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability
 
 
 ---
@@ -1260,7 +1260,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
 
 ## Translocation:
 
-https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation
 
 
 
@@ -1302,7 +1302,7 @@ The Vagus Nerve at the Interface of the Microbiota-Gut-Brain Axis (2018): https:
 Gut microbes can communicate with the brain through a variety of routes, including the
 vagus nerve, short-chain fatty acids (SCFAs), cytokines, and tryptophan: http://www.sciencedirect.com/science/article/pii/S0889855316300826 
 
-Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018)  https://old.reddit.com/r/HumanMicrobiome/comments/8k09k3
+Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018)  https://archive.fo/UyVvi
 
 Gastrointestinal neuromuscular apparatus: https://archive.is/wPHGF 
 
@@ -1451,7 +1451,7 @@ Association between prior antibiotic therapy and subsequent risk of community-ac
 
 &#x200B;
 
-More studies showing long-term negative affects here:  https://old.reddit.com/r/HumanMicrobiome/wiki/maternity and by using the "antibiotics" flair in the sidebar. 
+More studies showing long-term negative affects here:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity and by using the "antibiotics" flair in the sidebar. 
 
 
 ---
@@ -1467,7 +1467,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins
 
 ## Systemic (more systemic impacts of the gut microbiome):
 
- https://old.reddit.com/r/HumanMicrobiome/wiki/systemic
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic
 
 
 
