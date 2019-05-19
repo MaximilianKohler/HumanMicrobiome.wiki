@@ -14,18 +14,18 @@ See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#w
 
 ## Table of Contents:
 
-* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#general-articles]]
+* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#General-articles]]
 * [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging]]
-* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#brain-function]]
-  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#adhd]]
-  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#alzheimers]]
+* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Brain-function]]
+  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ADHD]]
+  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alzheimers]]
   * [[Autism|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autism]]
   * [[Depression and anxiety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Depression-and-anxiety]]
   * [[Dementia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Dementia]]
-  * [[Multiple sclerosis (MS)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#multiple-sclerosis-ms]]
+  * [[Multiple sclerosis (MS)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Multiple-sclerosis-ms]]
   * [[Parkinsons|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Parkinsons]]
   * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-  * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#schizophrenia-and-bipolar-disorder]]
+  * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Schizophrenia-and-bipolar-disorder]]
 
 * [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet]]
 * [[Other conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions]]
@@ -1232,7 +1232,7 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 ## Genetics:
 
-Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/wiki/genetics
+Impact of genetics on the microbiome: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics
 
 
 
@@ -1459,7 +1459,7 @@ More studies showing long-term negative affects here:  https://old.reddit.com/r/
 
 ## Origins:
 
- https://old.reddit.com/r/HumanMicrobiome/wiki/origins
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins
 
 
 ---
