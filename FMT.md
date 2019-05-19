@@ -241,11 +241,11 @@ Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
 Donor poops in ziplock bag:
 
-![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg)
+![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?wid=100)
 
 Then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe](https://www.amazon.com/gp/product/B01LWX4FEC) like this seems to be the best way:
 
-![syringe](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL1500_.jpg)
+![syringe](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL1500_.jpg?wid=100)
 
 You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
 
@@ -265,19 +265,19 @@ If you can stomach it you can skip the capsules and just straight up swallow the
 
 Donor poops in ziplock bag
 
-![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg)
+![ziplock bag](https://assets.wired.com/photos/w_1720/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?wid=100)
 
 Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended (so stool doesn't get stuck) turkey baster:
 
-![wide-ended turkey baster]((https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
+![wide-ended turkey baster]((https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg?wid=100)
 
 Look at an image of the colon:
 
-![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) 
+![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png?wid=100) 
 
 to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: 
 
-![positions](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg)
+![positions](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg?wid=100)
 
 And/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use Imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
 
