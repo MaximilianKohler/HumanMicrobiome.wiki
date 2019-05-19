@@ -22,8 +22,7 @@ Welcome to the Human Microbiome wiki!
   * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Prebiotics]]
 * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
   * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Candida]]
-
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
+* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#probiotics]]
 
 
 # General:
@@ -246,6 +245,13 @@ https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&
 
 https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida
 
+
+
+---
+
+# Probiotics:
+
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
 
 
 
