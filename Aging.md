@@ -4,7 +4,7 @@
 
 * [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Reviews]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#general]]
-* [[Microbial signatures|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Microbial=signatures]]
+* [[Microbial signatures|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Microbial-signatures]]
 * [[Peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Peptides]]
 
 ## Reviews:
