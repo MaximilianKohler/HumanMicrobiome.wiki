@@ -528,197 +528,6 @@ Fast food fever: reviewing the impacts of the Western diet on immunity. Dietary 
 Diet-induced extinctions in the gut microbiota compound over generations (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850918/
 
 
----
-
-
-# Misc:
-
-Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
-
-Therapeutic opportunities in the human microbiome (2012): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287364/
-
-Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.nationalgeographic.com/2016/03/28/microbes-can-quickly-evolve-to-protect-hosts-from-disease/
-
-
-
-Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
-
-
-Google drive study archive – "substantial emerging literature on intestinal overgrowth, gut barrier permeability, endotoxemia, systemic inflammation, and chronic disease": https://archive.is/hdxjn
-
-
----
-
-
-
-## Fecal Microbiota Transplants (FMT):
-
-/r/HumanMicrobiome/wiki/index
-
-
-
----
-
-
-## Genetics:
-
-Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/wiki/genetics
-
-
-
-
----
-
-
-
-
-## Immune system:
-
-https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
-
-
----
-
-
-## Intestinal Permeability:
-
-https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
-
-
----
-
-
-## Translocation:
-
-https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
-
-
-
----
-
-
-## Maternity:
-
-/r/HumanMicrobiome/wiki/maternity
-
-
-
-
----
-
-
-
-## Mechanisms:
-
-**Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
-
-
-Gut microbes are responsible for: Synthesis of vitamins, absorption of minerals, production of epithelial nutrients such as SCFAs, degradation of food components, stimulation of immune system, production of digestive & protective enzymes, prevention of colonization by opportunistic & pathogenic microbes, and more. https://link.springer.com/article/10.1007%2Fs00394-017-1445-8 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3577372/ - https://www.ncbi.nlm.nih.gov/pubmed/28984235 
-
-Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: http://www.nyas.org/Publications/EBriefings/Detail.aspx?cid=d7b822c5-4688-4795-9d00-0b11a9719534 
-
-Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
-
-In addition to secreting neuropeptides, enteroendocrine cells rapidly convey information about nutrients in the gut by releasing neurotransmitters (glutamate) to excite vagal and spinal sensory neurons. (2018): https://doi.org/10.1126/science.aau9973 "The finding that gut enteroendocrine cells form glutamatergic synapses identifies a first relay in the neural circuit through which the brain detects gastrointestinal contents, such as nutrients and microbes, to control satiety, metabolism, and digestion."
-
-Influence the activation of peripheral immune cells, which regulate responses to neuroinflammation, brain injury, autoimmunity and neurogenesis: http://www.nature.com/neuro/journal/vaop/ncurrent/full/nn.4476.html 
-
-Amyloid produced by commensal bacteria may cause changes in protein folding and neuroinflammation in the central nervous system through the autonomic nervous system (particularly the vagus nerve), the trigeminal nerve in the mouth and nasopharynx, and the gut (including mouth, esophagus, stomach and intestines), as well as via the olfactory receptors in the roof of the nose. https://www.sciencedaily.com/releases/2017/12/171222090323.htm
-
-Intestinal microbiota impact sepsis associated encephalopathy via the vagus nerve: http://www.sciencedirect.com/science/article/pii/S0304394017308261 
-
-The Vagus Nerve at the Interface of the Microbiota-Gut-Brain Axis (2018): https://www.frontiersin.org/articles/10.3389/fnins.2018.00049/full
-
-Gut microbes can communicate with the brain through a variety of routes, including the
-vagus nerve, short-chain fatty acids (SCFAs), cytokines, and tryptophan: http://www.sciencedirect.com/science/article/pii/S0889855316300826 
-
-Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018) /r/HumanMicrobiome/comments/8k09k3
-
-Gastrointestinal neuromuscular apparatus: https://archive.is/wPHGF 
-
-TLR2 may act in intestinal pathophysiology, not only by its inherent innate immune role, but also by regulating the intestinal serotoninergic system http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169303 - https://www.eurekalert.org/pub_releases/2016-12/uoe-gma122316.php 
-
-Bacterial Signaling to the Nervous System via Toxins and Metabolites: http://www.sciencedirect.com/science/article/pii/S0022283617300141 
-
-Immunoregulatory circuits engaging epithelial and mesenchymal cells in the intestine, airways, and skin. Immune communications with hematopoietic cells and the microbiota orchestrate local immune homeostasis and inflammation: http://www.sciencedirect.com/science/article/pii/S0092867416316506 
-
-Multi-omics Comparative Analysis Reveals Multiple Layers of Host Signaling Pathway Regulation by the Gut Microbiota (2017): http://msystems.asm.org/content/2/5/e00107-17 
-
-Bidirectional signaling between the brain and the gastrointestinal tract is regulated at neural, hormonal, and immunological levels. https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-016-2146-2 
-
-Quorum sensing & electrical signaling: https://www.theatlantic.com/science/archive/2017/01/bacteria-electrical-pulse/512825/ - https://medicalxpress.com/news/2018-06-food-affects-biochemical-gut.html
-
-Extracellular Vesicles: https://synapse.koreamed.org/DOIx.php?id=10.4168/aair.2017.9.2.101 
-
-Gut's microbial community shown to influence host gene expression; epigenomic regulation: https://www.eurekalert.org/pub_releases/2016-11/uow-gmc111816.php -  http://www.sciencedirect.com/science/article/pii/S0952791516301558 - https://doi.org/10.1101/210294 - https://doi.org/10.1101/210294 
-
-Gut microbiota has a widespread and modifiable effect on host gene regulation (2018): https://doi.org/10.1101/210294
-
-Redox signaling mediated by the gut microbiota. Redox imbalances have been correlated with every single disease. https://archive.is/yrhJM - https://www.nature.com/articles/s41575-018-0079-5
-
-
-
-**miRNAs**:
-
-microRNAs (miRNAs) act at the epicenter of the signaling networks regulating intestinal homeostasis: http://onlinelibrary.wiley.com/doi/10.1002/bies.201600200/full - https://doi.org/10.1053/j.gastro.2017.11.076
-
-Commensal microbiota-induced microRNA modulates intestinal epithelial permeability through a small GTPase ARF4: http://www.jbc.org/content/early/2017/07/31/jbc.M117.788596 
-
-Review, 2017: MicroRNAs-Based Inter-Domain Communication between the Host and Members of the Gut Microbiome https://www.frontiersin.org/articles/10.3389/fmicb.2017.01896/full 
-
-Microbiota may control intestinal epithelial stem cell (IESC) proliferation in part through microRNAs (miRNAs). http://www.jbc.org/cgi/doi/10.1074/jbc.M116.770099 | review: http://journal.frontiersin.org/article/10.3389/fimmu.2017.00599/full 
-
-Gut microbes seem to influence miRNAs in the amygdala and the prefrontal cortex: https://www.eurekalert.org/pub_releases/2017-08/bc-rsn082217.php 
-
-"bacteria secrete a specific molecule--nitric oxide--that allows them to communicate with and control their hosts' DNA, and suggests that the conversation between the two may broadly influence human health" https://www.eurekalert.org/pub_releases/2019-02/cwru-nc022119.php Regulation of MicroRNA Machinery and Development by Interspecies S-Nitrosylation (Feb 2019). 
-
-Eukaryotic/host miRNAs play a role in the replication/propagation of viruses, affect life-cycles & infection pathways: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00824/full 
-More virus-host genome interactions: https://doi.org/10.1101/142604
-
-&#x200B;
-
-Bacterium orchestrates gastric epithelial stem cells and gland homeostasis: https://medicalxpress.com/news/2017-08-stem-cells-link-bacteria-cancer.html 
-
-Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.tw/http://www.nature.com/nrmicro/journal/vaop/ncurrent/full/nrmicro.2017.112.html
-
-Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
-
-How dietary fiber (DF) intake elicits a wide range of physiologic effects, not just locally in the gut, but systemically. http://advances.nutrition.org/content/7/6/1111.long 
-
-Most of effects are mediated through metabolites acting as energy sources, signaling molecules, receptor ligands and substrates for host enzymes. https://doi.org/10.2174/1570161115666170105095834 
-
-Enteric nervous system modulates gut microbiota community: http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000689
-
-Researchers identify mechanisms through which H. pylori bacteria cause gastric cancer (2017): https://www.news-medical.net/news/20171107/Researchers-identify-mechanisms-through-which-H-pylori-bacteria-cause-gastric-cancer.aspx
-
-Microbial metabolite contributes to the accumulation of lipids in the liver and hence to nonalcoholic steatohepatitis (2018): https://www.nature.com/articles/s41591-018-0126-3
-
-A single genetic change in gut bacteria alters host metabolism via bacterial enzyme impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
-
-Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898)][[2](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058671)]. 
-
-
----
-
-
-## Origins:
-
-/r/HumanMicrobiome/wiki/origins
-
-
----
-
-
-## Systemic (more systemic impacts of the gut microbiome):
-
-/r/HumanMicrobiome/wiki/systemic
-
-
-
-
-
-
-
 
 ---
 
@@ -1388,6 +1197,200 @@ Urinary tract & bladder: https://old.reddit.com/r/HumanMicrobiome/wiki/urobiome
 ## Vagina:
 
 Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/5tRE6#selection-793.0-793.1
+
+
+
+
+
+
+---
+
+
+# Misc:
+
+Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
+
+Therapeutic opportunities in the human microbiome (2012): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287364/
+
+Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.nationalgeographic.com/2016/03/28/microbes-can-quickly-evolve-to-protect-hosts-from-disease/
+
+
+
+Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
+
+
+Google drive study archive – "substantial emerging literature on intestinal overgrowth, gut barrier permeability, endotoxemia, systemic inflammation, and chronic disease": https://archive.is/hdxjn
+
+
+---
+
+
+
+## Fecal Microbiota Transplants (FMT):
+
+/r/HumanMicrobiome/wiki/index
+
+
+
+---
+
+
+## Genetics:
+
+Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/wiki/genetics
+
+
+
+
+---
+
+
+
+
+## Immune system:
+
+https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
+
+
+---
+
+
+## Intestinal Permeability:
+
+https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
+
+
+---
+
+
+## Translocation:
+
+https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
+
+
+
+---
+
+
+## Maternity:
+
+/r/HumanMicrobiome/wiki/maternity
+
+
+
+
+---
+
+
+
+## Mechanisms:
+
+**Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
+
+
+Gut microbes are responsible for: Synthesis of vitamins, absorption of minerals, production of epithelial nutrients such as SCFAs, degradation of food components, stimulation of immune system, production of digestive & protective enzymes, prevention of colonization by opportunistic & pathogenic microbes, and more. https://link.springer.com/article/10.1007%2Fs00394-017-1445-8 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3577372/ - https://www.ncbi.nlm.nih.gov/pubmed/28984235 
+
+Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: http://www.nyas.org/Publications/EBriefings/Detail.aspx?cid=d7b822c5-4688-4795-9d00-0b11a9719534 
+
+Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
+
+In addition to secreting neuropeptides, enteroendocrine cells rapidly convey information about nutrients in the gut by releasing neurotransmitters (glutamate) to excite vagal and spinal sensory neurons. (2018): https://doi.org/10.1126/science.aau9973 "The finding that gut enteroendocrine cells form glutamatergic synapses identifies a first relay in the neural circuit through which the brain detects gastrointestinal contents, such as nutrients and microbes, to control satiety, metabolism, and digestion."
+
+Influence the activation of peripheral immune cells, which regulate responses to neuroinflammation, brain injury, autoimmunity and neurogenesis: http://www.nature.com/neuro/journal/vaop/ncurrent/full/nn.4476.html 
+
+Amyloid produced by commensal bacteria may cause changes in protein folding and neuroinflammation in the central nervous system through the autonomic nervous system (particularly the vagus nerve), the trigeminal nerve in the mouth and nasopharynx, and the gut (including mouth, esophagus, stomach and intestines), as well as via the olfactory receptors in the roof of the nose. https://www.sciencedaily.com/releases/2017/12/171222090323.htm
+
+Intestinal microbiota impact sepsis associated encephalopathy via the vagus nerve: http://www.sciencedirect.com/science/article/pii/S0304394017308261 
+
+The Vagus Nerve at the Interface of the Microbiota-Gut-Brain Axis (2018): https://www.frontiersin.org/articles/10.3389/fnins.2018.00049/full
+
+Gut microbes can communicate with the brain through a variety of routes, including the
+vagus nerve, short-chain fatty acids (SCFAs), cytokines, and tryptophan: http://www.sciencedirect.com/science/article/pii/S0889855316300826 
+
+Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018) /r/HumanMicrobiome/comments/8k09k3
+
+Gastrointestinal neuromuscular apparatus: https://archive.is/wPHGF 
+
+TLR2 may act in intestinal pathophysiology, not only by its inherent innate immune role, but also by regulating the intestinal serotoninergic system http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169303 - https://www.eurekalert.org/pub_releases/2016-12/uoe-gma122316.php 
+
+Bacterial Signaling to the Nervous System via Toxins and Metabolites: http://www.sciencedirect.com/science/article/pii/S0022283617300141 
+
+Immunoregulatory circuits engaging epithelial and mesenchymal cells in the intestine, airways, and skin. Immune communications with hematopoietic cells and the microbiota orchestrate local immune homeostasis and inflammation: http://www.sciencedirect.com/science/article/pii/S0092867416316506 
+
+Multi-omics Comparative Analysis Reveals Multiple Layers of Host Signaling Pathway Regulation by the Gut Microbiota (2017): http://msystems.asm.org/content/2/5/e00107-17 
+
+Bidirectional signaling between the brain and the gastrointestinal tract is regulated at neural, hormonal, and immunological levels. https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-016-2146-2 
+
+Quorum sensing & electrical signaling: https://www.theatlantic.com/science/archive/2017/01/bacteria-electrical-pulse/512825/ - https://medicalxpress.com/news/2018-06-food-affects-biochemical-gut.html
+
+Extracellular Vesicles: https://synapse.koreamed.org/DOIx.php?id=10.4168/aair.2017.9.2.101 
+
+Gut's microbial community shown to influence host gene expression; epigenomic regulation: https://www.eurekalert.org/pub_releases/2016-11/uow-gmc111816.php -  http://www.sciencedirect.com/science/article/pii/S0952791516301558 - https://doi.org/10.1101/210294 - https://doi.org/10.1101/210294 
+
+Gut microbiota has a widespread and modifiable effect on host gene regulation (2018): https://doi.org/10.1101/210294
+
+Redox signaling mediated by the gut microbiota. Redox imbalances have been correlated with every single disease. https://archive.is/yrhJM - https://www.nature.com/articles/s41575-018-0079-5
+
+
+
+**miRNAs**:
+
+microRNAs (miRNAs) act at the epicenter of the signaling networks regulating intestinal homeostasis: http://onlinelibrary.wiley.com/doi/10.1002/bies.201600200/full - https://doi.org/10.1053/j.gastro.2017.11.076
+
+Commensal microbiota-induced microRNA modulates intestinal epithelial permeability through a small GTPase ARF4: http://www.jbc.org/content/early/2017/07/31/jbc.M117.788596 
+
+Review, 2017: MicroRNAs-Based Inter-Domain Communication between the Host and Members of the Gut Microbiome https://www.frontiersin.org/articles/10.3389/fmicb.2017.01896/full 
+
+Microbiota may control intestinal epithelial stem cell (IESC) proliferation in part through microRNAs (miRNAs). http://www.jbc.org/cgi/doi/10.1074/jbc.M116.770099 | review: http://journal.frontiersin.org/article/10.3389/fimmu.2017.00599/full 
+
+Gut microbes seem to influence miRNAs in the amygdala and the prefrontal cortex: https://www.eurekalert.org/pub_releases/2017-08/bc-rsn082217.php 
+
+"bacteria secrete a specific molecule--nitric oxide--that allows them to communicate with and control their hosts' DNA, and suggests that the conversation between the two may broadly influence human health" https://www.eurekalert.org/pub_releases/2019-02/cwru-nc022119.php Regulation of MicroRNA Machinery and Development by Interspecies S-Nitrosylation (Feb 2019). 
+
+Eukaryotic/host miRNAs play a role in the replication/propagation of viruses, affect life-cycles & infection pathways: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00824/full 
+More virus-host genome interactions: https://doi.org/10.1101/142604
+
+&#x200B;
+
+Bacterium orchestrates gastric epithelial stem cells and gland homeostasis: https://medicalxpress.com/news/2017-08-stem-cells-link-bacteria-cancer.html 
+
+Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.tw/http://www.nature.com/nrmicro/journal/vaop/ncurrent/full/nrmicro.2017.112.html
+
+Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
+
+How dietary fiber (DF) intake elicits a wide range of physiologic effects, not just locally in the gut, but systemically. http://advances.nutrition.org/content/7/6/1111.long 
+
+Most of effects are mediated through metabolites acting as energy sources, signaling molecules, receptor ligands and substrates for host enzymes. https://doi.org/10.2174/1570161115666170105095834 
+
+Enteric nervous system modulates gut microbiota community: http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000689
+
+Researchers identify mechanisms through which H. pylori bacteria cause gastric cancer (2017): https://www.news-medical.net/news/20171107/Researchers-identify-mechanisms-through-which-H-pylori-bacteria-cause-gastric-cancer.aspx
+
+Microbial metabolite contributes to the accumulation of lipids in the liver and hence to nonalcoholic steatohepatitis (2018): https://www.nature.com/articles/s41591-018-0126-3
+
+A single genetic change in gut bacteria alters host metabolism via bacterial enzyme impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
+
+Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898)][[2](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058671)]. 
+
+
+---
+
+
+## Origins:
+
+/r/HumanMicrobiome/wiki/origins
+
+
+---
+
+
+## Systemic (more systemic impacts of the gut microbiome):
+
+/r/HumanMicrobiome/wiki/systemic
+
+
+
+
 
 
 
