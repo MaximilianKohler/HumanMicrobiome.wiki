@@ -262,8 +262,6 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
 
 # Testing:
 
-# Testing:
-
 Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
 
 This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional or 16s commercial testing. 
