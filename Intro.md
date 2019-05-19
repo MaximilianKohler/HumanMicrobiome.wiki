@@ -8,7 +8,7 @@ Research in the area of the microbiome is growing rapidly in recent years due to
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
-See this testing section for examples of current status/limitations of detecting & identifying human microbes: https://old.reddit.com/r/HumanMicrobiome/wiki/index#wiki_testing.3A
+See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#wiki_testing.3A) for examples of current status/limitations of detecting & identifying human microbes. 
 
 ---
 
@@ -27,7 +27,9 @@ See this testing section for examples of current status/limitations of detecting
   * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
   * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#schizophrenia-and-bipolar-disorder]]
 
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+* [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet]]
+
+
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
@@ -48,8 +50,9 @@ See this testing section for examples of current status/limitations of detecting
   * [[Translocation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Translocation]]
   * [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Maternity]]
   * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
+  * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Origins]]
   * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-* [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
+
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
 * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
