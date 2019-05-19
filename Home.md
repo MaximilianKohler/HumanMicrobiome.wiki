@@ -25,7 +25,7 @@ Welcome to the Human Microbiome wiki!
 * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
 * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
-  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
+  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#bacteriophages-phages]]
 
 
 
@@ -374,7 +374,7 @@ The Virus That Could Cure Alzheimer’s, Parkinson’s, and More: http://www.pbs
 
 Phage therapy via clinics ($1k-4k) or supplements ($30-200) - [link](https://archive.fo/SFcmH#selection-2230.0-2241.12). 
 
-Phage supplements in the US: https://archive.fo/hF4y8
+Phage supplements in the US: https://archive.fo/hF4y8#selection-789.0-789.1
 
 
 
