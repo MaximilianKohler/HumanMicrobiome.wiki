@@ -1,5 +1,3 @@
-Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics 
-
 &#x200B;
 
 *For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* 
@@ -10,7 +8,7 @@ Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics
 
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
 
-![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=600)
+![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=400)
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
