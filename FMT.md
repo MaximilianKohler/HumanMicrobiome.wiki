@@ -11,12 +11,20 @@
 
 ## Table of Contents:
 
-* [[Screening|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Screening]]
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Procedure]]
-* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#brain-function]]
-  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#adhd]]
-  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#alzheimers]]
+* [[Screening|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Screening]]
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+  * [[Treatment length|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Treatment-length]]
+  * [[Upper vs lower routes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-vs-lower-routes]]
+  * [[Before the procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#before-the-procedure]]
+  * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
+  * [[Upper route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-route]]
+  * [[Lower route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#lower-route]]
+  * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
 
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
 
 ---
 
@@ -89,21 +97,25 @@ The most common/major flaws with FMT studies/procedures are:
 3. Too much oxygen exposure. Blending is quite common and this oxygenates the stool sample. 
 4. Colon-only procedures. The small intestine is very important [[1](https://archive.is/O39RL)], so completely ignoring it is a likely flaw for some conditions [[1](https://old.reddit.com/r/fecaltransplant/comments/acw7kt/experiment_with_enema_only_vs_topdownoralcapsules/)]. 
 
+
+
+Keep in mind that **c.diff is a lot easier to cure** than other conditions. So even though a study shows 'x' is effective for c.diff, other harder to cure conditions will likely need stricter criteria. 
+
+
+
+It's common for the recipient to feel feverish & chills, and possibly some initial diarrhea & other **temporary side effects** after the first 1-2 FMTs. It seems to be a sign of a quality donor. Symptoms of a "changing of the guard". 
+
+
+
+The less **delay** between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use a [insulated bag like this](https://www.target.com/p/insulated-cooler-lunch-bag-embark-153/-/A-51359801) 
+
+![Insulated lunch bag](https://target.scene7.com/is/image/Target/GUEST_3ae77046-30b0-481e-9e57-5a4937445ae2?wid=600)
+
+with ice packs & ziplock bags in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
+
 &#x200B;
 
-Keep in mind that c.diff is a lot easier to cure than other conditions. So even though a study shows 'x' is effective for c.diff, other harder to cure conditions will likely need stricter criteria. 
-
-&#x200B;
-
-It's common for the recipient to feel feverish & chills, and possibly some initial diarrhea & other temporary side effects after the first 1-2 FMTs. It seems to be a sign of a quality donor. Symptoms of a "changing of the guard". 
-
-&#x200B;
-
-The less delay between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use a insulated bag like this https://www.target.com/p/insulated-cooler-lunch-bag-embark-153/-/A-51359801 with ice packs & ziplock bags in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
-
-&#x200B;
-
-Freezing the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. If glycerol is used it should make up 10-15% of the total volume of added liquid. About 1 tablespoon of glycerol for every 9 tablespoons of saline. Glycerol and glycerin are the same thing. 
+**Freezing** the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. If glycerol is used it should make up 10-15% of the total volume of added liquid. About 1 tablespoon of glycerol for every 9 tablespoons of saline. Glycerol and glycerin are the same thing. 
 
 Many department/grocery stores should carry it. Read the label and make sure the only ingredient is glycerol. It is also available online:
 
@@ -111,7 +123,7 @@ Many department/grocery stores should carry it. Read the label and make sure the
 * https://www.cvs.com/shop/beauty-360-usp-pure-glycerin-6-oz-prodid-1015638?skuid=483707
 * https://www.amazon.com/Glycerol-C3H8O3-Grade-Space-Saver-Bottle/dp/B00WR54GUG
 
-&#x200B;
+
 
 When adding liquid, **saline** should be used instead of pure water. Saline provides osmotic protection for microbial cells, helping to maintain cell integrity and viability.
 
@@ -136,6 +148,8 @@ Length is unknown and depends on the condition being treated, procedure quality,
 *Upper, also known as "top down" or oral, can be done directly, or via capsules, or via naso tube.* 
 
 *Lower/rectal route, can be done via retention enema, or colonoscopy.* 
+
+Lower-only is possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system. 
 
 With the oral route, some people have concerns about stomach acids & bile killing off sensitive microbes before they make it to the colon. But [this study](https://jamanetwork.com/journals/jama/article-abstract/2664458) showed that for c.diff, capsules are equally effective as colonoscopy procedures. The 2017 ASU Autism study also tested both routes and found no difference. Personally I found that with certain donors it seemed that rectal was more effective. And others have reported that oral seemed more effective for them. So I would recommend trying both routes if possible. [I later experimented with upper vs lower and discovered that lower-only was incomplete](https://old.reddit.com/r/fecaltransplant/comments/acw7kt/experiment_with_enema_only_vs_topdownoralcapsules).
 
@@ -209,7 +223,7 @@ In cases of bile acid metabolism issues (which can cause a variety of things inc
 
 ---
 
-## Top down/oral procedure:
+## Upper route:
 
 Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com//dp/B00F9EZQJC), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
 
@@ -236,7 +250,7 @@ If you can stomach it you can skip the capsules and just straight up swallow the
 
 
 
-### The best enema-only procedure *(possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system)* is:
+### Lower route:
 
 Donor poops in ziplock bag, distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with [wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg) (so stool doesn't get stuck). Look at an [image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/800px-Blausen_0603_LargeIntestine_Anatomy.png) to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg, and/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. Try to hold it in overnight. You can use imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. 
 
