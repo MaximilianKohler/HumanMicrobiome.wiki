@@ -8,7 +8,7 @@ Research in the area of the microbiome is growing rapidly in recent years due to
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
-See this [testing section](https://old.reddit.com/r/HumanMicrobiome/wiki/index#wiki_testing.3A) for examples of current status/limitations of detecting & identifying human microbes. 
+See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing) for examples of current status/limitations of detecting & identifying human microbes. 
 
 ---
 
@@ -82,7 +82,7 @@ Kurzgesagt – How Bacteria Rule Over Your Body – The Microbiome https://www.y
 
 Ed Yong's 2016 "I contain multitudes" book is excellent. 
 
-And Martin Blaser's (2014) "Missing Microbes". [Discussion, interviews, summary](https://old.reddit.com/r/HumanMicrobiome/comments/9ocut4/preserving_microbial_diversity_oct_2018/). 
+And Martin Blaser's (2014) "Missing Microbes". [Discussion, interviews, summary](https://archive.fo/9LDNI). 
 
 "It is now clear that the gut microbiota contributes significantly to the traits of humans as much as our genes, especially in the case of atherosclerosis, hypertension, obesity, diabetes, metabolic syndrome, inflammatory bowel disease (IBD), gastrointestinal tract malignancies, hepatic encephalopathy, allergies, behavior, intelligence, autism, neurological diseases, and psychological diseases. It has also been found that alteration of the composition of the gut microbiota in its host affects the behavior, intelligence, mood, autism, psychology, and migraines of its host through the gut-brain axis." (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.01510/full
 
@@ -193,7 +193,7 @@ Microbiota and host determinants of behavioural phenotype in maternally separate
 
 Zika, Herpes, and West Nile viruses damage adult brains: https://www.invisiverse.com/news/viruses-might-cause-brain-changes-learning-problems-0177641/ - https://www.washingtonpost.com/news/to-your-health/wp/2017/11/07/new-evidence-of-brain-damage-from-west-nile-virus-scientists-say/ - http://www.pbs.org/wgbh/nova/next/body/zika-might-cause-brain-damage-in-adults-too/ - http://www.cell.com/cell-stem-cell/pdf/S1934-5909(16)30252-1.pdf - https://www.sciencedaily.com/releases/2017/07/170710122959.htm
 
-More in probiotic-specific page: old.reddit.com/r/HumanMicrobiome/wiki/probiotics
+More in probiotic-specific page: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
 
 
 
@@ -265,7 +265,7 @@ Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidan
 
 Review, 2016: Gut Microbiota and Autism: Key Concepts and Findings: http://link.springer.com/article/10.1007%2Fs10803-016-2960-9
 
-Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a result of microflora-associated calibration of gestational IL-17a (inflammatory molecule interleukin-17a) responses" (2018):  https://old.reddit.com/r/HumanMicrobiome/comments/906hb9 - Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018) http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
+Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a result of microflora-associated calibration of gestational IL-17a (inflammatory molecule interleukin-17a) responses" (2018):  https://archive.fo/qKW3a - Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018) http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
 Correlation of Gut Microbiome Between ASD Children and Mothers and Potential Biomarkers for Risk Assessment (Apr 2019) https://www.sciencedirect.com/science/article/pii/S1672022919300634 "The identified patterns of mother–child gut microbiome profiles may be important for assessing risks during the early stage and planning of personalized treatment and prevention of ASD via microbiota modulation"
 
@@ -336,7 +336,7 @@ A new study reports T cells are activated in the intestines and migrate to the b
 
 Researchers at the University of Toronto and UC San Francisco have discovered that the intestine is the source of immune cells that reduce brain inflammation in people with multiple sclerosis (MS) https://www.ucsf.edu/news/2018/12/412941/gut-immune-cells-cut-inflammation-multiple-sclerosis. Recirculating Intestinal IgA-Producing Cells Regulate Neuroinflammation via IL-10 (2019): https://doi.org/10.1016/j.cell.2018.11.035
 
-Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018)  https://old.reddit.com/r/HumanMicrobiome/comments/8k09k3
+Researchers Uncover Gut Bacteria's Potential Role In Multiple Sclerosis. "We essentially discovered a remote control by which the gut flora can control what is going on at a distant site in the body, in this case the central nervous system" (2018)  https://archive.fo/UyVvi
 
 Multiple Sclerosis-Associated Changes in the Composition and Immune Functions of Spore-Forming Bacteria (2018): https://doi.org/10.1128/mSystems.00083-18
 
@@ -442,7 +442,7 @@ Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): htt
 
 Gut flora manipulate (through the vagus nerve) their host's eating patterns & cravings, behavior & mood, taste receptors, and more: https://motherboard.vice.com/en_us/article/ezvbjp/gut-bacteria-controls-your-brain
 
-Recent data show a link between the diversity and richness of gut microbiota and the way we store fat, how we regulate digestion hormones and blood glucose levels, and even what types of food we prefer:  https://old.reddit.com/r/HumanMicrobiome/comments/6to7kb
+Recent data show a link between the diversity and richness of gut microbiota and the way we store fat, how we regulate digestion hormones and blood glucose levels, and even what types of food we prefer:  https://archive.fo/JPAj0
 
 Review, 2012: Impact of the Gut Microbiota on the Development of Obesity: Current Concepts: http://www.nature.com/ajgsup/journal/v1/n1/full/ajgsup20125a.html
 
@@ -561,7 +561,7 @@ Perinatal antibiotic exposure alters composition of murine gut microbiota and ma
 
 Commensal bacteria protect against food allergen sensitization (2014): https://doi.org/10.1073/pnas.1412008111 "We show here that sensitization to a food allergen is increased in mice that have been treated with antibiotics or are devoid of a commensal microbiota"
 
-Allergies/immune response patterns are shaped by microbial exposures and diet in the pregnant mother and during the infant’s first years: https://jamanetwork.com/journals/jamapediatrics/article-abstract/2481804 (more in the pregnancy & birth listing:  https://old.reddit.com/r/HumanMicrobiome/wiki/maternity)
+Allergies/immune response patterns are shaped by microbial exposures and diet in the pregnant mother and during the infant’s first years: https://jamanetwork.com/journals/jamapediatrics/article-abstract/2481804 (more in the pregnancy & birth listing:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity)
 
 American adults with allergies have low gut microbe diversity: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4739432/ "Allergy associations with the adult fecal microbiota: Analysis of the American Gut Project (2016)"
 
@@ -625,7 +625,7 @@ Review, 2018: Role of gut microbiota in chronic low‐grade inflammation as pote
 
 Review, 2018: Effects of products designed to modulate the gut microbiota on hyperlipidaemia https://doi.org/10.1007/s00394-018-1821-z "Products designed to modulate the gut microbiota results in changes of the plasma lipid concentrations and these changes may protect against cardiovascular disease"
 
-Multiple reviews connecting cardiovascular disease to the gut microbiome:  https://old.reddit.com/r/HumanMicrobiome/comments/6t4vou
+Multiple reviews connecting cardiovascular disease to the gut microbiome:  https://archive.fo/DgTbu
 
 Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
 
@@ -643,7 +643,7 @@ Gut microbiome can influence common dietary compound (TMAO) linked to heart dise
 
 Tomorrow’s Heart Drugs Might Target Gut Microbes. Scientists can stop gut bacteria in mice from making a chemical that causes arterial disease (2015): http://www.theatlantic.com/science/archive/2015/12/tomorrows-heart-drugs-might-target-gut-microbes/420900
 
-Bacterial Fats, not Butter, May Be to Blame for Heart Disease (2017):  https://old.reddit.com/r/HumanMicrobiome/comments/7amw18
+Bacterial Fats, not Butter, May Be to Blame for Heart Disease (2017):  https://archive.fo/uCR1A
 
 Bacteria Help Regulate Blood Pressure: Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure after meals. https://www.quantamagazine.org/how-bacteria-help-regulate-blood-pressure-20171130/
 
@@ -765,7 +765,7 @@ Anticancer immunotherapy by CTLA-4 blockade relies on the gut microbiota (2015):
 
 &#x200B;
 
-More:  https://old.reddit.com/r/HumanMicrobiome/wiki/cancer
+More:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer
 
 &#x200B;
 
@@ -843,7 +843,7 @@ Antibiotics disrupt the beneficial bacteria found in the gut and make patients m
 
 ## Diabetes:
 
- https://old.reddit.com/r/diabetes/comments/6qr87q
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes
 
 
 
@@ -864,7 +864,7 @@ Gut microbes may partner with a protein to help regulate vitamin D (2018): https
 
 Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
 
-Researchers found predictive relationships between the fecal microbiota and serotonin and cortisol:  https://old.reddit.com/r/HumanMicrobiome/comments/6v8gck
+Researchers found predictive relationships between the fecal microbiota and serotonin and cortisol:  https://archive.fo/L1CFV
 
 Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In contrast, antibiotic treatment does opposite: http://www.pnas.org/content/early/2016/11/04/1607235113.abstract
 
@@ -995,7 +995,7 @@ Numerous studies & reviews:
 
 https://old.reddit.com/r/ibs/search?q=author%3Amaximiliankohler&restrict_sr=on&sort=relevance&t=all
 
-https://old.reddit.com/r/ibs/comments/8hwqed/a_list_of_studies_i_believe_to_be_important_for/ - https://archive.li/xlft2
+https://archive.fo/eMV7m
 
 &#x200B;
 
@@ -1007,7 +1007,7 @@ Faecal microbiota transplantation versus placebo for moderate-to-severe irritabl
 
 Altered Molecular Signature of Intestinal Microbiota in Irritable Bowel Syndrome Patients Compared with Healthy Controls: a Systematic Review and Meta-analysis (2017): http://dx.doi.org/10.1016/j.dld.2017.01.142 - http://www.sciencedirect.com/science/article/pii/S1590865817301469 | Another 2019 systematic review: https://doi.org/10.1053/j.gastro.2019.03.049
 
-Review, 2017: We highlight the known effects of gut microbiota on mechanisms implicated in the pathophysiology of IBS including disrupted gut brain axis (GBA), visceral hypersensitivity (VH), altered GI motility, epithelial barrier dysfunction and immune activation  https://old.reddit.com/r/ibs/comments/5ezg3f
+Review, 2017: We highlight the known effects of gut microbiota on mechanisms implicated in the pathophysiology of IBS including disrupted gut brain axis (GBA), visceral hypersensitivity (VH), altered GI motility, epithelial barrier dysfunction and immune activation  https://archive.fo/UmULt
 
 "a new battery of tests enables researchers to distinguish patients with IBS from healthy children and identifies correlations between certain microbes and metabolites with abdominal pain" (April 2019) https://medicalxpress.com/news/2019-04-microbiome-science-doctors-effective-personalized.html. Leveraging Human Microbiome Features to Diagnose and Stratify Children with Irritable Bowel Syndrome https://jmd.amjpathol.org/article/S1525-1578(18)30235-6/fulltext
 
@@ -1017,7 +1017,7 @@ Fecal transplants from humans with irritable bowel syndrome and anxiety into mic
 
 Fecal microbiota transplantation in patients with slow-transit constipation: A randomized, clinical trial. (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291446/
 
-Up to 50% of cases of chronic diahrrea/IBS-D is Bile Acid Malabsorption: https://archive.is/pfH3P - and bile acid absorption & metabolism is mediated by gut microbes:  https://old.reddit.com/r/HumanMicrobiome/wiki/bile
+Up to 50% of cases of chronic diahrrea/IBS-D is Bile Acid Malabsorption: https://archive.is/pfH3P - and bile acid absorption & metabolism is mediated by gut microbes:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile
 
 Norwegian medical researchers have shown that the intestines of IBS patients do react to food in a special way (2014): http://sciencenordic.com/first-image-irritable-bowel 
 
@@ -1047,7 +1047,7 @@ Review, 2016: Microbiota and Arthritis: Correlations or Cause? https://www.ncbi.
 
 The Microbiome in Pediatric Rheumatic Diseases (2016): http://www.the-rheumatologist.org/article/microbiome-pediatric-rheumatic-diseases/ 
 
-Two rheumatoid arthritis–specific autoantigens correlate microbial immunity with autoimmune responses in joints. In rheumatoid arthritis (RA), immunological triggers at mucosal sites, such as the gut microbiota, may promote autoimmunity that affects joints. **(plus many more in comments)**:  https://old.reddit.com/r/HumanMicrobiome/comments/6jxd4i
+Two rheumatoid arthritis–specific autoantigens correlate microbial immunity with autoimmune responses in joints. In rheumatoid arthritis (RA), immunological triggers at mucosal sites, such as the gut microbiota, may promote autoimmunity that affects joints. **(plus many more in comments)**:  https://archive.fo/NOdCX#selection-789.0-789.1
 
 Oregon study suggests some gut microbes may be keystones of health. "The inflammatory response in the third fish was completely controlled by the low-abundance species" (2015): https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health - https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(15)00419-9
 
@@ -1102,11 +1102,11 @@ Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure 
 
 Review, 2019: Indoles: metabolites produced by intestinal bacteria capable of controlling liver disease manifestation https://onlinelibrary.wiley.com/doi/full/10.1111/joim.12892
 
-Review, 2018: Liver–Microbiome Axis in Health and Disease. "a liver–microbiome bidirectional crosstalk appears to be critical in health and various liver diseases and could be therapeutically targeted, such as by fecal microbiota transplantation"  https://old.reddit.com/r/HumanMicrobiome/comments/8mxwyb
+Review, 2018: Liver–Microbiome Axis in Health and Disease. "a liver–microbiome bidirectional crosstalk appears to be critical in health and various liver diseases and could be therapeutically targeted, such as by fecal microbiota transplantation"  https://archive.fo/SINB4
 
 Review, 2018: The gut–liver axis and the intersection with the microbiome https://www.nature.com/articles/s41575-018-0011-z
 
-Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical translation:  https://old.reddit.com/r/HumanMicrobiome/comments/6m0rms
+Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical translation:  https://archive.fo/vmNXV
 
 Single bacterial strain causes liver damage: Enterobacter cloacae B29 administration induces hepatic damage and subcutaneous fat accumulation in high-fat diet fed mice (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262
 
@@ -1116,11 +1116,11 @@ Gut microbiota translocation promotes autoimmune cholangitis (2018): https://doi
 
 How gut bacteria may help to spot and address liver disease (2018): https://www.medicalnewstoday.com/articles/322269.php
 
-Study finds gut microbiome can control antitumor immune function in liver. "if you treat mice with antibiotics and thereby deplete certain bacteria, you can change the composition of immune cells of the liver [due to bile acid changes], affecting tumor growth in the liver" (2018):  https://old.reddit.com/r/HumanMicrobiome/comments/8m4fh4
+Study finds gut microbiome can control antitumor immune function in liver. "if you treat mice with antibiotics and thereby deplete certain bacteria, you can change the composition of immune cells of the liver [due to bile acid changes], affecting tumor growth in the liver" (2018):  https://archive.fo/8RsAE
 
 Gut microbiome composition in lean patients with NASH (nonalcoholic fatty liver disease) is associated with liver damage independent from caloric intake: a prospective pilot study (2018): https://www.sciencedirect.com/science/article/pii/S0939475317302417
 
-Probiotics Prevent Autoimmune-Related Liver Injury. A recent study examined the effect of Lactobacillus probiotic strains on liver injury in lupus-prone mice, demonstrating that gut bacteria plays an important role in autoimmune diseases. (2017)  https://old.reddit.com/r/HumanMicrobiome/comments/6oa3in
+Probiotics Prevent Autoimmune-Related Liver Injury. A recent study examined the effect of Lactobacillus probiotic strains on liver injury in lupus-prone mice, demonstrating that gut bacteria plays an important role in autoimmune diseases. (2017)  https://archive.fo/tPo83
 
 Gut pathobionts as triggers for liver diseases (2019): https://www.nature.com/articles/s41564-019-0388-7
 
@@ -1128,7 +1128,7 @@ Gut pathobionts as triggers for liver diseases (2019): https://www.nature.com/ar
 
 **FMT**:
 
-Fecal Transplant Efficacy Examined for Chronic Liver Disease. Fecal microbiota transplantation (FMT) from a rationally selected donor seems safe and effective for patients with primary sclerosing cholangitis (PSC) (2017):  https://old.reddit.com/r/HumanMicrobiome/comments/76tgzr
+Fecal Transplant Efficacy Examined for Chronic Liver Disease. Fecal microbiota transplantation (FMT) from a rationally selected donor seems safe and effective for patients with primary sclerosing cholangitis (PSC) (2017):  https://archive.fo/8mIMt
 
 Fecal microbiota transplant improves brain function in hepatic encephalopathy (2018): https://www.healio.com/hepatology/cirrhosis-liver-failure/news/online/%7bf51c9fa5-2a7d-4a01-8810-2fa94ba245be%7d/fecal-microbiota-transplant-improves-brain-function-in-hepatic-encephalopathy
 
@@ -1170,7 +1170,7 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 ## Skin:
 
- https://old.reddit.com/r/HumanMicrobiome/wiki/skin
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin
 
 
 
@@ -1178,7 +1178,7 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 ## Urobiome
 
-Urinary tract & bladder: https://old.reddit.com/r/HumanMicrobiome/wiki/urobiome
+Urinary tract & bladder: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome
 
 
 
@@ -1223,7 +1223,7 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 ## Fecal Microbiota Transplants (FMT):
 
- https://old.reddit.com/r/HumanMicrobiome/wiki/index
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT
 
 
 
@@ -1244,7 +1244,7 @@ Impact of genetics on the microbiome: https://github.com/MaximilianKohler/HumanM
 
 ## Immune system:
 
-https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem
 
 
 ---
@@ -1269,7 +1269,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 
 ## Maternity:
 
- https://old.reddit.com/r/HumanMicrobiome/wiki/maternity
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity
 
 
 
