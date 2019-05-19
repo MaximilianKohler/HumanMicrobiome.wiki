@@ -14,7 +14,7 @@ Main list at https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Antibiotics]]
 * [[Breastfeeding|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Breastfeeding]]
-* [[C-section vs Vaginal birth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
+* [[C-section vs Vaginal birth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#c-section-vs-vaginal-birth]]
 * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Diet]]
 * [[Obesity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Obesity]]
 * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Probiotics]]
