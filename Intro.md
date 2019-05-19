@@ -6,15 +6,11 @@ Probiotic-specific archive: /r/HumanMicrobiome/wiki/probiotics
 
 [sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
 
-&#x200B;
-
 **If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
-
-&#x200B;
 
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
 
-![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=869)
+![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=600)
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
@@ -22,7 +18,7 @@ See this testing section for examples of current status/limitations of detecting
 
 ---
 
-## Outline:
+## Table of Contents:
 
 * [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#general-articles]]
 * [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#aginglongevity]]
