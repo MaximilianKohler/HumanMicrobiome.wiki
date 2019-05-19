@@ -533,6 +533,14 @@ Diet-induced extinctions in the gut microbiota compound over generations (2016):
 
 # Misc:
 
+Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
+
+Therapeutic opportunities in the human microbiome (2012): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287364/
+
+Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.nationalgeographic.com/2016/03/28/microbes-can-quickly-evolve-to-protect-hosts-from-disease/
+
+
+
 Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
 
 
@@ -543,7 +551,7 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 
 
-# Fecal Microbiota Transplants (FMT):
+## Fecal Microbiota Transplants (FMT):
 
 /r/HumanMicrobiome/wiki/index
 
@@ -552,7 +560,7 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 ---
 
 
-# Genetics:
+## Genetics:
 
 Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/wiki/genetics
 
@@ -564,7 +572,7 @@ Impact of genetics on the microbiome: https://old.reddit.com/r/HumanMicrobiome/w
 
 
 
-# Immune system:
+## Immune system:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
 
@@ -572,7 +580,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/immunesystem
 ---
 
 
-# Intestinal Permeability:
+## Intestinal Permeability:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
 
@@ -580,7 +588,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/intestinalpermeability
 ---
 
 
-# Translocation:
+## Translocation:
 
 https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 
@@ -589,7 +597,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 ---
 
 
-# Maternity:
+## Maternity:
 
 /r/HumanMicrobiome/wiki/maternity
 
@@ -600,7 +608,7 @@ https://old.reddit.com/r/HumanMicrobiome/wiki/translocation
 
 
 
-# Mechanisms:
+## Mechanisms:
 
 **Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
 
@@ -693,7 +701,7 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 ---
 
 
-# Origins:
+## Origins:
 
 /r/HumanMicrobiome/wiki/origins
 
@@ -716,18 +724,6 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 # Other conditions:
-
-Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
-
-Therapeutic opportunities in the human microbiome (2012): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287364/
-
-Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.nationalgeographic.com/2016/03/28/microbes-can-quickly-evolve-to-protect-hosts-from-disease/
-
-
-
-
----
-
 
 ## Allergy:
 
