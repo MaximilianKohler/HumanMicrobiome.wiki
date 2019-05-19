@@ -9,6 +9,17 @@
 
 ---
 
+## Table of Contents:
+
+* [[Screening|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Screening]]
+* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Procedure]]
+* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#brain-function]]
+  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#adhd]]
+  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#alzheimers]]
+
+
+---
+
 &#x200B;
 
 ## Screening:
