@@ -9,7 +9,7 @@
 * [[Fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Fermented-foods]]
   * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Benefits]]
   * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
-* [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
+* [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Conditions]]
   * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
   * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
   * [[Lactose tolerance|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Lactose-tolerance]]
