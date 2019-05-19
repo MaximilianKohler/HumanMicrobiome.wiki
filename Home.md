@@ -10,19 +10,19 @@ Welcome to the Human Microbiome wiki!
 
 ## On this page:
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-  * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Things-which-are-detrimental]]
-* [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antibiotics]]
-* [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Antimicrobial-peptides]]
-* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#Diet]]
-  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-  * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/home#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#general]]
+  * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#Things-which-are-detrimental]]
+* [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#Antibiotics]]
+* [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#Antimicrobial-peptides]]
+* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#Diet]]
+  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#impacts--limitations]]
+  * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#whole-food--processed]]
+  * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#variation-from-person-to-person]]
+  * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#protein--fat]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#general]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#general]]
 
 
 # General:
