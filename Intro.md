@@ -47,8 +47,8 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
   * [[Kidney|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney]]
   * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver]]
   * [[Microbiota Control of Malaria, Dengue, and Zika|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika]]
-  * [[Skin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Skin]]
-  * [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Urobiome]]
+  * [[Skin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin]]
+  * [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome]]
   * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina]]
 
 
