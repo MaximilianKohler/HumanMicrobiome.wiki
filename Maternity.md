@@ -1,0 +1,339 @@
+Inspired by [previous ones on alcohol and cannabis](https://archive.fo/RLBFT).
+
+---
+
+# Summary: 
+
+The health, diet, and [genetics](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics) of the parents (largely mother), along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
+
+Paywalls can be bypassed with sci-hub. 
+
+Main list at https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro
+
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
+* [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
+* [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Antibiotics]]
+* [[Breastfeeding|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Breastfeeding]]
+* [[C-section vs Vaginal birth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
+* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Diet]]
+* [[Obesity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Obesity]]
+* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Probiotics]]
+* [[Vaginal Microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Vaginal-Microbiome]]
+
+# General:
+
+**Reviews** on establishment and impact of gut microbiome on development & later health: [[1](http://dx.doi.org/10.1136/gutjnl-2018-317503)][[2](https://doi.org/10.1016/j.cgh.2018.08.067)][[3](http://www.tandfonline.com/doi/abs/10.1080/19490976.2016.1278104)][[4](http://www.sfnmjournal.com/article/S1744-165X\(16\)30004-X/abstract)][[5](http://www.mdpi.com/2076-3271/6/3/56/htm)][[6](https://www.sciencedirect.com/science/article/pii/S0006322318316056)][[7](https://doi.org/10.1002/bdr2.1436)]
+
+[Genetics have a major impact on the gut microbiome](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics). 
+
+Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
+
+UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](http://dx.doi.org/10.1016/j.biopsych.2017.06.021), [3](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
+
+Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019): https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
+
+
+
+The microbiota of the pregnant woman can vertically transmit to the offspring. The neonatal microbiota will affect the newborn’s physiology and future health. Initial colonisation and body site-specific differentiation of the neonatal microbiota may have taken place before birth. (2018): http://gut.bmj.com/content/early/2018/05/14/gutjnl-2018-315988
+
+The maternal gut microbiome is the source of the majority of transmitted strains (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2
+
+Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
+
+Prenatal stress alters gut bacteria to cause lifelong problems in offspring [[1](http://www.medicalnewstoday.com/articles/314124.php)][[2](http://www.sciencedirect.com/science/article/pii/S0889159116305670)][[3](https://www.nature.com/articles/s41598-019-40434-8)].
+
+Immunology: Mum’s microbes boost baby’s immunity [[1](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature17895.html)].
+
+Early-life exercise may promote lasting brain and metabolic health through gut bacterial metabolites[[1](http://www.nature.com/icb/journal/v94/n2/abs/icb2015113a.html)][[2](http://www.genengnews.com/gen-news-highlights/gut-microbiome-influenced-by-early-life-exercise/81252160)].
+
+Gestational age, mode of birth and breastmilk feeding all influence acute early childhood gastroenteritis: a record-linkage cohort study [[1](http://link.springer.com/article/10.1186/s12887-016-0591-0)]. 
+
+Newborn Gut Bacteria Differs If Infants Breastfed Or Formula-Fed, Vaginal Or Cesarean Birthed [[1](http://www.forbes.com/sites/tarahaelle/2016/01/11/newborn-gut-bacteria-differs-if-infants-breastfed-or-formula-fed-vaginal-or-cesarean-birthed)][[2](https://www.karger.com/Article/FullText/487102)].
+
+Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.medicalnewstoday.com/articles/315543.php)][[2](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857766)][[3](http://www.sciencedirect.com/science/article/pii/S1726490116302519)][[4](http://indianexpress.com/article/lifestyle/health/iit-bombay-team-finds-bacteria-responsible-for-neonatal-deaths-3017475/)]. The composition and function of the vaginal microbiota appear to play an important role in pregnancy and fertility treatment outcomes (2018) [[1](https://doi.org/10.1016/j.fertnstert.2018.06.036)]. 
+
+It is currently unknown whether the womb is sterile or not [[1](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins)]. It seems that the presence of bacteria are associated with detrimental outcomes. But even if it is sterile microbial metabolites and stimulation/interaction with the immune system still impact fetal development, and various things like mother's health/microbiome and antibiotics given to the mother during pregnancy/breastfeeding significantly impact the baby's microbiome [[1](https://doi.org/10.1016/j.fertnstert.2018.06.041)][[2](https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full)][[3](https://doi.org/10.1038/s41684-018-0129-1)][[4](https://doi.org/10.1172/JCI122631)][[5](https://archive.fo/Il7uJ)].
+
+"breastfeeding duration in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
+
+
+
+
+
+
+# Allergy & asthma:
+
+Early infancy is a window during which gut microbiota may shape food allergy outcomes in childhood [[1](http://www.jacionline.org/article/S0091-6749%2816%2930268-8/abstract)]. 
+
+Newborn Gut Microbiome Predicts Later Allergy and Asthma [[1](https://scienceblog.com/487931/newborn-gut-microbiome-predicts-later-allergy-asthma-study-finds/)].
+
+See also:
+
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy
+
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies
+
+
+
+
+
+
+# Antibiotics:
+
+**Lasting, long-term detriments**, especially during early life and pregnancy:
+
+More at: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#More-effects-of-antibiotics
+
+
+
+Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://doi.org/10.1093/femsre/fuy018
+
+Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
+
+Maternal antimicrobial use at delivery has a stronger impact than mode of delivery on bifidobacterial colonization in infants: a pilot study (2018): https://www.nature.com/articles/s41372-018-0172-1
+
+"Our results suggest that infants inherit the legacy of past antibiotic consumption of their mothers via transmission of genes" Maternal gut and breast milk microbiota affect infant gut antibiotic resistome and mobile genetic elements (2018): https://doi.org/10.1038/s41467-018-06393-w
+
+Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
+
+Implications of intrapartum azithromycin on neonatal microbiota. (2017): https://archive.is/4L6Tj "Infant gut microbiota differed significantly with intrapartum antibiotic prophylaxis exposure", "antibiotic-induced alteration of physiological gut microflora has been shown to last into adulthood".
+
+30% overall increased risk for asthma in children of the mothers who used antibiotics (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4487629/
+
+Antibiotics in neonatal life increase murine susceptibility to experimental psoriasis (2015): https://www.nature.com/articles/ncomms9424
+
+Any antibiotic exposure was associated with an increased rate of developing juvenile idiopathic arthritis (2015): http://pediatrics.aappublications.org/content/136/2/e333
+
+Same Exposure but Two Radically Different Responses to Antibiotics: Resilience of the Salivary Microbiome versus Long-Term Microbial Shifts in Feces (2015): http://mbio.asm.org/content/6/6/e01693-15.full
+
+Antibiotic use in preschoolers alters intestinal microbiome, increases disease risk (2016): https://www.healio.com/pediatrics/gastrointestinal-conditions/news/online/%7Bc60c2b80-b4df-4f60-9ae0-e5e01a0f7356%7D/antibiotic-use-in-preschoolers-alters-intestinal-microbiome-increases-disease-risk - Intestinal microbiome is related to lifetime antibiotic use in Finnish pre-school children https://www.nature.com/articles/ncomms10410
+
+Microbiome: Antibiotics and the infant microflora. Functional selection of novel antibiotic resistance genes and metagenomic sequencing reveal how antibiotic treatment and bacterial resistance genes interact to shape the fragile microbiome of premature infants. (2016): https://www.nature.com/articles/nmicrobiol201640
+
+Impact of Prematurity and Perinatal Antibiotics on the Developing Intestinal Microbiota: A Functional Inference Study (2016): http://www.mdpi.com/1422-0067/17/5/649/htm
+
+Antibiotics, gut bugs and the young. Two recent studies have investigated the effects of antibiotic use on the intestinal microbiota of preterm infants and young children. (2016): https://www.nature.com/articles/nrmicro.2016.73
+
+Pediatric antibiotic administration can have long-term effects on child development (2015): https://biotechin.asia/2015/09/08/pediatric-antibiotic-administration-can-have-long-term-effects-on-child-development/
+
+"early-life exposure to an antibiotic-perturbed low-diversity microbiota is sufficient to cause changes in body weight persisting into adulthood" https://doi.org/10.1038/s42003-018-0140-5 Antibiotic treatment of rat dams affects bacterial colonization and causes decreased weight gain in pups (2018). 
+
+Impact of antibiotic treatment on infant gut microbiome revealed. Antibiotic treatment reduces stability, diversity of microbial population in the first 3 years of life (2016): https://www.sciencedaily.com/releases/2016/06/160615151708.htm - Natural history of the infant gut microbiome and impact of antibiotic treatment on bacterial strain diversity and stability http://dx.doi.org/10.1126/scitranslmed.aad0917
+
+Early life antibiotic use enhances the pathogenicity of CD4+ T cells during intestinal inflammation (2016): https://jlb.onlinelibrary.wiley.com/doi/abs/10.1189/jlb.3MA0716-334RR
+
+Early-life Antibiotic Use Disrupts Gut Microbiota and Immune System, MS Rat Study Finds. Oral neonatal antibiotic treatment perturbs gut microbiota and aggravates central nervous system autoimmunity in Dark Agouti rats (Jan 2019) https://multiplesclerosisnewstoday.com/2019/02/13/early-life-antibiotic-use-disrupts-gut-microbiota-ms-rat-study/ - https://www.nature.com/articles/s41598-018-37505-7
+
+Perinatal antibiotics alter preterm infant EEG and neurobehavior in the Family Nurture Intervention trial (2019): https://doi.org/10.1002/dev.21820 "study examines the effects of perinatal antibiotic exposure on neonatal EEG and attention deficits as measured by the Child Behavior Checklist in 4‐ to 5‐year‐old children who were enrolled in an NICU‐based randomized controlled trial comparing Family Nurture Intervention (FNI) to standard care"
+
+Specific class (penicillins, cephalosporins) of intrapartum antibiotics relates to maturation of the infant gut microbiota: a prospective cohort study (Apr 2019): https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15799 "findings suggest that intrapartum antibiotics alters the developmental trajectory of the infant gut microbiome, and specific antibiotic types may impact community composition, diversity, and keystone immune training taxa"
+
+
+
+
+
+**Antibiotics May Blunt Breast-Feeding's Benefits**:
+
+Infants given the drugs were prone to infections and obesity in childhood, researchers say (2016): https://www.webmd.com/children/news/20160613/antibiotics-may-blunt-breast-feedings-benefits#1 
+
+
+**Stop the growth of new brain cells:**
+
+Antibiotics strong enough to kill off gut bacteria can also stop the growth of new brain cells in the hippocampus, a section of the brain associated with memory, reports a new study in mice. Researchers also uncovered a clue to why -- a type of white blood cell seems to act as a communicator between the brain, the immune system, and the gut. (2016): https://www.sciencedaily.com/releases/2016/05/160519130105.htm - Ly6Chi Monocytes Provide a Link between Antibiotic-Induced Changes in Gut Microbiota and Adult Hippocampal Neurogenesis http://dx.doi.org/10.1016/j.celrep.2016.04.074
+
+
+**Cause weight gain:**
+
+84% increased risk of obesity at 7 years of age if the mother received antibiotics in second or third trimester of pregnancy (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4487629/ - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4390478/
+
+Early Life Antibiotic Exposure and Weight Development in Children (2016): https://www.jpeds.com/article/S0022-3476%2816%2930375-4/fulltext
+
+Children Who Take Antibiotics Gain Weight Faster Than Kids Who Don’t. And is also clearly documented in feed animals: https://archive.is/pqE1t - https://www.jhsph.edu/news/news-releases/2015/children-who-take-antibiotics-gain-weight-faster-than-kids-who-dont.t.html - Antibiotic use and childhood body mass index trajectory https://www.nature.com/articles/ijo2015218
+
+Childhood BMI in relation to microbiota in infancy and lifetime antibiotic use (2017): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0245-y
+
+Testosterone disruptor effect and gut microbiome perturbation in mice: Early life exposure to doxycycline (Jan 2019): https://www.sciencedirect.com/science/article/pii/S0045653519301110 "Early-life exposure to low-dose of doxycycline associates with increased risk of obesity."
+
+
+**Associated with subsequent development of Necrotising enterocolitis (NEC), a significant cause of infant morbidity and mortality:**
+
+Does antibiotic choice for the treatment of suspected late-onset sepsis in premature infants determine the risk of developing necrotising enterocolitis? A systematic review (2018): https://www.sciencedirect.com/science/article/pii/S0378378218302123
+
+Stool from infants with NEC triggers NEC in mice, proving it's the gut microbiome at cause (2018): https://www.hopkinsmedicine.org/news/newsroom/news-releases/in-mice-johns-hopkins-researchers-find-the-cause-of-and-cure-for-brain-injury-associated-with-gut-condition-in-preemies - http://dx.doi.org/10.1126/scitranslmed.aan0237
+
+
+**Antibiotic exposure was found to be independently predictive of postpartum depressive symptoms at 1‐month and 2‐months postpartum after controlling for baseline predictors:**
+
+Maternal peripartum antibiotic exposure and the risk of postpartum depression (2018): https://onlinelibrary.wiley.com/doi/full/10.1002/nur.21881
+
+&#x200B;
+
+
+
+
+
+
+# Breastfeeding:
+
+Review, 2018: Human Breast Milk Bacteriome in Health and Disease https://www.mdpi.com/2072-6643/10/11/1643/htm
+
+Breastfeeding, compared with formula feeding, was independently associated with infant intestinal microbial diversity. Breastfeeding also had the most consistent associations with individual taxa that have been previously linked to early-life diet and health outcomes (eg, Bifidobacterium). Maternal diet during pregnancy and solid food introduction were less associated with the infant gut microbiome than breastfeeding status. We found evidence of a possible interaction between breastfeeding and child race/ethnicity on microbial composition. https://doi.org/10.1016/j.jpeds.2018.07.066 Diet during Pregnancy and Infancy and the Infant Intestinal Microbiome (2018)
+
+Microbiota associated with breastfed babies show health benefits, among other factors [[1](http://science.sciencemag.org/content/348/6242/1427.full)][[2](http://www.ncbi.nlm.nih.gov/pubmed?link_type=MED_NBRS&access_num=26113704&cmd=Link&dbFrom=PubMed&from_uid=26113704)].
+
+Breast milk contains non-digestible oligosaccharides (HMOs - human milk oligosaccharides) that bacteria like b.infantis feed on [[1](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2866150)][[2](http://www.cell.com/cell/fulltext/S0092-8674%2816%2930001-0)]. And these HMOs impact which microbes adhere to the infant gut [[1](https://www.ncbi.nlm.nih.gov/pubmed/28859498)], and thus shape intestinal barrier function [[1](https://www.biorxiv.org/content/early/2018/05/09/316257)]. Complex interplay between human milk oligosaccharides (HMOs), milk microbiome, and infant gut microbiome impacts neonatal rotavirus infections [[1](https://www.nature.com/articles/s41467-018-07476-4)]. 
+
+Over 1200 genes are differentially regulated between breastfed and formula fed infants [[1](http://onlinelibrary.wiley.com/doi/10.1016/j.febslet.2014.07.008/abstract)].
+
+One month after birth, infants receiving Bovine Formula exhibited higher levels of inflammation compared to Breast Milk [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022179/)].
+
+Breast milk, formula, the microbiome and overweight (2018): https://www.nature.com/articles/s41574-018-0066-5 Jessica D. Forbes and colleagues found that infants who received formula early in life were more likely to be overweight at 1 year of age than those exclusively breastfed. Formula feeding was associated with altered intestinal microbiome characteristics at 3 months. These findings link early-life formula feeding and an altered microbiome with subsequent overweight. 
+
+Non-exclusive breastfeeding alters the gut microbiota, increasing T cell activation and, potentially, mucosal recruitment of HIV target cells. Study findings highlight a biologically plausible mechanistic explanation for the reduced postnatal HIV transmission observed in exclusive-breastfed infants (2018): https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy265/4961341
+
+Breastfeeding increases microbial community resilience. "results suggested an intestinal microbiota pattern resilient to external forces, due to the probiotic and prebiotic effects of exclusive breastfeeding" (2018): https://www.sciencedirect.com/science/article/pii/S0021755716302923
+
+Human lactoferrin was significantly more effective at inhibiting bacterial growth, when compared to bovine lactoferrin. Effects of lactoferrin on neonatal pathogens and Bifidobacterium breve in human breast milk (2018): https://doi.org/10.1371/journal.pone.0201819
+
+Study of human milk functional activity vs actual breastfeeding (latching). Infants unable to actively suck were fed mother's milk. Feeding directly from the breast can contribute to the preterm infant’s microbiome assembly, in addition to the intrinsic health-promoting effects of milk itself. The milk microbiome composition seemed to change following the infant’s latching to the mother’s breast, shifting toward a more diverse microbial community https://doi.org/10.3389/fmicb.2018.02512. Microbial Community Dynamics in Mother’s Milk and Infant’s Mouth and Gut in Moderately Preterm Infants (2018). [Additional supporting studies](https://archive.fo/fFHpb). 
+
+Breast milk from unhealthy mothers is bad/worse/unhealthy: https://doi.org/10.1093/ecco-jcc/jjy186 "The profile of human milk metabolome, cytokines and antibodies in inflammatory bowel diseases versus healthy mothers and potential impact on the newborn (2018)"
+
+Review shows that donor milk does not promote the growth and development of preterm infants as well as maternal milk (Review, Dec 2018): https://onlinelibrary.wiley.com/doi/abs/10.1111/apa.14702 "Many of the components in raw maternal breast milk were lacking in pasteurised donor milk, which was inferior in promoting the growth and development of very preterm infants"
+
+Breastmilk sugars, long believed to be fixed in their composition, differ in pregnant women on probiotics (L GG, L LC705, B Bb99, P shermanii JS). Association of Maternal Probiotic Supplementation With Human Milk Oligosaccharide Composition (Jan 2019). https://www.urmc.rochester.edu/news/story/5482/breastmilk-sugars-differ-in-pregnant-women-on-probiotics.aspx
+
+
+
+
+# C-section vs Vaginal birth:
+
+Time to consider the risks of caesarean delivery for long term child health (2015): https://doi.org/10.1136/bmj.h2410
+
+Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger.com/Article/FullText/492168 "Microbial dysbiosis caused by Caesarean-section delivery has been associated with an increased risk of conditions such as asthma, obesity, food allergies, type 1 diabetes (T1D), systemic connective tissue disorders, juvenile arthritis, inflammatory bowel disease (IBD), and leukemia." 
+
+**Vaginal seeding**: Swabbing cesarean-born babies with vaginal fluids potentially unsafe and unnecessary. "this difference is most likely caused by **antibiotics** administered to mothers delivering by C-section rather than not being exposure to vaginal microbes". https://medicalxpress.com/news/2018-05-swabbing-cesarean-born-babies-vaginal-fluids.html | A Critical Review of the Bacterial Baptism Hypothesis and the Impact of Cesarean Delivery on the Infant Microbiome (Review, 2018): https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full
+
+
+
+C-section babies have a higher risk of developing a variety of chronic illness vs children born vaginally [[1](http://www.nature.com/news/scientists-swab-c-section-babies-with-mothers-microbes-1.19275)]. In 2016 it seemed to be due to health problems in the mother which also caused the c-section, rather than the c-section itself causing problems with the child [[1](http://www.the-scientist.com/?articles.view/articleNo/47600/title/Infant-Microbiome--Vaginal-Delivery-Versus-C-Section)]. In 2018 (see above) it's said to be from the antibiotics. 
+
+Editorial, 2018: Caesarean-Section and Neonatal Gut Microbiome: Short and Long Term Effects and New Targets for Early Prevention: https://www.karger.com/Article/FullText/491812
+
+Review, 2018: C-section and the Neonatal Gut Microbiome Acquisition: Consequences for Future Health: https://www.karger.com/Article/FullText/490843
+
+Review, 2018: Birth Mode-Related Differences in Gut Microbiota Colonization and Immune System Development: https://www.karger.com/Article/FullText/490842 "Given that the first months of life represent a crucial time window in the ontogenesis of the immune system and the establishment of tolerance, C-section delivery will impact on the lifelong risk of developing immune disease."
+
+~~Non-elective vs elective c-sections affect the bacterial composition of breast milk~~ [[1](http://femsre.oxfordjournals.org/content/37/5/664)]. Contradicted by [newer study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702315/) (2016).
+
+Birth mode results in distinctly different infant gut virome/phageome communities, with spontaneous vaginal delivery (SVD) infants having greater viral and bacteriophage diversity (2018): https://peerj.com/articles/4694/
+
+Altered microbiome after caesarean section impacts baby's immune system (2018): https://www.sciencedaily.com/releases/2018/11/181130094328.htm
+
+Birth mode is associated with earliest strain-conferred gut microbiome functions and immunostimulatory potential (2018): https://www.nature.com/articles/s41467-018-07631-x "c-section disrupts mother-to-neonate transmission of specific microbial strains, linked functional repertoires and immune-stimulatory potential during a critical window for neonatal immune system priming"
+
+
+
+
+
+
+
+# Diet:
+
+Maternal diet alters the breast milk microbiome and microbial gene content [[1](http://www.eurekalert.org/pub_releases/2016-02/sfmm-ssm020216.php)], breast microbiome [[1](https://doi.org/10.1016/j.celrep.2018.08.078)], and influences the child's food allergy risk [[1](https://www.sciencedaily.com/releases/2013/12/131223181813.htm)].
+
+Maternal diet during pregnancy is related with the infant stool microbiome in a delivery mode-dependent manner (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0490-8
+
+Mom's Diet Right Before Pregnancy Can Alter Baby's Genes: http://www.npr.org/sections/health-shots/2014/04/29/307787984/moms-diet-right-before-pregnancy-can-alter-babys-genes 
+
+Pregnant women who fast for Ramadan risk damage to their babies[[1](http://www.independent.co.uk/life-style/health-and-families/health-news/pregnant-women-who-fast-for-ramadan-risk-damage-to-their-babies-study-finds-2010055.html)][[2](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1144209)][[3](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1898462)]. 
+
+Diet plays important role in determining vaginal microbiome [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01936/abstract)].
+
+Solid foods take over shaping the gut after 9 months [[1](http://www.medicalnewstoday.com/articles/306313.php)], and early childhood diet influences food allergy risk [[1](http://www.nejm.org/doi/full/10.1056/NEJMoa1414850)].
+
+Critical Windows for the Programming Effects of Early-Life Nutrition on Skeletal Muscle Mass (2018): https://www.karger.com/Article/FullText/486490
+
+Stunting is a largely irreversible outcome of inadequate nutrition (maternal and infant/child) and repeated bouts of infection during the first 1000 days of a child’s life. Stunting has long term effects on individuals and societies, including: diminished cognitive and physical development, reduced productive capacity and poor health, and an increased risk of degenerative diseases such as diabetes. http://www.who.int/nutrition/topics/globaltargets_stunting_policybrief.pdf - http://www.who.int/nutrition/healthygrowthproj_stunted_videos/en/ 
+
+Review, 2018: Epigenetic Mechanisms Link Maternal Diets and Gut Microbiome to Obesity in the Offspring: https://doi.org/10.3389/fgene.2018.00342
+
+
+
+
+# Obesity:
+
+BMI of adopted children correlates with the BMI of their biological parents, not their adoptive parents. Shows obesity/BMI is transferred from biological mother [[1](http://www.sciencedirect.com/science/article/pii/S1570677X1630106X)][[2](http://www.ncbi.nlm.nih.gov/pubmed/1317833)][[3](http://www.ncbi.nlm.nih.gov/pubmed/19006043)].
+
+Maternal obesity has variety of adverse health impacts on child [[1](http://www.thelancet.com/journals/landia/article/PIIS2213-8587\(16\)30107-3/fulltext)].
+
+Intestinal microbiome of children born to obese mothers significantly different from those born to mothers of healthy weight [[1](http://www.eurekalert.org/pub_releases/2016-05/uoca-bmh050416.php)]. 
+
+Pediatric obesity is associated with an altered gut microbiota [[1](http://onlinelibrary.wiley.com/doi/10.1111/1462-2920.13463/abstract)]. 
+
+Diet induced maternal obesity affects offspring gut microbiota and persists into young adulthood (2018): https://doi.org/10.1039/c8fo00444g
+
+Infants born to obese mothers risk developing liver disease, obesity. CU Anschutz researchers find that infant gut microbes altered by maternal obesity may lay foundation for future disease https://www.cuanschutztoday.org/infants-born-to-obese-mothers-risk-developing-liver-disease-obesity. "The gut microbiota in infants of obese mothers increases inflammation and susceptibility to NAFLD" (2018): https://www.nature.com/articles/s41467-018-06929-0
+
+
+
+
+
+# Probiotics:
+
+Systematic review, April 2019: Probiotics improve glucose and lipid metabolism in pregnant women: a meta-analysis http://atm.amegroups.com/article/view/24145/23100
+
+Review, Feb 2019: "clinical results on the effects of probiotics on low birth weight (LBW) infant growth are either inconsistent or contradictory with each other" https://doi.org/10.1080/1040841X.2018.1561643
+
+Systematic Review, Cochrane, 2018: Maternal probiotic supplementation for prevention of morbidity and mortality in preterm infants https://doi.org/10.1002/14651858.CD012519.pub2 "insufficient evidence"
+
+Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
+
+Babies who took a L. plantarum ATCC-202195 + FOS synbiotic concoction had a significantly lower risk of developing sepsis—a life-threatening condition where infections trigger body-wide inflammation (2017): https://archive.fo/oJvvP
+
+As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
+
+Effect of prebiotic and probiotic supplementation on neurodevelopment in preterm very low birth weight infants: findings from a meta-analysis (2018): https://www.nature.com/articles/s41390-018-0211-9 - Limited evidence from RCTs does not demonstrate a difference in neurodevelopmental outcomes between prebiotic/probiotic treated and untreated control groups
+
+Probiotic gives long-standing protection against childhood eczema, study finds. https://www.otago.ac.nz/news/news/otago701886.html - Effects of Lactobacillus rhamnosus HN001 in early life on the cumulative prevalence of allergic disease to 11 years (2018): https://doi.org/10.1111/pai.12982
+
+The recommendations for neonates are essentially the same as adults (2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163616/
+
+See probiotic guide for more: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide and https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+
+
+
+In my opinion the current evidence suggests that general/random probiotic usage isn't generally beneficial. It greatly matters which probiotic you take and how your body responds to it. Even for the study showing benefits against sepsis, that specific synbiotic is unlikely to be a universal good. 
+
+
+
+
+
+# Vaginal Microbiome:
+
+Diet plays important role in determining vaginal microbiome [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01936/abstract)].
+
+Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.medicalnewstoday.com/articles/315543.php)][[2](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857766)][[3](http://www.sciencedirect.com/science/article/pii/S1726490116302519)][[4](http://indianexpress.com/article/lifestyle/health/iit-bombay-team-finds-bacteria-responsible-for-neonatal-deaths-3017475/)]. 
+
+Alteration of vaginal microbiota in patients with unexplained recurrent miscarriage (Mar 2019):  https://doi.org/10.3892/etm.2019.7337
+
+The composition and function of the vaginal microbiota appear to play an important role in pregnancy and fertility treatment outcomes (2018) [[1](https://doi.org/10.1016/j.fertnstert.2018.06.036)]. 
+
+Vaginal bacterial community composition influences pregnancy outcome (2018): https://doi.org/10.1016/j.trsl.2018.12.005
+
+Review, 2019: The relation of the vaginal microbiota to early pregnancy development during In Vitro Fertilization treatment—A meta-analysis: https://doi.org/10.1016/j.jogoh.2019.01.007 "women with an abnormal vaginal microbiota are roughly 1.4 times less likely to have a successful early pregnancy development after IVF treatment"
+
+Study identifies possible causes of and protectors against premature birth. Seven bacteria and immune factors in the vagina and cervix may be the key to predicting and preventing premature birth https://www.eurekalert.org/pub_releases/2019-03/uoms-bai032119.php. Cervicovaginal microbiota and local immune response modulate the risk of spontaneous preterm delivery (Mar 2019): https://www.nature.com/articles/s41467-019-09285-9
+
+
+
+
+Can find more using the "vagina" flair in the sidebar https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Vagina%27&sort=new&restrict_sr=on
+
+
+
+
+---
+
+Many more can be found via https://microbiomedigest.com/category/pregnancy-and-birth/ use ctrl+f for "Pregnancy and birth".
+
