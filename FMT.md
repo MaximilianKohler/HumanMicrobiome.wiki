@@ -298,7 +298,7 @@ Feb 2019: https://doi.org/10.1016/j.ebiom.2019.02.023 "The practice of preparing
 
 Impact of Different Fecal Processing Methods (homogenization & freezing) on Assessments of Bacterial Diversity in the Human Intestine (2016): http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full 
 
-&#x200B;
+
 
 ### Freezing:
 
