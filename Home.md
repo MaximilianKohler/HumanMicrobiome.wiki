@@ -19,9 +19,10 @@ Welcome to the Human Microbiome wiki!
   * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#whole-food--processed]]
   * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#variation-from-person-to-person]]
   * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#protein--fat]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
+  * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Prebiotics]]
+* [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
+  * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Candida]]
+
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#general]]
 
 
@@ -227,6 +228,24 @@ In general, fermentation metabolites from carbohydrates and associated phenolic 
 There's a big difference between types/sources of fats & proteins [[1](https://www.sciencedirect.com/science/article/pii/S0963996918305829)][[2](http://www.molmetab.com/article/S2212-8778\(16\)30189-2/pdf)][[3](https://www.mdpi.com/2072-6643/11/2/418/htm)]. The body processes them differently, thus they have very different impacts on weight and gut microbiome. [Soy oil vs coconut oil](https://doi.org/10.1186/s12864-018-5202-z). 
 
 [Dietary protein sources differentially affect microbiota, mTOR activity and transcription of mTOR signaling pathways in the small intestine](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0188282) [mice]. 2018 review: "effects of high protein diet on the gut were dependent on the protein source (i.e. from plant or animal sources)" https://doi.org/10.1016/j.clnu.2018.09.016
+
+---
+
+## Prebiotics:
+
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics
+
+
+---
+
+# Fungi:
+
+https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&restrict_sr=on
+
+## Candida:
+
+https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida
+
 
 
 
