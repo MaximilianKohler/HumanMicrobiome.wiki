@@ -36,7 +36,7 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
   * [[CFS/ME|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME]]
   * [[Celiac|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Celiac]]
   * [[C.Diff|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CDiff]]
-  * [[Diabetes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Diabetes]]
+  * [[Diabetes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes]]
   * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
   * [[HIV|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#HIV]]
   * [[IBD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBD]]
