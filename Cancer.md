@@ -125,6 +125,8 @@ Study finds gut microbiome can control antitumor immune function in liver. "if y
 
 Alteration in gut microbiota associated with hepatitis B and non-hepatitis virus related hepatocellular carcinoma (2019): https://doi.org/10.1186/s13099-018-0281-6
 
+Circulating Microbiota-Based Metagenomic Signature for Detection of Hepatocellular Carcinoma (May 2019) https://www.nature.com/articles/s41598-019-44012-w "this model accurately distinguished HCC with an AUC of 0.875 and an accuracy of 79.8%"
+
 
 
 
