@@ -1451,7 +1451,7 @@ Association between prior antibiotic therapy and subsequent risk of community-ac
 
 &#x200B;
 
-More studies showing long-term negative affects here:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity and by using the "antibiotics" flair in the sidebar. 
+More studies showing long-term negative affects here:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity and by using the "antibiotics" flair in the sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on. 
 
 
 ---
