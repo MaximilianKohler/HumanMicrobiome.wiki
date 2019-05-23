@@ -6,7 +6,7 @@ Inspired by [previous ones on alcohol and cannabis](https://archive.fo/RLBFT).
 
 The health, diet, and [genetics](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics) of the parents (largely mother), along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
 
-Paywalls can be bypassed with sci-hub. 
+Paywalls can be bypassed with http://sci-hub.tw 
 
 Main list at http://HumanMicrobiome.wiki/Intro
 
