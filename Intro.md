@@ -285,6 +285,8 @@ ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https
 
 ## Depression and anxiety:
 
+Review, 2019: Effects of regulating intestinal microbiota on anxiety symptoms: A systematic review https://gpsych.bmj.com/content/32/2/e100056 "more than half of the studies included showed it was positive to treat anxiety symptoms by regulation of intestinal microbiota. Non-probiotic interventions were more effective than the probiotic interventions"
+
 Review, 2018: Gut microbiome and depression: what we know and what we need to know: https://www.degruyter.com/view/j/revneuro.ahead-of-print/revneuro-2017-0072/revneuro-2017-0072.xml
 
 Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depression https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00669/full
