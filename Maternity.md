@@ -8,7 +8,7 @@ The health, diet, and [genetics](https://github.com/MaximilianKohler/HumanMicrob
 
 Paywalls can be bypassed with sci-hub. 
 
-Main list at https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro
+Main list at http://HumanMicrobiome.wiki/Intro
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
