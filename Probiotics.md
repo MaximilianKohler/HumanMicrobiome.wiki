@@ -86,6 +86,8 @@ Beneficial Effects of Probiotic Consumption on the Immune System (2019): https:/
 
 Probiotics importance and their immunomodulatory properties (2018): https://doi.org/10.1002/jcp.27559
 
+Bacteria in fermented food signal the human immune system https://www.eurekalert.org/pub_releases/2019-05/p-bif051519.php. Metabolites of lactic acid bacteria present in fermented foods are highly potent agonists of human hydroxycarboxylic acid receptor 3 (May 2019) https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008145
+
 We found that VSL#3 administration did not lead to any changes in gut flora, but led to a reduction in the frequency of Th17 cells and in the production of pro-inflammatory cytokine on lipopolysaccharide stimulation. These findings suggest that the beneficial anti-inflammatory effect of this preparation in patients with autoimmune and allergic disorders may be related to reduced production of monocyte-derived cytokines rather than to changes in the composition of gut microbiota. (2018): https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-018-0819-6
 
 Oral Administration of Probiotics Increases Paneth Cells and Intestinal Antimicrobial Activity (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.00736/full
