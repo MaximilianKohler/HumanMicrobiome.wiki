@@ -168,6 +168,8 @@ OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, nas
 
 https://archive.is/JRWmc - https://archive.is/0fNsW
 
+Adverse events in faecal microbiota transplant: a review of the literature (2015): https://doi.org/10.1016/j.jhin.2015.10.024
+
 The long-term effects of faecal microbiota transplantation for gastrointestinal symptoms and general health in patients with recurrent Clostridium difficile infection (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14443/abstract
 
 Two documented cases of aspiration pneumonia occurred during upper gastrointestinal tract endoscopy. Similar cases have been identified by other authors (Mar 2019): https://journals.sagepub.com/doi/10.1177/2050640619839918
