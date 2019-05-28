@@ -104,6 +104,10 @@ How gut bacteria affects your health: What we know, what we don't (2015): http:/
 
 9 fascinating facts about the microbiome (2015) (birthing section is wrong on sterility): http://www.fastcoexist.com/3053260/9-fascinating-facts-about-the-microbiome-the-trillions-of-microbes-hidden-inside-us 
 
+Slightly more advanced course provided for free by University of Colorado Boulder &
+University of California San Diego: <br>
+Gut Check: Exploring Your Microbiome https://www.coursera.org/learn/microbiome
+
 Fantastic site for keeping up with the latest literature; run by Stanford researcher: http://www.microbiomedigest.com/
 
 
