@@ -1193,7 +1193,7 @@ Urinary tract & bladder: https://github.com/MaximilianKohler/HumanMicrobiome/wik
 
 ## Vagina:
 
-Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/5tRE6#selection-793.0-793.1
+Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/RLDg9#selection-809.0-809.1
 
 
 
