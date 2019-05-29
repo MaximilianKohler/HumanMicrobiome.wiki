@@ -440,6 +440,8 @@ Intestinal microbiota could transfer host Gut characteristics from pigs to mice 
 
 FMT can transfer not only microbiota but also the donors’ intestinal innate immune status and improved intestinal integrity: http://www.nature.com/articles/srep38599 | But may not completely restore immune function damaged by antibiotics (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5395657/
 
+"By profiling bacteria coated with IgA, we identified IgA-coated bacteria associated with inflammation, and we found that microbial interactions with the host immune system can be transferred across people. This transfer of immune function is likely critical for gut microbiome therapeutics for immune-related diseases." (May 2019) https://www.biorxiv.org/content/10.1101/649384v1.full. Dynamic colonization of microbes and their functions after fecal microbiota transplantation for inflammatory bowel disease.
+
 Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transplantation in Subjects with Recurrent Clostridium difficile Infection (Mar 2019): https://www.sciencedirect.com/science/article/pii/S1075996419300459 "low calprotectin and high indole is associated with successful FMT in RCDI in both IBD positive and negative patients. We suggest that the ratio of calprotectin/indole should be evaluated for predicting outcome in FMT in RCDI"
 
 
