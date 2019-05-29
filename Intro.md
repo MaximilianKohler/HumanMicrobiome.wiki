@@ -5,6 +5,7 @@
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
 
 ![Microbiome instances graph](https://microbiomedigestdotcom.files.wordpress.com/2017/01/2000-2016-graph-pubmed.png?w=600)
+<br><sup>(image from microbiomedigest.com)</sup>
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
