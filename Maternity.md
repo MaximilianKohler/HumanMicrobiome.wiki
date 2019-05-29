@@ -177,6 +177,8 @@ Maternal peripartum antibiotic exposure and the risk of postpartum depression (2
 
 Review, 2018: Human Breast Milk Bacteriome in Health and Disease https://www.mdpi.com/2072-6643/10/11/1643/htm
 
+Review, 2019: "Variations in human milk (HM) immune and microbial composition may in part explain the controversies that are evidenced in studies that aim to evaluate the prevalence of allergy by prolonged and exclusive breastfeeding" https://academic.oup.com/nutritionreviews/advance-article-abstract/doi/10.1093/nutrit/nuz019/5492496 Reviewing the evidence on breast milk composition and immunological outcomes. 
+
 Breastfeeding, compared with formula feeding, was independently associated with infant intestinal microbial diversity. Breastfeeding also had the most consistent associations with individual taxa that have been previously linked to early-life diet and health outcomes (eg, Bifidobacterium). Maternal diet during pregnancy and solid food introduction were less associated with the infant gut microbiome than breastfeeding status. We found evidence of a possible interaction between breastfeeding and child race/ethnicity on microbial composition. https://doi.org/10.1016/j.jpeds.2018.07.066 Diet during Pregnancy and Infancy and the Infant Intestinal Microbiome (2018). 
 
 "Fecal microbiota in the neonatal period of preterm infants fed with exclusive own mother’s milk presented increased richness and differences in microbial composition from those fed with different proportions of formula." https://doi.org/10.1371/journal.pone.0217296. Influence of own mother's milk and different proportions of formula on intestinal microbiota of very preterm newborns (May 2019). 
