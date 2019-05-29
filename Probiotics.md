@@ -386,13 +386,15 @@ Efficacy of Lactobacillus Rhamnosus GR-1 and of Lactobacillus Reuteri RC-14 in t
 
 Lactobacillus rhamnosus GR-1 and L. reuteri RC-14 to prevent or cure bacterial vaginosis among women with HIV. (2010): https://www.ncbi.nlm.nih.gov/pubmed/20801446 "Supplementation of probiotic L. rhamnosus GR-1 and L. reuteri RC-14 did **not** enhance the cure of BV among women living with HIV, but may prevent the condition among this population." 65 women. 
 
-The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "Inside the vagina for 7 nights. This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
-
 Ingestion of yogurt containing Lactobacillus acidophilus as prophylaxis for candidal vaginitis (1992): https://www.ncbi.nlm.nih.gov/pubmed/1736766 "Daily ingestion of 8 ounces of yogurt containing Lactobacillus acidophilus decreased both candidal colonization and infection"
 
-Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "intravaginal application of commercial yoghurt; result was favorable; may be preferable to any other treatment"
-
 Ingestion of yogurt containing Lactobacillus acidophilus compared with pasteurized yogurt as prophylaxis for recurrent candidal vaginitis and bacterial vaginosis (1996): https://www.ncbi.nlm.nih.gov/pubmed/8930233 "We concluded that daily ingestion of 150 mL of yogurt, enriched with live L acidophilus, was associated with an increased prevalence of colonization of the rectum and vagina by the bacteria, and this ingestion of yogurt may have reduced episodes of BV"
+
+**Intravaginal**:
+
+The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "Inside the vagina for 7 nights. This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
+
+Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "intravaginal application of commercial yoghurt; result was favorable; may be preferable to any other treatment"
 
 
 
