@@ -555,7 +555,7 @@ Discussion starting here on possible reasons for poor results from the clinics a
 
 &#x200B;
 
-**Taymount Clinic** (multiple locations - UK, Bahamas): 
+### Taymount Clinic (multiple locations - UK, Bahamas): 
 
 Procedure details: https://www.youtube.com/watch?v=HxgME7hbnJc&t=57m30s 
 
@@ -581,7 +581,7 @@ Taymount says lots of nice things about their donors that most lay people find v
 
 &#x200B;
 
-~~**RDS infusions, Florida**~~:
+### ~~RDS infusions, Florida~~:
 
 **Reportedly they've closed** as of early-mid 2019. You can still order directly from their donors. 
 
@@ -616,7 +616,7 @@ This interview has some info: http://thepowerofpoop.com/interview-with-fecal-tra
 
 &#x200B;
 
-**Melbourne FMT, Australia**:
+### Melbourne FMT, Australia:
 
 http://www.melbournefmt.com.au/donors_selection_screening.html - criteria seem weak. No mention of stool type. 11/25/2017
 
@@ -625,7 +625,7 @@ They give multiple antibiotics prior, for 10 days: http://www.melbournefmt.com.a
 
 &#x200B;
 
-**Queensland FMT**:
+### Queensland FMT, Australia:
 
 https://www.qldfmt.com/patients/
 
@@ -641,7 +641,9 @@ Donor criteria look poor.
 
 &#x200B;
 
-**Thomas Borody's (a leading FMT researcher) clinic in Sydney, Australia**:
+### Center for Digestive Diseases (CDD), Sydney, Australia:
+
+Thomas Borody's (a leading FMT researcher) clinic. 
 
 http://centrefordigestivediseases.com/faecal-microbiota-transplantation/
 
@@ -685,7 +687,7 @@ FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/2018020
 
 &#x200B;
 
-**Dr Mark Davis's FMT Solution LLC, Mexico**:
+### Dr Mark Davis's FMT Solution LLC, Mexico:
 
 http://fmtsolution.com/
 
