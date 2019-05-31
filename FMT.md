@@ -35,13 +35,13 @@
 
 # Screening:
 
-FMT screening questionnaire: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
+FMT screening questionnaire: http://HumanMicrobiome.info/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
 European consensus guidelines tests: http://gut.bmj.com/content/66/4/569#boxed-text-3 
 
 OpenBiome donor screening/testing info: http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf - http://www.openbiome.org/s/Quality-Metrics.pdf
 
-Do not solely rely on testing (conventional or 16s) as it is very limited in value: https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing
+Do not solely rely on testing (conventional or 16s) as it is very limited in value: http://HumanMicrobiome.info#Testing
 
 If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. One person said they were able to use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. 
 
