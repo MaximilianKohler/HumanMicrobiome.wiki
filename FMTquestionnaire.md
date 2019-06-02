@@ -1,6 +1,6 @@
-Here's a bunch of info on FMT: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT
+Here's a bunch of info on FMT: http://humanmicrobiome.info/FMT
 
-Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: https://github.com/MaximilianKohler/HumanMicrobiome/wiki
+Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://humanmicrobiome.wiki/intro
 
 Here's two official sources of FMT screening info: http://gut.bmj.com/content/66/4/569 -  http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf 
 
@@ -16,7 +16,7 @@ For example, one person contracted their donor's sweet tooth, another person sta
 
 Currently I believe kids are ideal donors for 3 reasons: 1) Dysbiosis increases with age, often including an onset at puberty. 2) Less likely to have taken antibiotics. 3) They're unlikely to have picked up an STD. 
 
-Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the mother becomes more important: https://old.reddit.com/r/HumanMicrobiome/wiki/maternity
+Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the mother becomes more important: http://humanmicrobiome.info/maternity
 
 
 
@@ -106,7 +106,7 @@ Do you get sick often? When under stress?
 
 ## Questionnaire for a child donor:
 
-This summary & list of studies give a good idea of the kind of things that affect a child's health: https://old.reddit.com/r/HumanMicrobiome/wiki/maternity
+This summary & list of studies give a good idea of the kind of things that affect a child's health: http://humanmicrobiome.info/maternity
 
 
 Please see this stool chart and note your stool type: https://www.researchgate.net/publication/322467509/figure/fig2/AS:582324894830603@1515848482921/Bristol-stool-chart.png
