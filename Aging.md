@@ -42,6 +42,8 @@ Gut Microbes Contribute to Age-Associated Inflammation in Mice. A mouse study re
 
 Gut bacteria from old mice induce age-related chronic inflammation when transplanted into young mice (2017): https://www.eurekalert.org/pub_releases/2017-11/f-nlf103117.php
 
+Study suggests age-related immune system decline is not irreversible. Fecal transplants from young mice to old mice resulted in significant improvements to the animal's gut immune system. Heterochronic faecal transplantation boosts gut germinal centres in aged mice (Jun 2019) https://newatlas.com/gut-bacteria-microbiome-aging-immune-system/59979/
+
 Age-associated Impairment of the Mucus Barrier Function is Associated with Profound Changes in Microbiota and Immunity (2019): https://www.nature.com/articles/s41598-018-35228-3 "The physiological and immunological changes we observed in the intestine in old age, could have major consequences beyond the gut."
 
 Mid-life microbiota crises: middle age is associated with pervasive neuroimmune alterations that are reversed by targeting the gut microbiome (May 2019, mice): https://www.nature.com/articles/s41380-019-0425-1
