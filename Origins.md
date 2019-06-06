@@ -98,6 +98,8 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+The Not-so-Sterile Womb: Evidence That the Human Fetus Is Exposed to Bacteria Prior to Birth (June 2019) "Our results demonstrate that bacterial DNA and SCFAs are present in utero, and have the potential to influence the developing fetal immune system. The DNA in these samples could have come from bacteria that were already dead in the womb" https://medicalxpress.com/news/2019-06-exposure-influential-bacteria-born-evidence.html
+
 Characterisation of the bacterial microbiome in first‐pass meconium using propidium monoazide (PMA) to exclude non‐viable bacterial DNA (2019): https://doi.org/10.1111/lam.13119 "Our findings suggest that the fetal gut is seeded with intact bacterial cells prior to birth. This is an important finding, as exposure to live bacteria during gestation might have a significant impact on the developing fetus"
 
 Bacterial DNA is present in the fetal intestine and overlaps with that in the placenta in mice (2018). http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197439 
