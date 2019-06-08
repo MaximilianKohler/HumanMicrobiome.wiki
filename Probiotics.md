@@ -208,6 +208,8 @@ Probiotic potential and biochemical and technological properties of Lactococcus 
 
 Consumption of a Fermented Milk Product Containing Bifidobacterium lactis CNCM I-2494 in Women Complaining of Minor Digestive Symptoms: Rapid Response Which Is Independent of Dietary Fibre Intake or Physical Activity (Jan 2019): https://www.mdpi.com/2072-6643/11/1/92/htm - https://www.gutmicrobiotaforhealth.com/en/how-to-take-care-of-your-digestive-health-a-new-study-shows-that-regular-fermented-milk-consumption-can-improve-mild-digestive-symptoms/
 
+Yogurt improves insulin resistance and liver fat in obese women with nonalcoholic fatty liver disease and metabolic syndrome: a randomized controlled trial (May 2019, n=100) https://academic.oup.com/ajcn/article-abstract/109/6/1611/5499357
+
 &#x200B;
 
 ### Kefir:
