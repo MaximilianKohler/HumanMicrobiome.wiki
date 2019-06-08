@@ -4,9 +4,9 @@ Welcome to the Human Microbiome wiki!
 
 [Intro page](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro). 
 
-[Probiotic guide](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide). 
+[Probiotic guide](http://HumanMicrobiome.info/Probiotic-Guide). 
 
-[Fecal Microbiota Transplants](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT) -- [FMT questionnaire](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire).
+[Fecal Microbiota Transplants](http://HumanMicrobiome.info/FMT) -- [FMT questionnaire](http://HumanMicrobiome.info/FMTquestionnaire).
 
 ## On this page:
 
@@ -19,10 +19,10 @@ Welcome to the Human Microbiome wiki!
   * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Whole-food--processed]]
   * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Variation-from-person-to-person]]
   * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Protein--fat]]
-  * [[Prebiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics]]
+  * [[Prebiotics|http://HumanMicrobiome.info/Prebiotics]]
 * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
-  * [[Candida|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics]]
+  * [[Candida|http://HumanMicrobiome.info/Candida]]
+* [[Probiotics|http://HumanMicrobiome.info/Probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
 * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
   * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Bacteriophages-phages]]
@@ -93,7 +93,7 @@ Tributyltin (TBT) [[1](https://www.sciencedirect.com/science/article/pii/S138266
 
 IV vs oral, which is more harmful: https://archive.is/9QV89
 
-Many studies showing long-term damage: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics
+Many studies showing long-term damage: http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics
 
 Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
 
@@ -111,7 +111,7 @@ In a lab, researchers created three new antibiotics that kill C. difficile by pr
 
 Peptides are [created by gut bacteria](https://www.ncbi.nlm.nih.gov/pubmed/22583565), as well as [by eukaryotic hosts during symbiotic interactions with bacteria](http://www.cell.com/trends/microbiology/fulltext/S0966-842X\(17\)30095-1). 
 
-AMPs are involved in aging: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/aging#Peptides
+AMPs are involved in aging: http://HumanMicrobiome.info/aging#Peptides
 
 Antimicrobial Peptides Vs. Antibiotics: http://biorxiv.org/content/early/2017/05/23/138107 
 
@@ -174,7 +174,7 @@ Fiber intake is associated with gut microbial diversity, and gut microbial diver
 
 **Iron** [may be feeding pathogens in some people](https://archive.fo/9Tjco). Experiment with removing iron rich foods/supplements from your diet. 
 
-See also https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics and "obesity & diet" section of the intro page:https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet
+See also http://HumanMicrobiome.info/Prebiotics and "obesity & diet" section of the intro page: http://HumanMicrobiome.wiki/Intro#obesity--diet
 
 
 
@@ -236,7 +236,7 @@ There's a big difference between types/sources of fats & proteins [[1](https://w
 
 ## Prebiotics:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics
+http://HumanMicrobiome.info/Prebiotics
 
 
 ---
@@ -247,7 +247,7 @@ https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&
 
 ## Candida:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida
+http://HumanMicrobiome.info/Candida
 
 
 
@@ -255,7 +255,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida
 
 # Probiotics:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+http://HumanMicrobiome.info/Probiotics
 
 
 ---
