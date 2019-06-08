@@ -130,6 +130,8 @@ Review, 2018: Role of antimicrobial peptides in controlling symbiotic bacterial 
 
 These studies explain the impacts and limitations of diet on shaping the gut microbiome:
 
+In short, diet changes the percentages of microbes already there, based on which microbes thrive most on what you're feeding them. And diet changes what metabolites are created, but generally does not change the fundamental make up of the gut microbiome. To change it fundamentally would require adding/subtracting microbes via interventions like FMT, antimicrobials, and possibly probiotics. Though long-term starvation of microbial populations via absence of dietary components such as fiber, can result in extinctions that persist and compound over generations. 
+
 Influence of early life exposure, host genetics and diet on the mouse gut microbiome and metabolome (2016): http://www.nature.com/articles/nmicrobiol2016221
 
 Macronutrient differences impact western gut microbiome, but not Hadza gut microbiomes (Jeff Leach 2018): https://youtu.be/tjLW_DaQ9qI?t=2305
