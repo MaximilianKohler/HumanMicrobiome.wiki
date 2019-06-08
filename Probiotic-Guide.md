@@ -34,7 +34,7 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 * If a probiotic/microbe isn't making it through the digestive system/juices it likely hasn't evolved to be host/human-native. Not every "probiotic" belongs/thrives in humans. 
 * Take before, or with a meal. 
 
-Citations & more info: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+Citations & more info: http://HumanMicrobiome.info/Probiotics
 
 # Intro:
 
@@ -82,7 +82,7 @@ A major downside is that you can't find a single product with a bunch of differe
 
 Just a **warning** that some [spore-forming bacteria like these soil-based ones](http://www.thecandidadiet.com/soil-based-organisms) in [Prescript-Assist](https://web.archive.org/web/20151225100606/http://www.amazon.com/Prescript-Assist-Probiotic-B0049NW9UI-Prescript-Assist/dp/B00JB2GOFI), are very risky since they can take over the gut. I've had [extremely severe detrimental affects ^((additional citations included)^)](https://archive.fo/lC93l) from this one, and haven't yet been able to get rid of it. 
 
-Additional citations against SBOs on the probiotic wiki page: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics 
+Additional citations against SBOs on the probiotic wiki page: http://HumanMicrobiome.info/Probiotics 
 
 
 
@@ -94,7 +94,7 @@ Environmentally sourced microbes are very different from host-derived [[1](https
 
 
 
-Currently [the science shows the beneficial microbes are the ones given to us in the womb, during birth, and from breast feeding & early healthy diet](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity). It's very probable that these microbes prevent other commensal microbes from doing us harm. So there is risk with just introducing random microbes that are "typically found in the gut"[[1](https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health)][[2](http://dx.doi.org/10.1016/j.chom.2016.09.016)].
+Currently [the science shows the beneficial microbes are the ones given to us in the womb, during birth, and from breast feeding & early healthy diet](http://HumanMicrobiome.info/Maternity). It's very probable that these microbes prevent other commensal microbes from doing us harm. So there is risk with just introducing random microbes that are "typically found in the gut"[[1](https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health)][[2](http://dx.doi.org/10.1016/j.chom.2016.09.016)].
 
 
 
@@ -202,7 +202,7 @@ I would recommend introducing each product one at a time (for a few days each) s
 
 **This is the "anti-constipation" or "disruptor/bulldozer" category**. The primary mode of "anti-constipation" effects is increasing stool frequency and softness. This can be accompanied with other unwanted side effects though, such as bloating & gas. So these are not necessarily a "cure for constipation". 
 
-Similar to the soil bacteria **warning,** I have not only found these to typically be harmful to myself, but I've seen a number of reports of people taking these multi-strain, high CFU count products and reporting that it caused them "[SIBO](https://archive.fo/mXDok)", fatigue, and other detrimental side effects. However, just like with the soil bacteria products, some people will benefit from these and it's not completely known who or why. See the (incomplete) "harmful impacts" section here: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+Similar to the soil bacteria **warning,** I have not only found these to typically be harmful to myself, but I've seen a number of reports of people taking these multi-strain, high CFU count products and reporting that it caused them "[SIBO](https://archive.fo/mXDok)", fatigue, and other detrimental side effects. However, just like with the soil bacteria products, some people will benefit from these and it's not completely known who or why. See the (incomplete) "harmful impacts" section here: http://HumanMicrobiome.info/Probiotics
 
 
 
@@ -218,7 +218,7 @@ The benefits of fermented foods are typically **WAY** [oversold by health advoca
 
 This environment created by the microbial metabolites, **decreases the diversity** of the end product (from the whole food beginning to the fermented food end) [[1](https://www.sciencedirect.com/science/article/pii/S0168160518302757)]. Gut microbiome diversity is generally considered good. 
 
-The **primary evidence** I've seen for fermented foods is for certain yogurts being beneficial for **vaginal health**: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Vagina.
+The **primary evidence** I've seen for fermented foods is for certain yogurts being beneficial for **vaginal health**: http://HumanMicrobiome.info/Probiotics#Vagina.
 
 
 
