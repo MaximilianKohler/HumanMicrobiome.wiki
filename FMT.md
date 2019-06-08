@@ -5,8 +5,6 @@
 
 [/r/FMTClinics](https://old.reddit.com/r/FMTClinics) and [/r/fecaltransplant](https://old.reddit.com/r/fecaltransplant) are related subs. 
 
-[Thepowerofpoop.com](http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section below). Haven't vetted their whole site. 
-
 ---
 
 ## Table of Contents:
@@ -699,3 +697,10 @@ Very very expensive. $15,000 for 10 days of treatment. No info about donor quali
 
 
 &#x200B;
+
+---
+
+
+
+[Thepowerofpoop.com](http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section on this page). Haven't vetted their whole site. Looks like the site went down early 2019. You might be able to use archive.org to see old pages. 
+
