@@ -9,14 +9,14 @@ Research in the area of the microbiome is growing rapidly in recent years due to
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
-See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing) for examples of current status/limitations of detecting & identifying human microbes. 
+See this [testing section](http://HumanMicrobiome.info#Testing) for examples of current status/limitations of detecting & identifying human microbes. 
 
 ---
 
 ## Table of Contents:
 
 * [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#General-articles]]
-* [[Aging/longevity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging]]
+* [[Aging/longevity|http://HumanMicrobiome.info/Aging]]
 * [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Brain-function]]
   * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ADHD]]
   * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alzheimers]]
@@ -37,7 +37,7 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
   * [[CFS/ME|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME]]
   * [[Celiac|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Celiac]]
   * [[C.Diff|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CDiff]]
-  * [[Diabetes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes]]
+  * [[Diabetes|http://HumanMicrobiome.info/Diabetes]]
   * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
   * [[HIV|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#HIV]]
   * [[IBD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBD]]
@@ -48,24 +48,24 @@ See this [testing section](https://github.com/MaximilianKohler/HumanMicrobiome/w
   * [[Kidney|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney]]
   * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver]]
   * [[Microbiota Control of Malaria, Dengue, and Zika|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika]]
-  * [[Skin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin]]
-  * [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome]]
+  * [[Skin|http://HumanMicrobiome.info/Skin]]
+  * [[Urinary tract & bladder|http://HumanMicrobiome.info/Urobiome]]
   * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina]]
 
 
 
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
-  * [[Bile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile]]
-  * [[Fecal Microbiota Transplants (FMT)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT]]
-  * [[Genetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics]]
-  * [[Immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem]]
-  * [[Intestinal Permeability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability]]
-  * [[Translocation and Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation]]
-  * [[Maternity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity]]
+  * [[Bile|http://HumanMicrobiome.info/Bile]]
+  * [[Fecal Microbiota Transplants (FMT)|http://HumanMicrobiome.info/FMT]]
+  * [[Genetics|http://HumanMicrobiome.info/Genetics]]
+  * [[Immune system|http://HumanMicrobiome.info/ImmuneSystem]]
+  * [[Intestinal Permeability|http://HumanMicrobiome.info/IntestinalPermeability]]
+  * [[Translocation and Blood microbiome|http://HumanMicrobiome.info/Translocation]]
+  * [[Maternity|http://HumanMicrobiome.info/Maternity]]
   * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
   * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
-  * [[Origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins]]
-  * [[Systemic (more systemic impacts of the gut microbiome)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic]]
+  * [[Origins|http://HumanMicrobiome.info/Origins]]
+  * [[Systemic (more systemic impacts of the gut microbiome)|http://HumanMicrobiome.info/Systemic]]
 
 
 
@@ -120,7 +120,7 @@ Fantastic site for keeping up with the latest literature; run by Stanford resear
 
 # Aging/longevity:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging
+http://HumanMicrobiome.info/Aging
 
 
 
@@ -198,7 +198,7 @@ Microbiota and host determinants of behavioural phenotype in maternally separate
 
 Zika, Herpes, and West Nile viruses damage adult brains: https://www.invisiverse.com/news/viruses-might-cause-brain-changes-learning-problems-0177641/ - https://www.washingtonpost.com/news/to-your-health/wp/2017/11/07/new-evidence-of-brain-damage-from-west-nile-virus-scientists-say/ - http://www.pbs.org/wgbh/nova/next/body/zika-might-cause-brain-damage-in-adults-too/ - http://www.cell.com/cell-stem-cell/pdf/S1934-5909(16)30252-1.pdf - https://www.sciencedaily.com/releases/2017/07/170710122959.htm
 
-More in probiotic-specific page: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+More in probiotic-specific page: http://HumanMicrobiome.info/Probiotics
 
 
 
@@ -568,7 +568,7 @@ Perinatal antibiotic exposure alters composition of murine gut microbiota and ma
 
 Commensal bacteria protect against food allergen sensitization (2014): https://doi.org/10.1073/pnas.1412008111 "We show here that sensitization to a food allergen is increased in mice that have been treated with antibiotics or are devoid of a commensal microbiota"
 
-Allergies/immune response patterns are shaped by microbial exposures and diet in the pregnant mother and during the infant’s first years: https://jamanetwork.com/journals/jamapediatrics/article-abstract/2481804 (more in the pregnancy & birth listing:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity)
+Allergies/immune response patterns are shaped by microbial exposures and diet in the pregnant mother and during the infant’s first years: https://jamanetwork.com/journals/jamapediatrics/article-abstract/2481804 (more in the pregnancy & birth listing: http://HumanMicrobiome.info/Maternity)
 
 American adults with allergies have low gut microbe diversity: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4739432/ "Allergy associations with the adult fecal microbiota: Analysis of the American Gut Project (2016)"
 
@@ -772,7 +772,7 @@ Anticancer immunotherapy by CTLA-4 blockade relies on the gut microbiota (2015):
 
 &#x200B;
 
-More:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer
+More:  http://HumanMicrobiome.info/Cancer
 
 &#x200B;
 
@@ -850,7 +850,7 @@ Antibiotics disrupt the beneficial bacteria found in the gut and make patients m
 
 ## Diabetes:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes
+http://HumanMicrobiome.info/Diabetes
 
 
 
@@ -1024,7 +1024,7 @@ Fecal transplants from humans with irritable bowel syndrome and anxiety into mic
 
 Fecal microbiota transplantation in patients with slow-transit constipation: A randomized, clinical trial. (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291446/
 
-Up to 50% of cases of chronic diahrrea/IBS-D is Bile Acid Malabsorption: https://archive.is/pfH3P - and bile acid absorption & metabolism is mediated by gut microbes:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile
+Up to 50% of cases of chronic diahrrea/IBS-D is Bile Acid Malabsorption: https://archive.is/pfH3P - and bile acid absorption & metabolism is mediated by gut microbes:  http://HumanMicrobiome.info/Bile
 
 Norwegian medical researchers have shown that the intestines of IBS patients do react to food in a special way (2014): http://sciencenordic.com/first-image-irritable-bowel 
 
@@ -1177,7 +1177,7 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 ## Skin:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin
+http://HumanMicrobiome.info/Skin
 
 
 
@@ -1185,7 +1185,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin
 
 ## Urobiome
 
-Urinary tract & bladder: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome
+Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 
 
@@ -1224,13 +1224,13 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 ## Bile:
 
-[Bile is a major player in shaping the gut microbiome and its influence on various disease states](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile). Bile acid metabolism & absorption is also a gut-microbe-mediated process. 
+[Bile is a major player in shaping the gut microbiome and its influence on various disease states](http://HumanMicrobiome.info/Bile). Bile acid metabolism & absorption is also a gut-microbe-mediated process. 
 
 ---
 
 ## Fecal Microbiota Transplants (FMT):
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT
+http://HumanMicrobiome.info/FMT
 
 
 
@@ -1239,7 +1239,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT
 
 ## Genetics:
 
-Impact of genetics on the microbiome: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics
+Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 
 
 
@@ -1251,7 +1251,7 @@ Impact of genetics on the microbiome: https://github.com/MaximilianKohler/HumanM
 
 ## Immune system:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem
+http://HumanMicrobiome.info/ImmuneSystem
 
 
 ---
@@ -1259,7 +1259,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem
 
 ## Intestinal Permeability:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability
+http://HumanMicrobiome.info/IntestinalPermeability
 
 
 ---
@@ -1267,7 +1267,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability
 
 ## Translocation:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation
+http://HumanMicrobiome.info/Translocation
 
 
 
@@ -1276,7 +1276,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation
 
 ## Maternity:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity
+http://HumanMicrobiome.info/Maternity
 
 
 
@@ -1458,7 +1458,7 @@ Association between prior antibiotic therapy and subsequent risk of community-ac
 
 &#x200B;
 
-More studies showing long-term negative affects here:  https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity and by using the "antibiotics" flair in the sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on. 
+More studies showing long-term negative affects here: http://HumanMicrobiome.info/Maternity and by using the "antibiotics" flair in the sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on. 
 
 
 ---
@@ -1466,7 +1466,7 @@ More studies showing long-term negative affects here:  https://github.com/Maximi
 
 ## Origins:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins
+http://HumanMicrobiome.info/Origins
 
 
 ---
@@ -1474,7 +1474,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins
 
 ## Systemic (more systemic impacts of the gut microbiome):
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic
+http://HumanMicrobiome.info/Systemic
 
 
 
