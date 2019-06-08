@@ -198,11 +198,11 @@ Probiotic potential and biochemical and technological properties of Lactococcus 
 
 ## Benefits:
 
-**Mental health**: See mental health section. 
+**Mental health**: See [mental health section](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mental-health). 
 
-**Vaginal health**: See vagina section. 
+**Vaginal health**: See [vagina section](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Vagina). 
 
-**Allergies**: See allergies section. 
+**Allergies**: See [allergies section](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies). 
 
 &#x200B;
 
