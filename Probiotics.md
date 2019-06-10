@@ -396,7 +396,7 @@ Ingestion of yogurt containing Lactobacillus acidophilus compared with pasteuriz
 
 The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "Inside the vagina for 7 nights. This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
 
-Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "intravaginal application of commercial yoghurt; result was favorable; may be preferable to any other treatment"
+Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.nlm.nih.gov/pubmed/8382424 "Intravaginal application of commercial yoghurt. 7 days. Result was favorable; may be preferable to any other treatment. (A) yoghurt (n = 32) and (B) acetic acid tampon (n = 32), controls (n = 20)"
 
 
 
