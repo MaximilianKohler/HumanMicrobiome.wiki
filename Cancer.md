@@ -61,6 +61,8 @@ Review, Mar 2019: Microbiome—Microbial Metabolome—Cancer Cell Interactions i
 
 Review, April 2019: The power of small changes: Comprehensive analyses of microbial dysbiosis in breast cancer https://www.sciencedirect.com/science/article/pii/S0304419X19300423 "In conclusion, breast harbors a community of microbes that can communicate with the host cells inducing downstream signaling pathways and modulating various aspects of breast cancer growth and metastatic progression and an improved understanding of microbial dysbiosis can potentially reduce breast cancer risk and improve outcomes of breast cancer patients"
 
+Unhealthy gut promotes spread of breast cancer. (May 2019, mice) Pre-existing commensal dysbiosis is a host-intrinsic regulator of tissue inflammation and tumor cell dissemination in hormone receptor-positive breast cancer https://medicalxpress.com/news/2019-06-unhealthy-gut-breast-cancer.html
+
 
 
 
