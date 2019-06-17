@@ -8,7 +8,9 @@ Here's two official sources of FMT screening info: http://gut.bmj.com/content/66
 
 # FMT screening questionnaire:
 
-The gut microbiome affects the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging (as well as most diseases in general). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: https://i.imgur.com/JXM5asg.jpg
+The gut microbiome affects the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging (as well as most diseases in general). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
+
+[[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
 
 The following is not exhaustive. If you think of something else please include it. If there is something you don't want to disclose then please state that, instead of being untruthful about it.
 
