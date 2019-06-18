@@ -183,7 +183,9 @@ Lactobacillus casei, Histamine Producer or Probiotic? http://www.powerofprobioti
 
 List of histamine-producing bacteria (p 9/13): http://www.allergynutrition.com/wp-content/uploads/2014/05/Histamine-DAO-and-Probiotics-Revised.pdf
 
-Probiotics that lower histamine: http://thelowhistaminechef.com/these-probiotic-strains-lower-histamine-rather-than-raising-it
+Probiotics that lower histamine: https://web.archive.org/web/20150311195251/http://thelowhistaminechef.com/these-probiotic-strains-lower-histamine-rather-than-raising-it
+
+Screening selected strains of probiotic lactic acid bacteria for their ability to produce biogenic amines (histamine and tyramine) (2011) https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2621.2011.02717.x "This study confirmed that **BA formation is strain dependent** and not related to the species"
 
 
 
