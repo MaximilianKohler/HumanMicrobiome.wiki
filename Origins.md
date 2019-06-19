@@ -8,6 +8,8 @@
 
 Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
 
+A team led by UCLA researchers says it has developed a faster and more accurate way to determine where the many bacteria that live in, and on, humans come from. FEAST: fast expectation-maximization for microbial source tracking (Jun 2019) https://archive.fo/9fhcB#selection-799.0-799.1 "we can estimate if taxa in the infant gut originate from the birth canal, or if they are derived from some other external source at a later time point. We found that for over 83% of the sink samples, the top contributing sources were from the same family"
+
 Mother-to-Infant Microbial Transmission from Different Body Sites Shapes the Developing Infant Gut Microbiome (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2 Maternal skin and vaginal strains colonize only transiently, and the infant continues to acquire microbes from distinct maternal sources after birth. Maternal gut strains proved more persistent in the infant gut and ecologically better adapted than those acquired from other sources. The maternal gut microbiome is the source of the majority of transmitted strains. 
 
 Strain-Level Analysis of Mother-to-Child Bacterial Transmission during the First Few Months of Life (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30319-6 Varying inheritance, likely driven by functional selection. 
