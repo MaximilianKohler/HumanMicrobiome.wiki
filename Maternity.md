@@ -4,7 +4,7 @@ Inspired by [previous ones on alcohol and cannabis](https://archive.fo/RLBFT).
 
 # Summary: 
 
-The health, diet, and [genetics](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics) of the parents (largely mother), along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
+The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the parents (largely mother), along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
 
 Paywalls can be bypassed with http://sci-hub.tw 
 
@@ -24,7 +24,7 @@ Main list at http://HumanMicrobiome.wiki/Intro
 
 **Reviews** on establishment and impact of gut microbiome on development & later health: [[1](http://dx.doi.org/10.1136/gutjnl-2018-317503)][[2](https://doi.org/10.1016/j.cgh.2018.08.067)][[3](http://www.tandfonline.com/doi/abs/10.1080/19490976.2016.1278104)][[4](http://www.sfnmjournal.com/article/S1744-165X\(16\)30004-X/abstract)][[5](http://www.mdpi.com/2076-3271/6/3/56/htm)][[6](https://www.sciencedirect.com/science/article/pii/S0006322318316056)][[7](https://doi.org/10.1002/bdr2.1436)]
 
-[Genetics have a major impact on the gut microbiome](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics). 
+[Genetics have a major impact on the gut microbiome](http://HumanMicrobiome.info/Genetics). 
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
@@ -52,7 +52,7 @@ Newborn Gut Bacteria Differs If Infants Breastfed Or Formula-Fed, Vaginal Or Ces
 
 Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.medicalnewstoday.com/articles/315543.php)][[2](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857766)][[3](http://www.sciencedirect.com/science/article/pii/S1726490116302519)][[4](http://indianexpress.com/article/lifestyle/health/iit-bombay-team-finds-bacteria-responsible-for-neonatal-deaths-3017475/)]. The composition and function of the vaginal microbiota appear to play an important role in pregnancy and fertility treatment outcomes (2018) [[1](https://doi.org/10.1016/j.fertnstert.2018.06.036)]. 
 
-It is currently unknown whether the womb is sterile or not [[1](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins)]. It seems that the presence of bacteria are associated with detrimental outcomes. But even if it is sterile microbial metabolites and stimulation/interaction with the immune system still impact fetal development, and various things like mother's health/microbiome and antibiotics given to the mother during pregnancy/breastfeeding significantly impact the baby's microbiome [[1](https://doi.org/10.1016/j.fertnstert.2018.06.041)][[2](https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full)][[3](https://doi.org/10.1038/s41684-018-0129-1)][[4](https://doi.org/10.1172/JCI122631)][[5](https://archive.fo/Il7uJ)].
+It is currently unknown whether the womb is sterile or not [[1](http://HumanMicrobiome.info/Origins)]. It seems that the presence of bacteria are associated with detrimental outcomes. But even if it is sterile microbial metabolites and stimulation/interaction with the immune system still impact fetal development, and various things like mother's health/microbiome and antibiotics given to the mother during pregnancy/breastfeeding significantly impact the baby's microbiome [[1](https://doi.org/10.1016/j.fertnstert.2018.06.041)][[2](https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full)][[3](https://doi.org/10.1038/s41684-018-0129-1)][[4](https://doi.org/10.1172/JCI122631)][[5](https://archive.fo/Il7uJ)].
 
 "breastfeeding duration in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
 
@@ -69,9 +69,9 @@ Newborn Gut Microbiome Predicts Later Allergy and Asthma [[1](https://scienceblo
 
 See also:
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy
+http://HumanMicrobiome.info/Intro#Allergy
 
-https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies
+http://HumanMicrobiome.info/Probiotics#Allergies
 
 
 
@@ -82,7 +82,7 @@ https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies
 
 **Lasting, long-term detriments**, especially during early life and pregnancy:
 
-More at: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#More-effects-of-antibiotics
+More at: http://HumanMicrobiome.info/Intro#More-effects-of-antibiotics
 
 
 
@@ -303,7 +303,7 @@ Probiotic gives long-standing protection against childhood eczema, study finds. 
 
 The recommendations for neonates are essentially the same as adults (2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163616/
 
-See probiotic guide for more: https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide and https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics
+See probiotic guide for more: http://HumanMicrobiome.info/Probiotic-Guide and http://HumanMicrobiome.info/Probiotics
 
 
 
