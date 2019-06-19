@@ -128,6 +128,8 @@ Review, 2018: The Significance of the Intestinal Microbiome for Vaccinology: Fro
 
 Review, 2018: The potential of the microbiota to influence vaccine responses. "emerging evidence [...] suggests that the gut microbiome plays a key role in shaping systemic immune responses to both orally and parenterally administered vaccines" http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R - via sci-hub: https://sci-hub.cc/http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R
 
+Gut Bacteria from Breastfeeding Linked to Improved Infant Response to Vaccines (June 2019) https://www.ars.usda.gov/news-events/news/research-news/2019/gut-bacteria-from-breastfeeding-linked-to-improved-infant-response-to-vaccines/
+
 Influence of non-polio enteroviruses and the bacterial gut microbiota on oral poliovirus vaccine response: a study from south India (Sept 2018): https://doi.org/10.1093/infdis/jiy568 "Enteric viruses have greater impact on OPV response than the bacterial microbiota with recent enterovirus infections having greater inhibitory effect than persistent infections"
 
 Antibiotic prescriptions in infants may impact the effectiveness of important vaccinations. "not the antibiotic exposure per se that causes the problem, but the recolonisation by abnormal microbiota after antibiotic exposure". Early-Life Antibiotic-Driven Dysbiosis Leads to Dysregulated Vaccine Immune Responses in Mice (2018) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30206-3
