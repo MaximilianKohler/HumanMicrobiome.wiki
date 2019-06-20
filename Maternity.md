@@ -181,6 +181,8 @@ Review, 2019: "Variations in human milk (HM) immune and microbial composition ma
 
 Breastfeeding, compared with formula feeding, was independently associated with infant intestinal microbial diversity. Breastfeeding also had the most consistent associations with individual taxa that have been previously linked to early-life diet and health outcomes (eg, Bifidobacterium). Maternal diet during pregnancy and solid food introduction were less associated with the infant gut microbiome than breastfeeding status. We found evidence of a possible interaction between breastfeeding and child race/ethnicity on microbial composition. https://doi.org/10.1016/j.jpeds.2018.07.066 Diet during Pregnancy and Infancy and the Infant Intestinal Microbiome (2018). 
 
+Breastmilk’s IgA antibody Protects Preemies from Deadly Disease (NEC). Maternal IgA protects against the development of necrotizing enterocolitis in preterm infants (June 2019) https://www.genengnews.com/news/breastmilks-iga-protects-premature-babies-from-deadly-disease/
+
 Gut Bacteria from Breastfeeding Linked to Improved Infant Response to Vaccines (June 2019) https://www.ars.usda.gov/news-events/news/research-news/2019/gut-bacteria-from-breastfeeding-linked-to-improved-infant-response-to-vaccines/
 
 "Fecal microbiota in the neonatal period of preterm infants fed with exclusive own mother’s milk presented increased richness and differences in microbial composition from those fed with different proportions of formula." https://doi.org/10.1371/journal.pone.0217296. Influence of own mother's milk and different proportions of formula on intestinal microbiota of very preterm newborns (May 2019). 
