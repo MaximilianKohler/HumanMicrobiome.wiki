@@ -1139,6 +1139,8 @@ Fecal Transplant Efficacy Examined for Chronic Liver Disease. Fecal microbiota t
 
 Fecal microbiota transplant improves brain function in hepatic encephalopathy (2018): https://www.healio.com/hepatology/cirrhosis-liver-failure/news/online/%7bf51c9fa5-2a7d-4a01-8810-2fa94ba245be%7d/fecal-microbiota-transplant-improves-brain-function-in-hepatic-encephalopathy
 
+Neuroinflammation in Murine Cirrhosis is Dependent on the Gut Microbiome and is Attenuated by Fecal Transplant (June 2019) https://aasldpubs.onlinelibrary.wiley.com/doi/abs/10.1002/hep.30827
+
 Corticosteroids, nutrition, pentoxifylline, or fecal microbiota transplantation for severe alcoholic hepatitis (2018): https://link.springer.com/article/10.1007%2Fs12664-018-0859-4 "Healthy donor FMT for SAH improves survival beyond what is offered by current therapies"
 
 Healthy Donor Fecal Microbiota Transplantation in Steroid-Ineligible Severe Alcoholic Hepatitis: A Pilot Study (2016): https://www.cghjournal.org/article/S1542-3565(16)31000-X/fulltext "1 week of FMT was effective and safe, and improved indices of liver disease severity and survival at 1 year"
