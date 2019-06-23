@@ -790,6 +790,8 @@ Review, 2018: Does the microbiome and virome contribute to myalgic encephalomyel
 
 Review, 2016: A Role for the Intestinal Microbiota and Virome in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)? http://www.mdpi.com/2077-0383/5/6/55
 
+Fecal Microbiota Transplantation for Fibromyalgia: A Case Report and Review of the Literature (2017) https://file.scirp.org/pdf/OJGas_2017042816271613.pdf
+
 Review, 2009: Leaky gut in chronic fatigue syndrome: A review https://www.researchgate.net/publication/280641339_R_E_V_I_E_W_Leaky_gut_in_chronic_fatigue_syndrome_A_review - "The purpose of this paper is to review the evidence that an increased translocation of gram negative bacteria is another inflammatory pathway that is involved in CFS"  
 
 Insights from metabolites get us closer to a test for chronic fatigue syndrome. "Combining this data with data from an earlier microbiome study, the researchers now report they can predict whether or not someone has the disorder with a confidence of 84 percent" https://medicalxpress.com/news/2018-07-insights-metabolites-closer-chronic-fatigue.html | Dorottya Nagy-Szakal et al, Insights into myalgic encephalomyelitis/chronic fatigue syndrome phenotypes through comprehensive metabolomics, Scientific Reports (2018). DOI: http://dx.doi.org/10.1038/s41598-018-28477-9 
