@@ -60,6 +60,8 @@ Apple Polysaccharide inhibits microbial dysbiosis and chronic inflammation and m
 
 "identifies a mechanism through which intestinal bacteria such as Lactobacillus strengthen the intestinal barrier to support a mutually beneficial relationship and prevent inflammation" https://medicalxpress.com/news/2019-01-scientists-watchdog-intestinal-bacteria.html. Microbiota Sensing by Mincle-Syk Axis in Dendritic Cells Regulates Interleukin-17 and -22 Production and Promotes Intestinal Barrier Integrity (2019): https://doi.org/10.1016/j.immuni.2018.12.020 
 
+Bifidobacterium dentium Fortifies the Intestinal Mucus Layer via Autophagy and Calcium Signaling Pathways (June 2019): https://mbio.asm.org/content/10/3/e01087-19
+
 Bacterial butyrate prevents atherosclerosis by maintaining gut barrier function in mice. Interactions between Roseburia intestinalis and diet modulate atherogenesis in a murine model (Nov 2018) https://www.gutmicrobiotaforhealth.com/en/bacterial-butyrate-prevents-atherosclerosis-by-maintaining-gut-barrier-function-in-mice/ 
 
 Drugs that significantly altered gut microbial composition did not increase intestinal permeability, suggesting that the two factors are not causally linked (2018): https://doi.org/10.1007/s00213-018-5006-5 
