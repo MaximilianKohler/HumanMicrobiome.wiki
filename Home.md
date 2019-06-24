@@ -194,13 +194,13 @@ Gut microbiota and systemic inflammation changes after bread consumption. System
 
 ## Variation from person to person:
 
-There is a very significant variation from person to person (depending on their unique gut microbiota) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](http://press.endocrine.org/doi/10.1210/jc.2016-2786)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://archive.fo/Lqv44)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)]. 
+There is a very significant variation from person to person (depending on their unique gut microbiome) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](https://academic.oup.com/jcem/article/101/12/4681/2765040)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://archive.fo/Lqv44)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)][6](https://www.livescience.com/65737-how-diet-affects-gut-microbioime.html). 
 
 [One-size-fits-all is a size that fits no one](https://archive.fo/pXPIu). Excerpts from the foreword from the book "Primal Body, Primal Mind".
 
 [What you eat will protect you from flu — but only if you have the right gut bacteria.](http://coach.nine.com.au/2017/08/04/10/58/flu-virus-immune-system-gut-microbiome-bacteria)
 
-BBC Two: [firm links between a person’s individual response to food, and to the gut bacteria that they have](http://www.bbc.co.uk/programmes/articles/2lw8qKp7NFf7N7mhbXmsY34/why-do-some-people-put-on-weight-and-not-others-and-can-we-change-it).
+BBC Two: [firm links between a person’s individual response to food, and to the gut bacteria that they have](http://www.bbc.co.uk/programmes/articles/2lw8qKp7NFf7N7mhbXmsY34/why-do-some-people-put-on-weight-and-not-others-and-can-we-change-it). [Study](https://www.cell.com/cell/fulltext/S0092-8674(15)01481-6)
 
 Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic Responses to High Fructose Consumption in Mice (2018): https://doi.org/10.1101/439786
 
