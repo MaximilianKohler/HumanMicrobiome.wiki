@@ -370,7 +370,9 @@ This 2014 review highlights one or more studies that found the opposite: efficac
 
 Purified fecal matter had lower rates of adverse events vs crude fecal matter. No significant difference in the rate of clinical response or clinical remission between the two groups of different methods. (2018): https://link.springer.com/article/10.1007%2Fs12325-018-0800-3 The Safety of Fecal Microbiota Transplantation for Crohn’s Disease: Findings from A Long-Term Study
 
+&#x200B;
 
+Increasing the Dose and/or Repeating Faecal Microbiota Transplantation (FMT) Increases the Response in Patients with Irritable Bowel Syndrome (IBS) (June 2019) https://www.mdpi.com/2072-6643/11/6/1415/htm
 
 
 
