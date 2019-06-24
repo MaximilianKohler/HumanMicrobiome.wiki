@@ -467,6 +467,8 @@ Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic 
 
 A single genetic change in gut bacteria alters host metabolism via microbial enzymes impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
 
+The gut microbiota regulates white adipose tissue inflammation and obesity via a family of microRNAs expressed in adipocytes (fat cells) (June 2019) https://stm.sciencemag.org/content/11/496/eaav1892.full - How a Disturbed Gut Microbiome May Dysregulate Fat Tissue in Obesity (2 of 2) (image) https://eurekalert.org/multimedia/pub/203515.php 
+
 Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
 
 Adenovirus 36 and Obesity: An Overview (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517116/ 
