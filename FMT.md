@@ -41,7 +41,9 @@ OpenBiome donor screening/testing info: http://www.openbiome.org/s/The-OpenBiome
 
 Do not solely rely on testing (conventional or 16s) as it is very limited in value: http://HumanMicrobiome.info#Testing
 
-If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. One person said they were able to use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. 
+If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. 
+
+For the stool testing portion you can use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. 
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
@@ -53,7 +55,7 @@ In the UK you can use https://www.medichecks.com.
 
 ### A few things to keep in mind when looking for a donor:
 
-* The gut microbiome is heritable and gets passed down generationally. Including dysbiosis, pathogens, and extinctions from poor diet and antimicrobials. A child with no lifetime antimicrobial use may not actually have an intact, disease resistant gut microbiome, but rather they may have just not yet been exposed to an infectious pathogen that necessitated an antimicrobial. 
+* The gut microbiome is heritable and gets passed down generationally. Including dysbiosis, pathogens, and extinctions from poor diet and antimicrobials. A child with no lifetime antimicrobial use may not actually have an eubiotic, disease resistant gut microbiome, but rather they may have just not yet been exposed to an infectious pathogen that necessitated an antimicrobial. 
 * Relatives can often have "pre disease" states of dysbiosis [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5247345/)][[2](https://gut.bmj.com/content/34/3/354)]. Meaning they have dysbiosis themselves but not yet enough to trigger the disease of the family member that needs the transplant. So contrary to common misinformation, relatives are often not ideal. 
 * Both genetic and gut microbiome diversity are beneficial. 
 * There is a large amount of evidence (in this wiki) that donor quality (rather than compatibility) is the #1 factor. But of course each donor is very unique and thus some donors would have certain microbes needed to treat certain conditions, while others do not. 
