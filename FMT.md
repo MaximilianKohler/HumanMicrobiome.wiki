@@ -41,15 +41,15 @@ OpenBiome donor screening/testing info: http://www.openbiome.org/s/The-OpenBiome
 
 Do not solely rely on testing (conventional or 16s) as it is very limited in value: http://HumanMicrobiome.info#Testing
 
-If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. 
+If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. In the UK you can use https://www.medichecks.com. 
 
-For the stool testing portion you can use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. 
+For the **stool testing** portion you can use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. 
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
 Thepowerofpoop.com recommends [Direct Labs](https://thepowerofpoop.com/epatients/fecal-transplant-pathology-tests/) - the "Labs for Fecal Diversity Tests Only" aren't that useful in my opinion (see the "[testing](http://HumanMicrobiome.info#Testing)" section of this wiki). The "[Comprehensive Digestive Stool Analysis](https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx) 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful directlabs test. 
 
-In the UK you can use https://www.medichecks.com. 
+
 
 &#x200B;
 
