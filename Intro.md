@@ -558,6 +558,8 @@ Review, 2018: Microbiota and Food Allergy https://doi.org/10.1007/s12016-018-872
 
 “expansion of a certain species of house dust fungus (Wallemia mellicola) can occur in the intestines of mice after they are treated with antibiotics and exposed to the fungus. By contrast, mice with an intact and healthy intestinal microbiota resist this expansion. After expansion of this fungal population, the mice are more prone to develop asthma-like inflammation in their lungs when exposed to allergens” https://www.eurekalert.org/pub_releases/2018-09/p-gfe091318.php
 
+"Two separate consortia of five or six species of bacteria derived from the human gut could suppress food allergies in the mouse model, fully protecting the mice and keeping them resistant to egg allergy. Giving other species of bacteria did not provide protection.". Microbiota therapy acts via a regulatory T cell MyD88/RORγt pathway to suppress food allergy (June 2019) https://medicalxpress.com/news/2019-06-therapy-gut-bacteria-reverse-food.html
+
 Gut microbiota from infant with Cow's Milk Allergy promotes clinical and immune features of atopy in a murine model (Mar 2019): https://onlinelibrary.wiley.com/doi/pdf/10.1111/all.13787
 
 Germ-Free Mice Exhibit Mast Cells With Impaired Functionality and Gut Homing and Do Not Develop Food Allergy (Feb 2019): https://www.frontiersin.org/articles/10.3389/fimmu.2019.00205/full
