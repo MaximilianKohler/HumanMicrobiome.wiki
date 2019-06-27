@@ -316,7 +316,9 @@ Guidelines: European consensus conference on faecal microbiota transplantation i
 
 Guidelines: The use of faecal microbiota transplant as treatment for recurrent or refractory Clostridium difficile infection and other potential indications: joint British Society of Gastroenterology (BSG) and Healthcare Infection Society (HIS) guidelines (2018): http://dx.doi.org/10.1136/gutjnl-2018-316818
 
-Review, Feb 2019: Clinical Review on the Utility of Fecal Microbiota Transplantation in Immunocompromised Patients. Present literature weighs in favor of FMT in immunocompromised patients, with an acceptable adverse effect profile and minimal risk of infectious adverse events: https://link.springer.com/article/10.1007%2Fs11894-019-0677-6
+Review, Feb 2019: Clinical Review on the Utility of Fecal Microbiota Transplantation in Immunocompromised Patients. **Present literature weighs in favor of FMT in immunocompromised patients**, with an acceptable adverse effect profile and minimal risk of infectious adverse events: https://link.springer.com/article/10.1007%2Fs11894-019-0677-6
+
+Review, Mar 2019: Adjunctive fecal microbiota transplantation in supportive oncology: Emerging indications and considerations in immunocompromised patients: https://www.ebiomedicine.com/article/S2352-3964(19)30215-4/fulltext "Limited available evidence supports the notion that it is a **safe therapy in immunocompetent individuals**, however further studies are required"
 
 
 
