@@ -7,7 +7,7 @@
 
 &#x200B;
 
-Crosstalk between cells allows Listeria bacteria to hijack immune system https://news.yale.edu/2019/06/26/crosstalk-between-cells-allows-listeria-bacteria-hijack-immune-system. IL-10-Dependent Crosstalk between Murine Marginal Zone B Cells, Macrophages, and CD8α+ Dendritic Cells Promotes Listeria monocytogenes Infection (June 2019).
+Crosstalk between cells allows Listeria bacteria to hijack immune system https://news.yale.edu/2019/06/26/crosstalk-between-cells-allows-listeria-bacteria-hijack-immune-system. IL-10-Dependent Crosstalk between Murine Marginal Zone B Cells, Macrophages, and CD8α+ Dendritic Cells Promotes Listeria monocytogenes Infection (June 2019, mice).
 
 
 
