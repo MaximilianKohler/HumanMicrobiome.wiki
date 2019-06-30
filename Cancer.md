@@ -86,6 +86,8 @@ Review, 2018: Role of Gut Microbiota in the Development and Treatment of Colorec
 
 Single probiotic supplement (Lactobacillus helveticus NS8) suppresses colitis‐associated colorectal tumourigenesis by modulating inflammatory development and microbial homeostasis (mice, 2018): https://doi.org/10.1111/jgh.14516
 
+Synbiotics suppress colitis-induced tumorigenesis in a colon-specific cancer mouse model (June 2019) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0216393 (Lactobacillus casei strain Shirota and Bifidobacterium breve strain Yakult + 4G-β-Galactosyl-sucrose). "Conversely, neither probiotics nor prebiotics had any effect on inflammation and tumorigenesis"
+
 Campylobacter jejuni promotes colorectal tumorigenesis through the action of cytolethal distending toxin (2018): http://dx.doi.org/10.1136/gutjnl-2018-317200
 
 Neutrophils Restrict Tumor-Associated Microbiota to Reduce Growth and Invasion of Colon Tumors in Mice (2018): https://doi.org/10.1053/j.gastro.2018.12.003
