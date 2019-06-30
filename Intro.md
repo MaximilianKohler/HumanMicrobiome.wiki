@@ -1202,7 +1202,9 @@ Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 ## Vagina:
 
-Summary post for /r/TheGirlSurvivalGuide: https://archive.fo/RLDg9#selection-809.0-809.1
+Summary post for /r/TheGirlSurvivalGuide (Feb 2019): https://archive.fo/RLDg9#selection-809.0-809.1
+
+Review, June 2019: The vaginal microbiota, HPV and cervical dysplasia: a systematic review and network meta-analysis. https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15854 "Vaginal microbiota dominated by non-Lactobacilli species or Lactobacillus iners were associated with 3-5 times higher odds of any prevalent HPV and 2-3 times higher for high risk HPV and dysplasia/cervical cancer compared to Lactobacillus crispatus"
 
 
 
