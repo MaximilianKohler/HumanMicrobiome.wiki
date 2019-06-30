@@ -180,6 +180,8 @@ Review, Mar 2019: The Human Microbiota and Prostate Cancer: Friend or Foe? https
 
 Overuse of anti‐anaerobic drug is associated with poor post‐chemotherapy prognosis of patients with hepatocellular carcinoma (April 2019): https://onlinelibrary.wiley.com/doi/abs/10.1002/ijc.32339
 
+Review, June 2019: Antibiotics and immunotherapy in gastrointestinal tumors: Friend or foe? https://www.wjgnet.com/2307-8960/full/v7/i11/1253.htm "antibiotics may attenuate (weaken) the effect of immunotherapy"
+
 
 
 ## Bile:
