@@ -291,6 +291,8 @@ Infants born to obese mothers risk developing liver disease, obesity. CU Anschut
 
 Systematic review, April 2019: Probiotics improve glucose and lipid metabolism in pregnant women: a meta-analysis http://atm.amegroups.com/article/view/24145/23100
 
+Systematic review, Feb 2019: Probiotics for Preterm Infants - A Systematic Review of Indian Randomized Controlled Trials https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3337888 "We included nine RCTs and a total of 1514 preterm infants. We found a 42% reduction in mortality, 69% reduction in the incidence of definite necrotizing enterocolitis (NEC) and 44% reduction in the rate of late onset sepsis (LOS) in the probiotic group compared to the control group. Significant reduction in the time to full enteral feeds and duration of hospitalization was noted in the probiotic group. Strain selection essential for further research"
+
 Review, Feb 2019: "clinical results on the effects of probiotics on low birth weight (LBW) infant growth are either inconsistent or contradictory with each other" https://doi.org/10.1080/1040841X.2018.1561643
 
 Systematic Review, Cochrane, 2018: Maternal probiotic supplementation for prevention of morbidity and mortality in preterm infants https://doi.org/10.1002/14651858.CD012519.pub2 "insufficient evidence"
