@@ -37,7 +37,9 @@ Review, 2018: Microbiota in cancer development and treatment https://link.spring
 
 Researchers discover that a bacterial protein promotes cancer (Dec 2018, mice) https://medicalxpress.com/news/2018-12-bacterial-protein-cancer.html - Mycoplasma promotes malignant transformation in vivo, and its DnaK, a bacterial chaperon protein, has broad oncogenic properties https://doi.org/10.1073/pnas.1815660115
 
-A gut punch fights cancer and infection. Microorganisms in the human gut can affect immune-system cells. Gut bacterial strains have been discovered that boost immune cells that have cell-killing capacity and that can target cancer and protect against infection. (2019): https://www.nature.com/articles/d41586-019-00133-w
+A gut punch fights cancer and infection. Microorganisms in the human gut can affect immune-system cells. Gut bacterial strains have been discovered that boost immune cells that have cell-killing capacity and that can target cancer and protect against infection. (Jan 2019): https://www.nature.com/articles/d41586-019-00133-w
+
+How a healthy microbiome could supercharge the body's natural cancer-fighting cells. Particular [gut] microbiota metabolites enhanced the ability of killer cells to survive & form memory cells. These SCFAs change the way that the killer utilize fuels for energy generation (Jul 2019, mice) https://newatlas.com/healthy-microbiome-natural-cancer-fighting-cells/60377/. Microbiota-Derived Short-Chain Fatty Acids Promote the Memory Potential of Antigen-Activated CD8+ T Cells. 
 
 A gut bacteria (e.coli) toxin (colibactin) that damages DNA may be involved in bowel cancer. https://www.newscientist.com/article/2193997-a-gut-bacteria-toxin-that-damages-dna-may-be-involved-in-bowel-cancer/. Revealing a microbial carcinogen (2019, in vitro, mice): http://science.sciencemag.org/content/363/6428/689
 
