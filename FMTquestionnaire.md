@@ -1,14 +1,16 @@
-Here's a bunch of info on FMT: http://humanmicrobiome.info/FMT
+Here's a bunch of info on FMT: http://HumanMicrobiome.info/FMT
 
-Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://humanmicrobiome.wiki/intro
+Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.wiki/intro
 
-Here's two official sources of FMT screening info: http://gut.bmj.com/content/66/4/569 -  http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf 
+Here are two official sources of FMT screening info: <br>
+http://gut.bmj.com/content/66/4/569 <br>
+http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf 
 
 
 
 # FMT screening questionnaire:
 
-The gut microbiome affects the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging (as well as most diseases in general). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
+The gut microbiome impacts/regulates the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging (as well as most diseases in general). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
 
 [[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
 
