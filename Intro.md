@@ -397,7 +397,7 @@ Neuroprotective effects of fecal microbiota transplantation on MPTP-induced Park
 
 A specific gut bacterium directly induces PD symptoms and dopaminergic neuronal damage in the mouse brain (2018): https://www.nature.com/articles/s41598-018-19646-x
 
-Gut microbiota are related to Parkinson's disease and clinical phenotype: http://www.ncbi.nlm.nih.gov/pubmed/25476529 - http://www.prd-journal.com/article/S1353-8020(16)30323-6/abstract 
+Gut microbiota are related to Parkinson's disease and clinical phenotype: http://www.ncbi.nlm.nih.gov/pubmed/25476529 - http://www.prd-journal.com/article/S1353-8020(16)30323-6/abstract - https://jneuroinflammation.biomedcentral.com/articles/10.1186/s12974-019-1528-y 
 
 Gut Microbiota Regulate Motor Deficits and Neuroinflammation in a Model of Parkinson’s Disease (2016): https://archive.is/WaXjI || Good article coverage: https://scienceofparkinsons.com/2016/12/03/gut-reaction-to-parkinsons-disease/
 
