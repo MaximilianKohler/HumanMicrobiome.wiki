@@ -18,7 +18,7 @@ Species identity dominates over environment in shaping the microbiota of small m
 
 Diet matters less than evolutionary relationships in shaping gut microbiome. Study is the largest published comparative dataset of non-human primate gut microbiomes to date. Evolutionary trends in host physiology outweigh dietary niche in structuring primate gut microbiomes (2018): https://www.nature.com/articles/s41396-018-0175-0 - https://www.eurekalert.org/pub_releases/2018-07/nu-dml073018.php
 
-fecal metabolome was found to be only modestly influenced by host genetics (heritability (H2)= 17.9%) (2018): https://www.nature.com/articles/s41588-018-0135-7 
+Fecal metabolome was found to be only modestly influenced by host genetics (heritability (H2)= 17.9%) (2018): https://www.nature.com/articles/s41588-018-0135-7 
 
 Host genetics strongly influences the composition of vaginal microbiota. Host obesity significantly increased the diversity of the vaginal microbiota in association with Prevotella. (2017): https://www.sciencedirect.com/science/article/pii/S1931312816304887 
 
@@ -45,6 +45,8 @@ Neonatal selection by Toll-like receptor 5 influences long-term gut microbiota c
 Human genetics shape the gut microbiome (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4255478/ 
 
 Association between the ABO blood group and the human intestinal microbiota composition (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485159/ "ABO blood group is one of the genetically determined host factors modulating the composition of the human intestinal microbiota"
+
+Host mitochondria influence gut microbiome diversity: A role for ROS (July 2019) https://stke.sciencemag.org/content/12/588/eaaw3159 "These data suggest that microbiome diversity is genetically encoded. That the mitochondrial genotype modulates both ROS production and the species diversity of the gut microbiome"
 
 Diet during Pregnancy and Infancy and the Infant Intestinal Microbiome (2018): https://doi.org/10.1016/j.jpeds.2018.07.066 "The relationship between breastfeeding status and intestinal microbiome composition varies by child race/ethnicity. Although our findings suggest that race/ethnicity modifies the relationship between diet and the microbiome, this observation needs to be replicated. If confirmed, this relationship may suggest early genetic influences or other unmeasured factors in the response of the microbiome to the diet in different ethnic groups."
 
