@@ -348,6 +348,8 @@ Review, 2018: Beyond Bacteria: Bacteriophage-Eukaryotic Host Interactions Reveal
 
 Potential for harm: Review, 2018: Bacteriophages as New Human Viral Pathogens: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6027513/ "We suggest that bacterial viruses have different ways to directly and indirectly interact with eukaryotic cells and proteins, leading to human diseases"
 
+Review, June 2019: What is (not) known about the dynamics of the human gut virome in health and disease https://www.sciencedirect.com/science/article/pii/S1879625719300173
+
 Healthy human gut phageome identified (2016): http://www.pnas.org/content/113/37/10400.abstract 
 
 Review, 2017: Phages in the Human Body: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00566/full
