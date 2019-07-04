@@ -2,6 +2,7 @@
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#General]]
 * [[In diseases|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#In-diseases]]
 * [[Modulation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#Modulation]]
+* [[Diagnostics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#Diagnostics]]
 
 # General:
 
@@ -79,5 +80,20 @@ Soy lecithin increases intestinal permeability to proinflammatory endotoxins: ht
 Gliadin (a component of gluten) activates zonulin signaling irrespective of the genetic expression of autoimmunity, leading to increased intestinal permeability to macromolecules (2006): https://doi.org/10.1080/00365520500235334
 
 "switching from a high fiber diet to a low fiber, high simple sugar diet triggered FGID-related (functional gastrointestinal disorder) symptoms and decreased small intestinal microbial diversity while increasing small intestinal permeability" (May 2019): https://www.nature.com/articles/s41467-019-09964-7
+
+
+
+# Diagnostics:
+
+Inflammatory bowel disease associates with increased gut‐to‐blood penetration of SCFA: A new, noninvasive marker of a functional intestinal lesion (June 2019) https://newatlas.com/gut-bowel-disease-detection-bowel-ibd-ibs-celiac/60390/ - https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/EP087773
+
+Dr. Zsófia Clemens covers permeability, including the various tests (2019): https://www.youtube.com/watch?v=nDPM8o9jcFA?t=400 
+
+GI Effects stool test have a test for zonulin: https://www.gdx.net/core/sample-reports/gi-effects-2200-sample-report.pdf  - "Zonulin is a protein modulator of intestinal tight junctions and is used to assess intestinal permeability. It can be used for assessing impaired gut barrier function for various conditions"
+
+Serum zonulin testing isn't accurate/useful (Jan 2019): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6331146/ 
+
+"The idea of zonulin being a factor of concern has primarily been put forth by one researcher, Alessio Fasano, who happens to sell a book called Gluten Freedom. There haven't been any RCT trials regarding different diets and serum zonulin" https://archive.fo/jLvgD#selection-3227.10-3227.11 
+
 
 
