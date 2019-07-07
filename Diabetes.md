@@ -14,6 +14,8 @@ Review, 2018: The Role of Gut Microbiota in Obesity and Type 2 and Type 1 Diabet
 
 Altered Gut Microbiota Activate and Expand Insulin B15-23-Reactive CD8+ T-Cells (Feb 2019) "In mice with low incidence of autoimmune diabetes, broad-spectrum antibiotic treatment led to male mice developing accelerated diabetes" http://diabetes.diabetesjournals.org/content/early/2019/02/18/db18-0487
 
+"Fragments of bacterial cell wall released by lysozyme 1 in the intestinal lumen are necessary to regulate insulin trafficking and glucose tolerance in pancreatic beta cells". Microbiota guides insulin trafficking in beta cells (Jul 2019) https://www.nature.com/articles/s41422-019-0200-5
+
 Intermittent administration of a fasting-mimicking diet intervenes in diabetes progression, restores β cells and reconstructs gut microbiota in mice (Nov 2018). Previous studies have shown that the gut microbiome is responsible for the benefits of fasting, & the benefits can be transferred via FMT. https://old.reddit.com/r/diabetes/comments/a1ugw2/intermittent_administration_of_a_fastingmimicking/easrqjo/
 
 Some viruses produce insulin-like hormones that can stimulate human cells—and have potential to cause disease https://medicalxpress.com/news/2018-02-viruses-insulin-like-hormones-human-cellsand.html 
