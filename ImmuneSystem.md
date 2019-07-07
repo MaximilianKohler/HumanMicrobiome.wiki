@@ -158,5 +158,5 @@ Rob Knight 2017 talk, audience member asks about vaccines:  https://www.youtube.
 
 Microbial structure and function in infant and juvenile rhesus macaques are primarily affected by age, not vaccination status (2018): https://doi.org/10.1038/s41598-018-34019-0
 
-Microbial composition of the human nasopharynx varies according to influenza virus type and vaccination status (May 2019) https://www.biorxiv.org/content/10.1101/647693v1.full "We observe that vaccination status, especially in more senior individuals, also has an association with the microbial community profile"
+Microbial composition of the human nasopharynx varies according to influenza virus type and vaccination status (July 2019) https://mbio.asm.org/content/10/4/e01296-19"We observe that vaccination status, especially in more senior individuals, also has an association with the microbial community profile"
 
