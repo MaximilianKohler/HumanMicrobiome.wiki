@@ -471,6 +471,8 @@ The gut microbiota regulates white adipose tissue inflammation and obesity via a
 
 Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
 
+Study suggests bacteria in the gut has a greater influence on body fat compared to diet. Dissecting the role of the gut microbiota and diet on visceral fat mass accumulation (Jul 2019, 1760 female twins) https://www.kcl.ac.uk/news/bacteria-influence-body-fat-compared-to-diet
+
 Adenovirus 36 and Obesity: An Overview (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517116/ 
 
 The Inhibitory Innate Immune Sensor NLRP12 Maintains a Threshold against Obesity by Regulating Gut Microbiota Homeostasis (2018): https://doi.org/10.1016/j.chom.2018.08.009
