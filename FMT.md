@@ -5,6 +5,8 @@
 
 [/r/FMTClinics](https://old.reddit.com/r/FMTClinics) and [/r/fecaltransplant](https://old.reddit.com/r/fecaltransplant) are related subs. 
 
+You can use the sidebar flair here to browse FMT studies, and more: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27FMT%27&sort=new&restrict_sr=on
+
 ---
 
 ## Table of Contents:
