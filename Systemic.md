@@ -77,6 +77,8 @@ Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing W
 
 ## Bones:
 
+Article: Bone and the Microbiome Have a Brittle Relationship. Animal studies and a few small clinical trials show it’s possible to get commensal microbes to protect against bone loss, rather than contribute to it. (July 2019) https://www.the-scientist.com/news-opinion/bone-and-the-microbiome-have-a-brittle-relationship-66116
+
 Commentary, 2019: A Link between the Gut and Bone: Bone Health Impacted by Changes in Gut Microbiota https://doi.org/10.1016/j.ajpath.2018.11.004
 
 Review, 2018: Gut Microbiome and Bone: https://www.sciencedirect.com/science/article/pii/S1297319X18300617
