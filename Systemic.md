@@ -1,12 +1,15 @@
+## The gut microbiome's systemic impacts. 
+Including other body site's microbiomes. 
 
-* [[Gut microbiome's systemic impacts|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#gut-microbiomes-systemic-impacts]]
+
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#General]]
 * [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
 
-# Gut microbiome's systemic impacts:
 
-Including other body site's microbiomes. 
+# General:
+
 
 "These results indicate that the commensal mycobiome may be a crucial factor in gut and systemic immunological disorders, based on systemic diffusion of either cytokines, fungal products or metabolites, or micromycetous translocation" (2018): http://www.mdpi.com/2076-2607/6/1/22/htm 
 
