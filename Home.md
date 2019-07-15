@@ -68,7 +68,7 @@ Lead [[1](http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00401)][[2](https
 
 PCBs [[1](https://www.sciencedirect.com/science/article/pii/S0269749118304299)]. 
 
-Pesticides: Organophosphates [[1](https://archive.fo/zldaP#selection-793.0-793.1)][[2](https://academic.oup.com/toxsci/article-abstract/doi/10.1093/toxsci/kfx053/3091241/Organophosphate-Diazinon-Altered-Quorum-Sensing)][[3](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1134-6)]. Glyphosate [[1](https://www.sciencedirect.com/science/article/pii/S0892036218300254)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312745/),[3](http://www.mdpi.com/2076-3271/6/2/29/htm)]. [Subchronic low-dose 2,4-D](https://www.nature.com/articles/s41598-019-40776-3).
+Pesticides: Organophosphates [[1](https://archive.fo/zldaP#selection-793.0-793.1)][[2](https://academic.oup.com/toxsci/article-abstract/doi/10.1093/toxsci/kfx053/3091241/Organophosphate-Diazinon-Altered-Quorum-Sensing)][[3](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1134-6)]. Glyphosate [[1](https://www.sciencedirect.com/science/article/pii/S0892036218300254)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312745/),[3](http://www.mdpi.com/2076-3271/6/2/29/htm)]. [Subchronic low-dose 2,4-D](https://www.nature.com/articles/s41598-019-40776-3). [Penconazole and its enantiomers](https://pubs.acs.org/doi/10.1021/acs.jafc.9b02856).
 
 Plastic: Polystyrene microplastics [[1](https://doi.org/10.1016/j.scitotenv.2018.03.051)][[2](https://doi.org/10.1016/j.scitotenv.2018.08.353)]. BPA [[1](http://msystems.asm.org/content/2/5/e00093-17)][[2](http://journals.sagepub.com/doi/abs/10.1177/1535370218782139)][[3](https://medicalxpress.com/news/2018-07-bpa-factor-inflammatory-bowel-disease.html)]. 
 
