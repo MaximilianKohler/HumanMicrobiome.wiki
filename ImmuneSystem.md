@@ -67,6 +67,8 @@ Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S01
 
 How a healthy microbiome could supercharge the body's natural cancer-fighting cells. Particular [gut] microbiota metabolites enhanced the ability of killer cells to survive & form memory cells. These SCFAs change the way that the killer utilize fuels for energy generation (Jul 2019, mice) https://newatlas.com/healthy-microbiome-natural-cancer-fighting-cells/60377/. Microbiota-Derived Short-Chain Fatty Acids Promote the Memory Potential of Antigen-Activated CD8+ T Cells. 
 
+Gut microbes produce compounds that prime immune cells to destroy harmful viruses in the brain and nervous system, according to a mouse study. The microbiota protects from viral-induced neurologic damage through microglia-intrinsic TLR signaling (July 2019) https://www.sciencedaily.com/releases/2019/07/190716081050.htm
+
 The existence of certain microorganisms in your gut may bolster the immune system's ability to fend off a herpes viral attack that can cause fatal brain inflammation. Bacteroides fragilis polysaccharide A induces IL-10 secreting B and T cells that prevent viral encephalitis (May 2019) https://www.sciencedaily.com/releases/2019/05/190514081740.htm
 
 A Weaning Reaction to Microbiota Is Required for Resistance to Immunopathologies in the Adult. Once the microbiota is destroyed by antibiotics, the immune reaction no longer occurs (Mar 2019): https://www.eurekalert.org/pub_releases/2019-03/ip-doa031919.php - https://www.cell.com/immunity/fulltext/S1074-7613(19)30081-0
