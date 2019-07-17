@@ -11,6 +11,7 @@
   * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
 * [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Conditions]]
   * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
+  * [[C. Difficile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#c.difficile]]
   * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
   * [[Lactose tolerance|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Lactose-tolerance]]
   * [[Mental health|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mental-health]]
@@ -116,7 +117,7 @@ Pathogenic relevance of Lactobacillus: a retrospective review of over 200 cases 
 
 L. reuteri exacerbates TLR7-dependent lupus in conventional and germ-free mice (2018): https://doi.org/10.1016/j.chom.2018.11.009
 
-Probiotics associated with a higher rate of c.diff recurrence: http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
+Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
 
 Probiotics (multi strain) enhance susceptibility of mice to cryptosporidiosis (2018): https://doi.org/10.1128/AEM.01408-18 
 
@@ -277,6 +278,15 @@ Allergic diseases and probiotics, Jun Kim Ph.D. https://medium.com/@thryve/aller
 
 
 The Antiallergic Effect of [heat-killed] Kefir Lactobacilli (Lactobacillus kefiranofaciens M1) (2010, mice): https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1750-3841.2010.01787.x
+
+
+
+
+## C. difficile
+
+Studies offer conflicting evidence on probiotics for CDI prevention (July 2019) https://www.healio.com/pediatrics/gastrointestinal-conditions/news/print/infectious-diseases-in-children/%7B3ee0068e-5691-4bb0-985c-de1f91a751b5%7D/studies-offer-conflicting-evidence-on-probiotics-for-cdi-prevention
+
+Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
 
 
 
