@@ -296,7 +296,7 @@ And/or decline yourself off a couch/bed with your hips on the bed and your head 
 
 Try to hold it in overnight. You can use Imodium if needed. Once you get the liquid to the right side of the colon you can stay in that position overnight or slowly revert to a standing position and from there gravity should keep the liquid at the cecum. If you keep it there it should reabsorb. 
 
-Regarding how long to stay in each position while trying to get it to flow through the whole colon depends on a variety of factors, including how much liquid you've added, whether your colon is cleared out, whether a person has structural defects in their colon, etc.. I generally do the retention enema after a BM (when colon is most empty) and use about 3-5 turkey basters worth (each baster is about 1.75 fl oz/52ml) and can feel the liquid flow into the top of my colon within ~10 seconds of being up side down on inversion table. In other cases you might have to lie on your right side for ~15 minutes. 
+Regarding how long to stay in each position while trying to get it to flow through the whole colon depends on a variety of factors, including how much liquid you've added, whether your colon is cleared out, whether a person has structural defects in their colon, etc.. I generally do the retention enema after a BM (when colon is most empty) and use about 3-5 turkey basters worth (each baster is about 1.75 fl oz/52ml) and can feel the liquid flow into the top of my colon within ~10 seconds of being up side down on inversion table. In other cases you might have to lie on each side for ~15 minutes. 
 
 
 
