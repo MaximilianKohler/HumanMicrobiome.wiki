@@ -19,6 +19,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 * [[Aging/longevity|http://HumanMicrobiome.info/Aging]]
 * [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Brain-function]]
   * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ADHD]]
+  * [[ALS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ALS]]
   * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alzheimers]]
   * [[Autism|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autism]]
   * [[Depression and anxiety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Depression-and-anxiety]]
@@ -211,6 +212,17 @@ More in probiotic-specific page: http://HumanMicrobiome.info/Probiotics
 ## ADHD:
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
+
+
+
+---
+
+
+
+
+## ALS:
+
+Rebalancing gut microbiome lengthens survival in mouse model of ALS. Target Intestinal Microbiota to Alleviate Disease Progression in Amyotrophic Lateral Sclerosis (2017) https://www.sciencedaily.com/releases/2017/01/170129084234.htm
 
 
 
