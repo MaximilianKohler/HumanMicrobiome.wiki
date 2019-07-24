@@ -110,7 +110,7 @@ Keep in mind that **c.diff is a lot easier to cure** than other conditions. So e
 
 
 
-It's common for the recipient to feel feverish & chills, and possibly some initial diarrhea & other **temporary side effects** after the first 1-2 FMTs. It seems to be a sign of a quality donor. Symptoms of a "changing of the guard". 
+It's common for the recipient to feel feverish & chills, and possibly some initial diarrhea & other **temporary side effects** after the first 1-2 FMTs. It seems to be a sign of a high quality donor. Symptoms of a "changing of the guard". 
 
 
 
