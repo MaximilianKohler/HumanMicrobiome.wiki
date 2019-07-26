@@ -581,14 +581,16 @@ Discussion starting here on possible reasons for poor results from the clinics a
 
 Procedure details: https://www.youtube.com/watch?v=HxgME7hbnJc&t=57m30s 
 
-12/09/2018: Some very useful info about Taymount's donors: https://archive.fo/UtDaL - pretty much confirms all my concerns about their donors. There's a 0 percent chance all those people are safe and effective donors. And Taymount's protocol of using a different donor each day for 10 days doesn't allow them to know which donors are safe or effective. It also gives us a peek at their questionnaire, which of course is also a joke - "no chemotherapy in last 3 months". My god. 
+12/09/2018: Some very useful info about Taymount's donors: https://archive.fo/UtDaL - pretty much confirms all my concerns about their donors. There's a 0 percent chance all those people are safe and effective donors. That many donors coming and going certainly helps to explain some of the widely varying results people get from them. And Taymount's protocol of using a different donor each day for 10 days doesn't allow them to know which donors are safe or effective. It also gives us a peek at their questionnaire, which of course is also a joke - "no chemotherapy in last 3 months". My god. 
+
+This July 2019 publication gives additional info/confirmation about donor screening/criteria: https://www.sciencedirect.com/science/article/pii/S2452231719300077
 
 They do FMT via enema only. Prep is colon cleansing via magnesium oxide salts, then colon hydrotherapy. 
 They use the technique that replaces air with nitrogen when filtering the microbes during donor stool prep. They homogenize & filter out all the food almost down to microbe level size. They use a centrifuge to separate microbes. Then freeze. 
 
 In this video they refer to the process as "the full 10 days": https://www.youtube.com/watch?v=DTIPWFysINA - this is likely way too short a time period for many/most people/conditions. 
 
-Taymount's standard procedure is to do 1 transplant from a different donor each day for 10 days over 2 weeks. In theory getting 10 different donors has its benefits, but only if they're all high quality. And current reports are poor and suggest they're not. Using this method there is no way for them to determine which donors are having what impacts. It doesn't allow them to judge the safety and efficacy of each donor. 
+Taymount's standard procedure is to do 1 transplant from a different donor each day for 10 days over 2 weeks. In theory getting 10 different donors has its benefits, but only if they're all high quality. And current reports are poor and suggest they are not. Using this method there is no way for them to determine which donors are having what impacts. It doesn't allow them to judge the safety and efficacy of each donor. 
 
 Sounds likely that it's over-processed: https://www.youtube.com/watch?v=lvz_P_TYdGA - https://www.youtube.com/watch?v=fOXoZGxvUzM 
 
@@ -599,6 +601,20 @@ Adrienne Grierson, who is making a film on FMT says that both Taymount locations
 Taymount says lots of nice things about their donors that most lay people find very convincing, but I haven't seen any strong evidence that their donors are high quality. We need to see the stool types and the questionnaire info for the donors. Video coverage of donors is very helpful. 11/25/2017
 
 01/15/2017 Taymount declined to allow patients to verify donor quality prior to committing to thousands of dollars for treatment. 
+
+
+&#x200B;
+
+### Dove Clinic, UK
+
+https://www.doveclinic.com/
+
+Dove clinic uses stool/donors provided by Taymount. 
+
+This is a publication by them: 
+
+A Retrospective Outcome Study of 42 Patients with Chronic Fatigue Syndrome, 30 of Whom had Irritable Bowel Syndrome. Half were treated with oral approaches, and half were treated with Faecal Microbiome Transplantation (July 2019) https://www.sciencedirect.com/science/article/pii/S2452231719300077 "the FMT group improved to a greater extent"
+
 
 
 &#x200B;
