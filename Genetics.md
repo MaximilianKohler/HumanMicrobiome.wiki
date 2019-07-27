@@ -12,6 +12,8 @@ It is known that certain genes, which are shared by both Crohn’s disease (CD) 
 
 ## For:
 
+Murine Genetic Background has a Stronger Impact on the Composition of the Gut Microbiota than Maternal Inoculation or Exposure to Unlike Exogenous Microbiota (July 2019) https://www.asm.org/Press-Releases/2019/July/Mouse-Genetics,-More-than-Environment,-Influences
+
 Human Salivary Amylase Gene Copy Number Impacts Oral and Gut Microbiomes (Apr 2019) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(19)30113-1 "This study establishes AMY1-CN as a genetic factor associated with microbiome composition and function" 
 
 Species identity dominates over environment in shaping the microbiota of small mammals (Mar 2019): https://onlinelibrary.wiley.com/doi/pdf/10.1111/ele.13240
