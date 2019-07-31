@@ -82,6 +82,8 @@ Researchers at Umeå university in Sweden have published a new study showing tha
 
 # Placental microbiome:
 
+Well-to-Well Contamination as an Additional Confounder in Microbiome Sequence Analyses. "This finding has profound importance in the field, as many current techniques to “decontaminate” a data set simply rely on an assumption that microbial reads found in blanks are contaminants from “outside,” namely, the reagents or consumables". [Study](https://msystems.asm.org/content/4/4/e00186-19). [Commentary](https://msystems.asm.org/content/4/4/e00362-19). 
+
 Article: Could baby’s first bacteria take root before birth? The womb was thought to be sterile, but some scientists argue that it’s where the microbiome begins. (2018): https://www.nature.com/articles/d41586-018-00664-8 
 
 Microbiome in normal and pathological pregnancies: A literature overview (2018): https://onlinelibrary.wiley.com/doi/abs/10.1111/aji.12993 "We present data suggesting that, contrary to traditional understanding, the placenta is not sterile but has a microbial community. Several factors influence the bacterial profile of these women and may explain, at least in part, some of the discrepant findings between studies. Many factors, including genetics, BMI, ethnicity, diet, the use of antibiotics, and environmental conditions, may influence the bacterial profile of pregnant women and help explain some discrepancies in results."
@@ -154,6 +156,8 @@ We conclude that for this sample set, using the methods described, we could not 
 
 A critical assessment of the “sterile womb” and “in utero colonization” hypotheses: implications for research on the pioneer infant microbiome. Conclusion: evidence is weak. (April 2017): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0268-4 
 
+Bacterial communities found in placental tissues are associated with severe chorioamnionitis and adverse birth outcomes (2017): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180167 
+
 Amniotic fluid from healthy term pregnancies does not harbor a detectable microbial community (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0475-7 "bacterial microbiota of amniotic fluid was indistinguishable from contamination controls. Viral reads were sparse in the amniotic fluid, and we found no evidence of a core viral community across samples" 
 
 Lack of detection of a human placenta microbiome in samples from preterm and term deliveries (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0575-4
@@ -162,8 +166,6 @@ Variations in placental microbiota appear related to premature birth. Enrichment
 
 Is amniotic fluid of women with uncomplicated term pregnancies free of bacteria? (2018): https://www.ajog.org/article/S0002-9378(18)30438-1/fulltext 
 
-Bacterial communities found in placental tissues are associated with severe chorioamnionitis and adverse birth outcomes (2017): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180167 
-
-
+The authors of a new study find no evidence for bacteria in the placenta, but others in the field question their interpretation of the data. Human placenta has no microbiome but can contain potential pathogens (Jul 2019) https://www.the-scientist.com/news-opinion/placental-microbiomes-existence-challenged-66215
 
 
