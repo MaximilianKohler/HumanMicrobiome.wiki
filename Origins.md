@@ -82,7 +82,7 @@ Researchers at Umeå university in Sweden have published a new study showing tha
 
 # Placental microbiome:
 
-Well-to-Well Contamination as an Additional Confounder in Microbiome Sequence Analyses. "This finding has profound importance in the field, as many current techniques to “decontaminate” a data set simply rely on an assumption that microbial reads found in blanks are contaminants from “outside,” namely, the reagents or consumables". [Study](https://msystems.asm.org/content/4/4/e00186-19). [Commentary](https://msystems.asm.org/content/4/4/e00362-19). 
+Well-to-Well Contamination as an Additional Confounder in Microbiome Sequence Analyses. "This finding has profound importance in the field, as many current techniques to “decontaminate” a data set simply rely on an assumption that microbial reads found in blanks are contaminants from “outside,” namely, the reagents or consumables". June 2019. [Study](https://msystems.asm.org/content/4/4/e00186-19). [Commentary](https://msystems.asm.org/content/4/4/e00362-19). 
 
 Article: Could baby’s first bacteria take root before birth? The womb was thought to be sterile, but some scientists argue that it’s where the microbiome begins. (2018): https://www.nature.com/articles/d41586-018-00664-8 
 
