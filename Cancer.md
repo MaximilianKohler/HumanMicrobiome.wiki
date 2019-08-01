@@ -86,6 +86,8 @@ Review, 2018: Colorectal carcinogenesis: an archetype of gut microbiota–host i
 
 Review, 2018: Role of Gut Microbiota in the Development and Treatment of Colorectal Cancer https://www.karger.com/Article/FullText/494052
 
+Editing of the gut microbiota reduces carcinogenesis in mouse models of colitis-associated colorectal cancer (Jul 2019) https://www.utsouthwestern.edu/newsroom/articles/year-2019/precision-editing-gut-bacteria.html "The most significant finding in this study is that manipulating the intestinal microbiome is sufficient to affect the development of tumors"
+
 Single probiotic supplement (Lactobacillus helveticus NS8) suppresses colitis‐associated colorectal tumourigenesis by modulating inflammatory development and microbial homeostasis (mice, 2018): https://doi.org/10.1111/jgh.14516
 
 Synbiotics suppress colitis-induced tumorigenesis in a colon-specific cancer mouse model (June 2019) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0216393 (Lactobacillus casei strain Shirota and Bifidobacterium breve strain Yakult + 4G-β-Galactosyl-sucrose). "Conversely, neither probiotics nor prebiotics had any effect on inflammation and tumorigenesis"
