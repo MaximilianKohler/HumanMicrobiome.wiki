@@ -37,6 +37,8 @@ Researcher Elisabeth Bik's list of other sources of microbiome info: https://mic
 
 Some of 2016's most discussed research papers: https://microbiomedigest.com/2016/12/21/vote-for-the-best-microbiome-papers-of-2016/ | Same for 2017: https://microbiomedigest.com/2017/12/26/vote-for-the-best-microbiome-papers-of-2017/ - https://microbiomedigest.com/2018/01/02/the-best-microbiome-papers-of-2017/
 
+Use PubPeer's browser addon to see peer discussions of academic publications: https://pubpeer.com/static/faq#29
+
 **Do NOT eat dirt** [[1](https://medium.com/@MaximilianKohler/do-not-eat-dirt-63b5d04bf4ca)].
 
 
