@@ -99,6 +99,8 @@ IV vs oral, which is more harmful: https://archive.is/9QV89
 
 Many studies showing long-term damage: http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics
 
+Responses are individualized [[1](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0725-3)]. 
+
 Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
 
 More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on
