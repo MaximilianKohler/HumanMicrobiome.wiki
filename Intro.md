@@ -1486,6 +1486,8 @@ This mouse study suggests FMT may not completely restore immune function damaged
 
 "Although the results cannot prove causality, these findings provide evidence for the involvement of infections and the immune system in the etiology of a wide range of mental disorders in children and adolescents" https://theconversation.com/how-childhood-infections-and-antibiotics-may-increase-risks-of-mental-illness-110965 A Nationwide Study in Denmark of the Association Between Treated Infections and the Subsequent Risk of Treated Mental Disorders in Children and Adolescents (Dec 2018).
 
+[Broad-spectrum] Antibiotics induce sustained dysregulation of intestinal T cell immunity by perturbing macrophage homeostasis (Oct 2018, mice) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6548564/ - FMT was not able to reverse the damage, but butyrate supplementation was able to prevent it. 
+
 &#x200B;
 
 Association between prior antibiotic therapy and subsequent risk of community-acquired infections: a systematic review (2017): https://academic.oup.com/jac/advance-article-abstract/doi/10.1093/jac/dkx374/4629206 
