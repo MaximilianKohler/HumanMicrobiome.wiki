@@ -845,6 +845,8 @@ Changes in Gut and Plasma Microbiome following Exercise Challenge in Myalgic Enc
 
 ## Celiac: 
 
+Serendipity in Refractory Celiac Disease: Full Recovery of Duodenal Villi and Clinical Symptoms after Fecal Microbiota Transfer. (2016) https://www.ncbi.nlm.nih.gov/pubmed/27689204
+
 Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinctly Affect Gluten Breakdown and Immunogenicity (2016): http://www.sciencedirect.com/science/article/pii/S0016508516347138
 
 Bacteria from celiac patients influence gluten’s digestion and its ability to provoke an immune response (2016): http://www.gutmicrobiotaforhealth.com/en/bacteria-celiac-patients-influence-glutens-digestion-ability-provoke-immune-response/
