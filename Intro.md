@@ -1228,6 +1228,8 @@ Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 Summary post for /r/TheGirlSurvivalGuide (Feb 2019): https://archive.fo/RLDg9#selection-809.0-809.1
 
+Review, Aug 2019: An Updated Conceptual Model on the Pathogenesis of Bacterial Vaginosis https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiz342/5542783 "It may be that healthy women are colonized by nonpathogenic Gardnerella species, whereas virulent strains are involved in BV development. As well as roles of Prevotella bivia and Atopobium vaginae"
+
 Review, June 2019: The vaginal microbiota, HPV and cervical dysplasia: a systematic review and network meta-analysis. https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15854 "Vaginal microbiota dominated by non-Lactobacilli species or Lactobacillus iners were associated with 3-5 times higher odds of any prevalent HPV and 2-3 times higher for high risk HPV and dysplasia/cervical cancer compared to Lactobacillus crispatus"
 
 
