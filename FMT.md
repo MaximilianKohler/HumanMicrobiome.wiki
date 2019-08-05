@@ -199,7 +199,7 @@ Another 2019 mouse study (STAMP) showed 3 out of 4 antibiotics (vancomycin, cefo
 
 "Pre-treatment with antibiotics before FMT did not have any significant impact on clinical outcomes in IBS-D patients" (June 2019) https://www.healio.com/gastroenterology/irritable-bowel-syndrome/news/online/%7Bb7ea1e6f-d12c-4b81-9978-2f0d64528018%7D/oral-fmt-with-antibiotics-does-not-improve-symptoms-of-ibs-d
 
-If you take antibiotics prior you are making a bet that the donor will restore everything the antibiotic kills off/damages. This mouse study suggests FMT may not completely restore immune function damaged by antibiotics (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5395657/
+If you take antibiotics prior you are making a bet that the donor will restore everything the antibiotic kills off/damages. Two mouse studies showed FMT may not completely restore immune function damaged by antibiotics: ([2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5395657)) -- ([2019](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6548564)) 
 
 Neither Xifaxan nor Flagyl made low quality donors more effective for me. Certain conditions where a pathogen is a primary cause are more likely to benefit from antibiotics, but due to severe limitations in testing it can be hard to identify those individuals and the right antibiotic for them. 
 
