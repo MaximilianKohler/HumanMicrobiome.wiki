@@ -45,7 +45,7 @@ Do not solely rely on testing (conventional or 16s) as it is very limited in val
 
 If you cannot find a participating doctor, the tests can be ordered directly (have to pay cash yourself though, probably a few hundred dollars) from http://requestatest.com/ or https://www.ultalabtests.com/Patient. In the UK you can use https://www.medichecks.com. 
 
-For the **stool testing** portion you can use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. 
+For the **stool testing** portion you can use https://www.mymedlab.com/ to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has many of the stool tests which are recommended for FMT donor screening. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. If you get this test through a provider you need to specifically ask them to check off on the order the "beta-lactamase resistance" section. 
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
