@@ -227,7 +227,7 @@ Fecal Transplant Heals Colitis [in 2 cancer patients] Caused by Immunotherapy (2
 
 Replacing laboratory mice's gut microbiomes with the microbial communities of their wild counterparts alters the lab animals' immune systems and boosts their resistance to colorectal cancer development and influenza http://cancerdiscovery.aacrjournals.org/content/early/2017/11/14/2159-8290.CD-NB2017-162 
 
-
+Pancreatic cancer: "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor" (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html 
 
 
 
