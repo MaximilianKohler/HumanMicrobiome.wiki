@@ -164,6 +164,8 @@ Periodontal pathogens are a risk factor of oral cavity squamous cell carcinoma, 
 
 Review, Feb 2019: The role of the microbiome in immunologic development and its implication for pancreatic cancer immunotherapy https://doi.org/10.1053/j.gastro.2018.12.045 "In this review, we highlight the essential role of the microbiome in immune system development and maturation. We review how microbe-induced immune activation promotes oncogenesis, focusing particularly on pancreatic carcinogenesis, and show that modulation of the microbiome augments the anti-cancer immune response and enables successful immunotherapy against pancreatic cancer"
 
+Tumor Microbiome Diversity and Composition Influence Pancreatic Cancer Outcomes (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor"
+
 Gut bacteria determine speed of tumor growth in pancreatic cancer. The population of bacteria in the pancreas increases more than a thousand fold in patients with pancreatic cancer, and becomes dominated by species that prevent the immune system from attacking tumor cells. (2018): https://archive.fo/Ml7dn
 
 Tongue microbiome could help identify patients with early-stage pancreatic cancer (2019): https://www.eurekalert.org/pub_releases/2019-01/tfg-tmc012519.php - Tongue coating microbiome data distinguish patients with pancreatic head cancer from healthy controls: https://tandfonline.com/doi/full/10.1080/20002297.2018.1563409
