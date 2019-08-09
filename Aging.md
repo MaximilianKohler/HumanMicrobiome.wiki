@@ -73,13 +73,15 @@ Chemical Compound That Gives Poop Its Stink Extends Healthy Lifespan in Animals:
 
 Comparative analysis of the gut microbiota in centenarians and young adults shows a common signature across genotypically non-related populations (Feb 2019): https://www.sciencedirect.com/science/article/pii/S0047637418302057 "Akkermansia, Alistipes, and Ruminococcoaceae D16 as signature taxa of longevity"
 
+Age-Associated Changes in Gut Microbiota and Dietary Components Related with the Immune System in Adulthood and Old Age: A Cross-Sectional Study (July 2019) https://www.mdpi.com/2072-6643/11/8/1765/htm
+
 Study Links Gut Microbiome With "Ridiculously Healthy" Aging (2017): https://www.psychologytoday.com/blog/the-athletes-way/201710/study-links-gut-microbiome-ridiculously-healthy-aging
 
 Gut Microbiota and Extreme Longevity: we provide for the first time the phylogenetic microbiota analysis of semi-supercentenarians, i.e., 105–109 years old, in comparison to adults, elderly, and centenarians (2016): http://www.sciencedirect.com/science/article/pii/S0960982216303384 
 
 Gut microbiota signatures of longevity. We compare the gut microbiota of Chinese long-living people with younger age groups, and with the results from the Italian population, to identify gut-microbial signatures of healthy aging (2016): http://www.cell.com/current-biology/fulltext/S0960-9822(16)30927-7
 
-New Study by Morinaga Milk, Using Cutting Edge Technology, Confirms Age-Related Changes in Human Gut Microbiota: http://www.businesswire.com/news/home/20170303005206/en 
+Study by Morinaga Milk, Confirms Age-Related Changes in Human Gut Microbiota (2017): http://www.businesswire.com/news/home/20170303005206/en 
 
 
 
