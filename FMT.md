@@ -727,9 +727,13 @@ FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/2018020
 
 &#x200B;
 
-### Dr Mark Davis's FMT Solution LLC, Mexico:
+### FMT Solution LLC, Mexico:
+
+Jason Klop (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) is said to be involved at some level. 
 
 http://fmtsolution.com/
+
+Mark Davis: https://archive.fo/JgB8W - https://web.archive.org/web/20190817083746/https://drruscio.com/fecal-transplant-therapy-with-dr-mark-davis-nd/
 
 Very very expensive. $15,000 for 10 days of treatment. No info about donor quality. 
 
