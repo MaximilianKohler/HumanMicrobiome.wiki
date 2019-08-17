@@ -222,7 +222,7 @@ Taking a bunch of multi-strain probiotics prior did not seem to have any benefit
 
 ### Diet:
 
-Diet of both the donor and recipient plays an important role [[1](http://www.sciencedirect.com/science/article/pii/S1756464616304418)], but the details are not 100% established yet. Some factors are nitrogen/protein content [[1](https://archive.fo/xrC0v),[2](https://archive.fo/4Chhf)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416303612)], [bile production](https://archive.fo/VYf7l), [age](https://archive.fo/q0uJb), and in general fiber intake is associated with diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended [[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)], but as with everything, person-to-person variation reigns supreme. Purified/processed fibers are not adequate[[1](https://archive.fo/WsVSz),[2](https://archive.fo/mMJk1)].
+Diet's role in FMT is not established. 
 
 A few studies showed that FMT success depends on changing bile acid metabolism [[1](http://HumanMicrobiome.info/bile)], and this is very much inline with my own experiences. I did not notice a major impact from donor diet, except for when one donor ate nuts (which harm me), they were not fully digested and the undigested nuts in their stool also harmed me. 
 
