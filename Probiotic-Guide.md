@@ -142,7 +142,7 @@ I have also benefited largely from [this phage product](https://archive.fo/Q4kUO
 
 
 
-In the past I have benefited from [Reuteri Pearls](https://www.naturesway.com/Product-Catalog/Primadophilus-Reuteri-Pearls-30-Pearls), plus [culturelle](https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29), plus [align](https://scholar.google.com/scholar?hl=en&q=Bifidobacterium+infantis+35624), which seemed to be more effective when taken all together (with Jarrow's s.boulardii as well). Currently (Mar 2019) it seems that I'm able to get good benefits from these when I take them **while juice fasting**, but they're harmful otherwise. 
+In the past I have benefited from [Reuteri Pearls](https://www.naturesway.com/Product-Catalog/Primadophilus-Reuteri-Pearls-30-Pearls), plus [culturelle](https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29), plus [align](https://www.alignprobiotics.com/en-us), which seemed to be more effective when taken all together (with Jarrow's s.boulardii as well). Currently (Mar 2019) it seems that I'm able to get good benefits from these when I take them **while juice fasting**, but they're harmful otherwise. 
 
 I have seen benefits from [Bimuno](http://www.bimuno.com/) when other prebiotics were only harming me. But I do not take it at the moment. Bimuno is GOS (galacto-oligosaccharide). Oligosaccharides are long-chain sugars (fiber) that feed bacteria, usually bifido. 
 
@@ -152,7 +152,7 @@ Reuteri and b.infantis are species found in breast milk. Lactobacillus GG is the
 
 Culturelle + [mushrooms are synergistic](https://archive.fo/ytICC) so I'd take them in the same meal.
 
-Align & Bimuno are synergistic so you could take them together in another meal. 
+Align (any bifido probiotic) & Bimuno are synergistic so you could take them together in another meal. 
 
 Jarrow's s.boulardii is more powerful/beneficial for me than Florastor. It's also cheaper which is nice. Some people have reported issues with Florastor. 
 
@@ -312,7 +312,7 @@ You can ~~PM me~~ use the [issues tab](https://github.com/MaximilianKohler/Human
 
 * **Culturelle (L.GG)**: https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29
 
-* **Align (b.infantis 35624)**: http://www.bifantis.com/pdf/Monograph.pdf
+* **Align ([Bifibobacterium longum subsp. longum 35624](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5033381/), formerly known as [b.infantis 35624](https://scholar.google.com/scholar?hl=en&q=Bifidobacterium+infantis+35624))**: http://www.bifantis.com/pdf/Monograph.pdf
 
 * **Evivo (B. infantis EVC001)**: https://www.evivo.com/professionals/bifidobacterium-longum-subsp-infantis
 
