@@ -146,7 +146,7 @@ In the past I have benefited from [Reuteri Pearls](https://www.naturesway.com/Pr
 
 I have seen benefits from [Bimuno](http://www.bimuno.com/) when other prebiotics were only harming me. But I do not take it at the moment. Bimuno is GOS (galacto-oligosaccharide). Oligosaccharides are long-chain sugars (fiber) that feed bacteria, usually bifido. 
 
-Reuteri and b.infantis are species found in breast milk.  Lactobacillus GG is the most studied probiotic strain. Align & Culturelle are the two most backed strains in the literature, and both are also sourced from humans. That particular Reuteri product seemed to, at one point, benefit me significantly more than a very similar product from the same company with a different strain of L.reuteri. 
+Reuteri and b.infantis are species found in breast milk. Lactobacillus GG is the most studied probiotic strain. Align & Culturelle are two of the most backed strains in the literature, and both are also sourced from humans. That particular Reuteri product seemed to, at one point, benefit me significantly more than a very similar product from the same company with a different strain of L.reuteri. 
 
 
 
