@@ -314,6 +314,8 @@ You can ~~PM me~~ use the [issues tab](https://github.com/MaximilianKohler/Human
 
 * **Align (b.infantis 35624)**: http://www.bifantis.com/pdf/Monograph.pdf
 
+* **Evivo (B. infantis EVC001)**: https://www.evivo.com/professionals/bifidobacterium-longum-subsp-infantis
+
 * **BioGaia Gastrus**: https://www.biogaia.com/research/biogaia-probiotic-strains/
 
 * **B. longum BB536**: http://maypro.com/products/morinaga-bb536 - http://www.morinu.com/en/b-longumbb536/
