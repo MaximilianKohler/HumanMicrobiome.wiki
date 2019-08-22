@@ -1,6 +1,6 @@
 Here's a bunch of info on FMT: http://HumanMicrobiome.info/FMT
 
-Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.wiki/intro
+Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.wiki/Intro
 
 Here are two official sources of FMT screening info: <br>
 http://gut.bmj.com/content/66/4/569 <br>
@@ -20,7 +20,11 @@ For example, one person contracted their donor's sweet tooth, another person sta
 
 Currently I believe kids are ideal donors for 3 reasons: 1) Dysbiosis increases with age, often including an onset at puberty. 2) Less likely to have taken antibiotics. 3) They're unlikely to have picked up an STD. 
 
-Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the mother becomes more important: http://humanmicrobiome.info/maternity
+Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the parents becomes more important: http://HumanMicrobiome.info/Maternity
+
+
+* [[Questionnaire for an adult donor|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire#questionnaire-for-an-adult-donor]]
+* [[Questionnaire for a child donor|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire#questionnaire-for-a-child-donor]]
 
 
 
