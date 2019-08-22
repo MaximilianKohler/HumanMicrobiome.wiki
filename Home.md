@@ -311,6 +311,8 @@ Only 35 to 65% of molecular species detected by sequencing have representative s
 
 ---
 
+## Commercial testing:
+
 Current (2018) commercial testing (16s) has **very** limited value. Here's a [great write up by a microbiologist about it](https://archive.is/gUXqF). More: [[1](https://doi.org/10.1007/s10620-018-5299-6)][[2](https://www.darkdaily.com/at-home-microbiology-tests-trigger-concerns-about-scientific-value-and-impact-from-microbiologists-and-clinical-laboratory-scientists-1016)][[3](https://www.technologyreview.com/s/603900/gut-check-scientists-are-wary-of-at-home-microbiome-tests/)][[4](https://doi.org/10.3945/ajcn.117.156380)] - including commentary from Rob Knight and others. A [real life example](https://archive.fo/qnuRs). Another [researcher/professor in the field agreeing](https://archive.is/YS2ds). Excellent [podcast that supports and gets into the details](https://archive.fo/6OfAd).
 
 A major factor is also that most testing is only for bacteria, but it's looking like phages might be more important. There's also fungi and archaea. 
