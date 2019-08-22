@@ -114,7 +114,7 @@ Do you get sick often? When under stress?
 
 ## Questionnaire for a child donor:
 
-This summary & list of studies give a good idea of the kind of things that affect a child's health: http://humanmicrobiome.info/maternity
+This summary & list of studies give a good idea of the kind of things that affect a child's health: http://HumanMicrobiome.info/Maternity
 
 
 Please see this stool chart and note your stool type: https://www.continence.org.au/data/images/bristol_stool_chart.gif
