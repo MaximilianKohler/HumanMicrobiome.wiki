@@ -85,6 +85,8 @@ This [2017 study](https://www.gastrojournal.org/article/S0016-5085\(17\)32233-3/
 
 The discussion section of this 2014 review paper "Rural and urban microbiota - To be or not to be?" provides excellent info on gut microbiome, FMT, and donor selection: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4153773/
 
+More info on what donor quality means, and why it's so hard to find high quality donors: https://archive.fo/I3wSb#selection-1883.59-1883.60
+
 See the "impact factors" section under "scientific info" heading for more on donors, including supporting evidence for athletes. 
 
 &#x200B;
@@ -570,7 +572,9 @@ I just created this sub for people to share their experiences: https://old.reddi
 
 **Cost comparison** of a few of the main clinics: http://www.ibsgroup.org/forums/topic/331018-taymount-clinic-vs-newbery-clinic-for-my-fmt/ 
 
-Discussion starting here on possible reasons for poor results from the clinics and OpenBiome: http://www.ibsgroup.org/forums/topic/341042-fmt-at-taymount-clinic/page-2#entry1397794 
+Discussion here on possible reasons for poor results from the clinics and OpenBiome: http://www.ibsgroup.org/forums/topic/341042-fmt-at-taymount-clinic/page-2#entry1397794 
+
+More info on learning what donor quality means and why it's so hard to find high quality donors: https://archive.fo/I3wSb#selection-1883.59-1883.60
 
 
 ---
