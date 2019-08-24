@@ -343,6 +343,8 @@ Feb 2019: https://doi.org/10.1016/j.ebiom.2019.02.023 "The practice of preparing
 
 Impact of Different Fecal Processing Methods (homogenization & freezing) on Assessments of Bacterial Diversity in the Human Intestine (2016): http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full 
 
+A Guide for Ex Vivo Handling and Storage of Stool Samples Intended for Fecal Microbiota Transplantation (June 2019) https://www.nature.com/articles/s41598-019-45173-4 "if time before transformation to transplants would exceed 24 hours, fresh samples should not be exposed to temperatures above 20 °C (68 °F), and refrigeration at 4 °C (39 °F) can be a safe solution. Removing air above collected samples was sufficient to preserve viability. Maltodextrin-trehalose containing cryoprotectants most effective. Rapid (37°C, 98.6°F) thawing > slow thaw"
+
 
 
 ### Freezing:
