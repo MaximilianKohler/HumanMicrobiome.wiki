@@ -60,6 +60,8 @@ Artificial sweeteners [[1](http://www.nature.com/nature/journal/v514/n7521/full/
 
 Cadmium [[1](https://www.sciencedirect.com/science/article/pii/S0269749117346997)]. 
 
+Cocaine [[1](https://www.nature.com/articles/s41598-019-48428-2)].
+
 Diet soda [[1](http://www.npr.org/blogs/thesalt/2014/09/17/349270927/diet-soda-may-alter-our-gut-microbes-and-the-risk-of-diabetes)][[2](http://www.prevention.com/health/diabetes/artificial-sweeteners-diet-soda-affect-gut-bacteria-and-weight-gain)]. 
 
 Food additives [[1](https://sci-hub.tw/https://link.springer.com/article/10.1007%2Fs13105-017-0564-2)][[2](https://link.springer.com/article/10.1007/s12223-018-00674-z)]. Emulsifiers [[1](http://www.huffingtonpost.com/entry/why-processed-foods-may-promote-gut-inflammation_us_57470af8e4b0dacf7ad4147d)][[2](https://www.newscientist.com/article/2076906-surge-in-obesity-and-diabetes-could-be-linked-to-food-additives)][[3](http://medicalxpress.com/news/2016-11-common-food-additive-colon-cancer.html)][[4](http://gut.bmj.com/content/early/2017/03/21/gutjnl-2016-313099.long)][[5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5214513/)]. Soy lecithin [[1](https://archive.fo/X7JY5)]. Sulfites [[1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186629)]. Glycerol Monolaurate [[1](https://www.ncbi.nlm.nih.gov/pubmed/29131494)]. Trehalose (sugar additive) [[1](https://www.nature.com/articles/nature25178)]. Carrageenan and carboxymethylcellulose (CMC) [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410598/)]. CMC and polysorbate 80 (P80) [[1](https://www.nature.com/articles/s41598-018-36890-3)]. Titanium dioxide [[1](https://sydney.edu.au/news-opinion/news/2019/05/13/common-food-additive-found-to-effect-gut-microbiota.html)]. 
