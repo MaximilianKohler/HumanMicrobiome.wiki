@@ -222,6 +222,8 @@ ADHD-originating in the gut? The emergence of a new explanatory model (2018): ht
 
 ## ALS:
 
+Potential roles of gut microbiome and metabolites in modulating ALS in mice (July 2019) https://www.nature.com/articles/s41586-019-1443-5 "In humans, we identify distinct microbiome and metabolite configurations"
+
 Rebalancing gut microbiome lengthens survival in mouse model of ALS. Target Intestinal Microbiota to Alleviate Disease Progression in Amyotrophic Lateral Sclerosis (2017) https://www.sciencedaily.com/releases/2017/01/170129084234.htm
 
 People with amyotrophic lateral sclerosis (ALS) have an altered composition of their gut microbial community, with an increase in harmful microbes and a decrease in beneficial microorganisms, according to a new small study https://alsnewstoday.com/2019/08/08/altered-gut-microbiota-als-patients-could-drive-digestive-problems. Intestinal microbiota composition in patients with amyotrophic lateral sclerosis (Aug 2019). 
