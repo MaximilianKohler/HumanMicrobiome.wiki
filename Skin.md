@@ -74,6 +74,8 @@ In this study we found that rural South African children had a high relative abu
 
 Gut microbiota dysbiosis has been shown to precede the onset of AD https://www.nature.com/articles/s41598-019-41149-6#ref-CR25. In our study (Mar 2019), we identified some OTUs associated with AD. Our results revealed that AD GM is characterised by low colonisation of OTUs that have a role in the maintenance of gut health, like Actinomyces and Eggerthella.
 
+A Microbiome-Based Index for Assessing Skin Health and Treatment Effects for Atopic Dermatitis in Children (Aug 2019) https://msystems.asm.org/node/6901.full
+
 
 
 
