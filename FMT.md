@@ -126,13 +126,7 @@ with ice packs & ziplock bags in it that the donor keeps with them during the da
 
 &#x200B;
 
-**Freezing** the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. If glycerol is used it should make up 10-15% of the total volume of added liquid. About 1 tablespoon of glycerol for every 9 tablespoons of saline. Glycerol and glycerin are the same thing. 
-
-Many department/grocery stores should carry it. Read the label and make sure the only ingredient is glycerol. It is also available online:
-
-* https://www.bulkapothecary.com/raw-ingredients/other-ingredients-and-chemicals/glycerin/
-* https://www.cvs.com/shop/beauty-360-usp-pure-glycerin-6-oz-prodid-1015638?skuid=483707
-* https://www.amazon.com/Glycerol-C3H8O3-Grade-Space-Saver-Bottle/dp/B00WR54GUG
+**Freezing** the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. You can make a 3:1 ratio mixture of maltodextrin & saline. 3tbls maltodextrin for 1tbls saline. Though depending on the consistency you're aiming for you might have to adjust that. 
 
 
 
@@ -356,7 +350,9 @@ Interpersonal Variations in Gut Microbiota Profiles Supersedes the Effects of Di
 Freezing changes ratio of Firmicutes to Bacteroides: https://microbiomethod.blogspot.co.uk/2016/11/sampling-storing-and-extracting-dna.html 
 and https://www.ijidonline.com/article/S1201-9712(18)33883-9/abstract Standardization of gut microbiota analysis: Variability in samples taken at different times from single case and the effect of the freezing the sample (2018)
 
-Improved Preservation of Treponema pallidum and Other Bacteria by Freezing with Glycerol (1954): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1056982 - Bacteria amounts are cut in almost half after just one freezing and thawing cycle if they are without glycerol, but the amount lost is negligible if stored in a 15% glycerol suspension. Least amount of damage when rapidly frozen and rapidly thawed
+Improved Preservation of Treponema pallidum and Other Bacteria by Freezing with Glycerol (1954): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1056982 - Bacteria amounts are cut in almost half after just one freezing and thawing cycle if they are without glycerol, but the amount lost is negligible if stored in a 15% glycerol suspension. Least amount of damage when rapidly frozen and rapidly thawed.
+
+Maltodextrin and trehalose as alternatives to glycerol (Jun 2019): https://www.nature.com/articles/s41598-019-45173-4
 
 &#x200B;
 
