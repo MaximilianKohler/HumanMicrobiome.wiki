@@ -94,11 +94,11 @@ Depicting the composition of gut microbiota in a population with varied ethnic o
 
 # Epigenetics:
 
-Microbial Genes, Brain & Behaviour - Epigenetic Regulation of the Gut-Brain Axis: To date, there is rapidly increasing evidence for host-microbe interaction on virtually all levels of complexity, ranging from direct cell-to-cell communication to extensive systemic signalling, and involving various organs and organ systems, including the central nervous system. As such, the discovery that differential microbial composition is associated with alterations in behavior and cognition has significantly contributed to establish the microbiota-gut-brain axis as an extension of the well-accepted gut-brain axis concept. (2013) https://www.researchgate.net/publication/259001830_Microbial_Genes_Brain_Behaviour_-_Epigenetic_Regulation_of_the_Gut-Brain_Axis
-
-Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidant Capacity and Epigenetic Changes: Implications for the Rise in Autism https://doi.org/10.3389/fncel.2018.00256
+Review, 2013: Microbial Genes, Brain & Behaviour - Epigenetic Regulation of the Gut-Brain Axis:  https://www.researchgate.net/publication/259001830_Microbial_Genes_Brain_Behaviour_-_Epigenetic_Regulation_of_the_Gut-Brain_Axis "To date, there is rapidly increasing evidence for host-microbe interaction on virtually all levels of complexity, ranging from direct cell-to-cell communication to extensive systemic signalling, and involving various organs and organ systems, including the central nervous system. As such, the discovery that differential microbial composition is associated with alterations in behavior and cognition has significantly contributed to establish the microbiota-gut-brain axis as an extension of the well-accepted gut-brain axis concept"
 
 Review, 2017: Host–microbiota interactions: epigenomic regulation https://www.sciencedirect.com/science/article/pii/S0952791516301558
+
+Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidant Capacity and Epigenetic Changes: Implications for the Rise in Autism https://doi.org/10.3389/fncel.2018.00256
 
 Perspective, 2019: Epigenetic Regulation at the Interplay Between Gut Microbiota and Host Metabolism https://www.frontiersin.org/articles/10.3389/fgene.2019.00638/full
 
