@@ -1,11 +1,12 @@
 
+
 # Urinary tract & bladder:
 
 Review, 2019: The Urinary Microbiome: Implications in Bladder Cancer Pathogenesis and Therapeutics https://doi.org/10.1016/j.urology.2018.12.034 
 
 Review, 2019: The Microbiome and Genitourinary Cancer: A Collaborative Review https://doi.org/10.1016/j.eururo.2018.12.043 "There is preliminary evidence to implicate the members of the genitourinary microbiota as causative factors or cofactors in genitourinary malignancy. Clinical trials, such as fecal microbiota transplant to increase the efficacy of immunotherapy, are currently underway"
 
-Review, 2018: Human bacterial repertoire of the urinary tract: a potential paradigm shift: https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. The restoration of urinary tract health can occur following a fecal transplantation. The potential gut origin of the human bacterial microbiota has to be explored."
+Review, 2018: Human bacterial repertoire of the urinary tract: a potential paradigm shift: https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. **The restoration of urinary tract health can occur following a fecal transplantation**. The potential gut origin of the human bacterial microbiota has to be explored."
 
 Review, 2018: Urobiome updates: advances in urinary microbiome research https://www.nature.com/articles/s41585-018-0127-5 
 
