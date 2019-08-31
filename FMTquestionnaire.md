@@ -1,6 +1,10 @@
+http://HumanMicrobiome.info/FMTquestionnaire
+
+&#x200B;
+
 Here's a bunch of info on FMT: http://HumanMicrobiome.info/FMT
 
-Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.wiki/Intro
+Check this intro page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.info/Intro
 
 Here are two official sources of FMT screening info: <br>
 http://gut.bmj.com/content/66/4/569 <br>
