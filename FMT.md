@@ -750,11 +750,11 @@ Very very expensive. $15,000 for 10 days of treatment. No info about donor quali
 
 ### Dr Jorge Llamas, Mexico:
 
-https://www.facebook.com/DrJorgeLlamas/ 
-Paseo Ensenada 1912, Playas de Tijuana
-Tijuana, Baja California 22000
-+52 664 680 1484
-www.intaai.com.mx
+https://www.facebook.com/DrJorgeLlamas/ <br>
+Paseo Ensenada 1912, Playas de Tijuana <br>
+Tijuana, Baja California 22000 <br>
++52 664 680 1484 <br>
+www.intaai.com.mx <br>
 
 It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) that this doctor treated 20 families. Only one person saw improvements. The doctor wouldn't answer questions or give evidence of donor quality. The patients had a sample of donor stool tested and said it was "lacking diversity, the bacterial count was reduced, the bacterial viability was almost null ( mostly all dead bacteria ) and the Ph was off". [Permalink](https://www.facebook.com/groups/1676427302597468/permalink/2371817133058478/).
 
