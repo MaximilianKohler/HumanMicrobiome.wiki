@@ -744,7 +744,6 @@ Very very expensive. $15,000 for 10 days of treatment. No info about donor quali
 
 12/10/2017: Not willing to help patients verify donor & procedure quality prior to the transplants. Not willing to help reduce costs in any way. 
 
-9/01/2019: Predatory behavior, patient reports: https://archive.fo/sVrjb
 
 
 &#x200B;
