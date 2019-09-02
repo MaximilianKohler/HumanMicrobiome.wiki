@@ -247,6 +247,8 @@ Review, 2016: Alzheimer’s disease and gut microbiota: http://link.springer.com
 
 Review, 2016: Role of gut microbiota and nutrients in amyloid formation and pathogenesis of Alzheimer disease: http://nutritionreviews.oxfordjournals.org/content/74/10/624
 
+Transfer of a healthy microbiota reduces amyloid and tau pathology in an Alzheimer’s disease animal model (Aug 2019) https://gut.bmj.com/content/early/2019/08/29/gutjnl-2018-317431 "results indicate that microbiota-mediated intestinal and systemic immune aberrations contribute to the pathogenesis of AD"
+
 Corroboration of a Major Role for Herpes Simplex Virus Type 1 in Alzheimer’s Disease (2018): https://www.frontiersin.org/articles/10.3389/fnagi.2018.00324/full
 
 Infectious Theory of Alzheimer's Disease Draws Fresh Interest (2018): https://www.npr.org/sections/health-shots/2018/09/09/645629133/infectious-theory-of-alzheimers-disease-draws-fresh-interest
