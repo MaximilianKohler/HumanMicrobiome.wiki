@@ -49,3 +49,11 @@ Circulating microbiome in blood of different circulatory compartments (2018): ht
 Cultural Isolation and Characteristics of the Blood Microbiome of Healthy Individuals (2018): https://doi.org/10.4236/aim.2018.85027 
 
 
+
+
+# Cerebrospinal Fluid:
+
+The virome of cerebrospinal fluid: viruses where we once thought there were none (Sept 2019) https://www.frontiersin.org/articles/10.3389/fmicb.2019.02061/abstract "By identifying a virome in the CSF of mostly healthy individuals, it is now less likely that any human body site is devoid of microbes"
+
+
+
