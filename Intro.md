@@ -407,6 +407,8 @@ Does Parkinson’s Begin in the Gut? A growing body of evidence links the neurod
 
 New study adds to growing body of evidence that Parkinson’s may start in the gut. Researchers found gut-to-brain propagation of alpha-synuclein spread via the vagus nerve. Transneuronal Propagation of Pathologic α-Synuclein from the Gut to the Brain Models Parkinson’s Disease (Jun 2019, mice) https://neurosciencenews.com/parkinsons-gut-14327/
 
+The theory that Parkinson's disease can arise in the intestinal system and from there migrate to the brain has now gained support from new research, after seeing the disease migrate from the gut to the brain and heart of laboratory rats via the peripheral nerves http://health.au.dk/en/#news-16099. Evidence for bidirectional and trans-synaptic parasympathetic and sympathetic propagation of alpha-synuclein in rats (June 2019) https://link.springer.com/article/10.1007/s00401-019-02040-w
+
 A gut-brain link for Parkinson’s gets a closer look. The misfolded proteins may start with microbes in the digestive system (Dec 2018): https://www.sciencenews.org/article/parkinsons-disease-gut-microbes-brain-link
 
 Transplantation of fecal microbiota, from normal mice on Fasting Mimicking Diet (FMD) to antibiotic-pretreated Parkinson’s Disease (PD) mice increased dopamine levels in the recipient PD mice, suggesting that gut microbiota contributed to the neuroprotection of FMD for PD (Feb 2019) https://link.springer.com/article/10.1007%2Fs13311-019-00719-2 Neuroprotection of Fasting Mimicking Diet on MPTP-Induced Parkinson’s Disease Mice via Gut Microbiota and Metabolites.
