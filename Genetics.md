@@ -104,7 +104,7 @@ Perspective, 2019: Epigenetic Regulation at the Interplay Between Gut Microbiota
 
 Diet-Microbiota Interactions Mediate Global Epigenetic Programming in Multiple Host Tissues (2016) https://www.sciencedaily.com/releases/2016/11/161123124256.htm
 
-Gut microbiota has a widespread and modifiable effect on host gene regulation (2018) https://msystems.asm.org/content/4/5/e00323-18
+Gut microbiota has a widespread and modifiable effect on host gene regulation (2019) https://msystems.asm.org/content/4/5/e00323-18
 
 
 
