@@ -11,6 +11,8 @@
 
 # General:
 
+"There is much less evidence on the efficacy and safety of prebiotics than probiotics" (Sept 2019) https://onlinelibrary.wiley.com/doi/full/10.1111/apa.14960 
+
 Review: [Oligosaccharides: a boon from nature’s desk](http://amb-express.springeropen.com/articles/10.1186/s13568-016-0253-5) [2016]
 
 Review: [Food Additives and Contaminants \(including antibiotics\): Effects on Human Gut Microbiota](https://link.springer.com/article/10.1007%2Fs13105-017-0564-2) [2017]
