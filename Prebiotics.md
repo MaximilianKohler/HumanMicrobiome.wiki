@@ -1,12 +1,12 @@
 **Prebiotics: [a substrate that is selectively utilized by host microorganisms conferring a health benefit](https://archive.fo/DfON6)**.
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#general]]
-* [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#general]]
-* [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#general]]
-* [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#general]]
-* [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#Benefits]]
-* [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/prebiotics#Detriments]]
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
+* [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
+* [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
+* [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
+* [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Benefits]]
+* [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Detriments]]
 
 
 # General:
