@@ -102,6 +102,10 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+Fetal exposure to the maternal microbiota in humans and mice (Sept 2019) https://insight.jci.org/articles/view/127806 "Our results demonstrate a dynamic, viable mammalian fetal microbiota during in utero development" also says _"Cultivatable bacteria in the fetal intestine were found during mid-gestation but not late gestation"_ which seems very odd/interesting.
+
+Fungi form interkingdom microbial communities in the primordial human gut that develop with gestational age (Aug 2019) https://www.fasebj.org/doi/10.1096/fj.201901436RR - article coverage: https://theconversation.com/the-womb-isnt-sterile-healthy-babies-are-born-with-bacteria-and-fungi-in-their-guts-123123
+
 New evidence supports the presence of microbes in the placenta. Visualization of Microbes by 16S in situ Hybridization in Term and Preterm Placentae without Intraamniotic Infection (May 2019) https://www.sciencedaily.com/releases/2019/06/190618132038.htm
 
 The Not-so-Sterile Womb: Evidence That the Human Fetus Is Exposed to Bacteria Prior to Birth (June 2019) "Our results demonstrate that bacterial DNA and SCFAs are present in utero, and have the potential to influence the developing fetal immune system. The DNA in these samples could have come from bacteria that were already dead in the womb" https://medicalxpress.com/news/2019-06-exposure-influential-bacteria-born-evidence.html
@@ -167,5 +171,9 @@ Variations in placental microbiota appear related to premature birth. Enrichment
 Is amniotic fluid of women with uncomplicated term pregnancies free of bacteria? (2018): https://www.ajog.org/article/S0002-9378(18)30438-1/fulltext 
 
 The authors of a new study find no evidence for bacteria in the placenta, but others in the field question their interpretation of the data. Human placenta has no microbiome but can contain potential pathogens (Jul 2019) https://www.the-scientist.com/news-opinion/placental-microbiomes-existence-challenged-66215
+
+Deep microbial analysis of multiple placentas shows no evidence for a placental microbiome (Aug 2019) https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15896
+
+
 
 
