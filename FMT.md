@@ -610,6 +610,8 @@ Taymount says lots of nice things about their donors that most lay people find v
 
 01/15/2017 Taymount declined to allow patients to verify donor quality prior to committing to thousands of dollars for treatment. 
 
+Here's an example of the kind of clueless, deceptive/highly biased type of person employed by Taymount: https://web.archive.org/web/20190914224910/https://www.pnwnutrition.co/single-post/2019/09/12/FMT-Troubleshooting---Going-beyond-the-gut - this article is full of ignorance and misinformation (which is thoroughly debunked throughout this wiki), and topped off with this ludicrous, unsupported statement at the end: "The implants that patients receive at our clinic contain an ideal balance of everything that makes up a healthy gut microbiome". 
+
 
 &#x200B;
 
