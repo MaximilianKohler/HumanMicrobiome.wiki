@@ -80,6 +80,8 @@ Structure similarity of gastric microbial community between co-twins did not inc
 
 Social relationships, social isolation, and the human gut microbiota (2018): https://doi.org/10.1101/428938 "spouses have more similar microbiota and more bacterial taxa in common than siblings, with no observed differences between sibling and unrelated pairs. The differences between unrelated individuals and married couples was driven entirely by couples who reported close relationships" 
 
+A comprehensive assessment of demographic, environmental, and host genetic associations with gut microbiome diversity in healthy individuals (Sept 2019) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0747-x "The lack of any significant results in the genome-wide association analyses, on the other hand, indicates that common human genetic variants of large effects do not play a major role in shaping the gut microbiome diversity observed in healthy populations"
+
 
 
 ## Other:
