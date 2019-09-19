@@ -222,7 +222,9 @@ Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger
 
 **Vaginal seeding**: Swabbing cesarean-born babies with vaginal fluids potentially unsafe and unnecessary. "this difference is most likely caused by **antibiotics** administered to mothers delivering by C-section rather than not being exposure to vaginal microbes". https://medicalxpress.com/news/2018-05-swabbing-cesarean-born-babies-vaginal-fluids.html | A Critical Review of the Bacterial Baptism Hypothesis and the Impact of Cesarean Delivery on the Infant Microbiome (Review, 2018): https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full
 
+"The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were not determined by bacteria found in the vaginal canal they encountered during birth. The finding calls into question the controversial practice of vaginal swabbing or “seeding”. “There’s no evidence that it works,” says David Eschenbach, professor of obstetrics and gynecology at the University of Washington School of Medicine" (Sep 2019) https://archive.fo/v6wHA#selection-799.0-799.1
 
+&#x200B;
 
 C-section babies have a higher risk of developing a variety of chronic illness vs children born vaginally [[1](http://www.nature.com/news/scientists-swab-c-section-babies-with-mothers-microbes-1.19275)]. In 2016 it seemed to be due to health problems in the mother which also caused the c-section, rather than the c-section itself causing problems with the child [[1](http://www.the-scientist.com/?articles.view/articleNo/47600/title/Infant-Microbiome--Vaginal-Delivery-Versus-C-Section)]. In 2018 (see above) it's said to be from the antibiotics. 
 
