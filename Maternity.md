@@ -22,7 +22,7 @@ Main list at http://HumanMicrobiome.wiki/Intro
 
 # General:
 
-**Reviews** on establishment and impact of gut microbiome on development & later health: [[1](http://dx.doi.org/10.1136/gutjnl-2018-317503)][[2](https://doi.org/10.1016/j.cgh.2018.08.067)][[3](http://www.tandfonline.com/doi/abs/10.1080/19490976.2016.1278104)][[4](http://www.sfnmjournal.com/article/S1744-165X\(16\)30004-X/abstract)][[5](http://www.mdpi.com/2076-3271/6/3/56/htm)][[6](https://www.sciencedirect.com/science/article/pii/S0006322318316056)][[7](https://doi.org/10.1002/bdr2.1436)]
+**Reviews** on establishment and impact of gut microbiome on development & later health: [[2019](https://gut.bmj.com/content/68/6/1108)][[2018](https://www.cghjournal.org/article/S1542-3565(18)30946-7/fulltext)][[2018](https://www.sciencedirect.com/science/article/pii/S0006322318316056)][[2018](https://doi.org/10.1002/bdr2.1436)][[2017](http://www.tandfonline.com/doi/abs/10.1080/19490976.2016.1278104)][[2016](https://doi.org/10.1016/j.siny.2016.04.004)][[2018](http://www.mdpi.com/2076-3271/6/3/56/htm)]
 
 [Genetics have a major impact on the gut microbiome](http://HumanMicrobiome.info/Genetics). 
 
