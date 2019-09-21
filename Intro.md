@@ -292,6 +292,8 @@ Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a res
 
 Correlation of Gut Microbiome Between ASD Children and Mothers and Potential Biomarkers for Risk Assessment (Apr 2019) https://www.sciencedirect.com/science/article/pii/S1672022919300634 "The identified patterns of mother–child gut microbiome profiles may be important for assessing risks during the early stage and planning of personalized treatment and prevention of ASD via microbiota modulation"
 
+Dysbiotic microbiota in autistic children and their mothers: persistence of fungal and bacterial wall-deficient L-form variants in blood (Sep 2019): https://www.nature.com/articles/s41598-019-49768-9 "autistic children may be born already colonized with fungi, while a “silent aspergillosis” could contribute or even be a leading cause for neurodevelopmental disorders in the early childhood"
+
 The microbiota modulates gut physiology and behavioral abnormalities associated with autism/neurodevelopmental disorders (2013): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3897394/ - http://www.ncbi.nlm.nih.gov/pubmed/24315484
 
 Alteration of gut microbiota-associated epitopes (MEs) in children with autism spectrum disorders (2018): https://doi.org/10.1016/j.bbi.2018.10.006 "thirty-four MEs identified were potential biomarker of ASD, and alterations in MEs may contribute to abnormalities in gut immunity and/or homeostasis in ASD children"
