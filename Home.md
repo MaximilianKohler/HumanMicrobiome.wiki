@@ -310,6 +310,8 @@ Only 35 to 65% of molecular species detected by sequencing have representative s
 
 "It's not enough to study the composition, or the increase or decrease of a species. We also have to understand how the microbiota sense us, and how they change their 'behavior' accordingly." https://www.eurekalert.org/pub_releases/2019-05/asfm-hsb051019.php
 
+Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)]. 
+
 
 ---
 
@@ -325,7 +327,7 @@ Here are a few articles questioning the accuracy of these tests: [[1](https://mr
 
 Here are [examples of the same stool sample sequenced by two different companies, showing different results](https://archive.is/ZNanA). 
 
-Nonsensical results like [this](https://archive.is/VVfpa) are common. And [this paper](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full) explains why. Essentially, many people's stools are not uniform, thus depending on which part of the stool you sample, you'll get different results. Thus homogenizing the stool prior to sampling will give more consistent results, but also changes the proportions of the results. This is likely a major problem with uBiome for instance, who use a swab method rather than whole stool. 
+Nonsensical results like [this](https://archive.is/VVfpa) are common. And these two studies [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134802)] explain why. Essentially, many people's stools are not uniform, thus depending on which part of the stool you sample, you'll get different results. Thus homogenizing the stool prior to sampling will give more consistent results, but also changes the proportions of the results. This is likely a major problem with uBiome for instance, who use a swab method rather than whole stool. 
 
 Various companies that do it: ubiome, genova, American Gut, viome, uBiota, biocollective, doctor's data, bioscreen. Here's a [comparison of the different microbes each test for](https://cfsremission.files.wordpress.com/2018/04/comparelabs.pdf).
 
