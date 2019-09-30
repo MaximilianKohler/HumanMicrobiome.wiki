@@ -320,6 +320,8 @@ Lacto-Freedom's Proprietary L. acidophilus strain claims to end lactose intolera
 
 ## Mental health:
 
+Review, 2019: Effect of probiotics on depressive symptoms: A meta-analysis of human studies https://www.sciencedirect.com/science/article/abs/pii/S0165178119312156 "Probiotics are effective in reducing depressive symptoms in human studies. It is essential to verify the efficacy of specific combinations or strains of probiotics for depressive symptoms by conducting studies with a larger sample size in the future"
+
 Review, 2018: Fermented foods, the gut and mental health: a mechanistic overview with implications for depression and anxiety https://doi.org/10.1080/1028415X.2018.1544332 "in humans, the literature relating to the relevance of fermented food for treating or preventing depression and anxiety is sparse, heterogeneous and has significant limitations"
 
 Review, 2016: Probiotic supplementation can positively affect anxiety and depressive symptoms: a systematic review of randomized controlled trials: http://www.sciencedirect.com/science/article/pii/S0271531716301154
