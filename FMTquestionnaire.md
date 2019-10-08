@@ -14,15 +14,18 @@ http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf
 
 # FMT screening questionnaire:
 
-The gut microbiome impacts/regulates the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging (as well as most diseases in general). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
+The gut microbiome impacts/regulates the entire body, is shaped by genetics, and affects genetic expression. Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since [dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging, including aging itself](http://HumanMicrobiome.info/Aging). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
 
 [[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
 
 The following is not exhaustive. If you think of something else please include it. If there is something you don't want to disclose then please state that, instead of being untruthful about it.
 
-For example, one person [contracted their donor's sweet tooth](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff), another person started having sleeping trouble after their FMT, others have [contracted obesity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438885/) from their obese donors, another contracted their donor's cramping issues, ear issues, some body odors, food intolerances, etc.. 
+For example, one person [contracted their donor's sweet tooth](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff), another person started having sleeping trouble after their FMT, others have [contracted obesity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438885) from their obese donors, others have reported hair loss or [hair regrowth](https://archive.fo/icIFa), another [contracted their donor's cramping issues, ear issues, some body odors, food intolerances, etc](https://docs.google.com/document/d/1cagQpzRCa7Uy8QZYV6NiywDhPELBlzHxUk1OWPR3kNM).. 
 
-Currently I believe kids are ideal donors for 3 reasons: 1) Dysbiosis increases with age, often including an onset at puberty. 2) Less likely to have taken antibiotics. 3) They're unlikely to have picked up an STD. 
+Currently I believe kids are ideal donors for 3 reasons: 
+1) Dysbiosis increases with age, often including an onset at puberty. 
+2) Less likely to have taken antibiotics. 
+3) They're unlikely to have picked up an STD. 
 
 Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the parents becomes more important: http://HumanMicrobiome.info/Maternity
 
