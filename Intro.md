@@ -909,6 +909,8 @@ Gut microbes may partner with a protein to help regulate vitamin D (2018): https
 
 Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
 
+Probiotic Microbes Sustain Youthful Serum Testosterone Levels and Testicular Size in Aging Mice (L. reuteri, 2014) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877
+
 Researchers found predictive relationships between the fecal microbiota and serotonin and cortisol:  https://archive.fo/L1CFV
 
 Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In contrast, antibiotic treatment does opposite: http://www.pnas.org/content/early/2016/11/04/1607235113.abstract
