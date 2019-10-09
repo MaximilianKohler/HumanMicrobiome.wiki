@@ -116,6 +116,8 @@ Antibiotics, gut bugs and the young. Two recent studies have investigated the ef
 
 Pediatric antibiotic administration can have long-term effects on child development (2015): https://biotechin.asia/2015/09/08/pediatric-antibiotic-administration-can-have-long-term-effects-on-child-development/
 
+"Those who had received antibiotics had more behavioural difficulties and more symptoms of depression at follow‐up" https://onlinelibrary.wiley.com/doi/abs/10.1111/apa.13613 Antibiotics in the first year of life and subsequent neurocognitive outcomes (2016). 
+
 "early-life exposure to an antibiotic-perturbed low-diversity microbiota is sufficient to cause changes in body weight persisting into adulthood" https://doi.org/10.1038/s42003-018-0140-5 Antibiotic treatment of rat dams affects bacterial colonization and causes decreased weight gain in pups (2018). 
 
 Impact of antibiotic treatment on infant gut microbiome revealed. Antibiotic treatment reduces stability, diversity of microbial population in the first 3 years of life (2016): https://www.sciencedaily.com/releases/2016/06/160615151708.htm - Natural history of the infant gut microbiome and impact of antibiotic treatment on bacterial strain diversity and stability http://dx.doi.org/10.1126/scitranslmed.aad0917
