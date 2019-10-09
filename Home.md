@@ -394,5 +394,5 @@ Phage therapy via clinics ($1k-4k) or supplements ($30-200) - [link](https://arc
 
 Phage supplements in the US: https://archive.fo/hF4y8#selection-789.0-789.1
 
-
+More info on phages: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Phages%27&sort=new&restrict_sr=on
 
