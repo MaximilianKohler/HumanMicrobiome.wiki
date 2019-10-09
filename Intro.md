@@ -1478,6 +1478,8 @@ Reduces gut diversity of housemates who haven’t taken antibiotics: http://micr
 
 Negative impact on the phageome; low doses can make phages go extinct by making bacteria resistant to them (2016): https://archive.is/lHdQG 
 
+Alter and deplete the virome (DNA viruses, RNA viruses, phages, 2019): https://archive.fo/9W9Ke
+
 In antibiotics-treated mice, serotonin, tryptophan hydroxylase 1, and secondary bile acids levels were decreased: https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-016-1105-4 Antibiotics-induced depletion of mice microbiota induces changes in host serotonin biosynthesis and intestinal motility (2017). 
 
 Depletion of the gut microbiome by antibiotics impairs the body's ability to eliminate toxins like [arsenic](https://www.nature.com/articles/s41467-018-07803-9) and [mercury](https://www.ncbi.nlm.nih.gov/pubmed/7342686).
