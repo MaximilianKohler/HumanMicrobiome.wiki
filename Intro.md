@@ -1375,7 +1375,7 @@ Quorum sensing & electrical signaling: https://www.theatlantic.com/science/archi
 
 Extracellular Vesicles: https://synapse.koreamed.org/DOIx.php?id=10.4168/aair.2017.9.2.101 
 
-Gut's microbial community shown to influence host gene expression; epigenomic regulation: https://www.sciencedaily.com/releases/2016/11/161123124256.htm -  http://www.sciencedirect.com/science/article/pii/S0952791516301558 - https://doi.org/10.1101/210294 - https://www.frontiersin.org/articles/10.3389/fgene.2019.00638/full
+Gut's microbial community shown to influence host gene expression; epigenetics; epigenomic regulation: https://www.sciencedaily.com/releases/2016/11/161123124256.htm -  http://www.sciencedirect.com/science/article/pii/S0952791516301558 - https://doi.org/10.1101/210294 - https://www.frontiersin.org/articles/10.3389/fgene.2019.00638/full
 
 Redox signaling mediated by the gut microbiota. Redox imbalances have been correlated with every single disease. https://archive.is/yrhJM - https://www.nature.com/articles/s41575-018-0079-5
 
