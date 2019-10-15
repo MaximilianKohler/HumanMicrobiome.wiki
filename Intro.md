@@ -96,7 +96,7 @@ Meet Your Second Brain: The Gut (2015) http://www.mindful.org/meet-your-second-b
 
 How the Gut's "Second Brain" Influences Mood and Well-Being. The emerging and surprising view of how the enteric nervous system in our bellies goes far beyond just processing the food we eat (2010): https://www.scientificamerican.com/article/gut-second-brain/
 
-Documentary: In Defense of Food, http://www.pbs.org/video/2365635287/ 1:25:00 talks about study in twins where one is malnurished and one isn't. Bacteria transplant tests. Also testing gut microbes in Hanza tribe. || Also talked about during the 2016 whitehouse microbiome event: https://www.youtube.com/watch?v=q3xS-kXINLc&t=1h38m
+Documentary: In Defense of Food, http://www.pbs.org/video/2365635287/ 1:25:00 talks about study in twins where one is malnurished and one isn't. Bacteria transplant tests. Also testing gut microbes in Hadza tribe. || Also talked about during the 2016 whitehouse microbiome event: https://www.youtube.com/watch?v=q3xS-kXINLc&t=1h38m
 
 A group of scientists have found that a single molecule from a bacterial cell wall component can lead to the unusual behaviour of 100 million clotting molecules in blood, which may be a major contributor to many diseases including Alzheimer's, Parkinson's, diabetes, rheumatoid arthritis, & strokes: http://www.bbsrc.ac.uk/news/health/2016/160907-pr-link-between-bacteria-and-non-infectious-diseases/ || Related: The dormant blood microbiome in chronic, inflammatory diseases (2015): https://academic.oup.com/femsre/article/39/4/567/2467761
 
