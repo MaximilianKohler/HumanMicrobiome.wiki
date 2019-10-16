@@ -17,6 +17,8 @@ How the immune system maintains a healthy gut microbiota. "We have identified a 
 
 Immune system defects seem to contribute to obesity in mice. T cell–mediated regulation of the microbiota protects against obesity (July 2019) https://www.sciencenews.org/article/immune-system-defects-seem-contribute-obesity-mice "healthy mice have plenty of Clostridia—a class of 20 to 30 bacteria—but those with an impaired immune system lose these microbes from their gut as they age. Even when fed a healthy diet, the mice inevitably become obese. Giving this class of microbes back to these animals allowed them to stay slim"
 
+Genetic differences in the immune system shape the microbiome. Polymorphic immune mechanisms regulate commensal repertoire (Oct 2019, mice) https://medicalxpress.com/news/2019-10-genetic-differences-immune-microbiome.html
+
 The interaction between iNKT cells and the mucosal microbiota (2018): https://onlinelibrary.wiley.com/doi/abs/10.1111/imm.12958 - "Here we outline the influence the mucosal microbiota can have on iNKT cells, and how iNKT cells contribute to the maintenance of the microbiota composition"
 
 Gut microbiota utilize immunoglobulin A for mucosal colonization (2018): http://science.sciencemag.org/content/early/2018/05/02/science.aaq0926 - By wrapping itself in antibodies, this bacterium may become a stable, beneficial part of the gut. Without IgA, the microbes fail to permanently colonize the gut. 
