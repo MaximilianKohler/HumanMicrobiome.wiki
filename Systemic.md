@@ -31,6 +31,8 @@ Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of Urinar
 
 Fungus from the intestinal mucosa can affect lung health. Our microbiome can impair our immune system through the harmless fungus Candida albicans. https://eurekalert.org/pub_releases/2019-02/uoc-fft022219.php. Human Anti-fungal Th17 Immunity and Pathology Rely on Cross-Reactivity against Candida albicans (Feb 2019). 
 
+Can We Restore the Lung Microbiome with Fecal Microbiota Transplant (FMT)? (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254895/ "This murine model results suggest a potential role and effectiveness of gut FMT as a therapeutic measure for MDR bacterial infection in the lungs"
+
 Impact of gut colonization with butyrate producing microbiota on respiratory viral infection following allo-HCT (2018): https://doi.org/10.1182/blood-2018-01-828996 - "Patients with higher abundances of butyrate producing bacteria were a five-fold less likely to develop viral LRTI, independent of other factors (adjusted HR=0.22, 95% CI 0.04 - 0.69). Higher representation of butyrate-producing bacteria in the fecal microbiota is associated with increased resistance against respiratory viral infection with LRTI in allo-HCT patients."
 
 Antibiotics Increase Mouse Susceptibility to Dengue, West Nile, and Zika. The authors suggest the antibiotics may have compromised the animals’ immunity by altering their microbiomes. https://www.the-scientist.com/?articles.view/articleNo/52157/title/Antibiotics-Increase-Mouse-Susceptibility-to-Dengue--West-Nile--and-Zika/ 
