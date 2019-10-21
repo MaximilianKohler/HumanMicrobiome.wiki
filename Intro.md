@@ -964,6 +964,8 @@ Review, 2017: Gut microbiota in the pathogenesis of inflammatory bowel disease: 
 
 Review, 2016: The association between the gut microbiota and the inflammatory bowel disease activity: a systematic review and meta-analysis: http://www.tandfonline.com/doi/full/10.1080/00365521.2016.1216587
 
+Fecal microbiota transplantation results in bacterial strain displacement in patients with inflammatory bowel diseases (Oct 2019) https://febs.onlinelibrary.wiley.com/doi/abs/10.1002/2211-5463.12744 "3 days after FMT, 11 out of 15 recipients were in remission"
+
 "In a population-based study, we found infection within the first year of life to be associated with a diagnosis of IBD. This might be due to use of antibiotics or a physiologic defect at a critical age for gut microbiome development." (Feb 2019) https://www.gastrojournal.org/article/S0016-5085(19)30374-9/fulltext
 
 Antibiotics induce remission in children with IBD failing a biologic. Efficacy of Combination Antibiotic Therapy for Refractory Pediatric Inflammatory Bowel Disease (Feb 2019, n=63) https://www.healio.com/gastroenterology/inflammatory-bowel-disease/news/online/%7B72c81723-eb83-4b8d-b835-d554e20459e9%7D/antibiotics-induce-remission-in-children-with-ibd-failing-a-biologic
