@@ -69,6 +69,8 @@ Review, 2018: The role of the microbiota in infectious diseases https://www.natu
 
 Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S0188440918300262 "the findings so far indicate that the regulation of the immune response by viruses and other members of the microbiome can affect the outcome of infections" 
 
+MAIT cells are imprinted by the microbiota in early life and promote tissue repair (Oct 2019) https://science.sciencemag.org/content/366/6464/eaax6624.editor-summary "Mucosal-associated invariant T (MAIT) cells are absent in germ-free mice. Together, these papers highlight how the microbiota can direct immune cell development and subsequent function at mucosal sites by secreting compounds that act like self-antigens."
+
 How a healthy microbiome could supercharge the body's natural cancer-fighting cells. Particular [gut] microbiota metabolites enhanced the ability of killer cells to survive & form memory cells. These SCFAs change the way that the killer utilize fuels for energy generation (Jul 2019, mice) https://newatlas.com/healthy-microbiome-natural-cancer-fighting-cells/60377/. Microbiota-Derived Short-Chain Fatty Acids Promote the Memory Potential of Antigen-Activated CD8+ T Cells. 
 
 Gut microbes produce compounds that prime immune cells to destroy harmful viruses in the brain and nervous system, according to a mouse study. The microbiota protects from viral-induced neurologic damage through microglia-intrinsic TLR signaling (July 2019) https://www.sciencedaily.com/releases/2019/07/190716081050.htm
