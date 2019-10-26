@@ -54,7 +54,7 @@ So candida overgrowth is a symptom of gut dysbiosis and gut dysbiosis is fixed v
 Inhibition of Candida albicans morphogenesis by chitinase from Lactobacillus rhamnosus GG (Feb 2019): https://www.nature.com/articles/s41598-019-39625-0 "we found that the closely related taxa L. rhamnosus, L. casei and L. paracasei showed stronger activity against Candida hyphae formation compared to other Lactobacillus species tested"
 
 2018: https://cfsremission.com/2018/05/28/candida-and-probiotics/ <br>
-2019: https://cfsremission.com/2019/10/25/candida-what-studies-find
+2019: https://cfsremission.com/2019/10/25/candida-what-studies-find - probiotics and herbs.
 
 Bacillus Subtilis inhibits candida: https://www.israel21c.org/novel-bacterial-gel-formulated-to-treat-fungal-infections
 
