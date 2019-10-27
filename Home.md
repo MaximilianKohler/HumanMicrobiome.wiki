@@ -255,6 +255,8 @@ http://HumanMicrobiome.info/Prebiotics
 
 # Fungi:
 
+Contribution of fungal microbiome to intestinal physiology, early-life immune development and mucosal inflammation in mice (Oct 2019) https://www.biorxiv.org/content/10.1101/819979v1.abstract "Our results demonstrate a dominant ecological and physiological role of bacteria in gut microbiomes, but highlight fungi as an ecological factor shaping the assembly of the bacterial community and a direct capacity to impact immune system and modulate disease susceptibility"
+
 https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&restrict_sr=on
 
 ## Candida:
