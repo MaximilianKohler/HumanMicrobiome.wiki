@@ -224,6 +224,8 @@ Age is an important factor in this variation of responses to diet [[1](http://ww
 
 **Elimination diets** are extremely useful to figure out exactly what is good and bad for you. Establish a baseline by starting out with a liquid (milk, 100% fruit/vegetable juice, broth, water, etc.) you know you tolerate well, then add in one food at a time to see how it makes you feel. Do not ignore the [impact of spices](https://www.mdpi.com/2072-6643/11/6/1425/htm) when doing this! Many of them are officially prebiotics, and nearly all of them have phytochemicals like antioxidants, flavonoids, carotenoids, and polyphenols, which either feed bacteria or cause specific shifts in the gut microbiome that may be beneficial/detrimental to various people. 
 
+Keto, carnivore, and 80/10/10 are all types of elimination diets. 
+
 Be **extremely** skeptical of suggestions that detrimental impacts are actually a good thing because they represent "die off/herx". This is probably one of the top most widespread & dangerous pieces of misinformation. If you are not seeing significant improvements from baseline after dipping below baseline from a hypothesized bad reaction from harmful microbes dying off, then you are likely simply harming yourself. Any genuine [herx reaction](https://en.wikipedia.org/wiki/Jarisch%E2%80%93Herxheimer_reaction#Signs_and_symptoms) should also be very temporary (1-2 days). 
 
 ---
