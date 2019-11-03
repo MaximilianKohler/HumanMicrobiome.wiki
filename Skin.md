@@ -68,6 +68,8 @@ Scalp bacterial shift in Alopecia areata (April 2019): https://journals.plos.org
 
 # Dermatitis:
 
+Review, 2018: Microbiome in the Gut-Skin Axis in Atopic Dermatitis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6021588/
+
 Supplemental feeding of a gut microbial metabolite of linoleic acid, 10-hydroxy-cis-12-octadecenoic acid, alleviates spontaneous atopic dermatitis and modulates intestinal microbiota in NC/nga mice: http://www.tandfonline.com/doi/full/10.1080/09637486.2017.1318116 
 
 In this study we found that rural South African children had a high relative abundance of Prevotella copri which was linked to diet and protective for atopic dermatitis (2018): https://doi.org/10.1016/j.jaci.2018.11.034
