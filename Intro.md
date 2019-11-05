@@ -1060,6 +1060,8 @@ Review, 2017: We highlight the known effects of gut microbiota on mechanisms imp
 
 "a new battery of tests enables researchers to distinguish patients with IBS from healthy children and identifies correlations between certain microbes and metabolites with abdominal pain" (April 2019) https://medicalxpress.com/news/2019-04-microbiome-science-doctors-effective-personalized.html. Leveraging Human Microbiome Features to Diagnose and Stratify Children with Irritable Bowel Syndrome https://jmd.amjpathol.org/article/S1525-1578(18)30235-6/fulltext
 
+Identification of Gut Microbiota and Metabolites Signature in Patients With Irritable Bowel Syndrome (Oct 2019) https://www.frontiersin.org/articles/10.3389/fcimb.2019.00346/full
+
 Identification of an Intestinal Microbiota Signature Associated With Severity of Irritable Bowel Syndrome (2017):  http://www.gastrojournal.org/article/S0016-5085(16)35174-5/fulltext 
 
 Fecal transplants from humans with irritable bowel syndrome and anxiety into mice lead to similar symptoms and anxiety-like behavior in the rodents, researchers report (2017): https://archive.fo/cbQBn
