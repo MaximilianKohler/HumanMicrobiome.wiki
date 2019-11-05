@@ -228,7 +228,7 @@ Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger
 
 &#x200B;
 
-C-section babies have a higher risk of developing a variety of chronic illness vs children born vaginally [[1](http://www.nature.com/news/scientists-swab-c-section-babies-with-mothers-microbes-1.19275)]. In 2016 it seemed to be due to health problems in the mother which also caused the c-section, rather than the c-section itself causing problems with the child [[1](http://www.the-scientist.com/?articles.view/articleNo/47600/title/Infant-Microbiome--Vaginal-Delivery-Versus-C-Section)]. In 2018 (see above) it's said to be from the antibiotics. 
+C-section babies have a higher risk of developing a variety of chronic illness vs children born vaginally [[1](http://www.nature.com/news/scientists-swab-c-section-babies-with-mothers-microbes-1.19275)]. In 2016 it seemed to be due to health problems in the mother which also caused the c-section, rather than the c-section itself causing problems with the child [[1](http://www.the-scientist.com/?articles.view/articleNo/47600/title/Infant-Microbiome--Vaginal-Delivery-Versus-C-Section)]. In 2018 (see above) it's said to be from the antibiotics. In 2019 a study controlled for intrapartum antibiotics and still found that c-section infants had different microbes, and those differences were not able to be overcome by breastfeeding [[1](https://www.nature.com/articles/s41467-019-13014-7)]. 
 
 Editorial, 2018: Caesarean-Section and Neonatal Gut Microbiome: Short and Long Term Effects and New Targets for Early Prevention: https://www.karger.com/Article/FullText/491812
 
