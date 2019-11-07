@@ -903,6 +903,8 @@ http://HumanMicrobiome.info/Diabetes
 
 Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
 
+The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019
+
 Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
 
 Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: http://www.ncbi.nlm.nih.gov/pubmed/23609838 
