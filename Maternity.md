@@ -303,6 +303,8 @@ Systematic Review, Cochrane, 2018: Maternal probiotic supplementation for preven
 
 Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
 
+Administration of Infloran (Bifidobacterium bifidum BB07 and Lactobacillus acidophilus LA37), associated with a significantly decreased risk of NEC and late-onset sepsis in our neonatal unit, and no safety issues. https://medicalxpress.com/news/2019-11-billions-bacteria-boost-gut-health.html. Incidence of necrotising enterocolitis before and after introducing routine prophylactic Lactobacillus and Bifidobacterium probiotics (Oct 2019).
+
 Babies who took a L. plantarum ATCC-202195 + FOS synbiotic concoction had a significantly lower risk of developing sepsis—a life-threatening condition where infections trigger body-wide inflammation (2017): https://archive.fo/oJvvP
 
 As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
