@@ -899,34 +899,6 @@ http://HumanMicrobiome.info/Diabetes
 ---
 
 
-## Hormones:
-
-Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
-
-The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019
-
-Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
-
-Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: http://www.ncbi.nlm.nih.gov/pubmed/23609838 
-
-Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
-
-Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
-
-Probiotic Microbes Sustain Youthful Serum Testosterone Levels and Testicular Size in Aging Mice (L. reuteri, 2014) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877
-
-Researchers found predictive relationships between the fecal microbiota and serotonin and cortisol:  https://archive.fo/L1CFV
-
-Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In contrast, antibiotic treatment does opposite: http://www.pnas.org/content/early/2016/11/04/1607235113.abstract
-
-Researchers find, correct a cause of rhino infertility. Gut microbes in the female southern white rhino metabolize phytoestrogens, estrogenlike plant compounds, in a way that reduces fertility (Apr 2019) https://www.gazettextra.com/news/nation_world/researchers-find-correct-a-cause-of-rhino-infertility/article_4f99d9e8-f949-516a-a39f-52e101e60ab6.html
-
-
-
-
----
-
-
 
 ## HIV: 
 
@@ -1301,6 +1273,34 @@ Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 
 
 ---
+
+
+## Hormones:
+
+Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
+
+The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019
+
+Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
+
+Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: http://www.ncbi.nlm.nih.gov/pubmed/23609838 
+
+Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
+
+Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
+
+Probiotic Microbes Sustain Youthful Serum Testosterone Levels and Testicular Size in Aging Mice (L. reuteri, 2014) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877
+
+Researchers found predictive relationships between the fecal microbiota and serotonin and cortisol:  https://archive.fo/L1CFV
+
+Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In contrast, antibiotic treatment does opposite: http://www.pnas.org/content/early/2016/11/04/1607235113.abstract
+
+Researchers find, correct a cause of rhino infertility. Gut microbes in the female southern white rhino metabolize phytoestrogens, estrogenlike plant compounds, in a way that reduces fertility (Apr 2019) https://www.gazettextra.com/news/nation_world/researchers-find-correct-a-cause-of-rhino-infertility/article_4f99d9e8-f949-516a-a39f-52e101e60ab6.html
+
+
+---
+
+
 
 
 
