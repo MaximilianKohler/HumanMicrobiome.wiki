@@ -640,6 +640,8 @@ Translocation of a gut pathobiont drives autoimmunity in mice and humans (2018):
 
 Autoimmunity-Associated Gut Commensals Modulate Gut Permeability and Immunity in Humanized Mice (Mar, 2019): https://doi.org/10.1093/milmed/usy309
 
+Identification of a Shared Microbiomic and Metabolomic Profile in Systemic Autoimmune Diseases (2019): https://www.mdpi.com/2077-0383/8/9/1291/htm
+
 New Link Between Autoimmune Diseases and a Gut Bacterium (b. fragilis). Antigenic mimicry of ubiquitin by the gut bacterium Bacteroides fragilis : a potential link with autoimmune disease (2018): http://dx.doi.org/10.1111/cei.13195 - https://medicalxpress.com/news/2018-10-ground-breaking-discovery-link-autoimmune-diseases.html
 
 
