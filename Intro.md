@@ -645,7 +645,23 @@ Identification of a Shared Microbiomic and Metabolomic Profile in Systemic Autoi
 New Link Between Autoimmune Diseases and a Gut Bacterium (b. fragilis). Antigenic mimicry of ubiquitin by the gut bacterium Bacteroides fragilis : a potential link with autoimmune disease (2018): http://dx.doi.org/10.1111/cei.13195 - https://medicalxpress.com/news/2018-10-ground-breaking-discovery-link-autoimmune-diseases.html
 
 
-**Lupus**:
+### Alopecia:
+
+Review, Oct 2019: Hair regrowth following fecal microbiota transplantation in an elderly patient with alopecia areata: A case report and review of the literature: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6795734/
+
+Hair Growth in Two Alopecia Patients after Fecal Microbiota Transplant (2017) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5599691/
+
+Gut microbiota plays a role in the development of alopecia areata (2017) http://www.jidonline.org/article/S0022-202X(17)30853-9/fulltext
+
+Intestinal Dysbiosis and Biotin Deprivation Induce Alopecia through Overgrowth of Lactobacillus murinus in Mice (2017): https://www.cell.com/cell-reports/fulltext/S2211-1247(17)31036-7 - http://sciencenordic.com/pattern-hair-loss-could-be-due-gut-bacteria
+
+Analysis of the gut microbiota in alopecia areata: identification of bacterial biomarkers (Aug 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/jdv.15885
+
+Upcoming FMT clinical trial for hair loss (Aug 2019, Hong Kong): https://www.belgraviacentre.com/blog/would-you-have-a-poo-transplant-to-regrow-hair-loss
+
+
+
+### Lupus:
 
 The role of gut microbiota in lupus: what we know in 2018? https://doi.org/10.1080/1744666X.2018.1519395 "Current data demonstrates that, depending on the pattern of intestinal microorganisms or the presence of specific bacteria, different responses related to lupus physiology can be triggered. Fecal microbiota transplantation, live biotherapeutics, or dietary interventions targeting the microbiota will likely become a treatment for SLE."
 
