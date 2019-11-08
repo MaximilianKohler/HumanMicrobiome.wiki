@@ -1,7 +1,6 @@
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#General]]
 * [[Acne|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Acne]]
-* [[Alopecia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Alopecia]]
 * [[Dermatitis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Dermatitis]]
 * [[Eczema|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Eczema]]
 * [[Psoriasis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Psoriasis]]
@@ -43,25 +42,6 @@ contrary to what was previously thought, proliferation of P. acnes is not the tr
 Isotretinoin and lymecycline treatments modify the skin microbiota in acne. This study provides insight into the skin microbiota in acne and how it is modulated by systemic acne treatment. https://archive.fo/CUDaW 
 
 Minocycline for Acne Changes Skin Microbiota (Feb 2019): https://www.medpagetoday.com/dermatology/generaldermatology/78078. Association of Systemic Antibiotic Treatment of Acne With Skin Microbiota Characteristics. Antibiotics for Acne—A Pilot Study of Collateral Damage to the Skin Microbiome. 
-
-
-
-
-
-
-# Alopecia:
-
-Hair Regrowth in Alopecia Patients After Fecal Transplant for Recurrent CDI http://www.empr.com/news/alopecia-areata-fecal-microbiota-transplantation-clostridium-difficile/article/695139/
-
-Another article about FMT curing alopecia universalis: https://www.wired.com/2016/11/microbiome-therapy-making-fecal-transplants-better/
-
-Gut microbiota plays a role in the development of alopecia areata http://www.jidonline.org/article/S0022-202X(17)30853-9/fulltext
-
-Intestinal Dysbiosis and Biotin Deprivation Induce Alopecia through Overgrowth of Lactobacillus murinus in Mice (2017): https://www.cell.com/cell-reports/fulltext/S2211-1247(17)31036-7 - http://sciencenordic.com/pattern-hair-loss-could-be-due-gut-bacteria
-
-Scalp bacterial shift in Alopecia areata (April 2019): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215206 "Our results highlight, for the first time, the presence of a microbial shift on the scalp of patients suffering from AA"
-
-
 
 
 
