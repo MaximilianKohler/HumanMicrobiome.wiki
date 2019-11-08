@@ -33,6 +33,8 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 * [[Other conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions]]
   * [[Allergy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy]]
   * [[Autoimmunity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autoimmunity]]
+    * [[Alopecia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alopecia]]
+    * [[Lupus|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Lupus]]
   * [[Cardiovascular|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cardiovascular]]
   * [[Cancer|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cancer]]
   * [[CFS/ME|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME]]
@@ -656,6 +658,8 @@ Gut microbiota plays a role in the development of alopecia areata (2017) http://
 Intestinal Dysbiosis and Biotin Deprivation Induce Alopecia through Overgrowth of Lactobacillus murinus in Mice (2017): https://www.cell.com/cell-reports/fulltext/S2211-1247(17)31036-7 - http://sciencenordic.com/pattern-hair-loss-could-be-due-gut-bacteria
 
 Analysis of the gut microbiota in alopecia areata: identification of bacterial biomarkers (Aug 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/jdv.15885
+
+Scalp bacterial shift in Alopecia areata (April 2019): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215206 "Our results highlight, for the first time, the presence of a microbial shift on the scalp of patients suffering from AA"
 
 Upcoming FMT clinical trial for hair loss (Aug 2019, Hong Kong): https://www.belgraviacentre.com/blog/would-you-have-a-poo-transplant-to-regrow-hair-loss
 
