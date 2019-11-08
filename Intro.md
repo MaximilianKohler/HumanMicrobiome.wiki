@@ -1456,6 +1456,8 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 Review, 2018: Fire in the Forest: Adverse Effects of Antibiotics on the Healthy Human Gut Microbiome http://www.ijmedrev.com/article_76662.html "Short-term antibiotic treatment is able to change the richness and diversity of species into a long-term dysbiotic state"
 
+While antibiotic resistance gets all the attention, the damage being done to our host-native microbiomes is arguably as big a threat as climate change, as the damage compounds over generations, and once it's gone you can't get it back. https://archive.ph/eCyB9 - includes the paper "Preserving microbial diversity (Oct 2018)". 
+
 Review, 2018: Antibiotics and the nervous system: More than just the microbes? https://doi.org/10.1016/j.bbi.2018.12.014 "clinical as well as experimental literature, largely neglected through the past decade, has clearly demonstrated that broad classes of antibiotics are neuroactive or neurotoxic. This is true even for some antibiotics that are widely regarded as not absorbed in the intestinal tract"
 
 Review, 2018: Antibiotics and autoimmune and allergy diseases: Causative factor or treatment? https://www.sciencedirect.com/science/article/pii/S1567576918304752 "Antibiotics use in children promotes the development of allergic disorders, whereas antibiotics use in adults seems to ameliorate inflammatory responses and reduce the severity of autoimmune diseases"
