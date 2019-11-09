@@ -35,6 +35,8 @@ More of the Gut in the Lung: How Two Microbiomes Meet in ARDS (2018): https://ww
 
 # Blood microbiome:
 
+Review, May 2019: The Healthy Human Blood Microbiome: Fact or Fiction? https://www.frontiersin.org/articles/10.3389/fcimb.2019.00148/full "A number of studies on the HBM are mired by essential shortcomings, which casts some doubt over the validity of their results, but the notion that a healthy (non-diseased) human blood-microbiome exists cannot simply be discarded"
+
 Even under healthy conditions, human blood contains bacterial DNA capable of triggering host innate immune responses (Hacker et al. 2002; Muruve et al. 2008; Nikkari et al. 2001). https://link.springer.com/article/10.1007%2Fs11357-018-0026-y
 
 Composition and richness of the serum microbiome differ by age and link to systemic inflammation (2018): https://link.springer.com/article/10.1007%2Fs11357-018-0026-y - "In the present study, the analysis performed from whole serum cannot differentiate between microbial DNA fragments and intact microbes."
