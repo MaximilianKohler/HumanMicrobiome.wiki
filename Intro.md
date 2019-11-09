@@ -1299,7 +1299,7 @@ Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 
 Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
 
-The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019
+The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019 "We also observed GM-dependent changes in androgen action in extra-intestinal tissues. Overall, these findings identify the GM as a major regulator of local androgen action in the intestine as well as in other peripheral tissues"
 
 Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
 
