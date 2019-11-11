@@ -13,6 +13,8 @@
 
 "There is much less evidence on the efficacy and safety of prebiotics than probiotics" ([Sept 2019](https://onlinelibrary.wiley.com/doi/full/10.1111/apa.14960)) 
 
+Review, Nov 2019: The effects of inulin on gut microbial composition: a systematic review of evidence from human studies https://link.springer.com/article/10.1007%2Fs10096-019-03721-w "The most consistent change was an increase in Bifidobacterium. However, these in vivo studies did not confirm in vitro experiments as the taxonomic alterations were not associated with increase in short-chain fatty acids levels"
+
 Review: [Oligosaccharides: a boon from nature’s desk](http://amb-express.springeropen.com/articles/10.1186/s13568-016-0253-5) [2016]
 
 Review: [Food Additives and Contaminants \(including antibiotics\): Effects on Human Gut Microbiota](https://link.springer.com/article/10.1007%2Fs13105-017-0564-2) [2017]
