@@ -126,6 +126,8 @@ Early life antibiotic use enhances the pathogenicity of CD4+ T cells during inte
 
 Early-life Antibiotic Use Disrupts Gut Microbiota and Immune System, MS Rat Study Finds. Oral neonatal antibiotic treatment perturbs gut microbiota and aggravates central nervous system autoimmunity in Dark Agouti rats (Jan 2019) https://multiplesclerosisnewstoday.com/2019/02/13/early-life-antibiotic-use-disrupts-gut-microbiota-ms-rat-study/ - https://www.nature.com/articles/s41598-018-37505-7
 
+A Weaning Reaction to Microbiota Is Required for Resistance to Immunopathologies in the Adult (Mar 2019, mice) https://web.archive.org/web/20191112120609/https://old.reddit.com/r/HumanMicrobiome/comments/b3gh0k/a_weaning_reaction_to_microbiota_is_required_for/ "Once the microbiota is destroyed by antibiotics, the immune reaction no longer occurs"
+
 Perinatal antibiotics alter preterm infant EEG and neurobehavior in the Family Nurture Intervention trial (2019): https://doi.org/10.1002/dev.21820 "study examines the effects of perinatal antibiotic exposure on neonatal EEG and attention deficits as measured by the Child Behavior Checklist in 4‐ to 5‐year‐old children who were enrolled in an NICU‐based randomized controlled trial comparing Family Nurture Intervention (FNI) to standard care"
 
 Specific class (penicillins, cephalosporins) of intrapartum antibiotics relates to maturation of the infant gut microbiota: a prospective cohort study (Apr 2019): https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15799 "findings suggest that intrapartum antibiotics alters the developmental trajectory of the infant gut microbiome, and specific antibiotic types may impact community composition, diversity, and keystone immune training taxa"
