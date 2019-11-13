@@ -102,6 +102,8 @@ Currently [the science shows the beneficial microbes are the ones given to us in
 
 Two fungal species cooperate to synthesize an antibiotic that neither produces when grown alone. The antibiotic kills MRSA, as well as the bacteria that cause anthrax and strep throat. (2017): https://www.acsh.org/news/2017/05/01/two-fungal-species-cooperate-synthesize-antibiotic-11215
 
+Flesh-eating infection caused by two microbe strains discovered by doctors. Neither strain of the bacteria was especially dangerous on its own, but combination of both was potentially lethal. (2019) https://www.theguardian.com/science/2019/nov/11/flesh-eating-infection-caused-two-microbe-strains-discovered-by-doctors
+
 We found that the probiotic therapeutic effect was varied across individual mouse even with the same genetic background and consuming the same type of food. The different probiotic efficacy was highly correlated with different microbiome features in each mouse (2018): https://www.biorxiv.org/content/early/2018/06/06/340331
 
 An example of the variability:  I found some probiotics that have really good, powerful benefits for me. Then I added Prescript-Assist and it almost completely negated the affects I was seeing from the others. Another example is that [brewer's yeast](https://www.twinlab.com/product-page/brewers-yeast) seems to only have beneficial affects for me when I take it along with unheated Monterrey Jack cheese *(and same for the cheese)*. And others may have short term benefits *(because they seem to work like a bulldozer/disrupter)* but detriments the longer you take them. 
