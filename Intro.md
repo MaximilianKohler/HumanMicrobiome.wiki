@@ -373,7 +373,9 @@ The makeup of the microbial world in the gut is increasingly recognized as a pot
 
 Gut bacteria at a young age can contribute to multiple sclerosis disease onset and progression (2017): https://www.sciencedaily.com/releases/2017/11/171117115446.htm
 
-Gut bacteria from multiple sclerosis patients modulate human T cells and exacerbate symptoms in mouse models http://www.pnas.org/content/early/2017/09/05/1711235114
+Gut bacteria from multiple sclerosis patients modulate human T cells and exacerbate symptoms in mouse models (2017) http://www.pnas.org/content/early/2017/09/05/1711235114
+
+The microbiota regulates murine inflammatory responses to toxin-induced CNS demyelination but has minimal impact on remyelination (2019) https://www.pnas.org/content/early/2019/11/15/1905787116
 
 Gut microbiota from multiple sclerosis patients enables spontaneous autoimmune encephalomyelitis in mice (2017) http://www.pnas.org/content/early/2017/09/05/1711233114
 
