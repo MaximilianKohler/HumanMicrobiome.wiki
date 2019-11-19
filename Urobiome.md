@@ -3,6 +3,8 @@ http://HumanMicrobiome.info/Urobiome
 
 # Urinary tract & bladder:
 
+Review, 2019: Urobiome: In Sickness and in Health https://www.mdpi.com/2076-2607/7/11/548/htm
+
 Review, 2019: The Urinary Microbiome: Implications in Bladder Cancer Pathogenesis and Therapeutics https://doi.org/10.1016/j.urology.2018.12.034 
 
 Review, 2019: The Microbiome and Genitourinary Cancer: A Collaborative Review https://doi.org/10.1016/j.eururo.2018.12.043 "There is preliminary evidence to implicate the members of the genitourinary microbiota as causative factors or cofactors in genitourinary malignancy. Clinical trials, such as fecal microbiota transplant to increase the efficacy of immunotherapy, are currently underway"
