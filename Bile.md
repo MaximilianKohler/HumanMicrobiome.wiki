@@ -35,7 +35,7 @@ Review, 2017: Interactions between Bacteria and Bile Salts in the Gastrointestin
 
 ## Misc:
 
-**FMT**: Microbial bile salt hydrolases mediate the efficacy of faecal microbiota transplant in the treatment of recurrent Clostridioides difficile infection (Feb 2019): https://gut.bmj.com/content/early/2019/02/11/gutjnl-2018-317842. Other previous studies pointing to fecal transplant success depending on changing bile acid metabolism: [[1](https://www.medpagetoday.com/meetingcoverage/ddw/65141 )][[2](https://www.biorxiv.org/node/41864.full)][[3](https://www.dldjournalonline.com/article/S1590-8658\(19\)30040-4/fulltext)].
+**FMT**: Microbial bile salt hydrolases mediate the efficacy of faecal microbiota transplant in the treatment of recurrent Clostridioides difficile infection (Feb 2019): https://gut.bmj.com/content/early/2019/02/11/gutjnl-2018-317842 - [Video abstract](https://www.youtube.com/watch?v=SlZ1rIh7FrQ). Other previous studies pointing to fecal transplant success depending on changing bile acid metabolism: [[1](https://www.medpagetoday.com/meetingcoverage/ddw/65141 )][[2](https://www.biorxiv.org/node/41864.full)][[3](https://www.dldjournalonline.com/article/S1590-8658\(19\)30040-4/fulltext)].
 
 &#x200B;
 
