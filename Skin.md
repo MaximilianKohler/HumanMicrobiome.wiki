@@ -8,6 +8,8 @@
 
 # General:
 
+Review, 2019: https://www.mdpi.com/2076-2607/7/11/550/htm "In this review, we will discuss the relationship between the gut and skin microbiome and various dermatological diseases including acne, psoriasis, rosacea, and atopic dermatitis. In addition, we will discuss the impact of treatment on the microbiome and the role of probiotics"
+
 Review, 2018: The Gut Microbiome as a Major Regulator of the Gut-Skin Axis: https://www.frontiersin.org/articles/10.3389/fmicb.2018.01459/full 
 
 Review, 2018: The Cutaneous Microbiome and Wounds: New Molecular Targets to Promote Wound Healing http://www.mdpi.com/1422-0067/19/9/2699/htm 
