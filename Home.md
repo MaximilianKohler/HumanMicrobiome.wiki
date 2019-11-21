@@ -280,11 +280,13 @@ http://HumanMicrobiome.info/Probiotics
 
 Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
 
-This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional or 16s commercial testing. 
+This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional, or 16s commercial testing. 
 
 Till mid 2016 they were only able to culture an estimated 1% of gut microbes: https://archive.is/JnStd – http://www.nature.com/nature/journal/v533/n7604/full/nature17645.html 
 
 Only 35 to 65% of molecular species detected by sequencing have representative strains in culture (Apr 2017): http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1320468 
+
+Using advanced metagenomics techniques, researchers have found that conventional culture-based lab tests may misdiagnose as many as half of the microbial causes of diarrheal diseases in children (Nov 2019) https://rh.gatech.edu/news/629100/metagenomics-unlocks-unknowns-diarrheal-disease-cases-children
 
 8/21/2017 Stanford study using shotgun sequencing says we still don't know 99% of human microbes: https://archive.is/wgucb 
 
