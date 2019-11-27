@@ -2,10 +2,10 @@
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
-  * [[Synbiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Synbiotics]]
-  * [[Resistant starch|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Resistant-starch]]
-  * [[SCFAs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#SCFAs]]
-  * [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#FOS-vs-Inulin]]
+* [[Synbiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Synbiotics]]
+* [[Resistant starch|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Resistant-starch]]
+* [[SCFAs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#SCFAs]]
+* [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#FOS-vs-Inulin]]
 * [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Whole-foods--processed]]
 * [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Significant-variation-from-person-to-person]]
 * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Benefits]]
@@ -45,7 +45,7 @@ Fiber Supplements Derived From Sugarcane Stem, Wheat Dextrin and Psyllium Husk H
 
 &#x200B;
 
-### Synbiotics: 
+# Synbiotics: 
 
 [Taking probiotics in the same meal as prebiotics can change the impact of the prebiotic](https://archive.fo/ytICC). 
 
@@ -53,7 +53,7 @@ Fiber Supplements Derived From Sugarcane Stem, Wheat Dextrin and Psyllium Husk H
 
 &#x200B;
 
-### Resistant starch:
+# Resistant starch:
 
 Review, Nov 2019: Resistant starch: impact on the gut microbiome and health https://www.sciencedirect.com/science/article/pii/S0958166919301077 "Microbiome composition is a key determinant of resistant starch outcome. Personalization, matching resistant starch to a microbiome may be needed." 
 
@@ -66,14 +66,14 @@ Article on resistant starch with comparison chart: https://www.precisionnutritio
 General article on resistant starches: http://www.theglobeandmail.com/life/health-and-fitness/health/boost-your-intake-of-resistant-starch-to-help-your-gut-thrive/article33618103 
 
 
-### SCFAs:
+# SCFAs:
 
 The role of short-chain fatty acids (SCFAs) - a group of molecules that result from fermentation of dietary fibers by the gut microbiota. https://fityourself.club/the-role-of-short-chain-fatty-acids-41fa3f14409f
 
 SCFAs are thought to play a key role in increasing the host capacity to harvest excess energy from the diet. SCFAs, however, can exert their effects on the host metabolism via multiple complementary pathways. Metabolic, inflammatory, and neural pathways can be regulated by SCFAs, which can act by sensing nutritional status, thereby maintaining body energy homeostasis (Mar 2019): https://link.springer.com/article/10.1007/s42000-019-00100-0
 
 
-### FOS vs Inulin:
+# FOS vs Inulin:
 
 FOS is a type of inulin. FOS may feed harmful bacteria more than inulin. Plus additional discussion and source for pure inulin: https://archive.fo/kr88w 
 
