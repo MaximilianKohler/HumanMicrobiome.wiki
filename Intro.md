@@ -954,6 +954,8 @@ Low nadir CD4+ T-cell counts predict gut dysbiosis in HIV-1 infection (2018): ht
 
 ## IBD:
 
+Gaps in knowledge and future directions for the use of faecal microbiota transplant in the treatment of inflammatory bowel disease (Nov 2019) https://journals.sagepub.com/doi/10.1177/1756284819891038
+
 Recent Research on Fecal Microbiota Transplantation in Inflammatory Bowel Disease Patients (Q&A with Monika Fischer, MD. Gastroenterol Hepatol, Jan 2019) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6423689/ | Similar one from 2018 with one of the authors: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
 Review, 2018: The role of fecal microbiota transplantation in inflammatory bowel disease. "Despite high heterogenity in all areas of procedure, overall, this review supports a positive effect of FMT on outcome of IBD and FMT was well tolerated for the majority of patients." https://onlinelibrary.wiley.com/doi/abs/10.1111/1751-2980.12603 | Another 2018 review: Current Evidence for the Management of Inflammatory Bowel Diseases Using Fecal Microbiota Transplantation https://link.springer.com/article/10.1007/s11908-018-0627-8
