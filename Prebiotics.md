@@ -2,9 +2,12 @@
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
-* [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
-* [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
-* [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
+  * [[Synbiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Synbiotics]]
+  * [[Resistant starch|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Resistant-starch]]
+  * [[SCFAs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#SCFAs]]
+  * [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#FOS-vs-Inulin]]
+* [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Whole-foods--processed]]
+* [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Significant-variation-from-person-to-person]]
 * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Benefits]]
 * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Detriments]]
 
@@ -21,8 +24,6 @@ Review: [Food Additives and Contaminants \(including antibiotics\): Effects on H
 
 Review: [Impact of Dietary Fibers on Nutrient Management and Detoxification Organs: Gut, Liver, and Kidneys](https://archive.fo/3C49N) [2016]
 
-Review: [Resistant Starch Regulates Gut Microbiota: Structure, Biochemistry and Cell Signalling](https://www.karger.com/Article/FullText/477386) [2017]
-
 Review: [The Critical Roles of Polysaccharides in Gut Microbial Ecology and Physiology](http://www.annualreviews.org/doi/abs/10.1146/annurev-micro-102215-095316) [2017]
 
 Review: [Meeting the diverse requirements of gut microbes through diverse prebiotic compounds](https://s3.amazonaws.com/great-gut-downloads/whitepapers/PrebioticDiversity-Whitepaper.pdf). Isomalto-oligosaccharides, Fructooligosaccharides, Xylooligosaccharides, Galactooligosaccharides, Polyphenols, Pectin, Resistant starch, Guar fiber, Acacia, Aloe. [2017]
@@ -30,25 +31,6 @@ Review: [Meeting the diverse requirements of gut microbes through diverse prebio
 &#x200B;
 
 Chart showing effects of prebiotics from multiple studies (IE: bifidogenic), (2018): https://link.springer.com/article/10.1007%2Fs12325-018-0673-5#Sec4 
-
-
-&#x200B;
-
-**Synbiotics**: [Taking probiotics in the same meal as prebiotics can change the impact of the prebiotic](https://archive.fo/ytICC). 
-
-
-
-&#x200B;
-
-Video visualizing how resistant starch & butyrate beneficially impact the gut and health: https://www.youtube.com/watch?v=NI3KtR3LoqM
-
-Article on resistant starch with comparison chart: https://www.precisionnutrition.com/all-about-resistant-starch
-
-General article on resistant starches: http://www.theglobeandmail.com/life/health-and-fitness/health/boost-your-intake-of-resistant-starch-to-help-your-gut-thrive/article33618103 
-
-The role of short-chain fatty acids (SCFAs) - a group of molecules that result from fermentation of dietary fibers by the gut microbiota.. https://fityourself.club/the-role-of-short-chain-fatty-acids-41fa3f14409f
-
-SCFAs are thought to play a key role in increasing the host capacity to harvest excess energy from the diet. SCFAs, however, can exert their effects on the host metabolism via multiple complementary pathways. Metabolic, inflammatory, and neural pathways can be regulated by SCFAs, which can act by sensing nutritional status, thereby maintaining body energy homeostasis (Mar 2019): https://link.springer.com/article/10.1007/s42000-019-00100-0
 
 Prebiotics (resistant starches specifically) must be accompanied by a high carb diet in order to reap the benefits, and can have detrimental impacts when accompanied by a low carb diet: https://archive.fo/v5FwS
 
@@ -60,7 +42,41 @@ Polish wild mushroom polysaccharides stimulate the growth of Lactobacillus strai
 
 Fiber Supplements Derived From Sugarcane Stem, Wheat Dextrin and Psyllium Husk Have Different In Vitro Effects on the Human Gut Microbiota (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.01618/full
 
-Big List of Synbiotic Foods: https://archive.is/yOHxA 
+
+&#x200B;
+
+### Synbiotics: 
+
+[Taking probiotics in the same meal as prebiotics can change the impact of the prebiotic](https://archive.fo/ytICC). 
+
+
+
+&#x200B;
+
+### Resistant starch:
+
+Review, Nov 2019: Resistant starch: impact on the gut microbiome and health https://www.sciencedirect.com/science/article/pii/S0958166919301077 "Microbiome composition is a key determinant of resistant starch outcome. Personalization, matching resistant starch to a microbiome may be needed." 
+
+Review, Jun 2017: [Resistant Starch Regulates Gut Microbiota: Structure, Biochemistry and Cell Signalling](https://www.karger.com/Article/FullText/477386)
+
+Video visualizing how resistant starch & butyrate beneficially impact the gut and health: https://www.youtube.com/watch?v=NI3KtR3LoqM
+
+Article on resistant starch with comparison chart: https://www.precisionnutrition.com/all-about-resistant-starch
+
+General article on resistant starches: http://www.theglobeandmail.com/life/health-and-fitness/health/boost-your-intake-of-resistant-starch-to-help-your-gut-thrive/article33618103 
+
+
+### SCFAs:
+
+The role of short-chain fatty acids (SCFAs) - a group of molecules that result from fermentation of dietary fibers by the gut microbiota. https://fityourself.club/the-role-of-short-chain-fatty-acids-41fa3f14409f
+
+SCFAs are thought to play a key role in increasing the host capacity to harvest excess energy from the diet. SCFAs, however, can exert their effects on the host metabolism via multiple complementary pathways. Metabolic, inflammatory, and neural pathways can be regulated by SCFAs, which can act by sensing nutritional status, thereby maintaining body energy homeostasis (Mar 2019): https://link.springer.com/article/10.1007/s42000-019-00100-0
+
+
+### FOS vs Inulin:
+
+FOS is a type of inulin. FOS may feed harmful bacteria more than inulin. Plus additional discussion and source for pure inulin: https://archive.fo/kr88w 
+
 
 
 
@@ -76,13 +92,6 @@ Gut microbiota and systemic inflammation changes after bread consumption. System
 Prebiotics found in whole foods such as seaweed^[[1](http://www.tandfonline.com/doi/abs/10.1080/09637486.2017.1309522)], mushrooms^[[1](https://link.springer.com/article/10.1007%2Fs00394-017-1436-9)], and garlic & bananas [[1](https://www.sciencedirect.com/science/article/pii/S0023643817302141)], can be as, or more, powerful than refined versions like Inulin & FOS. 
 
 Anecdotally, in myself, I have no problems with foods high in prebiotics, but purified versions like Inulin/FOS supplements, and blends like [this one (oligo30)](https://www.amazon.com/gp/product/B01B4ZE4LK) trigger a variety of detrimental effects for me. Though Bimuno (GOS) is mostly only beneficial for me. 
-
-
-
-
-# FOS vs Inulin:
-
-FOS is a type of inulin. FOS may feed harmful bacteria more than inulin. Plus additional discussion and source for pure inulin: https://archive.fo/kr88w 
 
 
 
