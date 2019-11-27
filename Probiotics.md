@@ -119,6 +119,8 @@ L. reuteri exacerbates TLR7-dependent lupus in conventional and germ-free mice (
 
 Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
 
+"The amount of Bifidobacterium genus in colorectal tissue is associated with an increased risk of anastomotic leakage after resection for colorectal cancer" (Nov 2019, n=256 humans) https://www.sciencedirect.com/science/article/pii/S0960740419300465 Mucosal cancer-associated microbes and anastomotic leakage after resection of colorectal carcinoma.
+
 Probiotics (multi strain) enhance susceptibility of mice to cryptosporidiosis (2018): https://doi.org/10.1128/AEM.01408-18 
 
 Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
