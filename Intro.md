@@ -779,6 +779,8 @@ Bacteria pill is 'better than statins' in the war on cholesterol, say researcher
 
 A link has been discovered between bacteria in the gut and body weight, triglyceride and good cholesterol levels. Researchers identified 34 specific digestive tract microorganism species that influence weight and lipid metabolism: https://www.sciencedaily.com/releases/2015/09/150910164220.htm 
 
+The intestinal microbiota regulates host cholesterol homeostasis (Nov 2019) https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-019-0715-8 "FMT from humans harboring elevated plasma cholesterol levels to recipient mice induced a phenotype of high plasma cholesterol levels in association with a low hepatic cholesterol synthesis and high intestinal absorption pattern"
+
 
 ---
 
