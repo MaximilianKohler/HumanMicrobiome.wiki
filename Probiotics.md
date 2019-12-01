@@ -298,11 +298,13 @@ Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http:/
 
 ## IBS:
 
-Probiotics appear to be efficacious in IBS, but the magnitude of benefit and the most effective species and strain are uncertain. A systematic review: http://gut.bmj.com/content/59/3/325.short
+Review, Nov 2019: Gut microbiota and the use of probiotics in constipation in children and adolescents: systematic review http://dx.doi.org/10.1590/1984-0462/2020/38/2018123 "8 clinical trials with heterogeneous methodologies were found. 15 strains of probiotics were evaluated and only 1 was analyzed in more than one article. Irregular beneficial effects of probiotics have been demonstrated in some manifestations of constipation. In one clinical trial, a complete control of constipation without the use of laxatives was obtained." - maybe L. casei rhamnosus Lcr35. 
 
-Consumption of a probiotic drink containing L casei, L bulgaricus, and S thermophilus can reduce the incidence of antibiotic associated diarrhoea and C difficile associated diarrhoea. http://www.bmj.com/content/335/7610/80
+Review, 2010: The efficacy of probiotics in the treatment of irritable bowel syndrome: a systematic review http://gut.bmj.com/content/59/3/325.short "Probiotics appear to be efficacious in IBS, but the magnitude of benefit and the most effective species and strain are uncertain"
 
-Multi-species trial shows effective for IBS: http://www.medscape.com/viewarticle/818812_3
+Consumption of a probiotic drink containing L casei, L bulgaricus, and S thermophilus can reduce the incidence of antibiotic associated diarrhoea and C difficile associated diarrhoea (2007) http://www.bmj.com/content/335/7610/80
+
+Multi-species trial shows effective for IBS. A Randomized, Double-blind, Placebo-controlled Trial (2013): http://www.medscape.com/viewarticle/818812_3 - https://onlinelibrary.wiley.com/doi/abs/10.1111/jgh.12322
 
 
 
@@ -311,9 +313,9 @@ Multi-species trial shows effective for IBS: http://www.medscape.com/viewarticle
 
 ## Lactose tolerance:
 
-The prebiotic GOS improved lactose tolerance: http://www.pnas.org/content/114/3/E367.full
+The prebiotic GOS improved lactose tolerance (2017): http://www.pnas.org/content/114/3/E367.full
 
-Lactobacillus rhamnosus GG helps increase tolerance to cow's milk in some children: http://www.medicalnewstoday.com/articles/299817.php 
+Lactobacillus rhamnosus GG helps increase tolerance to cow's milk in some children (2015): http://www.medicalnewstoday.com/articles/299817.php - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4817673/
 
 Lacto-Freedom's Proprietary L. acidophilus strain claims to end lactose intolerance: https://www.lactofreedom.com/about-lacto-freedom - https://www.amazon.com/Manzo-Pharmaceuticals-LLC-Lacto-Freedom-Probiotic/dp/B01HU4YOHS
 
