@@ -372,7 +372,7 @@ Review, June 2019: What is (not) known about the dynamics of the human gut virom
 
 Review, June 2019: Phage Therapy in the Twenty-First Century: Facing the Decline of The Antibiotic Era; Is it Finally Time for The Age of the Phage? https://www.annualreviews.org/doi/10.1146/annurev-micro-090817-062535
 
-Healthy human gut phageome identified (2016): http://www.pnas.org/content/113/37/10400.abstract 
+Healthy human gut phageome identified ([2016](http://www.pnas.org/content/113/37/10400.abstract)), ([2019 comparison with IBD patients](https://www.sciencedirect.com/science/article/abs/pii/S1931312819305335)).
 
 Review, 2017: Phages in the Human Body: http://journal.frontiersin.org/article/10.3389/fmicb.2017.00566/full
 
@@ -390,9 +390,9 @@ Addressing superbug resistance with phage therapy. "The study is significant bec
 
 Great article on the current (Nov 2017) status in the US of the use of phages for fighting an infectious disease: http://www.cidrap.umn.edu/news-perspective/2017/11/save-life-doctors-turn-bacteria-killing-viruses | Another from Nov 2017 about a separate occurrence: https://www.statnews.com/2017/11/28/phage-therapy-mallory-smith/ | Another from Dec 2017: https://motherboard.vice.com/en_us/article/9kdbqa/bacteriophages-phage-therapy-antibiotic-resistant-bacteria (the video on the page has even more). 
 
-Phages are an important component of FMT success [[1](https://archive.is/gY07m)]. 
+Phages are an important component of FMT success [[2016](https://archive.is/gY07m)]. 
 
-Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice: https://www.sciencedaily.com/releases/2015/12/151214130811.htm
+Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice (2015): https://www.sciencedaily.com/releases/2015/12/151214130811.htm
 
 The Virus That Could Cure Alzheimer’s, Parkinson’s, and More: http://www.pbs.org/wgbh/nova/next/body/phage-alzheimers-cure/
 
