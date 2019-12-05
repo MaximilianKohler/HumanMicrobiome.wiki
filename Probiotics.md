@@ -5,6 +5,7 @@
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
 * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mechanisms]]
   * [[Interplay with immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Interplay-with-immune-system]]
+* [[Via rectal enema|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Via-rectal-enema]]
 * [[Harms/safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Harmssafety]]
 * [[Fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Fermented-foods]]
   * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Benefits]]
@@ -98,6 +99,15 @@ The analysis of a wide range of immune factors in faecal samples suggests a modu
 Influence of monostrain and multistrain probiotics on immunity, intestinal ultrastructure and microbiota in experimental dysbiosis (2018, rats): https://www.wageningenacademic.com/doi/abs/10.3920/BM2017.0117
 
 Oral supplementation of B. longum strain BR-108 alters cecal microbiota by stimulating gut immune system in mice. Study demonstrated that the effect of heat-killed BR-108 on the mouse cecal microbiota is similar to that of viable BR-108, most likely due to stimulation of the gut immune system https://archive.fo/QKS0V
+
+
+---
+
+# Via rectal enema:
+
+Randomised clinical trial: the effectiveness of Lactobacillus reuteri ATCC 55730 rectal enema in children with active distal ulcerative colitis (2011, n=31) https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2036.2011.04939.x "effective in improving mucosal inflammation and changing mucosal expression levels of some cytokines involved in the mechanisms of inflammatory bowel disease" - note they did not compare with oral administration. 
+
+
 
 
 ---
