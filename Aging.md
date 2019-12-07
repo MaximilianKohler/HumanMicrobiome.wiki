@@ -79,7 +79,7 @@ Comparative analysis of the gut microbiota in centenarians and young adults show
 
 Age-Associated Changes in Gut Microbiota and Dietary Components Related with the Immune System in Adulthood and Old Age: A Cross-Sectional Study (July 2019) https://www.mdpi.com/2072-6643/11/8/1765/htm
 
-Study Links Gut Microbiome With "Ridiculously Healthy" Aging (2017): https://www.psychologytoday.com/blog/the-athletes-way/201710/study-links-gut-microbiome-ridiculously-healthy-aging
+Study Links Gut Microbiome With "Ridiculously Healthy" Aging (2017): https://www.psychologytoday.com/blog/the-athletes-way/201710/study-links-gut-microbiome-ridiculously-healthy-aging "the gut microbiota of persons in their 20s was distinct from those of other age cohorts. The major differences between groups in the gut microbiota profiles were found before age 20". The Gut Microbiota of Healthy Aged Chinese Is Similar to That of the Healthy Young. 
 
 Gut Microbiota and Extreme Longevity: we provide for the first time the phylogenetic microbiota analysis of semi-supercentenarians, i.e., 105–109 years old, in comparison to adults, elderly, and centenarians (2016): http://www.sciencedirect.com/science/article/pii/S0960982216303384 
 
