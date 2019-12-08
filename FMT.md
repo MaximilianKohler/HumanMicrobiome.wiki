@@ -107,7 +107,7 @@ Check out the video on this page for a good overview of ASU's recent FMT study, 
 The most common/major flaws with FMT studies/procedures are: 
 
 1. Donor criteria not strict enough [[1](https://archive.fo/BoH4X#selection-5543.1-5543.8)][[2](https://www.frontiersin.org/articles/10.3389/fcimb.2019.00002/full)][[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045147/#s5title)][[4](https://www.medrxiv.org/content/10.1101/19000307v1)]. Donors should be under 30 [[1](https://archive.is/7WMoM)][[2](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0163932)][[3](http://HumanMicrobiome.info/aging)], have very limited life time antibiotic exposure (ideally none) [[1](http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics)], athletic & low body fat, and good mental health. Firm [stool consistency](https://www.researchgate.net/publication/322467509/figure/fig2/AS:582324894830603@1515848482921/Bristol-stool-chart.png) seems important too. Typical donor criteria you see is a complete joke. Stuff like "no abx in past 3 months, 18-50 yrs old, no pathogens in stool & blood test". 
-2. Insufficient treatment length. Many studies only do a single infusion, but for many people/conditions you might need to do it daily for 2+ months. 
+2. Insufficient treatment length. Many studies only do a single infusion, but for many people/conditions you might need to do it daily for 2+ months (Eg: ASU autism study). 
 3. Too much oxygen exposure. Blending is quite common and this oxygenates the stool sample. 
 4. Colon-only procedures. The small intestine is very important [[1](https://archive.is/O39RL)], so completely ignoring it is a likely flaw for some conditions [[1](https://archive.fo/UCbFq)]. 
 
@@ -145,6 +145,10 @@ To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or di
 ## Treatment length:
 
 Length is unknown and depends on the condition being treated, procedure quality, and donor quality. For some conditions like IBS, as little as one enema has been reported to be effective. For the recent ASU autism study [[1](https://autism.asu.edu/),[2](http://www.readcube.com/articles/10.1186/s40168-016-0225-7)] daily oral FMTs were done over a period of 10 weeks, and gradual improvements were seen throughout, which suggests that 10 weeks or longer might be necessary in some cases. However, there were many procedure & donor deficiencies in their study, so treatment length should decrease if one is able to rectify those deficiencies. 
+
+For CDI: "A single FMT was needed in 30 (52.6%) patients, 2 FMTs in 16 (28.1%) patients, 3 FMTs in 4 patients (7%), and 4–5 FMTs in 2 (3.5%) patients to achieve clinical cure" (2016) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479393/
+
+
 
 ---
 
