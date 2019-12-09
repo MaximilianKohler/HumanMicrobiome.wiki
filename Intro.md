@@ -1218,6 +1218,16 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 
 
+---
+
+
+
+
+## Pancreas:
+
+Review, Dec 2019: Microbiota in pancreatic health and disease: the next frontier in microbiome research https://www.nature.com/articles/s41575-019-0242-7
+
+Also see http://HumanMicrobiome.info/Cancer#Pancreatic
 
 
 
