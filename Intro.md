@@ -1494,6 +1494,8 @@ Antibiotic Scars Left on the Gut Microbiota from the Stringent Response (2018): 
 
 Pre-transplant recovery of microbiome diversity without recovery of the original microbiome (2018): https://sci-hub.tw/https://www.nature.com/articles/s41409-018-0414-z "our findings suggest that recovery of diversity alone is not an adequate surrogate for microbiome recovery. Microbiota composition and its potential functionality should be considered along with diversity in drawing conclusions from microbiome studies"
 
+**Antifungals** also do collateral damage: Disruption of Intestinal Fungi Leads to Increased Severity of Inflammatory Disease https://news.weill.cornell.edu/news/2016/06/disruption-of-intestinal-fungi-leads-to-increased-severity-of-inflammatory-disease. Immunological Consequences of Intestinal Fungal Dysbiosis (2016). 
+
 Long-term impact of oral vancomycin, ciprofloxacin and metronidazole on the gut microbiota in healthy humans (Nov 2018) https://academic.oup.com/jac/advance-article-abstract/doi/10.1093/jac/dky471/5173727 "combined treatment with broad-spectrum antibiotics has a profound & long-lasting effect on microbiota composition, the consequences of which remain largely unknown"
 
 "expansion of a certain species of house dust fungus (Wallemia mellicola) can occur in the intestines of mice after they are treated with antibiotics and exposed to the fungus. By contrast, mice with an intact and healthy intestinal microbiota resist this expansion. After expansion of this fungal population, the mice are more prone to develop asthma-like inflammation in their lungs when exposed to allergens" https://www.eurekalert.org/pub_releases/2018-09/p-gfe091318.php
