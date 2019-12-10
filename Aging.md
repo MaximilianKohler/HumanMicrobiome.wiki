@@ -36,9 +36,11 @@ Review, 2016: Gut Bifidobacteria Populations in Human Health and Aging: http://j
 
 ## General:
 
+Faecal microbiota transplant from aged donor mice into young recipients affects spatial learning and memory (Dec 2019, mice) https://www.biorxiv.org/content/10.1101/866459v1 "FMT from aged donors led to impaired spatial learning and memory in adult recipients; modulated the expression of a variety of proteins implicated in maintenance of synaptic plasticity and neurotransmission in the hippocampus of adult recipients. Microglia cells of the hippocampus fimbria acquired an ageing-like phenotype. We conclude that the age-associated alteration of the gut microbiota contributes to the decline of key functions of the CNS through the modulation of hippocampal synaptic plasticity-related proteins."
+
 Functional microbiome deficits associated with ageing: Chronological age threshold (Nov 2019, n=83) https://onlinelibrary.wiley.com/doi/10.1111/acel.13063 "synthesis of proteins involved in tryptophan and indole production and the faecal concentrations of these metabolites are directly correlated and progressively decrease with age. An age threshold for a 50% decrease is observed ca. 11–31 years old, and a greater than 90% reduction is observed from the ages of 34–54 years"
 
-Age‐related changes in the gut microbiota influence systemic inflammation and stroke outcome [May 2018]. https://doi.org/10.1002/ana.25250 Aged biome increased the levels of systemic proinflammatory cytokines. We conclude that the gut microbiota can be modified to positively impact outcomes from age‐related diseases. 
+Age‐related changes in the gut microbiota influence systemic inflammation and stroke outcome (May 2018). https://doi.org/10.1002/ana.25250 Aged biome increased the levels of systemic proinflammatory cytokines. We conclude that the gut microbiota can be modified to positively impact outcomes from age‐related diseases. 
 
 Suppression of the gut microbiome ameliorates age-related arterial dysfunction and oxidative stress in mice (Feb 2019): https://doi.org/10.1113/JP277336
 
