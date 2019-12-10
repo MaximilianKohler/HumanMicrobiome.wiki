@@ -36,7 +36,7 @@ Recent (7-22-2016) study that refutes the claim that probiotics have no affect o
 
 "The probiotic treatment significantly altered the fecal microbiota, but taxonomic analyses showed no direct association between ingestion of probiotic bacteria and their abundance in fecal microbiota. These results suggest that probiotics indirectly alter the intestinal microenvironment" (2018): https://www.biorxiv.org/content/biorxiv/early/2018/04/20/304956.full.pdf
 
-Even **heat-killed** bacteria can have an impact [[1](https://archive.fo/QKS0V)][[2](https://doi.org/10.1039/C8FO00968F)][[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6001785/)][[4](https://doi.org/10.1016/j.brainres.2019.01.025)][[5](https://www.frontiersin.org/articles/10.3389/fvets.2019.00026/full)][[6](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1750-3841.2010.01787.x)][[6](https://medicalxpress.com/news/2019-12-dead-probiotic-strain-shown-aging-related.html)]. 
+Even **heat-killed** bacteria can have an impact [[1](https://archive.fo/QKS0V)][[2](https://doi.org/10.1039/C8FO00968F)][[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6001785/)][[4](https://doi.org/10.1016/j.brainres.2019.01.025)][[5](https://www.frontiersin.org/articles/10.3389/fvets.2019.00026/full)][[6](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1750-3841.2010.01787.x)][[7](https://medicalxpress.com/news/2019-12-dead-probiotic-strain-shown-aging-related.html)]. 
 
 2017 update to the 2015 Yale probiotic workshop: https://doi.org/10.1016/j.gtc.2017.09.011
 
