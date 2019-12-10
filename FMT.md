@@ -264,6 +264,14 @@ You can shovel the whole stool into the syringe without any dilution. You may ha
 
 Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
 
+Another method is to snip the corner off the bag:
+
+[[ https://glasair-owners.com/wp-content/uploads/2017/10/ziploc-bag-corner.jpg | height = 300px ]]
+
+And squeeze into capsules similar to how you apply frosting:
+
+[[ https://www.lifeasastrawberry.com/wp-content/uploads/2013/07/IMG_3201-650x379.jpg | height = 300px ]]
+
 If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
 
 &#x200B;
