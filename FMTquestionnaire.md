@@ -77,6 +77,10 @@ Vaginal birth or c-section?
 
 Health status/fitness of self? Including physical fitness, body fat percentage, muscular, thin, toned, etc.. Do you play any sport? Lift weights? How often? College, semi-pro, pro? 
 
+BMI calculator: https://www.nhlbi.nih.gov/health/educational/lose_wt/BMI/bmi-m.htm
+
+Body fat percentage chart/images: http://www.gll-getalife.com/get-ripped/whats-my-body-fat
+
 Health status/fitness of parents and siblings?
 
 Any diseases or illnesses that run in the family (Alzheimer's, cancers, depression/suicide, heart failure, etc.)? If parents have health problems, at what ages did they develop?
@@ -153,6 +157,10 @@ Breast fed? For how long?
 Vaginal birth or c-section?
 
 Health status/fitness of self? Including physical fitness, body fat percentage, etc..
+
+BMI calculator: https://www.nhlbi.nih.gov/health/educational/lose_wt/BMI/bmi-m.htm
+
+Body fat percentage chart/images: http://www.gll-getalife.com/get-ripped/whats-my-body-fat
 
 Health status of siblings?
 
