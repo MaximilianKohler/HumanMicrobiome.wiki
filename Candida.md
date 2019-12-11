@@ -51,6 +51,8 @@ So candida overgrowth is a symptom of gut dysbiosis and gut dysbiosis is fixed v
 
 # Probiotics: 
 
+Probiotic yeast may offer an effective treatment for drug-resistant fungal infections. Study shows that yeasts derived from food are effective in preventing infections and reducing the virulence of several Candida species https://www.eurekalert.org/pub_releases/2019-12/wpi-pym121019.php. Probiotic Yeasts Inhibit Virulence of Non-albicans Candida Species (Oct 2019).
+
 Inhibition of Candida albicans morphogenesis by chitinase from Lactobacillus rhamnosus GG (Feb 2019): https://www.nature.com/articles/s41598-019-39625-0 "we found that the closely related taxa L. rhamnosus, L. casei and L. paracasei showed stronger activity against Candida hyphae formation compared to other Lactobacillus species tested"
 
 2018: https://cfsremission.com/2018/05/28/candida-and-probiotics/ <br>
