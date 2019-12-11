@@ -259,7 +259,9 @@ http://HumanMicrobiome.info/Prebiotics
 
 Contribution of fungal microbiome to intestinal physiology, early-life immune development and mucosal inflammation in mice (Oct 2019) https://www.biorxiv.org/content/10.1101/819979v1.abstract "Our results demonstrate a dominant ecological and physiological role of bacteria in gut microbiomes, but highlight fungi as an ecological factor shaping the assembly of the bacterial community and a direct capacity to impact immune system and modulate disease susceptibility"
 
-https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&restrict_sr=on
+Probiotic yeast may offer an effective treatment for drug-resistant fungal infections. Study shows that yeasts derived from food are effective in preventing infections and reducing the virulence of several Candida species https://www.eurekalert.org/pub_releases/2019-12/wpi-pym121019.php. Probiotic Yeasts Inhibit Virulence of Non-albicans Candida Species (Oct 2019). 
+
+More at: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Fungus%27&sort=new&restrict_sr=on
 
 ## Candida:
 
