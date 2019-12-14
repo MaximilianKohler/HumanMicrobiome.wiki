@@ -949,6 +949,7 @@ Gut microbiota associated with HIV infection is significantly enriched in bacter
 
 Low nadir CD4+ T-cell counts predict gut dysbiosis in HIV-1 infection (2018): https://doi.org/10.1038/s41385-018-0083-7 "low nadir CD4+ T-cell counts, rather than HIV-1 serostatus per se, predict the presence of gut dysbiosis in HIV-1 infected subjects. Such dysbiosis does not display obvious HIV-specific features; instead, it shares many similarities with other diseases featuring gut inflammation" 
 
+Extracellular vesicles from symbiotic vaginal lactobacilli inhibit HIV-1 infection of human tissues (Dec 2019, ex vivo) https://naturemicrobiologycommunity.nature.com/users/337647-rogers-nahui-palomino/posts/57452-extracellular-vesicles-from-symbiotic-vaginal-lactobacilli-inhibit-hiv-1-infection-of-human-tissues
 
 
 ---
