@@ -316,7 +316,9 @@ Using advanced metagenomics techniques, researchers have found that conventional
 
 2/27/2019: "Current gold standard sequencing procedures do not permit the determination of taxa abundances per gram of stool, but only provide proportional information on the fraction of the microbiota belonging to a particular genus in the sequenced library. Changes in total microbial density in faecal samples might be a key feature of a dysbiotic ecosystem and therefore a crucial element in microbiome-based diagnostics. Amplicon sequencing provides no information on metabolic potential, and library preparation biases exaggerate the relative abundance of dominant taxa" https://www.tandfonline.com/doi/full/10.1080/17843286.2019.1583782
 
-"It's not enough to study the composition, or the increase or decrease of a species. We also have to understand how the microbiota sense us, and how they change their 'behavior' accordingly." https://www.eurekalert.org/pub_releases/2019-05/asfm-hsb051019.php
+"It's not enough to study the composition, or the increase or decrease of a species. We also have to understand how the microbiota sense us, and how they change their 'behavior' accordingly." (May 2019) https://www.eurekalert.org/pub_releases/2019-05/asfm-hsb051019.php
+
+8/14/2019: Research conducted by scientists from Harvard Medical School and Joslin Diabetes Center uncovered a "staggering microbial gene diversity". More than half of the bacterial genes examined occurred only once (called “singletons”) and were specific to each individual https://hms.harvard.edu/news/microbial-fingerprinting
 
 Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)][[4](https://link.springer.com/article/10.1186/s13059-019-1843-8)]. 
 
