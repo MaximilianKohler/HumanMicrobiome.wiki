@@ -132,6 +132,9 @@ Microbiota promotes systemic T-cell survival through suppression of an apoptotic
 
 # Vaccines:
 
+Rectal Microbiome Composition Correlates with Humoral Immunity to HIV-1 in Vaccinated Rhesus Macaques (Dec 2019) https://www.eurekalert.org/pub_releases/2019-12/uoc--rmi121219.php - Specific genus decreased after vaccination, and higher levels of certain genus were correlated with weaker or stronger immune responses. 
+
+
 ## Gut microbiome influence on vaccines:
 
 Review, 2018: The influence of the intestinal microbiome on vaccine responses https://www.sciencedirect.com/science/article/pii/S0264410X18305632
@@ -141,8 +144,6 @@ Review, 2018: Role of nutrition, infection, and the microbiota in the efficacy o
 Review, 2018: The Significance of the Intestinal Microbiome for Vaccinology: From Correlations to Therapeutic Applications https://link.springer.com/article/10.1007%2Fs40265-018-0941-3
 
 Review, 2018: The potential of the microbiota to influence vaccine responses. "emerging evidence [...] suggests that the gut microbiome plays a key role in shaping systemic immune responses to both orally and parenterally administered vaccines" http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R - via sci-hub: https://sci-hub.cc/http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R
-
-Rectal Microbiome Composition Correlates with Humoral Immunity to HIV-1 in Vaccinated Rhesus Macaques (Dec 2019) https://www.eurekalert.org/pub_releases/2019-12/uoc--rmi121219.php
 
 Gut Microbes Boost Flu Vaccine’s Success: Clinical Trial. Antibiotics-driven gut microbiome perturbation alters immunity to vaccines in humans (Sep 2019) https://www.the-scientist.com/news-opinion/gut-microbes-boost-flu-vaccines-success--clinical-trial-66391
 
