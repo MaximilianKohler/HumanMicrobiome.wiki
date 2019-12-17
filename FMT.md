@@ -29,6 +29,7 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 * [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
 * [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#SIBO]]
 * [[FMT Clinics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#FMT-Clinics]]
+* [[Experiences|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Experiences]]
 
 
 
@@ -54,7 +55,7 @@ If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/site
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
-Thepowerofpoop.com recommends [Direct Labs](https://thepowerofpoop.com/epatients/fecal-transplant-pathology-tests/) - the "Labs for Fecal Diversity Tests Only" aren't that useful in my opinion (see the "[testing](http://HumanMicrobiome.info#Testing)" section of this wiki). The "[Comprehensive Digestive Stool Analysis](https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx) 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful directlabs test. 
+Thepowerofpoop.com recommends [Direct Labs](https://web.archive.org/web/20161129063110/https://thepowerofpoop.com/epatients/fecal-transplant-pathology-tests/) - the "Labs for Fecal Diversity Tests Only" aren't that useful in my opinion (see the "[testing](http://HumanMicrobiome.info#Testing)" section of this wiki). The "[Comprehensive Digestive Stool Analysis](https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx) 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful directlabs test. 
 
 
 
@@ -518,14 +519,14 @@ Article covering researcher Lauren Petersen, who cured herself of post-lyme illn
 
 Article covering a clinic in Tampa Florida that helps people do FMT for conditions other than c.diff. They also cover the ASU autism study, safety, and more: https://www.buzzfeed.com/nidhisubbaraman/inside-tampa-fecal-transplant-clinic
 
-Powerofpoop success stories: http://thepowerofpoop.com/fecal-transplant-success-stories
+
 
 
 ---
 
 ## SIBO:
 
-Some claim using quick release capsules can cause SIBO [[1](http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant?page=5)][[2](http://thepowerofpoop.com/epatients/fecal-transplant-instructions/how-to-make-fecal-transplant-capsules/)]. But it's more likely due to inadequate donor screening/selection. Top-down methods that empty into the stomach or small intestine are common/standard in all types of official and experimental FMT practice, and there is no evidence that they cause or worsen "SIBO". 
+Some claim using quick release capsules can cause SIBO [[1](http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant?page=5)][[2](https://web.archive.org/web/20160319035656/http://thepowerofpoop.com/epatients/fecal-transplant-instructions/how-to-make-fecal-transplant-capsules/)]. But it's more likely due to inadequate donor screening/selection. Top-down methods that empty into the stomach or small intestine are common/standard in all types of official and experimental FMT practice, and there is no evidence that they cause or worsen "SIBO". 
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
@@ -558,7 +559,7 @@ Providers & trials (US & worldwide): http://thefecaltransplantfoundation.org/pro
 
 List of doctors in the US who do FMT: https://mygijourney.org/c-diff-help/
 
-http://thepowerofpoop.com/epatients/where-to-get-fecal-transplant/
+https://web.archive.org/web/20170515194927/http://thepowerofpoop.com/epatients/where-to-get-fecal-transplant - some entries are outdated/undependable/no longer offering assistance with FMT. 
 
 OpenBiome (stool bank - c.diff only, you can use their site to find doctors): http://slice.mit.edu/2015/10/29/podcast-gross-science/ – http://www.openbiome.org/ | Analysis of OpenBiome's safety and efficacy (2018): https://archive.fo/qBk8g | 2019 follow up showing Openbiome donors are causing IBS in patients: https://archive.fo/eIm25 
 
@@ -672,7 +673,7 @@ I emailed them about their procedure & donor quality and they wouldn't provide i
 
 From the Buzzfeed article it seems like they have one or more low quality donors, and possibly one or more high quality donors. 
 
-This interview has some info: http://thepowerofpoop.com/interview-with-fecal-transplant-doctor/ - I found their stated donor criteria laughable. 
+This interview has some info: https://web.archive.org/web/20140329071536/http://thepowerofpoop.com/interview-with-fecal-transplant-doctor/ - I found their stated donor criteria laughable. 
 
 12/18/2017: Horrible experience, and other info: https://archive.is/SSk2i
 
@@ -740,7 +741,7 @@ http://newberymedicine.com/faqs/
 
 I emailed them about their procedure & donor quality and they wouldn't provide info. 11/25/2017
 
-This interview has some info: http://thepowerofpoop.com/interview-dr-silvio-najt/ - looks like they have a preference for fresh stool, which is good, but they said they're building a frozen bank. And not enough info about donor selection. 
+This interview has some info: https://web.archive.org/web/20161103183641/http://thepowerofpoop.com/interview-dr-silvio-najt/ - looks like they have a preference for fresh stool, which is good, but they said they're building a frozen bank. And not enough info about donor selection. 
 
 This guy is doing FMT at Newbery for Ulcerative Colitis: https://medium.com/@scottsundvor
 
@@ -783,7 +784,20 @@ It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) 
 
 ---
 
+# Experiences:
+
+Experiences from clinics only: https://old.reddit.com/r/FMTClinics/
+
+A variety of success stories: https://old.reddit.com/r/fmt/search?sort=new&restrict_sr=on&q=flair%3ASuccess%2BStory%2B%F0%9F%8E%89
+
+Success stories on thepowerofpoop.com: https://web.archive.org/web/20170201034115/http://thepowerofpoop.com/fecal-transplant-success-stories/
 
 
-[Thepowerofpoop.com](http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section on this page). Haven't vetted their whole site. Looks like the site went down early 2019. You might be able to use archive.org to see old pages. 
+
+
+&#x200B;
+
+---
+
+[Thepowerofpoop.com](https://web.archive.org/web/20170131193538/http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section on this page). Haven't vetted their whole site. Looks like the site went down early 2019. You can use archive.org to see old pages. 
 
