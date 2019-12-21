@@ -1053,11 +1053,21 @@ https://archive.fo/eMV7m
 
 &#x200B;
 
-A Review of Microbiota and Irritable Bowel Syndrome: Future in Therapies (2018). Summary of dysbiosis findings in IBS (Table 1): https://link.springer.com/article/10.1007%2Fs12325-018-0673-5#Sec3 - "There is growing evidence indicating that fermentable oligosaccharides, disaccharides, monosaccharides and polyols (FODMAPs) may result in bloating, pain and other IBS symptoms in approximately 70% of IBS patients" 
+### FMT for IBS:
+
+Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/early/2019/12/18/gutjnl-2019-319630 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" 
+
+Faecal microbiota transplantation versus placebo for moderate-to-severe irritable bowel syndrome: a double-blind, randomised, placebo-controlled, parallel-group, single-centre trial (2018): https://archive.fo/YDfsm
 
 The kinetics of gut microbial community composition in patients with irritable bowel syndrome following fecal microbiota transplantation (Nov 2018). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0194904 "Patients’ microbiota profiles became more-or-less similar to donors. Questionnaire scores were significantly improved at all time points following FMT"
 
-Faecal microbiota transplantation versus placebo for moderate-to-severe irritable bowel syndrome: a double-blind, randomised, placebo-controlled, parallel-group, single-centre trial (2018): https://archive.fo/YDfsm
+Fecal transplants from humans with irritable bowel syndrome and anxiety into mice lead to similar symptoms and anxiety-like behavior in the rodents, researchers report (2017): https://archive.fo/cbQBn
+
+Fecal microbiota transplantation in patients with slow-transit constipation: A randomized, clinical trial. (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291446/
+
+&#x200B;
+
+A Review of Microbiota and Irritable Bowel Syndrome: Future in Therapies (2018). Summary of dysbiosis findings in IBS (Table 1): https://link.springer.com/article/10.1007%2Fs12325-018-0673-5#Sec3 - "There is growing evidence indicating that fermentable oligosaccharides, disaccharides, monosaccharides and polyols (FODMAPs) may result in bloating, pain and other IBS symptoms in approximately 70% of IBS patients" 
 
 Altered Molecular Signature of Intestinal Microbiota in Irritable Bowel Syndrome Patients Compared with Healthy Controls: a Systematic Review and Meta-analysis (2017): http://dx.doi.org/10.1016/j.dld.2017.01.142 - http://www.sciencedirect.com/science/article/pii/S1590865817301469 | Another 2019 systematic review: https://doi.org/10.1053/j.gastro.2019.03.049
 
@@ -1068,10 +1078,6 @@ Review, 2017: We highlight the known effects of gut microbiota on mechanisms imp
 Identification of Gut Microbiota and Metabolites Signature in Patients With Irritable Bowel Syndrome (Oct 2019) https://www.frontiersin.org/articles/10.3389/fcimb.2019.00346/full
 
 Identification of an Intestinal Microbiota Signature Associated With Severity of Irritable Bowel Syndrome (2017):  http://www.gastrojournal.org/article/S0016-5085(16)35174-5/fulltext 
-
-Fecal transplants from humans with irritable bowel syndrome and anxiety into mice lead to similar symptoms and anxiety-like behavior in the rodents, researchers report (2017): https://archive.fo/cbQBn
-
-Fecal microbiota transplantation in patients with slow-transit constipation: A randomized, clinical trial. (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291446/
 
 Up to 50% of cases of chronic diahrrea/IBS-D is Bile Acid Malabsorption: https://archive.is/pfH3P - and bile acid absorption & metabolism is mediated by gut microbes:  http://HumanMicrobiome.info/Bile
 
