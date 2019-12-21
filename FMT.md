@@ -24,6 +24,9 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
   * [[Lower route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#lower-route]]
 * [[Scientific info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Scientific-info]]
   * [[Methodology/procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Methodologyprocedure]]
+    * [[Freezing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Freezing]]
+    * [[Dose|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Dose]]
+    * [[Frequency|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Frequency]]
   * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
   * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
 * [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
@@ -399,6 +402,8 @@ Purified fecal matter had lower rates of adverse events vs crude fecal matter. N
 &#x200B;
 
 Increasing the Dose and/or Repeating Faecal Microbiota Transplantation (FMT) Increases the Response in Patients with Irritable Bowel Syndrome (IBS) (June 2019) https://www.mdpi.com/2072-6643/11/6/1415/htm
+
+Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/early/2019/12/18/gutjnl-2019-319630 "89% response rate in patients who received **60g FMT**. The response to FMT increased with the dose (30g vs 60g). The use of a superdonor is necessary for successful FMT"
 
 
 
