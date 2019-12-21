@@ -1342,6 +1342,8 @@ Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In 
 
 Researchers find, correct a cause of rhino infertility. Gut microbes in the female southern white rhino metabolize phytoestrogens, estrogenlike plant compounds, in a way that reduces fertility (Apr 2019) https://www.gazettextra.com/news/nation_world/researchers-find-correct-a-cause-of-rhino-infertility/article_4f99d9e8-f949-516a-a39f-52e101e60ab6.html
 
+In humans, eradicating H. pylori affects the regulation of two hormones produced in the stomach and involved in energy balance, ghrelin and leptin (2011) https://www.nature.com/articles/476393a - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2435636/
+
 
 ---
 
