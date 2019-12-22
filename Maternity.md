@@ -64,7 +64,7 @@ Early infancy is a window during which gut microbiota may shape food allergy out
 
 Newborn Gut Microbiome Predicts Later Allergy and Asthma [[1](https://scienceblog.com/487931/newborn-gut-microbiome-predicts-later-allergy-asthma-study-finds/)].
 
-Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease"
+Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease. The risk was lowest for sulfonamides and highest for penicillin"
 
 See also:
 
@@ -93,7 +93,7 @@ Maternal antimicrobial use at delivery has a stronger impact than mode of delive
 
 "Our results suggest that infants inherit the legacy of past antibiotic consumption of their mothers via transmission of genes" Maternal gut and breast milk microbiota affect infant gut antibiotic resistome and mobile genetic elements (2018): https://doi.org/10.1038/s41467-018-06393-w
 
-Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease"
+Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease. The risk was lowest for sulfonamides and highest for penicillin"
 
 Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
 
