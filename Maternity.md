@@ -1,6 +1,3 @@
-Inspired by [previous ones on alcohol and cannabis](https://archive.fo/RLBFT).
-
----
 
 # Summary: 
 
@@ -8,7 +5,7 @@ The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the pa
 
 Paywalls can be bypassed with http://sci-hub.tw 
 
-Main list at http://HumanMicrobiome.wiki/Intro
+Main list at http://HumanMicrobiome.info/Intro
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
