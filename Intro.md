@@ -407,6 +407,8 @@ Review, 2018: Can the gut be the missing piece in uncovering PD pathogenesis? ht
 
 Review, 2017: Microbes Tickling Your Tummy: the Importance of the Gut-Brain Axis in Parkinson’s Disease https://link.springer.com/article/10.1007%2Fs40473-017-0129-2
 
+Chinese case report of patient with Parkinsons and constipation, both of which improved after FMT: https://journals.lww.com/md-journal/fulltext/2019/06280/Fecal_microbiota_transplantation_to_treat.56.aspx Fecal microbiota transplantation to treat Parkinson's disease with constipation (Jun 2019). 
+
 There's Mounting Evidence That Parkinson's Starts in The Gut - Not The Brain (Mar 2019): https://www.sciencealert.com/there-s-mounting-evidence-that-parkinson-s-starts-in-the-gut-not-the-brain
 
 Does Parkinson’s Begin in the Gut? A growing body of evidence links the neurodegenerative disease to the gastrointestinal tract, opening new possibilities for treatment (May 2018): https://www.scientificamerican.com/article/does-parkinsons-begin-in-the-gut/
@@ -421,9 +423,9 @@ A gut-brain link for Parkinson’s gets a closer look. The misfolded proteins ma
 
 Transplantation of fecal microbiota, from normal mice on Fasting Mimicking Diet (FMD) to antibiotic-pretreated Parkinson’s Disease (PD) mice increased dopamine levels in the recipient PD mice, suggesting that gut microbiota contributed to the neuroprotection of FMD for PD (Feb 2019) https://link.springer.com/article/10.1007%2Fs13311-019-00719-2 Neuroprotection of Fasting Mimicking Diet on MPTP-Induced Parkinson’s Disease Mice via Gut Microbiota and Metabolites.
 
-Parkinsons disease and bacteriophages as its overlooked contributors (2018): https://www.nature.com/articles/s41598-018-29173-4
-
 Neuroprotective effects of fecal microbiota transplantation on MPTP-induced Parkinson’s disease mice: Gut microbiota, glial reaction and TLR4/TNF-α signaling pathway (2018): https://www.sciencedirect.com/science/article/pii/S0889159118300175
+
+Parkinsons disease and bacteriophages as its overlooked contributors (2018): https://www.nature.com/articles/s41598-018-29173-4
 
 A specific gut bacterium directly induces PD symptoms and dopaminergic neuronal damage in the mouse brain (2018): https://www.nature.com/articles/s41598-018-19646-x
 
