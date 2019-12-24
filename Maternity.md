@@ -300,6 +300,8 @@ Women who have C-sections are no more likely to have children who develop obesit
 
 # Probiotics:
 
+Systematic review, Dec 2019: Effect of Probiotic Supplementation in Pregnant Women: A Meta-analysis of Randomized Controlled Trials https://archive.ph/Y2Ovv - some probiotics were helpful for some people/conditions, but not others.
+
 Systematic review, April 2019: Probiotics improve glucose and lipid metabolism in pregnant women: a meta-analysis http://atm.amegroups.com/article/view/24145/23100
 
 Systematic review, Feb 2019: Probiotics for Preterm Infants - A Systematic Review of Indian Randomized Controlled Trials https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3337888 "We included nine RCTs and a total of 1514 preterm infants. We found a 42% reduction in mortality, 69% reduction in the incidence of definite necrotizing enterocolitis (NEC) and 44% reduction in the rate of late onset sepsis (LOS) in the probiotic group compared to the control group. Significant reduction in the time to full enteral feeds and duration of hospitalization was noted in the probiotic group. Strain selection essential for further research"
