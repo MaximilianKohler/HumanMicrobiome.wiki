@@ -472,6 +472,8 @@ He Got Schizophrenia. He Got Cancer. And Then He Got Cured. (2018): https://www.
 
 Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): https://www.eurekalert.org/pub_releases/2019-03/ncsu-csb031819.php - https://doi.org/10.1177/1179573519832014
 
+Case report: FMT success for curing bipolar (2019, Jane Dudley) https://mailchi.mp/d9cd395d592e/still-symptom-free-after-fmt-fecal-microbiota-transplant
+
 
 
 ---
