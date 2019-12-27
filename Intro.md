@@ -1505,6 +1505,8 @@ Antibiotic Scars Left on the Gut Microbiota from the Stringent Response (2018): 
 
 "Alterations to microbial metabolic capacity occurred following antimicrobial exposure even in participants without substantial taxonomic disruption. Our findings suggest that metabolic potential is an important consideration for complete assessment of antimicrobial impact on the microbiome" (2018): https://msphere.asm.org/content/3/6/e00588-18
 
+"We find that antibiotics can drive rapid shifts in the genetic composition of individual species. Interestingly, genetic changes frequently occur in species without obvious changes in relative species abundance, emphasizing the importance of monitoring diversity below the species level" (2019) https://www.biorxiv.org/content/10.1101/2019.12.21.886093v1
+
 Pre-transplant recovery of microbiome diversity without recovery of the original microbiome (2018): https://sci-hub.tw/https://www.nature.com/articles/s41409-018-0414-z "our findings suggest that recovery of diversity alone is not an adequate surrogate for microbiome recovery. Microbiota composition and its potential functionality should be considered along with diversity in drawing conclusions from microbiome studies"
 
 **Antifungals** also do collateral damage: Disruption of Intestinal Fungi Leads to Increased Severity of Inflammatory Disease https://news.weill.cornell.edu/news/2016/06/disruption-of-intestinal-fungi-leads-to-increased-severity-of-inflammatory-disease. Immunological Consequences of Intestinal Fungal Dysbiosis (2016). 
