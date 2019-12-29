@@ -429,7 +429,7 @@ One UC/IBD study showed "Stool from one donor appeared to do much better than fr
 
 Supporting evidence for [young](http://HumanMicrobiome.info/aging) **athletes being better donors**: 
 
-[Athletes have higher diversity](http://gut.bmj.com/content/63/12/1913.long), and their gut microbiome [differs at the functional metabolic level](http://gut.bmj.com/content/early/2017/03/29/gutjnl-2016-313627). There is a direct connection with the mitochondria [[1](https://www.the-scientist.com/the-literature/mitochondria-play-an-unexpected-role-in-killing-bacteria-65246)][[2](https://stke.sciencemag.org/content/12/588/eaaw3159)]. 
+[Athletes have higher diversity](http://gut.bmj.com/content/63/12/1913.long), and their gut microbiome [differs at the functional metabolic level](http://gut.bmj.com/content/early/2017/03/29/gutjnl-2016-313627). There is a direct connection with the mitochondria [[1](https://www.the-scientist.com/the-literature/mitochondria-play-an-unexpected-role-in-killing-bacteria-65246)][[2](https://stke.sciencemag.org/content/12/588/eaaw3159)]. Differences in professional martial arts athletes between different competition levels ([Dec 2019](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226240)). 
 
 Cardiorespiratory fitness is correlated with increased microbial diversity[[1](http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0189-7)][[2](https://link.springer.com/article/10.1007%2Fs00520-016-3568-5)][[3](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171352)]. Gut Microbiota Composition is Related to Cardiorespiratory Fitness [[1](https://journals.humankinetics.com/doi/abs/10.1123/ijsnem.2018-0024)][[2](https://doi.org/10.1113/EP087404)]. 
 
