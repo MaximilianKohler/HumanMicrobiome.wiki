@@ -187,6 +187,8 @@ Two documented cases of aspiration pneumonia occurred during upper gastrointesti
 
 For IBD: "My colleagues and I have now followed a small number of IBD patients undergoing FMT over 4 years, and no safety concerns have been found" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
+Long-term impact of fecal transplantation in healthy volunteers (Dec 2019, n=3, 15 capsules 2 days in a row, 22g total) "one volunteer developed a fever (102F), with shivers and tachycardia of 102 per minute on the day after administration" https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-019-1689-y - Comment/opinion: these are very common symptoms after FMT, and not a major concern. 
+
 
 &#x200B;
 
