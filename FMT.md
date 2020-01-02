@@ -18,6 +18,7 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
   * [[Treatment length|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Treatment-length]]
   * [[Upper vs lower routes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-vs-lower-routes]]
+    * [[Regarding safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Regarding-safety]]
   * [[Before the procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#before-the-procedure]]
   * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
   * [[Upper route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-route]]
