@@ -38,7 +38,7 @@ Citations & more info: http://HumanMicrobiome.info/Probiotics
 
 # Intro:
 
-What's effective for someone is going to vary between person to person because it depends on the current microbes that are in each person's gut. You sort of have to try a wide variety of products and see which one works for you. Though the following information should help narrow it down. People who have taken certain antibiotics or a lot of antibiotics will likely benefit from the same probiotics *(probably human-derived ones, since that's what the abx kills off)*.
+What's effective for someone is going to vary between person to person because it depends on the current microbes that are in each person's gut. You sort of have to try a wide variety of products and see which one works for you. Though the following information should help narrow it down. People who have taken certain antibiotics or a lot of antibiotics will likely benefit from the same probiotics *(probably human-sourced ones, since that's what the abx kills off)*.
 
 
 
@@ -50,7 +50,7 @@ Unfortunately, less than 1% of Amazon reviewers actually say whether a product h
 
 
 
-[One of the most important factors seems to be whether a probiotic is **human-derived or food-derived**](https://www.researchgate.net/publication/288067379_Selection_criteria_for_probiotics_A_review). Human-derived strains seem to have the widest range of benefits. Most human-derived probiotics are native strains that would be the most likely to perform native functions, and colonize the gut (but still typically do not colonize). Whereas most food-derived strains have very different effects/mode of action, and are transient. ~~Additionally, most human-derived strains seem to have **anti-diarrhea** effects, whereas food-derived strains seem to mostly be **anti-constipation**.~~ **I started a list below (stickied comment) of products and the sources of their strains**.
+[One of the most important factors seems to be whether a probiotic is **human-sourced or food-sourced**](https://www.researchgate.net/publication/288067379_Selection_criteria_for_probiotics_A_review). Human-sourced strains seem to have the widest range of benefits. Most human-sourced probiotics are native strains that would be the most likely to perform native functions, and colonize the gut (but still usually do not colonize for extended periods). Whereas most food-sourced strains have very different effects/mode of action, and are typically transient. ~~Additionally, most human-sourced strains seem to have **anti-diarrhea** effects, whereas food-sourced strains seem to mostly be **anti-constipation**.~~ **I started a list below of products and the sources of their strains**.
 
 
 
@@ -90,7 +90,7 @@ There's an "appeal to nature fallacy" that is common in health topics. IE: we us
 
 
 
-Environmentally sourced microbes are very different from host-derived [[1](https://phys.org/news/2017-07-bac-for-good-bacteria-benefits.html)]
+Environmentally sourced microbes are very different from host-sourced [[1](https://phys.org/news/2017-07-bac-for-good-bacteria-benefits.html)]
 
 
 
@@ -208,15 +208,17 @@ Similar to the soil bacteria **warning,** I have not only found these to typical
 
 
 
-Currently I believe that products (& fermented foods) have this affect due to the strains they contain (typically food-derived strains). And it just so happens that most multi-strain products use these kinds of strains since they're cheaper and not patented. I think most/all human-derived strains are patented, thus you'll only find them in one product.
+Currently I believe that products (& fermented foods) have this affect due to the strains they contain (typically food-sourced strains). And it just so happens that most multi-strain products use these kinds of strains since they're cheaper and not patented. I think most/all human-sourced strains are patented, thus you'll only find them in one product.
 
 
 
 The more different strains & species, and ingredients (such as prebiotics), one product has, the more likely it is for them to confound or contradict each other. This is one major flaw of the current (8/20/2017) Labdoor rankings. Just because a product with 15 strains has one strain that is backed by science doesn't make that an appropriate product to obtain that strain from. 
 
+This very much applies to fermented foods, which are microbially and biochemically complex. One ingredient/byproduct/microbe in them may have very different impacts from others. So a study like [this](https://www.sciencedirect.com/science/article/pii/S1590865816308155) with a single kefir-sourced strain does not apply to the original complex product. 
 
 
-The benefits of fermented foods are typically **WAY** [oversold by health advocates](https://www.theguardian.com/lifeandstyle/2019/feb/09/is-kombucha-good-for-you). They can have some benefits but they are not the right strains that live natively in the human gut [[1](https://phys.org/news/2017-07-bac-for-good-bacteria-benefits.html)]. Their primary mode of action is [producing compounds like hydrogen peroxide, acids, & alcohol](http://onlinelibrary.wiley.com/doi/10.1111/ijfs.13312/abstract) that suppress other microbes [[1](https://archive.is/EZIKj)] (thus a beneficial affect on pathogens). But they will not colonize the gut, or perform the necessary roles of native strains. Remember that fermenting cabbage (sauerkraut) is done to **preserve** it.  Fermented foods are [GRAS](https://www.fda.gov/Food/IngredientsPackagingLabeling/GRAS/) (Generally Recognized as Safe) because only a few specific microbes are able to survive in that environment *(and those specific microbes are generally not harmful to humans)*. An environment that is very different from the human gut. 
+
+The benefits of fermented foods are typically **WAY** [oversold by health advocates](https://www.theguardian.com/lifeandstyle/2019/feb/09/is-kombucha-good-for-you). They can have some benefits but they are not the right strains that live natively in the human gut [[1](https://phys.org/news/2017-07-bac-for-good-bacteria-benefits.html)]. Their primary mode of action is [producing compounds like hydrogen peroxide, acids, & alcohol](http://onlinelibrary.wiley.com/doi/10.1111/ijfs.13312/abstract) that suppress other microbes [[1](https://archive.is/EZIKj)] (thus a beneficial affect on pathogens). But they will not typically colonize the gut, or perform the necessary roles of native strains. Remember that fermenting cabbage (sauerkraut) is done to **preserve** it.  Fermented foods are [GRAS](https://www.fda.gov/Food/IngredientsPackagingLabeling/GRAS/) (Generally Recognized as Safe) because only a few specific microbes are able to survive in that environment *(and those specific microbes are generally not harmful to humans)*. An environment that is very different from the human gut. 
 
 This environment created by the microbial metabolites, **decreases the diversity** of the end product (from the whole food beginning to the fermented food end) [[1](https://www.sciencedirect.com/science/article/pii/S0168160518302757)][[2](https://www.sciencedirect.com/science/article/abs/pii/S0360319919329568)]. Gut microbiome diversity is generally considered good. 
 
