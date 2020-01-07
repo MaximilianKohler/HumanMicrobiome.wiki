@@ -207,10 +207,14 @@ Screening selected strains of probiotic lactic acid bacteria for their ability t
 
 Review, 2019: Fermented Foods: Definitions and Characteristics, Impact on the Gut Microbiota and Effects on Gastrointestinal Health and Disease https://www.mdpi.com/2072-6643/11/8/1806/htm "there is very limited clinical evidence for the effectiveness of most fermented foods in gastrointestinal health and disease"
 
+
+## Kefir:
+
 Commercially available kefir ineffective for antibiotic-associated diarrhea (2009): https://jamanetwork.com/journals/jamapediatrics/fullarticle/382013
 
 Probiotic potential and biochemical and technological properties of Lactococcus lactis ssp. lactis strains isolated from raw milk and kefir grains (2019): https://www.ncbi.nlm.nih.gov/pubmed/30391179 "these strains did not possess all of the properties required to meet the definition of a probiotic"
 
+Ability of Lactobacillus kefiri LKF01 (DSM32079) to colonize the intestinal environment and modify the gut microbiota composition of healthy individuals (2017) https://www.sciencedirect.com/science/article/pii/S1590865816308155
 
 
 ## Benefits:
