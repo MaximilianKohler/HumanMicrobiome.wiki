@@ -16,6 +16,8 @@ Investigating Colonization of the Healthy Adult Gastrointestinal Tract by Fungi 
 
 That is also supported by this study from a few months ago which suggested that it's dysbiosis of the gut allowing oral bacteria to proliferate in the gut and cause problems: https://archive.fo/ubM0e
 
+"The intestinal expansion of pathogenic Candida spp. was associated with a substantial loss in bacterial burden and diversity, particularly in the anaerobes. Thus, simultaneous analysis of intestinal fungi and bacteria identifies dysbiosis states across kingdoms that may promote fungal translocation and facilitate invasive disease" (Jan 2020) https://www.nature.com/articles/s41591-019-0709-7
+
 Review, 2018: The mammalian mycobiome: A complex system in a dynamic relationship with the host https://onlinelibrary.wiley.com/doi/full/10.1002/wsbm.1438 "healthy mice are generally resistant to C. albicans colonization in the gut, but this resistance is lost upon broad-spectrum antibiotics treatment"
 
 Review, 2018: The Mycobiome: A Neglected Component in the Microbiota-Gut-Brain Axis: http://dx.doi.org/10.3390/microorganisms6010022 - Candida albicans being found in 96.8%, 88.3%, and 80.8% of the samples of healthy subjects. But an increased presence in unhealthy people (IE: people with gut dysbiosis - so correct gut dysbiosis and you fix candida overgrowth).
@@ -43,7 +45,7 @@ Gut fungal dysbiosis correlates with reduced efficacy of fecal microbiota transp
 
 83 - Fecal Microbiota Transplantation alters the GUT Mycobiome (Fungome) which Correlates with Treatment Outcome in Clostridium Difficile Infection (2018): https://sci-hub.tw/https://doi.org/10.1016/S0016-5085(18)30559-6 
 
--
+
 
 So candida overgrowth is a symptom of gut dysbiosis and gut dysbiosis is fixed via FMT.
 
