@@ -180,6 +180,8 @@ OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, nas
 
 https://archive.is/JRWmc - https://archive.is/0fNsW
 
+Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation (Jan 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
+
 Adverse events in faecal microbiota transplant: a review of the literature (2015): https://doi.org/10.1016/j.jhin.2015.10.024
 
 The long-term effects of faecal microbiota transplantation for gastrointestinal symptoms and general health in patients with recurrent Clostridium difficile infection (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14443/abstract
@@ -341,6 +343,8 @@ Guidelines: The use of faecal microbiota transplant as treatment for recurrent o
 Review, Feb 2019: Clinical Review on the Utility of Fecal Microbiota Transplantation in Immunocompromised Patients. **Present literature weighs in favor of FMT in immunocompromised patients**, with an acceptable adverse effect profile and minimal risk of infectious adverse events: https://link.springer.com/article/10.1007%2Fs11894-019-0677-6
 
 Review, Mar 2019: Adjunctive fecal microbiota transplantation in supportive oncology: Emerging indications and considerations in immunocompromised patients: https://www.ebiomedicine.com/article/S2352-3964(19)30215-4/fulltext "Limited available evidence supports the notion that it is a **safe therapy in immunocompetent individuals**, however further studies are required"
+
+Review, Jan 2019: Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation: https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116
 
 
 
@@ -549,7 +553,9 @@ Naso tube FMT study for IBS symptoms and predominant abdominal bloating see sign
 
 Review of 97 patients finds no difference between top and lower routes (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6305536/
 
-Review of 150 patients finds "Small bowel exposure to donor stool was not related to symptoms" (2019): https://www.ncbi.nlm.nih.gov/pubmed/30882536
+Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation (Jan 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
+
+Review of 150 patients finds "Small bowel exposure to donor stool was not related to symptoms" (Oct 2019): https://www.ncbi.nlm.nih.gov/pubmed/30882536
 
 Myself and [this person](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff) had no problems from DIY oral FMT. And I did it many times from multiple donors. I also experimented with lower vs upper route and [lower route only does not seem to be complete](https://archive.fo/UCbFq). 
 
