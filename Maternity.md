@@ -29,6 +29,8 @@ UNC researchers link gut bacteria to infant brain development (2017) [[1](http:/
 
 Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019): https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
 
+Gut dysbiosis induces the development of pre-eclampsia through bacterial translocation (Jan 2020, n=152 women, and mice) https://gut.bmj.com/content/early/2020/01/02/gutjnl-2019-319101 "This study suggests that the gut microbiome of patients with PE is dysbiotic and contributes to disease pathogenesis"
+
 
 
 The microbiota of the pregnant woman can vertically transmit to the offspring. The neonatal microbiota will affect the newborn’s physiology and future health. Initial colonisation and body site-specific differentiation of the neonatal microbiota may have taken place before birth. (2018): http://gut.bmj.com/content/early/2018/05/14/gutjnl-2018-315988
