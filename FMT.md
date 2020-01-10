@@ -779,6 +779,8 @@ Very very expensive. $15,000 for 10 days of treatment. No info about donor quali
 
 12/10/2017: Not willing to help patients verify donor & procedure quality prior to the transplants. Not willing to help reduce costs in any way. 
 
+Jan 2020 CBC article: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-1.5420048
+
 
 
 &#x200B;
