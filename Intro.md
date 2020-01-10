@@ -897,6 +897,8 @@ Bacteria from celiac patients influence gluten’s digestion and its ability to 
 
 "These findings suggest that enzymes produced by opportunistic pathogens and certain bacteria within the gut can trigger host immune responses that could increase susceptibly to food sensitivities" https://www.gutmicrobiotaforhealth.com/en/advances-in-the-understanding-of-how-microbes-promote-food-sensitivity/ Advances in the understanding of how microbes promote food sensitivity (2019)
 
+Celiac disease may be partly triggered by bacterial infection. Protein fragments from these bacteria are very similar to fragments from gluten. That means once the immune system finishes fighting off these bugs, it’s still all riled up when gluten proteins start showing up (Dec 2019, in vitro) https://newatlas.com/health-wellbeing/celiac-disease-triggered-bacterial-infection/ T cell receptor cross-reactivity between gliadin and bacterial peptides in celiac disease.
+
 Experimental hookworm infection and gluten microchallenge promote tolerance in celiac disease (2015): https://www.ncbi.nlm.nih.gov/pubmed/25248819 - https://www.iflscience.com/health-and-medicine/parasitic-worms-trialed-treatment-celiac-disease/
 
 Association Between Antibiotics in the First Year of Life and Celiac Disease (Mar 2019): https://www.gastrojournal.org/article/S0016-5085(19)32507-7/fulltext
