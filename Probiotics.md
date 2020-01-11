@@ -306,6 +306,8 @@ Studies offer conflicting evidence on probiotics for CDI prevention (July 2019) 
 
 Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
 
+Consortium of Probiotics Attenuates Colonization of Clostridioides difficile (Dec 2019) https://www.frontiersin.org/articles/10.3389/fmicb.2019.02871/full "five Lactobacilli strains, isolated from the feces of healthy breast-feeding infants and Tibet wild marmots. Bifidobacterium adolescentis (ATCC15703) and B. infantis (ATCC 15697), purchased from the American Type Culture Collection (ATCC, United States)"
+
 
 
 
