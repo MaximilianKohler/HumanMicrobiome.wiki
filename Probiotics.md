@@ -12,7 +12,7 @@
   * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
 * [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Conditions]]
   * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
-  * [[C. Difficile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#c.difficile]]
+  * [[C. Difficile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#C-difficile]]
   * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
   * [[Lactose tolerance|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Lactose-tolerance]]
   * [[Mental health|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mental-health]]
@@ -305,6 +305,8 @@ The Antiallergic Effect of [heat-killed] Kefir Lactobacilli (Lactobacillus kefir
 Studies offer conflicting evidence on probiotics for CDI prevention (July 2019) https://www.healio.com/pediatrics/gastrointestinal-conditions/news/print/infectious-diseases-in-children/%7B3ee0068e-5691-4bb0-985c-de1f91a751b5%7D/studies-offer-conflicting-evidence-on-probiotics-for-cdi-prevention
 
 Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
+
+Administration of probiotic kefir to mice with Clostridium difficile infection exacerbates disease http://www.sciencedirect.com/science/article/pii/S1075996416300610
 
 Consortium of Probiotics Attenuates Colonization of Clostridioides difficile (Dec 2019) https://www.frontiersin.org/articles/10.3389/fmicb.2019.02871/full "five Lactobacilli strains, isolated from the feces of healthy breast-feeding infants and Tibet wild marmots. Bifidobacterium adolescentis (ATCC15703) and B. infantis (ATCC 15697), purchased from the American Type Culture Collection (ATCC, United States)"
 
