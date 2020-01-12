@@ -1,3 +1,35 @@
 # FAQ - Frequently Asked Questions:
 
+* **Question**: What can I do to restore my gut microbiome after taking antibiotics (_or after any other type of major perturbation_)?
+
+* **Answer**: The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) and [healthy, whole foods diet](http://HumanMicrobiome.info#Diet) (which **can** include [prebiotics](http://HumanMicrobiome.info/Prebiotics)). However, these options are currently extremely limited. [FMT](http://HumanMicrobiome.info/FMT) ([fecal microbiota transplant](http://HumanMicrobiome.info/FMT)) is a more complete option, but not readily available. And [current evidence suggests that not even FMT](http://HumanMicrobiome.info/FMT#before-the-procedure) may be able to restore all the [damage done by antibiotics](http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics). So the most important thing is to [avoid unnecessary antibiotics](https://archive.md/U8Lmz#selection-1011.0-1011.1). 
+
+
+
+---
+
+* **Question**: What can I do generally to try and maintain or develop a healthy gut microbiome?
+
+* **Answer**: When targeting the gut microbiome we all have the same few options:
+
+1. [Personalized diet (via elimination diet) & fasting](http://HumanMicrobiome.info#Diet). 
+2. [Probiotic experimentation](http://HumanMicrobiome.info/Probiotic-Guide). 
+3. [FMT](http://HumanMicrobiome.info/FMT). 
+
+
+For FMT, help push for high quality donor availability [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)][[2](https://archive.fo/I3wSb#selection-2007.56-2007.57)]. 
+
+And/or help take things into our own hands [[1](https://old.reddit.com/r/fecaltransplant/comments/asb5i7/microbiomaorg_is_a_worldwide_project_to_acquire/)][[2](https://old.reddit.com/r/HumanMicrobiome/comments/eejum2/i_shared_the_microbioma_video_and_site_with/)]. 
+
+&#x200B;
+
+Nearly everything you do/ingest (including exercise and sleep) will impact the gut microbiome though, so things like herbs/[supplements](https://examine.com) are of course another thing that can be experimented with. But results will vary significantly from person to person. 
+
+One such option is Serum-Derived Bovine Immunoglobulin/protein isolate. EnteraGram: http://cfsremission.com/2018/09/23/enteragam-another-medical-food/
+
+
+---
+
+
+
 
