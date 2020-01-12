@@ -8,6 +8,8 @@ Welcome to the Human Microbiome wiki!
 
 [Fecal Microbiota Transplants](http://HumanMicrobiome.info/FMT) -- [FMT questionnaire](http://HumanMicrobiome.info/FMTquestionnaire).
 
+[FAQ](http://HumanMicrobiome.info/FAQ).
+
 ## On this page:
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#General]]
