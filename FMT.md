@@ -781,6 +781,8 @@ Very very expensive. $15,000 for 10 days of treatment. No info about donor quali
 
 Jan 2020 CBC article: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-1.5420048
 
+Follow up article stating the B.C. Naturopathic Association (BCNA) voted to suspend Klop's membership https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-college-response-1.5425909
+
 
 
 &#x200B;
