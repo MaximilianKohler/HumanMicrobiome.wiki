@@ -367,6 +367,8 @@ A Guide for Ex Vivo Handling and Storage of Stool Samples Intended for Fecal Mic
 
 "Longer  durations  of  stool processing time, up to 3 hours, does not appear to promote a pathological microbial bloom or impact donor FMT effectiveness in CDI" - ([Openbiome, 2017](https://doi.org/10.1016/S0016-5085(17)33415-7))
 
+Meta Analysis and Systematic Review, Dec 2019: Proton pump inhibitor in upper gastrointestinal fecal microbiota transplant: A systematic review and analysis https://onlinelibrary.wiley.com/doi/10.1111/jgh.14958 "We did not find evidence supporting a clinically significant benefit from routine use of PPIs in FMT protocol"
+
 
 
 ### Freezing:
