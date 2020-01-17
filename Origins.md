@@ -110,6 +110,8 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+Human fetal lungs harbor a microbiome signature (Jan 2020, n=31) https://www.uab.edu/news/research/item/11041-human-fetal-lungs-harbor-a-microbiome-signature
+
 Fetal exposure to the maternal microbiota in humans and mice (Sept 2019) https://insight.jci.org/articles/view/127806 "Our results demonstrate a dynamic, viable mammalian fetal microbiota during in utero development" also says _"Cultivatable bacteria in the fetal intestine were found during mid-gestation but not late gestation"_ which seems very odd/interesting.
 
 Fungi form interkingdom microbial communities in the primordial human gut that develop with gestational age (Aug 2019) https://www.fasebj.org/doi/10.1096/fj.201901436RR - article coverage: https://theconversation.com/the-womb-isnt-sterile-healthy-babies-are-born-with-bacteria-and-fungi-in-their-guts-123123
