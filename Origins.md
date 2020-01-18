@@ -2,71 +2,41 @@
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#General]]
+  * [[Body site origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Body-Site-Origins]]
+    * [[Breast milk|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Breast-milk]]
+    * [[Delivery mode|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Delivery-mode]]
+  * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Viruses]]
+  * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Fungi]]
 * [[Placental microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Placental-microbiome]]
   * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#For]]
   * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Against]]
 
+
 # General:
+
+Review, 2015: On the origin of species: Factors shaping the establishment of infant's gut microbiota: http://onlinelibrary.wiley.com/doi/10.1002/bdrc.21113/full 
 
 Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
 
-"The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were not determined by bacteria found in the vaginal canal they encountered during birth" (Sep 2019, 596 babies) https://archive.fo/v6wHA#selection-799.0-799.1. Stunted microbiota and opportunistic pathogen colonization in caesarean-section birth.
-
-Contrary to the above study: "The vaginal microbiota showed significant correlation with the composition of the babies’ gut microbiota (p-value = 0.002 with a R2 of 15.8%)" (Oct, 2019, n=45, Brazil) https://link.springer.com/article/10.1007/s11274-019-2737-3 The vaginal microbial communities of healthy expectant Brazilian mothers and its correlation with the newborn’s gut colonization. 
-
-"we assess the effect of delivery mode on gut microbiota, **independent of intrapartum antibiotics**, by postponing routine antibiotic administration to mothers. This difference seemed independent of the IV antibiotics administered to the mothers" https://archive.ph/t7EaR Impact of delivery mode-associated gut microbiota dynamics on health in the first year of life (Nov 2019, 120 children) "Perhaps therefore not solely vaginal microbiota seeding but also **fecal microbiota seeding** during vaginal delivery is instrumental in shaping the newborn’s gut microbial environment"
-
 A team led by UCLA researchers says it has developed a faster and more accurate way to determine where the many bacteria that live in, and on, humans come from. FEAST: fast expectation-maximization for microbial source tracking (Jun 2019) https://archive.fo/9fhcB#selection-799.0-799.1 "we can estimate if taxa in the infant gut originate from the birth canal, or if they are derived from some other external source at a later time point. We found that for over 83% of the sink samples, the top contributing sources were from the same family"
-
-Mother-to-Infant Microbial Transmission from Different Body Sites Shapes the Developing Infant Gut Microbiome (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2 Maternal skin and vaginal strains colonize only transiently, and the infant continues to acquire microbes from distinct maternal sources after birth. Maternal gut strains proved more persistent in the infant gut and ecologically better adapted than those acquired from other sources. The maternal gut microbiome is the source of the majority of transmitted strains. 
 
 Strain-Level Analysis of Mother-to-Child Bacterial Transmission during the First Few Months of Life (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30319-6 Varying inheritance, likely driven by functional selection. 
 
 Selective maternal seeding and environment shape the human gut microbiome (2018): https://genome.cshlp.org/content/early/2018/03/14/gr.233940.117.abstract "we show strong evidence of selective and persistent transmission of maternal strain populations to the vaginally born infant and their occasional replacement by strains from the environment, including those from family members, in later childhood. Thus, the infant gut is seeded by selected maternal bacteria, which expand to form a stable community, with a rare but stable continuing strain influx over time"
 
-Differences in the fecal microbiota of neonates born at home or in the hospital (2018): https://doi.org/10.1038/s41598-018-33995-7
-
-Does the maternal vaginal microbiota play a role in seeding the microbiota of neonatal gut and nose? (2017) http://www.wageningenacademic.com/doi/10.3920/BM2017.0064 "The sources of a large proportion of infant microbiota could not be identified in maternal microbiota, and the sources of seeding of infant gut and nasal microbiota remain to be elucidated."
-
-30% of the gut microbiome is seeded from breast milk (July 2017): https://jamanetwork.com/journals/jamapediatrics/article-abstract/2625334 
-
-Study of human milk functional activity vs actual breastfeeding (latching). Infants unable to actively suck were fed mother's milk. Feeding directly from the breast can contribute to the preterm infant’s microbiome assembly, in addition to the intrinsic health-promoting effects of milk itself. The milk microbiome composition seemed to change following the infant’s latching to the mother’s breast, shifting toward a more diverse microbial community https://doi.org/10.3389/fmicb.2018.02512. Microbial Community Dynamics in Mother’s Milk and Infant’s Mouth and Gut in Moderately Preterm Infants (2018). [Additional supporting studies](https://archive.fo/fFHpb). 
-
-The Origin of Human Milk Bacteria: Is There a Bacterial Entero-Mammary Pathway during Late Pregnancy and Lactation? (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4224214/
-
-Lactobacillus strains can be transferred to the breast milk following oral intake by pregnant or breastfeeding women (e.g., Arroyo et al., 2010 https://www.ncbi.nlm.nih.gov/pubmed/20455694; Dotterud et al., 2015 https://www.ncbi.nlm.nih.gov/pubmed/25782657; Jiménez et al., 2008 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2519365/). 
-
-A prokaryotic viral sequence is expressed and conserved in mammalian brain (2017): http://www.pnas.org/content/114/27/7118
-
-Review, 2015: On the origin of species: Factors shaping the establishment of infant's gut microbiota: http://onlinelibrary.wiley.com/doi/10.1002/bdrc.21113/full 
-
-vaginal birth did not result in infant mycobiomes that were more similar to the mother’s vaginal mycobiome. Therefore, although vertical transmission of specific fungal isolates from mother to infant has been reported, it is likely that other sources (environment, other caregivers) also contribute to early-life mycobiome establishment (2018): http://msystems.asm.org/content/3/3/e00140-17 
-
-Bifidobacteria isolated from vaginal and gut microbiomes are indistinguishable by comparative genomics (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196290 "results of this study support the hypothesis that the vaginal and gut microbiomes are colonized by a shared community of Bifidobacterium, and further emphasize the potential importance of the maternal vaginal microbiome as a source of infant gut microbiota" 
-
-The influence of maternal vaginal flora on the intestinal colonization in newborns and 3-month-old infants (2018): https://doi.org/10.1080/14767058.2017.1319352 "Vaginal flora is a potent factor influencing the development of bacterial flora in the neonatal and infantile gut"
-
-Preterm infants have distinct microbiomes not explained by mode of delivery, breastfeeding duration or antibiotic exposure (2018): https://academic.oup.com/ije/advance-article-abstract/doi/10.1093/ije/dyy064/4980972 
+Differences in the fecal microbiota of neonates born at **home** or in the **hospital** (2018): https://doi.org/10.1038/s41598-018-33995-7
 
 Strain-specific DNA analysis has shown that at least some of the microbiota can be maintained across hundreds of thousands of host generations (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0457-9 
 
-Analysis of 1,174 time-series metagenomes from 161 premature infants revealed fungal colonization of 13 infants, primarily in the first two weeks of life. Nearly all 24 NICU samples contained eukaryotes, and the most diverse communities were in NICU sinks. highlighting the potential of hospital-associated fungi to colonize hospitalized infants (2018): https://www.biorxiv.org/content/early/2018/05/17/324566 
+Mouse Microbiomes Are Mostly Inherited. Transmission modes of the mammalian gut microbiota (Oct 2018). The microbiota of the two mouse lineages remained distinct even after 10 generations. Most microbiota genera transmitted vertically. Those taxa that transmitted horizontally through the shared **environment** of the animal facility tended to be those that include **pathogens**. https://www.the-scientist.com/news-opinion/mouse-microbiomes-are-mostly-inherited-64998
 
-Shared and Distinct Features of Human Milk and Infant Stool Viromes (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.01162/full - "viral communities were mostly distinguishable between milk and infant stool, but each was quite distinct from adult stool, urine, and salivary viromes. There were significant differences in viral families in the infant stool (abundant bacteriophages from the family Siphoviridae) compared to milk (abundant bacteriophages from the family Myoviridae), which may reflect significant differences in the bacterial families identified from both sites. Despite the differences in viral taxonomy, we identified a significant number of shared viruses in the milk and stool from all mother-infant pairs"
+Researchers found that differences in the first microorganisms that arrive in the gut after birth, and their **order of arrival**, have a lasting impact on how gastrointestinal system looks later in life. https://www.upi.com/Health_News/2018/09/18/First-gut-bacteria-may-affect-future-ability-to-fight-chronic-diseases/6661537289989/ Experimental evaluation of the importance of colonization history in early-life gut microbiota assembly https://doi.org/10.7554/eLife.36521
 
 Neonatal selection by Toll-like receptor 5 influences long-term gut microbiota composition (2018): https://www.nature.com/articles/s41586-018-0395-5 | News article on this study: https://www.nature.com/articles/d41586-018-05861-z
 
 Early‐life exposure to gut microbiota from disease protected mice does not impact disease outcome in type 1 diabetes susceptible NOD mice (2018): https://doi.org/10.1111/imcb.12201
 
-Researchers found that differences in the first microorganisms that arrive in the gut after birth, and their order of arrival, have a lasting impact on how gastrointestinal system looks later in life. https://www.upi.com/Health_News/2018/09/18/First-gut-bacteria-may-affect-future-ability-to-fight-chronic-diseases/6661537289989/ Experimental evaluation of the importance of colonization history in early-life gut microbiota assembly https://doi.org/10.7554/eLife.36521
-
-Mouse Microbiomes Are Mostly Inherited. Transmission modes of the mammalian gut microbiota (Oct 2018). The microbiota of the two mouse lineages remained distinct even after 10 generations. Most microbiota genera transmitted vertically. Those taxa that transmitted horizontally through the shared environment of the animal facility tended to be those that include pathogens. https://www.the-scientist.com/news-opinion/mouse-microbiomes-are-mostly-inherited-64998
-
-Neonatal gut and respiratory microbiota: coordinated development through time and space (2018): https://doi.org/10.1186/s40168-018-0566-5 "community state types of any one body site was highly predictive of the CSTs at other body sites. Findings suggest that early microbiota is shaped by neonatal innate and adaptive developmental responses"
-
-"breastfeeding duration in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
-
-
+Neonatal **gut and respiratory** microbiota: coordinated development through time and space (2018): https://doi.org/10.1186/s40168-018-0566-5 "community state types of any one body site was highly predictive of the CSTs at other body sites. Findings suggest that early microbiota is shaped by neonatal innate and adaptive developmental responses"
 
 &#x200B;
 
@@ -83,6 +53,65 @@ Diet and other environmental factors shape the bacterial communities of fish gut
 **Drosophila**: 
 
 Researchers at Umeå university in Sweden have published a new study showing that the gut bacteria can carry information of past experiences of an altered environment from parents to offspring. Eggs and sperm are not the only information carriers from one generation to the next. "The gut microbiome participates in transgenerational inheritance of low temperature responses in Drosophila melanogaster (2018)" https://phys.org/news/2018-11-parents-guts-tales-children.html - http://dx.doi.org/10.1002/1873-3468.13278
+
+
+&#x200B;
+
+## Body Site Origins:
+
+"The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were **not** determined by bacteria found in the **vaginal** canal they encountered during birth" (Sep 2019, 596 babies) https://archive.fo/v6wHA#selection-799.0-799.1. Stunted microbiota and opportunistic pathogen colonization in caesarean-section birth.
+
+Contrary to the above study: "The **vaginal** microbiota showed significant correlation with the composition of the babies’ gut microbiota (p-value = 0.002 with a R2 of 15.8%)" (Oct, 2019, n=45, Brazil) https://link.springer.com/article/10.1007/s11274-019-2737-3 The vaginal microbial communities of healthy expectant Brazilian mothers and its correlation with the newborn’s gut colonization. 
+
+Mother-to-Infant Microbial Transmission from Different Body Sites Shapes the Developing Infant Gut Microbiome (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2 Maternal **skin and vaginal** strains colonize only transiently, and the infant continues to acquire microbes from distinct maternal sources after birth. Maternal **gut** strains proved more persistent in the infant gut and ecologically better adapted than those acquired from other sources. The maternal gut microbiome is the source of the majority of transmitted strains. 
+
+Does the maternal vaginal microbiota play a role in seeding the microbiota of neonatal gut and nose? (2017) http://www.wageningenacademic.com/doi/10.3920/BM2017.0064 "The sources of a large proportion of infant microbiota **could not be identified** in maternal microbiota, and the sources of seeding of infant gut and nasal microbiota remain to be elucidated."
+
+Bifidobacteria isolated from **vaginal and gut** microbiomes are indistinguishable by comparative genomics (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196290 "results of this study support the hypothesis that the vaginal and gut microbiomes are colonized by a shared community of Bifidobacterium, and further emphasize the potential importance of the maternal vaginal microbiome as a source of infant gut microbiota" 
+
+The influence of maternal **vaginal** flora on the intestinal colonization in newborns and 3-month-old infants (2018): https://doi.org/10.1080/14767058.2017.1319352 "Vaginal flora is a potent factor influencing the development of bacterial flora in the neonatal and infantile gut"
+
+
+
+### Breast milk:
+
+30% of the gut microbiome is seeded from breast milk (July 2017): https://jamanetwork.com/journals/jamapediatrics/article-abstract/2625334 
+
+Study of human milk functional activity vs actual breastfeeding (latching). Infants unable to actively suck were fed mother's milk. Feeding directly from the breast can contribute to the preterm infant’s microbiome assembly, in addition to the intrinsic health-promoting effects of milk itself. The milk microbiome composition seemed to change following the infant’s latching to the mother’s breast, shifting toward a more diverse microbial community https://doi.org/10.3389/fmicb.2018.02512. Microbial Community Dynamics in Mother’s Milk and Infant’s Mouth and Gut in Moderately Preterm Infants (2018). [Additional supporting studies](https://archive.fo/fFHpb). 
+
+The Origin of Human Milk Bacteria: Is There a Bacterial Entero-Mammary Pathway during Late Pregnancy and Lactation? (2014): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4224214/
+
+Lactobacillus strains can be transferred to the breast milk following oral intake by pregnant or breastfeeding women (e.g., Arroyo et al., 2010 https://www.ncbi.nlm.nih.gov/pubmed/20455694; Dotterud et al., 2015 https://www.ncbi.nlm.nih.gov/pubmed/25782657; Jiménez et al., 2008 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2519365/). 
+
+Shared and Distinct Features of Human Milk and Infant Stool Viromes (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.01162/full - "**viral** communities were mostly distinguishable between milk and infant stool, but each was quite distinct from adult stool, urine, and salivary viromes. There were significant differences in viral families in the infant stool (abundant bacteriophages from the family Siphoviridae) compared to milk (abundant bacteriophages from the family Myoviridae), which may reflect significant differences in the bacterial families identified from both sites. Despite the differences in viral taxonomy, we identified a significant number of shared viruses in the milk and stool from all mother-infant pairs"
+
+"breastfeeding **duration** in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
+
+
+
+### Delivery Mode:
+
+"we assess the effect of delivery mode on gut microbiota, **independent of intrapartum antibiotics**, by postponing routine antibiotic administration to mothers. This difference seemed independent of the IV antibiotics administered to the mothers" https://archive.ph/t7EaR Impact of delivery mode-associated gut microbiota dynamics on health in the first year of life (Nov 2019, 120 children) "Perhaps therefore not solely vaginal microbiota seeding but also **fecal microbiota seeding** during vaginal delivery is instrumental in shaping the newborn’s gut microbial environment"
+
+Vaginal birth did not result in infant **mycobiomes** that were more similar to the mother’s vaginal mycobiome. Therefore, although vertical transmission of specific fungal isolates from mother to infant has been reported, it is likely that other sources (environment, other caregivers) also contribute to early-life mycobiome establishment (2018): http://msystems.asm.org/content/3/3/e00140-17 
+
+**Preterm** infants have distinct microbiomes not explained by mode of delivery, breastfeeding duration or antibiotic exposure (2018): https://academic.oup.com/ije/advance-article-abstract/doi/10.1093/ije/dyy064/4980972 
+
+
+
+## Viruses:
+
+Acquisition, transmission and strain diversity of human gut-colonizing crAss-like phages (Jan 2020): https://www.nature.com/articles/s41467-019-14103-3
+
+A prokaryotic viral sequence is expressed and conserved in mammalian brain (2017): http://www.pnas.org/content/114/27/7118
+
+
+
+## Fungi:
+
+Analysis of 1,174 time-series metagenomes from 161 premature infants revealed fungal colonization of 13 infants, primarily in the first two weeks of life. Nearly all 24 NICU samples contained eukaryotes, and the most diverse communities were in NICU sinks. Highlighting the potential of hospital-associated fungi to colonize hospitalized infants (2018): https://www.biorxiv.org/content/early/2018/05/17/324566 
+
+
 
 
 
