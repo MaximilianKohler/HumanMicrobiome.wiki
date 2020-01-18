@@ -74,9 +74,11 @@ Insecticides: aldicarb [[1](https://pubs.acs.org/doi/10.1021/acs.chemrestox.8b00
 
 Lead [[1](http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00401)][[2](https://www.sciencedirect.com/science/article/pii/S0048969718308003)]. 
 
-Mercury: [Acute oral methylmercury](https://www.sciencedirect.com/science/article/abs/pii/S0147651319314617). 
+Mercury: [Acute oral methylmercury, Jan 2020, rats](https://www.sciencedirect.com/science/article/abs/pii/S0147651319314617). 
 
 PCBs [[1](https://www.sciencedirect.com/science/article/pii/S0269749118304299)]. 
+
+Perfluorooctane sulfonate (PFOS): [Jan 2020, mice](https://www.sciencedirect.com/science/article/pii/S0300483X20300032). 
 
 Pesticides: Organophosphates [[1](https://archive.fo/zldaP#selection-793.0-793.1)][[2](https://academic.oup.com/toxsci/article-abstract/doi/10.1093/toxsci/kfx053/3091241/Organophosphate-Diazinon-Altered-Quorum-Sensing)][[3](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1134-6)]. Glyphosate [[1](https://www.sciencedirect.com/science/article/pii/S0892036218300254)][[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312745/),[3](http://www.mdpi.com/2076-3271/6/2/29/htm)]. [Subchronic low-dose 2,4-D](https://www.nature.com/articles/s41598-019-40776-3). [Penconazole and its enantiomers](https://pubs.acs.org/doi/10.1021/acs.jafc.9b02856).
 
