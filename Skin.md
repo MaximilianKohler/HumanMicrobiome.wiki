@@ -35,11 +35,13 @@ The human skin microbiota is a rich source of bacteriocin producing staphylococc
 
 # Acne:
 
+The Fungal Acne Treatment Bible (2020): Cure Malassezia With Science! https://simpleskincarescience.com/pityrosporum-folliculitis-treatment-malassezia-cure/
+
 Acne vulgaris patients have a distinct gut microbiota in comparison with healthy controls (2017): http://www.jidonline.org/article/S0022-202X(17)32017-1/fulltext 
 
 Gut microbiota alterations in moderate to severe acne vulgaris patients (2018): https://onlinelibrary.wiley.com/doi/abs/10.1111/1346-8138.14586 
 
-contrary to what was previously thought, proliferation of P. acnes is not the trigger of acne as patients with acne do not harbour more P. acnes in follicles than normal individuals. Instead, the loss of the skin microbial diversity together with the activation of the innate immunity might lead to this chronic inflammatory condition (2018): https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.15043 
+Contrary to what was previously thought, proliferation of P. acnes is not the trigger of acne as patients with acne do not harbour more P. acnes in follicles than normal individuals. Instead, the loss of the skin microbial diversity together with the activation of the innate immunity might lead to this chronic inflammatory condition (2018): https://onlinelibrary.wiley.com/doi/full/10.1111/jdv.15043 
 
 Isotretinoin and lymecycline treatments modify the skin microbiota in acne. This study provides insight into the skin microbiota in acne and how it is modulated by systemic acne treatment. https://archive.fo/CUDaW 
 
