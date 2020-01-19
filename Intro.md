@@ -1023,15 +1023,15 @@ A role for bacterial urease in gut dysbiosis and Crohn’s disease. Bacterial (E
 
 ## Ulcerative Colitis:
 
-Fecal Transplants Effective: http://www.hcplive.com/medical-news/fecal-transplants-effective-for-healing-ulcerative-colitis 
+Review, Jun 2016: Fecal Microbiota Transplantation for Ulcerative Colitis: A Systematic Review and Meta-Analysis: http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0157259
 
-Efficacy of fecal microbiota therapy in steroid dependent ulcerative colitis: a real world intention-to-treat analysis (2019): https://doi.org/10.5217/ir.2018.00089
+Review, Sep 2017: Systematic Review and Meta-analysis: Fecal Microbiota Transplantation for Treatment of Active Ulcerative Colitis: https://academic.oup.com/ibdjournal/article/23/10/1702/4791645 Pooled rate of clinical remission in all 4 trials was 42.1% in the group receiving donor FMT and 22.6% in those receiving control. | Discussion with one of the authors in 2018: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
-Effect of Fecal Microbiota Transplantation on 8-Week Remission in Patients With Ulcerative Colitis. A Randomized Clinical Trial (2019): https://jamanetwork.com/journals/jama/article-abstract/2720727 "1-week treatment with anaerobically prepared donor FMT compared with autologous FMT resulted in a higher (32% vs 9%) likelihood of remission at 8 weeks."
+Fecal Transplants Effective (Jun 2016): http://www.hcplive.com/medical-news/fecal-transplants-effective-for-healing-ulcerative-colitis 
 
-Fecal Microbiota Transplantation for Ulcerative Colitis: A Systematic Review and Meta-Analysis (2016): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0157259
+Efficacy of fecal microbiota therapy in steroid dependent ulcerative colitis: a real world intention-to-treat analysis (Nov 2018, n=345): https://doi.org/10.5217/ir.2018.00089
 
-Systematic Review and Meta-analysis: Fecal Microbiota Transplantation for Treatment of Active Ulcerative Colitis (2017). Pooled rate of clinical remission in all 4 trials was 42.1% in the group receiving donor FMT and 22.6% in those receiving control: https://sci-hub.tw/http://journals.lww.com/ibdjournal/Abstract/2017/10000/Systematic_Review_and_Meta_analysis___Fecal.5.aspx | Discussion with one of the authors in 2018: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
+Effect of Fecal Microbiota Transplantation on 8-Week Remission in Patients With Ulcerative Colitis. A Randomized Clinical Trial (Jan 2019): https://jamanetwork.com/journals/jama/article-abstract/2720727 "1-week treatment with anaerobically prepared donor FMT compared with autologous FMT resulted in a higher (32% vs 9%) likelihood of remission at 8 weeks."
 
 The taxonomic composition of the donor intestinal microbiota is a major factor influencing the efficacy of faecal microbiota transplantation in therapy refractory ulcerative colitis (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14387/abstract
 
