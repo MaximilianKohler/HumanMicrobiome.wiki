@@ -4,8 +4,6 @@ http://HumanMicrobiome.info/FMT
 
 [Microbioma.org](https://microbioma.org/en/home-eng/) is a volunteer-based project to find high quality FMT donors and connect them with doctors, researchers, and individuals who need FMT. [/r/Microbioma](https://old.reddit.com/r/Microbioma). 
 
-[/r/FMTDatabase](https://old.reddit.com/r/FMTDatabase) is trying to find people healthy enough to be FMT donors. 
-
 [/r/FMTClinics](https://old.reddit.com/r/FMTClinics) and [/r/fecaltransplant](https://old.reddit.com/r/fecaltransplant) are related subs. 
 
 You can use the sidebar flair here to browse FMT studies, and more: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27FMT%27&sort=new&restrict_sr=on
