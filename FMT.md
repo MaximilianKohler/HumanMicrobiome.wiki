@@ -2,7 +2,7 @@
 
 http://HumanMicrobiome.info/FMT
 
-[microbioma.org](https://microbioma.org/en/home-eng/) is a volunteer-based project to find high quality FMT donors and connect them with doctors, researchers, and individuals who need FMT. 
+[microbioma.org](https://microbioma.org/en/home-eng/) is a volunteer-based project to find high quality FMT donors and connect them with doctors, researchers, and individuals who need FMT. [/r/Microbioma](https://old.reddit.com/r/Microbioma). 
 
 [/r/FMTDatabase](https://old.reddit.com/r/FMTDatabase) is trying to find people healthy enough to be FMT donors. 
 
