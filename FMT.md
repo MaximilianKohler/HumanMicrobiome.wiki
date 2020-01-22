@@ -511,26 +511,28 @@ Article covering OpenBiome stool bank, one of their donors, and the need for mor
 
 Video covering one of OpenBiome's donors: http://www.cnn.com/videos/health/2015/08/25/fecal-transplant-poop-medicine.cnn
 
-Video coverage of Florida FMT clinic & one of their donors: https://www.youtube.com/watch?v=BxtjWynqW7A
-
 VICE coverage of FMT and OpenBiome: https://news.vice.com/story/your-poop-could-save-someones-life
 
-Fecal Transplants May Be a Miracle Cure for Some of Our Nastiest Illnesses: https://www.wired.com/2016/11/microbiome-therapy-making-fecal-transplants-better/ 
+Video coverage of Florida FMT clinic & one of their donors: https://www.youtube.com/watch?v=BxtjWynqW7A
+
+Article covering a clinic in Tampa Florida that helps people do FMT for conditions other than c.diff. They also cover the ASU autism study, safety, and more (Jun 2017): https://www.buzzfeed.com/nidhisubbaraman/inside-tampa-fecal-transplant-clinic
+
+The poo panacea: inside the strange, surprising world of faecal transplants. When treating antibiotic-resistant infections, injecting patients with other people’s excrement can be highly effective. Could it be the answer to dementia, anorexia and obesity too? (Jan 2020) https://www.theguardian.com/lifeandstyle/2020/jan/22/the-poo-panacea-inside-the-strange-surprising-world-of-faecal-transplants
+
+Fecal Transplants May Be a Miracle Cure for Some of Our Nastiest Illnesses (Nov 2016): https://www.wired.com/2016/11/microbiome-therapy-making-fecal-transplants-better/ 
 
 There is growing evidence faecal transplants could be causing some patients to take on the physical and mental traits of their donors, including body shape and even symptoms of depression (2017): http://www.abc.net.au/news/2017-05-09/faecal-transplant-side-effects-explored-at-conference/8510270
 
-Doctors transfer the power of gut bacteria: http://azdailysun.com/news/local/doctors-transfer-the-power-of-gut-bacteria/article_5956de37-7b12-52ab-9491-0853b067f39c.html
+Doctors transfer the power of gut bacteria (Oct 2016): http://azdailysun.com/news/local/doctors-transfer-the-power-of-gut-bacteria/article_5956de37-7b12-52ab-9491-0853b067f39c.html
 
-Guy does DIY FMT for IBS (does some extreme & unnecessary things): http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff
+2017 study shows FMT helpful for Autism: https://medicalxpress.com/news/2017-01-gut-microbe-potential-treatment-autism.html
 
 Article's covering researcher Jeff Leach's microbiome experiments (including DIY FMT) with the Hadza tribe: 
 http://www.popsci.com/article/science/scientist-gives-himself-fecal-transplant-try-hunter-gatherers-microbiome - http://humanfoodproject.com/rebecoming-human-happened-day-replaced-99-genes-body-hunter-gatherer/ - http://www.rawstory.com/2017/07/heres-what-happened-to-a-professor-of-genetic-epidemiologys-gut-microbiome-when-he-lived-with-hunter-gatherers/
 
 Article covering researcher Lauren Petersen, who cured herself of post-lyme illness with DIY FMT: http://mobile.the-scientist.com/article/49450/athletes-microbiomes-differ-from-nonathletes
 
-2017 study shows FMT helpful for Autism: https://medicalxpress.com/news/2017-01-gut-microbe-potential-treatment-autism.html
-
-Article covering a clinic in Tampa Florida that helps people do FMT for conditions other than c.diff. They also cover the ASU autism study, safety, and more: https://www.buzzfeed.com/nidhisubbaraman/inside-tampa-fecal-transplant-clinic
+Guy does DIY FMT for IBS (does some extreme & unnecessary things): http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff
 
 
 
