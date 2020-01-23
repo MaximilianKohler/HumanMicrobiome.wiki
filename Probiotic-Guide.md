@@ -62,7 +62,7 @@ https://sci-hub.tw/https://doi.org/10.1097/MCG.0000000000000420 - 2015 one from 
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3424311/#S8title - Older one from 2012: "A GI's guide to probiotics" 
 
-https://www.optibacprobiotics.co.uk/live-cultures/probiotics-database
+https://www.optibacprobiotics.com/uk/professionals/probiotics-database
 
 Spreadsheet by /u/just_some_gal https://archive.fo/NcpWo
 
