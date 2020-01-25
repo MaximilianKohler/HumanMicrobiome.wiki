@@ -15,6 +15,8 @@ Review, 2018: Urobiome updates: advances in urinary microbiome research https://
 
 &#x200B;
 
+Faecal microbiota transplantations and urinary tract infections (Jan 2020) https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)32992-7/fulltext
+
 Scientists and physicians at Loyola University Chicago and Loyola Medicine were the first to publish groundbreaking research that **debunked the common belief that urine in healthy women is sterile**. Expanding on this finding, a new study published in Nature Communications has found that the bladder not only contains bacteria, but the microbes are similar to those found in the vagina (2018). https://medicalxpress.com/news/2018-06-bacteria-female-bladders.html 
 
 Alterations in the Urinary Microbiota Are Associated With **Cesarean Delivery** (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6143726/ "beneficial bacteria decreased, and pathogen growth increases after cesarean section, and clinicians should be aware that this might increase the risk of complications"
