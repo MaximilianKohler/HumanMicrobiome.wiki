@@ -131,6 +131,8 @@ Initial microbial community of the neonatal stomach immediately after birth (201
 
 Review, 2018: Uterine microbiome—low biomass and high expectations  https://doi.org/10.1093/biolre/ioy257
 
+Review, Jan 2020: https://www.frontiersin.org/articles/10.3389/fimmu.2019.02823/full#h11 - see conclusion. 
+
 
 
 ## For:
