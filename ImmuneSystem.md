@@ -67,6 +67,10 @@ Review, 2018: Modulation of the immune system by the gut microbiota in the devel
 
 Review, 2018: The role of the microbiota in infectious diseases https://www.nature.com/articles/s41564-018-0278-4 
 
+Review, 2018: The interplay between neutrophils and microbiota in cancer https://jlb.onlinelibrary.wiley.com/doi/abs/10.1002/JLB.4RI0418-151R 
+
+Review, 2018: An insight into the intestinal web of mucosal immunity, microbiota, and diet and their role in inflammation and infection https://www.frontiersin.org/articles/10.3389/fimmu.2018.02617/abstract 
+
 Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S0188440918300262 "the findings so far indicate that the regulation of the immune response by viruses and other members of the microbiome can affect the outcome of infections" 
 
 MAIT cells are imprinted by the microbiota in early life and promote tissue repair (Oct 2019) https://science.sciencemag.org/content/366/6464/eaax6624.editor-summary "Mucosal-associated invariant T (MAIT) cells are absent in germ-free mice. Together, these papers highlight how the microbiota can direct immune cell development and subsequent function at mucosal sites by secreting compounds that act like self-antigens."
@@ -101,10 +105,6 @@ Gut Microbiota-Stimulated Innate Lymphoid Cells Support β-Defensin 14 Expressio
 
 Intestinal Microbiota Disruption Reduces Regulatory T Cells and Increases Respiratory Viral Infection Mortality Through Increased IFNγ Production (2018): https://www.frontiersin.org/articles/10.3389/fimmu.2018.01587/full 
 
-Review, 2018: The interplay between neutrophils and microbiota in cancer https://jlb.onlinelibrary.wiley.com/doi/abs/10.1002/JLB.4RI0418-151R 
-
-Review, 2018: An insight into the intestinal web of mucosal immunity, microbiota, and diet and their role in inflammation and infection https://www.frontiersin.org/articles/10.3389/fimmu.2018.02617/abstract 
-
 Microbial Sensing by Intestinal Myeloid Cells Controls Carcinogenesis and Epithelial Differentiation (2018): https://doi.org/10.1016/j.celrep.2018.07.066 Altogether, our work highlights immune cell-epithelial cell interactions triggered by the microbiota that control intestinal immunity, epithelial differentiation, and carcinogenesis. 
 
 We detail the impact of the gut microbiota on immune checkpoint inhibitors, and speculate on the role of fecal microbiota transplantation (FMT) in NAFLD and in improving anti-neoplastic immune response. (2018): https://doi.org/10.1080/14712598.2018.1518424 
@@ -126,6 +126,8 @@ Gut microbiota: Neonatal gut microbiota induces lung immunity against pneumonia 
 Microbiota promotes systemic T-cell survival through suppression of an apoptotic factor (2017): https://doi.org/10.1073/pnas.1619336114
 
 "Our study demonstrates that a host protein made in the intestine following exposure to the microbiota affects innate immune cell populations, both in the gut and other tissues" https://medicalxpress.com/news/2019-03-microbiota-neutrophil.html - Intestinal serum amyloid a suppresses systemic neutrophil activation and bactericidal activity in response to microbiota colonization (2019): https://doi.org/10.1371/journal.ppat.1007381
+
+Intestinal microbes influence development of thymic lymphocytes in early life (Jan 2020) https://www.pnas.org/content/early/2020/01/16/1915047117
 
 
 
