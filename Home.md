@@ -4,7 +4,7 @@ _Short link to this page_: [HumanMicrobiome.info](http://HumanMicrobiome.info)
 
 [About, and related forums](https://github.com/MaximilianKohler/HumanMicrobiome). 
 
-[Intro page](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro). 
+[Intro page](http://HumanMicrobiome.info/Intro). 
 
 [Probiotic guide](http://HumanMicrobiome.info/Probiotic-Guide). 
 
