@@ -1,5 +1,9 @@
 # Guide to probiotics. 
 
+_Short link to this page_: [HumanMicrobiome.info/Probiotic-Guide](http://HumanMicrobiome.info/Probiotic-Guide)
+
+---
+
 **What is the best probiotic**? There is none. It varies from person to person based on each person's unique gut microbiome. 
 
 ---
