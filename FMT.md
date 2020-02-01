@@ -1,6 +1,6 @@
 # Fecal Microbiota Transplants (FMT)
 
-http://HumanMicrobiome.info/FMT
+_Short link to this page_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT)
 
 [Microbioma.org](https://microbioma.org/en/home-eng/) is a volunteer-based project to find high quality FMT donors and connect them with doctors, researchers, and individuals who need FMT. [/r/Microbioma](https://old.reddit.com/r/Microbioma). 
 
