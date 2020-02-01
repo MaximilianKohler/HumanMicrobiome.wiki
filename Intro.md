@@ -1,3 +1,5 @@
+_Short link to this page_: [HumanMicrobiome.info/Intro](http://HumanMicrobiome.info/Intro)
+
 *For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub.tw](http://sci-hub.tw/) can be used to bypass paywalls. 
 
 **If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
