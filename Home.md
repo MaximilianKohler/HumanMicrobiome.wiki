@@ -1,5 +1,7 @@
 Welcome to the Human Microbiome wiki!
 
+_Short link to this page_: [HumanMicrobiome.info](HumanMicrobiome.info)
+
 [About, and related forums](https://github.com/MaximilianKohler/HumanMicrobiome). 
 
 [Intro page](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro). 
