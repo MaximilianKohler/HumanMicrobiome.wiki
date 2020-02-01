@@ -2,6 +2,8 @@
 
 _Short link to this page_: [HumanMicrobiome.info/FAQ](http://HumanMicrobiome.info/FAQ)
 
+&#x200B;
+
 * **Question**: What can I do to restore my gut microbiome after taking antibiotics (_or after any other type of major perturbation_)?
 
 * **Answer**: The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) and [healthy, whole foods diet](http://HumanMicrobiome.info#Diet) (which **can** include [prebiotics](http://HumanMicrobiome.info/Prebiotics)). However, these options are currently extremely limited. [FMT](http://HumanMicrobiome.info/FMT) ([fecal microbiota transplant](http://HumanMicrobiome.info/FMT)) is a more complete option, but not readily available. And [current evidence suggests that not even FMT](http://HumanMicrobiome.info/FMT#before-the-procedure) may be able to restore all the [damage done by antibiotics](http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics). So the most important thing is to [avoid unnecessary antibiotics](https://archive.md/U8Lmz#selection-1011.0-1011.1). 
