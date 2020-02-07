@@ -1196,9 +1196,9 @@ Probiotics Prevent Autoimmune-Related Liver Injury. A recent study examined the 
 
 Gut pathobionts as triggers for liver diseases (2019): https://www.nature.com/articles/s41564-019-0388-7
 
-&#x200B;
-
 **FMT**:
+
+Review, Feb 2020: Fecal Microbiota Transplantation for Chronic Liver Diseases: Current Understanding and Future Direction https://link.springer.com/article/10.1007%2Fs10620-020-06100-0
 
 Fecal Transplant Efficacy Examined for Chronic Liver Disease. Fecal microbiota transplantation (FMT) from a rationally selected donor seems safe and effective for patients with primary sclerosing cholangitis (PSC) (2017):  https://archive.fo/8mIMt
 
