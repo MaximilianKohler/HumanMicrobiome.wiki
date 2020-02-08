@@ -351,6 +351,8 @@ Various companies that do it: ubiome, genova, American Gut, viome, uBiota, bioco
 
 Analysis of Viome: https://microbiomedigest.com/2019/04/25/a-review-of-the-recent-viome-preprint/
 
+["Viome’s claims are not supported by any scientific literature," says Jonathan Eisen, "What they’re saying is, in fact, deceptive."](https://www.forbes.com/sites/susanadams/2020/02/07/drugs-from-bugs-why-gates-zuck-and-benioff-think-the-next-blockbusters-will-come-from-inside-your-gut/)
+
 Here's an [example report from ubiome's $90 explorer kit](https://imgur.com/gallery/rYUjR). And an [example \(and discussion\) of their SmartGut kit](https://archive.fo/qnuRs) that goes through a doctor. 
 
 Here's an [example report from BioScreen](https://archive.is/6uljJ), which goes through a doctor and seems a little more useful.
