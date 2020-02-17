@@ -117,7 +117,7 @@ The most common/major flaws with FMT studies/procedures are:
 
 
 
-Keep in mind that **c.diff is a lot easier to cure** than other conditions. So even though a study shows 'x' is effective for c.diff, other harder to cure conditions will likely need stricter criteria. 
+Keep in mind that **c. diff is a lot easier to cure** than other conditions. So even though a study shows 'x' is effective for c.diff, other harder to cure conditions will likely need stricter criteria. 
 
 
 
@@ -125,7 +125,7 @@ It's common for the recipient to feel feverish & chills, and possibly some initi
 
 
 
-The less **delay** between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use a [insulated lunch bag like this](https://www.target.com/p/insulated-cooler-lunch-bag-embark-153/-/A-51359801):
+The less **delay** between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use an [insulated lunch bag like this](https://www.target.com/p/insulated-cooler-lunch-bag-embark-153/-/A-51359801):
 
 ![Insulated lunch bag](https://target.scene7.com/is/image/Target/GUEST_3ae77046-30b0-481e-9e57-5a4937445ae2?wid=200&fmt=pjpeg)
 
