@@ -71,6 +71,7 @@ Thepowerofpoop.com recommends [Direct Labs](https://web.archive.org/web/20161129
 * There is a large amount of evidence (in this wiki) that donor quality (rather than compatibility) is the #1 factor. But of course each donor is very unique and thus some donors would have certain microbes needed to treat certain conditions, while others do not. 
 * Nearly anything wrong with a donor can be transferred via FMT. 
 * Donors often misjudge their stool quality. So you probably want to get a daily sample for a few days in a row before using any of it, just to judge the quality and consistency yourself. If a person is having unstable stools it's probably not safe. 
+* You absolutely can**not** blindly trust donor quality from official sources such as stool banks, clinical trials, hospitals, etc. [[1](https://archive.ph/2Y4ol)]. You **must** learn what it means to be a high quality donor and verify that the provided donor is high quality. If they will not verify that information with you, do not use them. 
 
 **Soft stools** seem to be from one or more of:
 
