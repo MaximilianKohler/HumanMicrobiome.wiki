@@ -34,6 +34,14 @@ One such option is Serum-Derived Bovine Immunoglobulin/protein isolate. EnteraGr
 
 ---
 
+* **Question**: I heard probiotics don't generally colonize and thus prebiotics are better. Is this true?
+
+* **Answer**: Both [probiotics](http://HumanMicrobiome.info/Probiotics) and [prebiotics](http://HumanMicrobiome.info/Prebiotics) modulate the gut microbiome. In fact, virtually everything you do or ingest changes the gut microbiome. Probiotics modulate the gut microbiome by adding microbes. Prebiotics modulate the gut microbiome by changing the percentages of what's already there, based on which microbes most readily feed on the substrate you ingest. Both prebiotics and probiotics have the potential to be beneficial or harmful, depending on person to person variation based on each person's unique gut microbiome.
+
+
+
+---
+
 
 
 
