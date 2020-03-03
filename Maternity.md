@@ -136,6 +136,8 @@ Perinatal antibiotics alter preterm infant EEG and neurobehavior in the Family N
 
 Specific class (penicillins, cephalosporins) of intrapartum antibiotics relates to maturation of the infant gut microbiota: a prospective cohort study (Apr 2019): https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15799 "findings suggest that intrapartum antibiotics alters the developmental trajectory of the infant gut microbiome, and specific antibiotic types may impact community composition, diversity, and keystone immune training taxa"
 
+Amoxicillin Use During Infancy May Be Linked To **Tooth Enamel Defects** https://www.sciencedaily.com/releases/2005/10/051007094657.htm "increased risk of fluorosis for amoxicillin use from 20-24 months after controlling for otitis media, breast-feeding, and fluoride intake" https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4556648/
+
 
 
 
