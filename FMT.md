@@ -66,7 +66,7 @@ Thepowerofpoop.com recommends [Direct Labs](https://web.archive.org/web/20161129
 ### A few things to keep in mind when looking for a donor:
 
 * The gut microbiome is heritable and gets passed down generationally. Including dysbiosis, pathogens, and extinctions from poor diet and antimicrobials. A child with no lifetime antimicrobial use may not actually have an eubiotic, disease resistant gut microbiome, but rather they may have just not yet been exposed to an infectious pathogen that necessitated an antimicrobial. 
-* Relatives can often have "pre disease" states of dysbiosis [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5247345/)][[2](https://gut.bmj.com/content/34/3/354)]. Meaning they have dysbiosis themselves but not yet enough to trigger the disease of the family member that needs the transplant. So contrary to common misinformation, relatives are often not ideal. The [EU consensus](https://gut.bmj.com/content/66/4/569) concluded universal donors are as good as any. And that is supported by [this recent IBS clinical trial](https://archive.ph/iuRLB). 
+* Relatives can often have "pre disease" states of dysbiosis [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5247345/)][[2](https://gut.bmj.com/content/34/3/354)]. Meaning they have dysbiosis themselves but not yet enough to trigger the disease of the family member that needs the transplant. So contrary to common misinformation, relatives are often not ideal. The [EU consensus](https://gut.bmj.com/content/66/4/569) concluded universal donors are as good as any. And that is supported by [this recent IBS clinical trial](https://archive.ph/iuRLB) and [this Mar 2020 systematic review](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7). 
 * Both genetic and gut microbiome diversity are beneficial. 
 * There is a large amount of evidence (in this wiki) that donor quality (rather than compatibility) is the #1 factor. But of course each donor is very unique and thus some donors would have certain microbes needed to treat certain conditions, while others do not. 
 * Nearly anything wrong with a donor can be transferred via FMT. 
@@ -170,6 +170,8 @@ Lower-only is possibly inferior to capsules because it only gets the colon, whic
 With the oral route, some people have concerns about stomach acids & bile killing off sensitive microbes before they make it to the colon. But [this study](https://jamanetwork.com/journals/jama/fullarticle/2664458) showed that for c.diff, capsules are equally effective as colonoscopy procedures. The 2017 ASU Autism study also tested both routes and found no difference. Personally I found that with certain donors it seemed that rectal was more effective. And others have reported that oral seemed more effective for them. So I would recommend trying both routes if possible. [I later experimented with upper vs lower and discovered that lower-only was incomplete](https://archive.fo/UCbFq).
 
 [March 2019 review of FMT for c.diff in Germany](https://journals.sagepub.com/doi/10.1177/2050640619839918) shows that lower route alone has a higher cure rate than upper alone, both together have the highest cure rate, but the results were confounded by age so the authors think there's no difference. [Chart image](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/uega/0/uega.ahead-of-print/2050640619839918/20190321/images/large/10.1177_2050640619839918-table3.jpeg).
+
+[March 2020 systematic review of c. diff](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7) concludes FMT cure rates were colonoscopy 94.8%, capsule 92.1%, enema 87.2%, and NGT/NDT (naso tube) 78.1%.
 
 For worries about SIBO see the SIBO section below. 
 
@@ -392,6 +394,8 @@ Another showed no difference from fresh vs frozen: Simple faecal preparation and
 Is frozen fecal microbiota transplantation as effective as fresh fecal microbiota transplantation in patients with recurrent or refractory Clostridium difficile infection: A meta-analysis? (2017): https://doi.org/10.1016/j.diagmicrobio.2017.05.007 - no statistical difference.
 
 For IBD: "my colleagues and I used both fresh and frozen stool in our study, and both types seemed to work" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
+
+[Mar 2020 Systematic Review and Meta-Analysis of c. diff trials](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7) concluded no difference between fresh and frozen. 
 
 
 
