@@ -216,7 +216,7 @@ Commercially available kefir ineffective for antibiotic-associated diarrhea (200
 
 Probiotic potential and biochemical and technological properties of Lactococcus lactis ssp. lactis strains isolated from raw milk and kefir grains (2019): https://www.ncbi.nlm.nih.gov/pubmed/30391179 "these strains did not possess all of the properties required to meet the definition of a probiotic"
 
-Ability of Lactobacillus kefiri LKF01 (DSM32079) to colonize the intestinal environment and modify the gut microbiota composition of healthy individuals (2017) https://www.sciencedirect.com/science/article/pii/S1590865816308155
+Ability of Lactobacillus kefiri LKF01 (DSM32079) to colonize the intestinal environment and modify the gut microbiota composition of healthy individuals (2017, 1 month) https://www.sciencedirect.com/science/article/pii/S1590865816308155
 
 
 ## Benefits:
