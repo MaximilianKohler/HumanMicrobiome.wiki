@@ -180,6 +180,8 @@ Influence of short-term changes in dietary sulfur on the relative abundances of 
 
 ---
 
+Review, 2020: Current explorations of nutrition and the gut microbiome: a comprehensive evaluation of the review literature https://doi.org/10.1093/nutrit/nuz106
+
 Review, 2017: Gut microbiota functions: metabolism of nutrients and other food components: https://link.springer.com/article/10.1007%2Fs00394-017-1445-8). 
 
 Review, 2018: Mechanisms by which gut microorganisms influence food sensitivities https://www.nature.com/articles/s41575-018-0064-z
