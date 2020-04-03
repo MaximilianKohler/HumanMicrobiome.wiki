@@ -217,6 +217,7 @@ More in probiotic-specific page: http://HumanMicrobiome.info/Probiotics
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
 
+Gut microbiota from persons with attention-deficit/hyperactivity disorder affects the brain in mice (Apr 2020) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00816-x 
 
 
 ---
