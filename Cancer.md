@@ -86,6 +86,8 @@ Review, 2018: Colorectal carcinogenesis: an archetype of gut microbiota–host i
 
 Review, 2018: Role of Gut Microbiota in the Development and Treatment of Colorectal Cancer https://www.karger.com/Article/FullText/494052
 
+Faecal microbiota transplantation, a promising way to treat colorectal cancer (2019, commentary) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6945199/ Gut microbiota from colorectal cancer patients enhances the progression of intestinal adenoma in Apcmin/+ mice. 
+
 Editing of the gut microbiota reduces carcinogenesis in mouse models of colitis-associated colorectal cancer (Jul 2019) https://www.utsouthwestern.edu/newsroom/articles/year-2019/precision-editing-gut-bacteria.html "The most significant finding in this study is that manipulating the intestinal microbiome is sufficient to affect the development of tumors"
 
 Single probiotic supplement (Lactobacillus helveticus NS8) suppresses colitis‐associated colorectal tumourigenesis by modulating inflammatory development and microbial homeostasis (mice, 2018): https://doi.org/10.1111/jgh.14516
@@ -229,7 +231,9 @@ Fecal Transplant Heals Colitis [in 2 cancer patients] Caused by Immunotherapy (2
 
 Replacing laboratory mice's gut microbiomes with the microbial communities of their wild counterparts alters the lab animals' immune systems and boosts their resistance to colorectal cancer development and influenza http://cancerdiscovery.aacrjournals.org/content/early/2017/11/14/2159-8290.CD-NB2017-162 
 
-Pancreatic cancer: "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor" (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html 
+Pancreatic cancer: "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor" (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html Tumor Microbiome Diversity and Composition Influence Pancreatic Cancer Outcomes. 
+
+Faecal microbiota transplantation, a promising way to treat colorectal cancer (2019, commentary) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6945199/ Gut microbiota from colorectal cancer patients enhances the progression of intestinal adenoma in Apcmin/+ mice. 
 
 
 
