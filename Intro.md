@@ -465,6 +465,8 @@ Review, 2017: The microbiome, immunity, and schizophrenia and bipolar disorder h
 
 From Infection to the Microbiome: An Evolving Role of Microbes in Schizophrenia (Mar 2019): https://link.springer.com/chapter/10.1007%2F7854_2018_84
 
+Metagenome-wide association of gut microbiome features for schizophrenia (Mar 2020, n=171) https://www.nature.com/articles/s41467-020-15457-9 "Transplantation of a schizophrenia-enriched bacterium, Streptococcus vestibularis, appear to induce deficits in social behaviors, and alters neurotransmitter levels in peripheral tissues in recipient mice"
+
 Transcriptome analysis in whole blood reveals increased microbial diversity in schizophrenia (2018): https://www.nature.com/articles/s41398-018-0107-9
 
 The gut microbiome from patients with schizophrenia modulates the glutamate-glutamine-GABA cycle and schizophrenia-relevant behaviors in mice (2019): http://advances.sciencemag.org/content/5/2/eaau8317
