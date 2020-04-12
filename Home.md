@@ -28,6 +28,7 @@ _Short link to this page_: [HumanMicrobiome.info](http://HumanMicrobiome.info)
   * [[Candida|http://HumanMicrobiome.info/Candida]]
 * [[Probiotics|http://HumanMicrobiome.info/Probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
+  * [[Commercial testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#commercial-testing]]
 * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
   * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Bacteriophages-phages]]
 
