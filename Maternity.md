@@ -256,6 +256,8 @@ Birth mode is associated with earliest strain-conferred gut microbiome functions
 
 Women who have C-sections are no more likely to have children who develop obesity than women who give birth naturally, according to a large study by researchers at Karolinska Institutet in Sweden. The findings contradict several smaller studies that did find an association, but did not consider the numerous maternal and prenatal factors that the researchers did in this study. The strongest confounder in the association between mode of delivery and obesity was how much the mother weighed before she became pregnant. This is consistent with previous reports on the heritability of obesity and the influence of maternal obesity on fetal health. (Dec 2019) https://news.ki.se/study-debunks-notion-that-c-section-would-increase-risk-of-obesity-in-the-child 
 
+Contradictory April 2020 study of 33,226 women born by cesarean section found they were 11% more likely to be obese and had a 46% higher chance of developing type 2 diabetes (T2D) compared with women born by vaginal delivery https://www.ajmc.com/newsroom/csection-birth-associated-with-adulthood-obesity-diabetes Association of Birth by Cesarean Delivery With Obesity and Type 2 Diabetes Among Adult Women.
+
 
 
 
@@ -300,6 +302,8 @@ Diet induced maternal obesity affects offspring gut microbiota and persists into
 Infants born to obese mothers risk developing liver disease, obesity. CU Anschutz researchers find that infant gut microbes altered by maternal obesity may lay foundation for future disease https://www.cuanschutztoday.org/infants-born-to-obese-mothers-risk-developing-liver-disease-obesity. "The gut microbiota in infants of obese mothers increases inflammation and susceptibility to NAFLD" (2018): https://www.nature.com/articles/s41467-018-06929-0
 
 Women who have C-sections are no more likely to have children who develop obesity than women who give birth naturally, according to a large study by researchers at Karolinska Institutet in Sweden. The findings contradict several smaller studies that did find an association, but did not consider the numerous maternal and prenatal factors that the researchers did in this study. The strongest confounder in the association between mode of delivery and obesity was how much the mother weighed before she became pregnant. This is consistent with previous reports on the heritability of obesity and the influence of maternal obesity on fetal health. (Dec 2019) https://news.ki.se/study-debunks-notion-that-c-section-would-increase-risk-of-obesity-in-the-child 
+
+Contradictory April 2020 study of 33,226 women born by cesarean section found they were 11% more likely to be obese and had a 46% higher chance of developing type 2 diabetes (T2D) compared with women born by vaginal delivery https://www.ajmc.com/newsroom/csection-birth-associated-with-adulthood-obesity-diabetes Association of Birth by Cesarean Delivery With Obesity and Type 2 Diabetes Among Adult Women.
 
 
 
