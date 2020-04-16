@@ -45,6 +45,8 @@ Gut fungal dysbiosis correlates with reduced efficacy of fecal microbiota transp
 
 83 - Fecal Microbiota Transplantation alters the GUT Mycobiome (Fungome) which Correlates with Treatment Outcome in Clostridium Difficile Infection (2018): https://sci-hub.tw/https://doi.org/10.1016/S0016-5085(18)30559-6 
 
+"High gut Candida before FMT is associated with clinical response in ulcerative colitis" (Apr 2020, n=39) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(20)30170-0
+
 
 
 So candida overgrowth is a symptom of gut dysbiosis and gut dysbiosis is fixed via FMT.
