@@ -546,7 +546,7 @@ Guy does DIY FMT for IBS (does some extreme & unnecessary things): http://www.th
 
 ## SIBO:
 
-Some claim using quick release capsules can cause SIBO [[1](http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant?page=5)][[2](https://web.archive.org/web/20160319035656/http://thepowerofpoop.com/epatients/fecal-transplant-instructions/how-to-make-fecal-transplant-capsules/)]. But it's more likely due to inadequate donor screening/selection. Top-down methods that empty into the stomach or small intestine are common/standard in all types of official and experimental FMT practice, and there is no evidence that they cause or worsen "SIBO". 
+Some claim using quick release capsules can cause SIBO [[1](http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant?page=5)][[2](https://web.archive.org/web/20160319035656/http://thepowerofpoop.com/epatients/fecal-transplant-instructions/how-to-make-fecal-transplant-capsules/)]. But it's more likely due to inadequate donor screening/selection. Top-down methods that empty into the stomach or small intestine are common/standard in all types of official and experimental FMT practice [[1](https://link.springer.com/article/10.1208/s12249-020-1637-z)], and there is no evidence that they cause or worsen "SIBO". 
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
