@@ -284,6 +284,8 @@ And squeeze into capsules similar to how you apply frosting:
 
 If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
 
+In ASU's 2017 FMT Autism study they used the oral route (filtered out most of the large particles so no taste, and then mixed it in with liquids that the patients drank) in some patients and rectal in others and found no differences.
+
 &#x200B;
 
 
