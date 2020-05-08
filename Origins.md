@@ -217,6 +217,8 @@ The authors of a new study find no evidence for bacteria in the placenta, but ot
 
 Deep microbial analysis of multiple placentas shows no evidence for a placental microbiome (Aug 2019) https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15896
 
+Lack of Evidence for Microbiota in the Placental and Fetal Tissues of Rhesus Macaques (May 2020) https://msphere.asm.org/content/5/3/e00210-20 
+
 
 
 
