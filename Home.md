@@ -333,7 +333,7 @@ Using advanced metagenomics techniques, researchers have found that conventional
 
 8/14/2019: Research conducted by scientists from Harvard Medical School and Joslin Diabetes Center uncovered a "staggering microbial gene diversity". More than half of the bacterial genes examined occurred only once (called “singletons”) and were specific to each individual https://hms.harvard.edu/news/microbial-fingerprinting
 
-Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)][[4](https://link.springer.com/article/10.1186/s13059-019-1843-8)][[5](https://cen.acs.org/biological-chemistry/microbiome/Standards-seekers-put-human-microbiome/97/i28)]. 
+Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)][[4](https://link.springer.com/article/10.1186/s13059-019-1843-8)][[5](https://cen.acs.org/biological-chemistry/microbiome/Standards-seekers-put-human-microbiome/97/i28)][[6](https://doi.org/10.1093/cvr/cvaa128)]. 
 
 
 ---
