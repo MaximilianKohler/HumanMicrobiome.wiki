@@ -19,7 +19,7 @@ What about **autologous FMT**? Freeze my stool before antibiotics then use it fo
 
 * ### Answer: 
 1. You risk reinfection with whatever pathogen you took the antibiotics for. Or if not a specific pathogen, you are putting back microbes that were not protective and may have contributed to the condition. 
-2. [The vast majority of the population is in poor health and have dysbiotic gut microbiomes](https://old.reddit.com/r/collapse/comments/bat7ml/while_antibiotic_resistance_gets_all_the/), and thus, the vast majority of the population would be better off not using their own stool for FMT, but rather FMT from someone who qualifies as a high quality donor. 
+2. [The vast majority of the population is in poor health and have dysbiotic gut microbiomes](https://archive.vn/U8Lmz), and thus, the vast majority of the population would be better off not using their own stool for FMT, but rather FMT from someone who qualifies as a high quality donor. 
 3. [One study showed high rate of adverse events for autologous FMT](http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext). 
 
 
