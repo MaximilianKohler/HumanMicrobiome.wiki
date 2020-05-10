@@ -15,6 +15,18 @@ The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) an
 ---
 
 * ### Question 2: 
+What about autologous FMT? Freeze my stool before antibiotics then use it for FMT afterwards?
+
+* ### Answer: 
+1. You risk reinfection with whatever pathogen you took the antibiotics for. Or if not a specific pathogen, you are putting back microbes that were not protective and may have contributed to the condition. 
+2. [The vast majority of the population is in poor health and have dysbiotic gut microbiomes](https://old.reddit.com/r/collapse/comments/bat7ml/while_antibiotic_resistance_gets_all_the/), and thus, the vast majority of the population would be better off not using their own stool for FMT, but rather FMT from someone who qualifies as a high quality donor. 
+3. [One study showed high rate of adverse events for autologous FMT](http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext). 
+
+
+
+---
+
+* ### Question 3: 
 What can I do generally to try and maintain or develop a healthy gut microbiome?
 
 * ### Answer: 
@@ -38,7 +50,7 @@ One such option is Serum-Derived Bovine Immunoglobulin/protein isolate. EnteraGr
 
 ---
 
-* ### Question 3: 
+* ### Question 4: 
 I heard probiotics don't generally colonize and thus prebiotics are better. Is this true?
 
 * ### Answer: 
