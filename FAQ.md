@@ -5,7 +5,7 @@ _Short link to this page_: [HumanMicrobiome.info/FAQ](http://HumanMicrobiome.inf
 &#x200B;
 
 * ### Question 1: 
-What can I do to restore my gut microbiome after taking antibiotics (_or after any other type of major perturbation_)?
+What can I do to **restore my gut microbiome **after taking antibiotics (_or after any other type of major perturbation_)?
 
 * ### Answer: 
 The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) and [healthy, whole foods diet](http://HumanMicrobiome.info#Diet) (which **can** include [prebiotics](http://HumanMicrobiome.info/Prebiotics)). However, these options are currently extremely limited. [FMT](http://HumanMicrobiome.info/FMT) ([fecal microbiota transplant](http://HumanMicrobiome.info/FMT)) is a more complete option, but not readily available. And [current evidence suggests that not even FMT](http://HumanMicrobiome.info/FMT#before-the-procedure) may be able to restore all the [damage done by antibiotics](http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics). So the most important thing is to [avoid unnecessary antibiotics](https://archive.md/U8Lmz#selection-1011.0-1011.1). 
@@ -15,7 +15,7 @@ The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) an
 ---
 
 * ### Question 2: 
-What about autologous FMT? Freeze my stool before antibiotics then use it for FMT afterwards?
+What about **autologous FMT**? Freeze my stool before antibiotics then use it for FMT afterwards?
 
 * ### Answer: 
 1. You risk reinfection with whatever pathogen you took the antibiotics for. Or if not a specific pathogen, you are putting back microbes that were not protective and may have contributed to the condition. 
@@ -27,7 +27,7 @@ What about autologous FMT? Freeze my stool before antibiotics then use it for FM
 ---
 
 * ### Question 3: 
-What can I do generally to try and maintain or develop a healthy gut microbiome?
+What can I do generally to try and **maintain or develop **a healthy gut microbiome?
 
 * ### Answer: 
 When targeting the gut microbiome we all have the same few options:
@@ -51,7 +51,7 @@ One such option is Serum-Derived Bovine Immunoglobulin/protein isolate. EnteraGr
 ---
 
 * ### Question 4: 
-I heard probiotics don't generally colonize and thus prebiotics are better. Is this true?
+I heard **probiotics **don't generally colonize and thus **prebiotics **are better. Is this true?
 
 * ### Answer: 
 Both [probiotics](http://HumanMicrobiome.info/Probiotics) and [prebiotics](http://HumanMicrobiome.info/Prebiotics) modulate the gut microbiome. In fact, virtually everything you do or ingest changes the gut microbiome. Probiotics modulate the gut microbiome by adding microbes. Prebiotics modulate the gut microbiome by changing the percentages of what's already there, based on which microbes most readily feed on the substrate you ingest. Both prebiotics and probiotics have the potential to be beneficial or harmful, depending on person to person variation based on each person's unique gut microbiome.
