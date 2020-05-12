@@ -486,6 +486,8 @@ Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in P
 
 # Strain-specific:
 
+https://bioticsdb.herokuapp.com - Source code: https://github.com/kofronpi/bioticsdb
+
 **Note:** I stopped adding to this section as there would simply be way too many listings (thousands). 
 
 Over 800 studies done on Lactobacillus GG; summary of studies: https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29 - https://microbewiki.kenyon.edu/index.php/Lactobacillus_rhamnosus_GG_(ATCC_53103)_and_its_Probiotic_Use
