@@ -3,8 +3,8 @@
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#General]]
 * [[Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Blood-microbiome]]
 * [[Cerebrospinal Fluid|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Cerebrospinal-Fluid]]
-* [[Intervertebral discs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Intervertebral-discs]]
- 
+* [[Intervertebral discs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Intervertebral-discs-IVD]]
+
 
 # General:
 
