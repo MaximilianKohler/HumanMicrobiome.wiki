@@ -8,7 +8,7 @@
 
 # General:
 
-Live commensal intestinal bacteria are present in the peripheral blood where they can induce inflammation. High rate of bacterial DNA in the blood samples indicates translocation in inflammatory bowel disease: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170034 
+Combining amplicon sequencing and metabolomics in cirrhotic patients highlights distinctive microbiota features involved in bacterial translocation, systemic inflammation and hepatic encephalopathy (2018): https://www.nature.com/articles/s41598-018-26509-y 
 
 Phage passing the gut barrier when bacteria can't: https://www.theatlantic.com/science/archive/2017/12/we-might-absorb-billions-of-viruses-every-day/547415/
 
@@ -16,21 +16,19 @@ Phage passing the gut barrier when bacteria can't: https://www.theatlantic.com/s
 
 Bacteria in the mouth can cause dementia via translocation to the blood stream: https://archive.fo/n4cQd 
 
-Phages can translocate through the mucosa to lymph and internal organs https://gutpathogens.biomedcentral.com/articles/10.1186/s13099-017-0196-7 
+Phages can translocate through the mucosa to **lymph and internal organs** (2017): https://gutpathogens.biomedcentral.com/articles/10.1186/s13099-017-0196-7 
 
-Bacteria translocate into the blood in greater amount in ME, leading to inflammation (pg 10, Cornell) http://www.biochemistry.org/Portals/0/Biochemist/Apr17-compressedv2.pdf 
+Bacteria translocate into the **blood** in greater amount in ME, leading to inflammation (pg 10, Cornell) http://www.biochemistry.org/Portals/0/Biochemist/Apr17-compressedv2.pdf 
 
-Yale researchers describe research showing that harmful bacteria can make their way from the small intestines of mice to the lymph nodes, liver and spleen. Translocation of a gut pathobiont drives autoimmunity in mice and humans (2018): https://theoutline.com/post/3627/bad-gut-bacteria-can-spread-to-the-rest-of-your-body - http://science.sciencemag.org/content/359/6380/1156 
+Yale researchers describe research showing that harmful bacteria can make their way from the small intestines of mice to the **lymph nodes, liver and spleen**. Translocation of a gut pathobiont drives autoimmunity in mice and humans (2018): https://theoutline.com/post/3627/bad-gut-bacteria-can-spread-to-the-rest-of-your-body - http://science.sciencemag.org/content/359/6380/1156 
 
-in patients with PDA (pancreatic ductal adenocarcinoma), pathogenic gut bacteria migrate to the pancreas through the pancreatic duct (2018): https://medicalxpress.com/news/2018-03-gut-bacteria-tumor-growth-pancreatic.html 
+In patients with PDA (pancreatic ductal adenocarcinoma), pathogenic gut bacteria migrate to the **pancreas** through the pancreatic duct (2018): https://medicalxpress.com/news/2018-03-gut-bacteria-tumor-growth-pancreatic.html 
 
-"They found both healthy and disease-causing bacteria moved freely between the bladder and the female reproductive tract, even in healthy women" (2018): http://www.abc.net.au/news/health/2018-06-03/bladder-microbiome-study-could-be-game-changer-for-uti-treatment/9822020 | and is similar to vaginal microbiome: https://medicalxpress.com/news/2018-06-bacteria-female-bladders.html 
+"They found both healthy and disease-causing bacteria moved freely between the **bladder** and the female reproductive tract, even in healthy women" (2018): http://www.abc.net.au/news/health/2018-06-03/bladder-microbiome-study-could-be-game-changer-for-uti-treatment/9822020 | and is similar to vaginal microbiome: https://medicalxpress.com/news/2018-06-bacteria-female-bladders.html 
 
-Combining amplicon sequencing and metabolomics in cirrhotic patients highlights distinctive microbiota features involved in bacterial translocation, systemic inflammation and hepatic encephalopathy (2018): https://www.nature.com/articles/s41598-018-26509-y 
+More of the Gut in the **Lung**: How Two Microbiomes Meet in ARDS (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020735/ 
 
-More of the Gut in the Lung: How Two Microbiomes Meet in ARDS (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020735/ 
-
-"once phages successfully enter the body, they reach most organs, including the central nervous system" (review, Mar 2019): Phage therapy: What factors shape phage pharmacokinetics and bioavailability? Systematic and critical review https://onlinelibrary.wiley.com/doi/full/10.1002/med.21572 
+"once phages successfully enter the body, they reach **most organs**, **including the central nervous system**" (review, Mar 2019): Phage therapy: What factors shape phage pharmacokinetics and bioavailability? Systematic and critical review https://onlinelibrary.wiley.com/doi/full/10.1002/med.21572 
 
 
 
@@ -52,6 +50,8 @@ The dormant blood microbiome in chronic, inflammatory diseases (2015): https://d
 Circulating microbiome in blood of different circulatory compartments (2018): http://dx.doi.org/10.1136/gutjnl-2018-316227 
 
 Cultural Isolation and Characteristics of the Blood Microbiome of Healthy Individuals (2018): https://doi.org/10.4236/aim.2018.85027 
+
+Live commensal intestinal bacteria are present in the peripheral blood where they can induce inflammation. High rate of bacterial DNA in the blood samples indicates translocation in inflammatory bowel disease (2017): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170034 
 
 
 
