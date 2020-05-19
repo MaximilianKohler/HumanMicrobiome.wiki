@@ -2,7 +2,7 @@
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#General]]
 * [[Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Blood-microbiome]]
-* [[Cerebrospinal Fluid|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Cerebrospinal-Fluid]]
+* [[Cerebrospinal fluid|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Cerebrospinal-Fluid]]
 * [[Intervertebral discs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Intervertebral-discs-IVD]]
 
 
@@ -56,7 +56,7 @@ Cultural Isolation and Characteristics of the Blood Microbiome of Healthy Indivi
 
 
 
-# Cerebrospinal Fluid:
+# Cerebrospinal fluid:
 
 The virome of cerebrospinal fluid: viruses where we once thought there were none (Sept 2019) https://www.frontiersin.org/articles/10.3389/fmicb.2019.02061/abstract "By identifying a virome in the CSF of mostly healthy individuals, it is now less likely that any human body site is devoid of microbes"
 
