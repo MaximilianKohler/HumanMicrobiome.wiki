@@ -2,6 +2,7 @@
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#General]]
 * [[Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Blood-microbiome]]
+* [[Brain microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Brain-microbiome]]
 * [[Cerebrospinal fluid|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Cerebrospinal-Fluid]]
 * [[Intervertebral discs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Intervertebral-discs-IVD]]
 
@@ -52,6 +53,24 @@ Circulating microbiome in blood of different circulatory compartments (2018): ht
 Cultural Isolation and Characteristics of the Blood Microbiome of Healthy Individuals (2018): https://doi.org/10.4236/aim.2018.85027 
 
 Live commensal intestinal bacteria are present in the peripheral blood where they can induce inflammation. High rate of bacterial DNA in the blood samples indicates translocation in inflammatory bowel disease (2017): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170034 
+
+
+
+
+# Brain microbiome:
+
+Brain microbiota disruption within inflammatory demyelinating lesions in multiple sclerosis (2016) https://www.nature.com/articles/srep37344
+
+Do gut bacteria make a second home in our brains? (2018) https://www.sciencemag.org/news/2018/11/do-gut-bacteria-make-second-home-our-brains
+
+The human brain microbiome; there are bacteria in our brains! (2018) https://www.abstractsonline.com/pp8/#!/4649/presentation/32057
+
+Is there a brain microbiome? https://www.colorado.edu/lab/neurodegeneration/there-brain-microbiome
+
+Mapping The Brain's Microbiome: Can Studying Germs In The Brain Lead To A Cure For Alzheimer's? (2017) https://www.forbes.com/sites/robinseatonjefferson/2017/07/28/mapping-the-brains-microbiome-can-studying-germs-in-the-brain-lead-to-a-cure-for-alzheimers/
+
+Bacteria Might Live In The Human Brain – And That Has Some Mind-Blowing Implications (2018) https://www.iflscience.com/health-and-medicine/bacteria-might-live-in-the-human-brain-and-that-has-some-mindblowing-implications/
+
 
 
 
