@@ -1076,7 +1076,11 @@ Fecal transplants from humans with irritable bowel syndrome and anxiety into mic
 
 Fecal microbiota transplantation in patients with slow-transit constipation: A randomized, clinical trial. (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291446/
 
+---
+
 &#x200B;
+
+Gut Microbiota in Patients With Irritable Bowel Syndrome—A Systematic Review (Jul 2019) https://www.gastrojournal.org/article/S0016-5085(19)34649-9/fulltext "All studies found differences between cases and controls, although the nature of these differences was inconsistent, and therefore no definitive conclusion can be reached as to whether any species might be harmful or protective" - https://www.thelancet.com/journals/langas/article/PIIS2468-1253(19)30226-2/fulltext
 
 A Review of Microbiota and Irritable Bowel Syndrome: Future in Therapies (2018). Summary of dysbiosis findings in IBS (Table 1): https://link.springer.com/article/10.1007%2Fs12325-018-0673-5#Sec3 - "There is growing evidence indicating that fermentable oligosaccharides, disaccharides, monosaccharides and polyols (FODMAPs) may result in bloating, pain and other IBS symptoms in approximately 70% of IBS patients" 
 
