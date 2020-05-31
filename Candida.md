@@ -26,6 +26,8 @@ Review, 2018: The Mycobiome: A Neglected Component in the Microbiota-Gut-Brain A
 
 Fungi as Part of the Microbiota and Interactions with Intestinal Bacteria (2018): https://link.springer.com/chapter/10.1007%2F82_2018_117 - https://sci-hub.tw/https://link.springer.com/chapter/10.1007%2F82_2018_117 - fungal and bacterial abundance in the gut appear to be negatively correlated and disruption of the bacterial microbiota is a prerequisite for fungal overgrowth (2018 book chapter).
 
+The Dynamics of Interacting Bacterial and Fungal Communities of the Mouse Colon Following Antibiotics (May 2020, mice) https://link.springer.com/article/10.1007/s00248-020-01525-6 "Antibiotics also altered fungal community structure, significantly increasing the relative abundance of Candida lusitaniae, a known pathogen, while simultaneously significantly decreasing the relative abundances of several other common fungal species"
+
 Similar thing happens with a common dust fungi:
 
 Expansion of a certain species of house dust fungus (Wallemia mellicola) can occur in the intestines of mice after they are treated with antibiotics and exposed to the fungus. By contrast, mice with an intact and healthy intestinal microbiota resist this expansion. After expansion of this fungal population, the mice are more prone to develop asthma-like inflammation in their lungs when exposed to allergens. (2018): https://www.eurekalert.org/pub_releases/2018-09/p-gfe091318.php 
