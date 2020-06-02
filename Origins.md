@@ -22,6 +22,8 @@ A team led by UCLA researchers says it has developed a faster and more accurate 
 
 Strain-Level Analysis of Mother-to-Child Bacterial Transmission during the First Few Months of Life (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30319-6 Varying inheritance, likely driven by functional selection. 
 
+Ethnic diversity in infant gut microbiota is apparent before the introduction of complementary diets (May 2020, n-106) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1756150
+
 Selective maternal seeding and environment shape the human gut microbiome (2018): https://genome.cshlp.org/content/early/2018/03/14/gr.233940.117.abstract "we show strong evidence of selective and persistent transmission of maternal strain populations to the vaginally born infant and their occasional replacement by strains from the environment, including those from family members, in later childhood. Thus, the infant gut is seeded by selected maternal bacteria, which expand to form a stable community, with a rare but stable continuing strain influx over time"
 
 Differences in the fecal microbiota of neonates born at **home** or in the **hospital** (2018): https://doi.org/10.1038/s41598-018-33995-7
