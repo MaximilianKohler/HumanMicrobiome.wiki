@@ -647,7 +647,7 @@ Adrienne Grierson, who is making a film on FMT says that both Taymount locations
 
 5/13/2018: Taymount announces (via facebook) that they're opening a new location in Canada, and they'll be using frozen stool shipped from the UK location (so same donors). 
 
-Taymount says lots of nice things about their donors that most lay people find very convincing, but I haven't seen any strong evidence that their donors are high quality. We need to see the stool types and the questionnaire info for the donors. Video coverage of donors is very helpful. 11/25/2017
+Taymount says lots of nice things about their donors that most lay people find very convincing, but I haven't seen any strong evidence that their donors are high quality. We need to see the stool types and the [questionnaire](http://HumanMicrobiome.info/FMTquestionnaire) info for the donors. Video coverage of donors is very helpful. 11/25/2017
 
 01/15/2017 Taymount declined to allow patients to verify donor quality prior to committing to thousands of dollars for treatment. 
 
