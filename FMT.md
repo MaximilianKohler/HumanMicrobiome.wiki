@@ -755,7 +755,15 @@ https://centrefordigestivediseases.com/cdd-fmt-protocol
 
 &#x200B;
 
-**~~Newbery Medicine, Argentina~~**:
+### Microbioma.org
+
+[Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but was started up due to these major deficiencies with FMT clinics as well as major deficiencies in clinical trials. Microbioma.org tries to find high quality donors and connect them with clinics, doctors, clinical trials, and individuals. It started off as a volunteer project that aimed to get the community involved in finding donors, but due to lack of participation from the hundreds of people wanting donors the model was changed and is now functioning as somewhat of a business. The people in charge use their own money to purchase advertisements to find donors, and then charge recipients for connections/stool shipments. 
+
+
+
+&#x200B;
+
+### ~~Newbery Medicine, Argentina~~:
 
 **Newberry is closing down 4/18/2018.**
 
