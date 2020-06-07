@@ -464,6 +464,8 @@ Review, Mar 2019: Importance of probiotics in the prevention and treatment of co
 
 Review, May 2019: Changing our microbiome: Probiotics in dermatology https://onlinelibrary.wiley.com/doi/abs/10.1111/bjd.18088
 
+**Candida**: http://HumanMicrobiome.info/Candida
+
 Probiotics affecting cancer & inflammation in mice: http://medicalxpress.com/news/2016-02-probiotics-modulate-liver-cancer-growth.html - http://www.pnas.org/content/113/9/E1306.abstract
 
 Lactobacillus salivarius Isolated from Patients with Rheumatoid Arthritis Suppresses Collagen-Induced Arthritis and Increases Treg Frequency in Mice http://online.liebertpub.com/doi/10.1089/jir.2016.0057
