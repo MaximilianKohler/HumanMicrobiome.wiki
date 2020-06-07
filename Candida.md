@@ -1,3 +1,6 @@
+_Short link to this page: http://HumanMicrobiome.info/Candida_
+
+---
 
 * [[Impacts|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Impacts]]
 * [[Overgrowth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Overgrowth]]
