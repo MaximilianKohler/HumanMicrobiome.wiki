@@ -113,6 +113,8 @@ A prokaryotic viral sequence is expressed and conserved in mammalian brain (2017
 
 Analysis of 1,174 time-series metagenomes from 161 premature infants revealed fungal colonization of 13 infants, primarily in the first two weeks of life. Nearly all 24 NICU samples contained eukaryotes, and the most diverse communities were in NICU sinks. Highlighting the potential of hospital-associated fungi to colonize hospitalized infants (2018): https://www.biorxiv.org/content/early/2018/05/17/324566 
 
+Human milk fungi: environmental determinants and inter-kingdom associations with milk bacteria in the CHILD Cohort Study (Jun 2020, n=271) https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-020-01829-0 - detected fungi in 21.4% of samples. 
+
 
 
 
