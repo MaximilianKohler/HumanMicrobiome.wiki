@@ -541,6 +541,11 @@ Article covering researcher Lauren Petersen, who cured herself of post-lyme illn
 
 Guy does DIY FMT for IBS (does some extreme & unnecessary things): http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff
 
+&#x200B;
+
+[Thepowerofpoop.com](https://web.archive.org/web/20170131193538/http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section on this page). Haven't vetted their whole site. Looks like the site went down early 2019. You can use archive.org to see old pages. 
+
+
 
 
 
@@ -832,8 +837,3 @@ Success stories on thepowerofpoop.com: https://web.archive.org/web/2017020103411
 
 
 &#x200B;
-
----
-
-[Thepowerofpoop.com](https://web.archive.org/web/20170131193538/http://thepowerofpoop.com/fecal-transplant-where-to-start/) has lots of good & useful info. But also some wrong/outdated info. The blending part of their instructions should be avoided. You don't want to do this since it will kill off a lot of anaerobic microbes (the gut is an anaerobic environment!). And their warning about capsules & SIBO is wrong (see the SIBO section on this page). Haven't vetted their whole site. Looks like the site went down early 2019. You can use archive.org to see old pages. 
-
