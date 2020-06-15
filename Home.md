@@ -173,7 +173,7 @@ Same phenomena in packrats: Woodrats lost their ability to eat toxic creosote bu
 
 Anti-inflammatory effects of a dietary intervention were not related to changes in gut microbiota composition during the intervention, but were correlated with microbiota composition at baseline (2018): https://nutritionj.biomedcentral.com/articles/10.1186/s12937-018-0381-7 "Role of whole grains versus fruits and vegetables in reducing subclinical inflammation and promoting gastrointestinal health in individuals affected by overweight and obesity: a randomized controlled trial."
 
-Benefits of fasting and the ketogenic diet are dependent on the gut microbiome, and the benefits can be transferred via FMT [[1](https://archive.fo/pPlUR)][[2](https://archive.fo/EJk8V)][[3](https://link.springer.com/article/10.1007%2Fs13311-019-00719-2)]. 
+Benefits of fasting and the ketogenic diet are dependent on the gut microbiome, and the benefits can be transferred via FMT [[1](https://archive.fo/pPlUR)][[2](https://archive.fo/EJk8V)][[3](https://link.springer.com/article/10.1007%2Fs13311-019-00719-2)][[4](https://www.nature.com/articles/s41598-020-64961-x)]. 
 
 "effects of individual differences outweighed the effect of experimental diets" https://doi.org/10.1128/mBio.01604-18
 
