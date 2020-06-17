@@ -228,6 +228,8 @@ You could also consider doing a colonoscopy prep[[1](http://gut.bmj.com/content/
 
 Taking a bunch of multi-strain probiotics prior did not seem to have any benefits for me, and this 2018 study showed it can result in an increased rate of infection [[1](https://www.nature.com/articles/s41598-018-26423-3)]. 
 
+**PPI** (proton pump inhibitor) use is not currently supported [[1](https://onlinelibrary.wiley.com/doi/full/10.1111/jgh.15103)]. 
+
 
 &#x200B;
 
