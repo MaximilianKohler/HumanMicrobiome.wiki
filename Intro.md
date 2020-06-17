@@ -163,6 +163,8 @@ Gut microbiome populations are associated with structure-specific changes in whi
 
 &#x200B;
 
+Systematic Review, Jun 2020: Effect of fecal microbiota transplant on symptoms of psychiatric disorders: a systematic review https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-020-02654-5 "There appears to be strong evidence for the treatment and transmission of psychiatric illnesses through FMT"
+
 Review, 2018: Microbiome—The Missing Link in the Gut-Brain Axis: Focus on Its Role in Gastrointestinal and Mental Health https://www.mdpi.com/2077-0383/7/12/521/htm "mounting data that gut microbiota is the source of a number of neuroactive and immunocompetent substances, which shape the structure and function of brain regions involved in the control of emotions, cognition, and physical activity"
 
 Review, 2018: Microorganisms’ Footprint in Neurodegenerative Diseases https://doi.org/10.3389/fncel.2018.00466 "The negative direct or indirect contributions of various microorganisms in onset or severity of some neurodegeneration disorders and interaction between human immune system and pathogenic microorganisms has been portrayed in this review article"
