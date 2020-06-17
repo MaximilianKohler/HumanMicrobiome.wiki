@@ -75,6 +75,8 @@ Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S01
 
 The microbiome controls immune system fitness. The cells effectively lack the fuel needed to respond to pathogens. (May 2020, mice) https://medicalxpress.com/news/2020-05-microbiome-immune.html Microbiota-Induced Type I Interferons Instruct a Poised Basal State of Dendritic Cells.
 
+Commensal Bacteria Modulate Immunoglobulin A Binding in Response to Host Nutrition (Apr 2020) https://doi.org/10.1016/j.chom.2020.03.012
+
 MAIT cells are imprinted by the microbiota in early life and promote tissue repair (Oct 2019) https://science.sciencemag.org/content/366/6464/eaax6624.editor-summary "Mucosal-associated invariant T (MAIT) cells are absent in germ-free mice. Together, these papers highlight how the microbiota can direct immune cell development and subsequent function at mucosal sites by secreting compounds that act like self-antigens."
 
 How a healthy microbiome could supercharge the body's natural cancer-fighting cells. Particular [gut] microbiota metabolites enhanced the ability of killer cells to survive & form memory cells. These SCFAs change the way that the killer utilize fuels for energy generation (Jul 2019, mice) https://newatlas.com/healthy-microbiome-natural-cancer-fighting-cells/60377/. Microbiota-Derived Short-Chain Fatty Acids Promote the Memory Potential of Antigen-Activated CD8+ T Cells. 
