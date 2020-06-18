@@ -37,6 +37,7 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 * There is also widespread misinformation about needing to take prebiotics with probiotics in order for them to be effective. This is false. Probiotics can be effective on their own, and general/random prebiotics may be counterproductive since they will usually feed a wide range of microbes rather than the specific one(s) being targeted. Finding a prebiotic that only feeds the specific targeted bacteria can be difficult. 
 * If a probiotic/microbe isn't making it through the digestive system/juices it likely hasn't evolved to be host/human-native. Not every "probiotic" belongs/thrives in humans. 
 * Take before, or with a meal. 
+* You can take probiotics 2-4 hours after antibiotics [[1](https://journals.lww.com/jcge/Abstract/2008/07001/Probiotics_for_Prevention_of_Antibiotic_associated.4.aspx)]. S. boulardii is generally resistant to antibiotics [[1](https://www.sciencedirect.com/science/article/pii/S0399077X16307764)], and could thus even be taken at the same time. 
 
 Citations & more info: http://HumanMicrobiome.info/Probiotics
 
