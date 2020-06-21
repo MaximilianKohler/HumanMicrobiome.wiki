@@ -135,7 +135,7 @@ http://HumanMicrobiome.info/Aging
 
 # Brain function:
 
-Gut bacteria produce and consume neurotransmitters: https://archive.is/IU5e3 - https://www.sciencedirect.com/science/article/pii/S0006899318301501 - Along with gasotransmitters that affect our brain, mind and behavior: https://archive.is/zeo4s || As do gut fungi: http://www.mdpi.com/2076-2607/6/1/22/htm
+Gut bacteria produce and consume neurotransmitters [[1](https://www.sciencedirect.com/science/article/pii/S0006899318301501)][[2](https://www.nature.com/articles/s41586-020-2395-5)][[3](https://archive.is/IU5e3)], along with gasotransmitters [[1](https://archive.is/zeo4s)] that affect our brain, mind and behavior. As do gut fungi [[1](http://www.mdpi.com/2076-2607/6/1/22/htm)]. 
 
 Gut microbes regulate serotonin: http://www.sci-news.com/medicine/gut-microbiota-physiology-04500.html
 
