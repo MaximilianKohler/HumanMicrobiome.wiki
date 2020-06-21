@@ -39,7 +39,7 @@ When targeting the gut microbiome we all have the same few options:
 
 For FMT, help push for high quality donor availability [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)][[2](https://archive.fo/I3wSb#selection-2007.56-2007.57)]. 
 
-And/or help take things into our own hands [[1](https://old.reddit.com/r/fecaltransplant/comments/asb5i7/microbiomaorg_is_a_worldwide_project_to_acquire/)][[2](https://old.reddit.com/r/HumanMicrobiome/comments/eejum2/i_shared_the_microbioma_video_and_site_with/)]. 
+And/or help take things into our own hands [[1](https://old.reddit.com/r/Microbioma/)]. 
 
 &#x200B;
 
