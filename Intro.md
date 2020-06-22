@@ -422,6 +422,10 @@ Does Parkinson’s Begin in the Gut? A growing body of evidence links the neurod
 
 Antibiotic exposure and risk of Parkinson's disease in finland: A nationwide case‐control study (Nov 2019) https://onlinelibrary.wiley.com/doi/abs/10.1002/mds.27924 "Exposure to certain types of oral antibiotics seems to be associated with an elevated risk of PD with a delay that is consistent with the proposed duration of a prodromal period. The pattern of associations supports the hypothesis that effects on gut microbiota could link antibiotics to PD, but further studies are needed to confirm this"
 
+The Parkinson’s disease gut has an overabundance of opportunistic pathogens. Overabundance of opportunistic pathogens is an original finding and a lead to test their role in PD. (Jun 2020, n=840) https://www.uab.edu/news/research/item/11389-the-parkinson-s-disease-gut-has-an-overabundance-of-opportunistic-pathogens Characterizing dysbiosis of gut microbiome in PD: evidence for overabundance of opportunistic pathogens.
+
+Meta‐Analysis of Gut Dysbiosis in Parkinson's Disease (Jun 2020) https://onlinelibrary.wiley.com/doi/abs/10.1002/mds.28119 "intestinal mucin layer‐degrading Akkermansia is increased and short‐chain fatty acid–producing Roseburia and Faecalibacterium are decreased in PD across countries"
+
 New study adds to growing body of evidence that Parkinson’s may start in the gut. Researchers found gut-to-brain propagation of alpha-synuclein spread via the vagus nerve. Transneuronal Propagation of Pathologic α-Synuclein from the Gut to the Brain Models Parkinson’s Disease (Jun 2019, mice) https://neurosciencenews.com/parkinsons-gut-14327/
 
 The theory that Parkinson's disease can arise in the intestinal system and from there migrate to the brain has now gained support from new research, after seeing the disease migrate from the gut to the brain and heart of laboratory rats via the peripheral nerves http://health.au.dk/en/#news-16099. Evidence for bidirectional and trans-synaptic parasympathetic and sympathetic propagation of alpha-synuclein in rats (June 2019) https://link.springer.com/article/10.1007/s00401-019-02040-w
