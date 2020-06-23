@@ -15,6 +15,8 @@ HLA alleles associated with risk of ankylosing spondylitis and rheumatoid arthri
 
 ## For:
 
+International study finds specific changes in DNA affected both the existence and amount of particular bacteria in the gut (Jun 2020, n=3890) Genome-wide associations of human gut microbiome variation and implications for causal inference analyses https://www.eurekalert.org/pub_releases/2020-06/uob-prr062220.php
+
 Genetic differences in the immune system shape the microbiome. Polymorphic immune mechanisms regulate commensal repertoire (Oct 2019, mice) https://medicalxpress.com/news/2019-10-genetic-differences-immune-microbiome.html
 
 Murine Genetic Background has a Stronger Impact on the Composition of the Gut Microbiota than Maternal Inoculation or Exposure to Unlike Exogenous Microbiota (July 2019) https://www.asm.org/Press-Releases/2019/July/Mouse-Genetics,-More-than-Environment,-Influences
