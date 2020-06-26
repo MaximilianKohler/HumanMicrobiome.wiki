@@ -227,6 +227,8 @@ Chemotherapy-driven dysbiosis in the intestinal microbiome. (2015): https://www.
 
 ## Fecal Microbiota Transplant:
 
+Review, Jun 2020: Gut Microbiome Modulation Via Fecal Microbiota Transplant to Augment Immunotherapy in Patients with Melanoma or Other Cancers https://link.springer.com/article/10.1007/s11912-020-00913-y "We review emerging evidence regarding the impact of gut microbes on antitumor immunity, and ongoing efforts to translate this in clinical trials"
+
 Mayo Clinic study shows FMT is safe in cancer patients: https://www.youtube.com/watch?v=8_RWsL_2Foo
 
 Fecal Transplant Heals Colitis [in 2 cancer patients] Caused by Immunotherapy (2018): https://www.the-scientist.com/news-opinion/fecal-transplant-heals-colitis-caused-by-immuno-65074
