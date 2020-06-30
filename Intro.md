@@ -1197,6 +1197,8 @@ Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical trans
 
 Single bacterial strain causes liver damage: Enterobacter cloacae B29 administration induces hepatic damage and subcutaneous fat accumulation in high-fat diet fed mice (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262
 
+A Universal Gut-Microbiome-Derived Signature Predicts Cirrhosis (Jun 2020, n=163) https://health.ucsd.edu/news/releases/Pages/2020-06-30-universal-gut-microbiome-derived-signature-predicts-cirrhosis.aspx
+
 Microbial metabolite contributes to the accumulation of lipids in the liver and hence to nonalcoholic steatohepatitis (2018): https://www.nature.com/articles/s41591-018-0126-3
 
 Gut microbiota translocation promotes autoimmune cholangitis (2018): https://doi.org/10.1016/j.jaut.2018.09.010 "our data demonstrates the important role of gut microbiota and bacterial translocation in the pathogenesis of murine autoimmune cholangitis"
