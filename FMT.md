@@ -335,11 +335,13 @@ Regarding how long to stay in each position while trying to get it to flow throu
 
 # Scientific info:
 
-Wide benefit from fecal transplants (2015): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
+Review, Aug 2020: Fecal transplants as a microbiome-based therapeutic https://www.sciencedirect.com/science/article/pii/S1369527420300679?dgcid=author
 
-Fecal Microbiota Transplantation: Current Applications, Effectiveness, and Future Perspectives (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4895930/
+Review, Jan 2015: Wide benefit from fecal transplants http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
 
-Novel Indications for Fecal Microbial Transplantation: Update and Review of the Literature (2017): https://link.springer.com/article/10.1007%2Fs10620-017-4535-9
+Review, Mar 2016: Fecal Microbiota Transplantation: Current Applications, Effectiveness, and Future Perspectives https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4895930/
+
+Review, Mar 2017: Novel Indications for Fecal Microbial Transplantation: Update and Review of the Literature https://link.springer.com/article/10.1007%2Fs10620-017-4535-9
 
 Guidelines: European consensus conference on faecal microbiota transplantation in clinical practice (2017): http://gut.bmj.com/content/66/4/569
 
