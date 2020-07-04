@@ -802,6 +802,8 @@ A link has been discovered between bacteria in the gut and body weight, triglyce
 
 The intestinal microbiota regulates host cholesterol homeostasis (Nov 2019) https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-019-0715-8 "FMT from humans harboring elevated plasma cholesterol levels to recipient mice induced a phenotype of high plasma cholesterol levels in association with a low hepatic cholesterol synthesis and high intestinal absorption pattern"
 
+Cholesterol Metabolism by Uncultured Human Gut Bacteria Influences Host Cholesterol Level (Jun 2020, n=1299) https://www.eurekalert.org/pub_releases/2020-06/hu-mmm061720.php
+
 
 ---
 
