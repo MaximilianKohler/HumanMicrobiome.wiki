@@ -588,7 +588,7 @@ SIBO - valid term or misnomer based on incorrect understanding of the gut microb
 
 There are a large amount of clinics/doctors that provide stool and/or do the procedure themselves for **c.diff**:
 
-Providers & trials (US & worldwide): http://thefecaltransplantfoundation.org/providers-trials/
+Providers & trials (US & worldwide): https://web.archive.org/web/20191222020326/http://thefecaltransplantfoundation.org/providers-trials - site seems to be down in 2020, but archive link works. 
 
 List of doctors in the US who do FMT: https://mygijourney.org/c-diff-help/
 
