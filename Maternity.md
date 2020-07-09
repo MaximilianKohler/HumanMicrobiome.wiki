@@ -205,6 +205,8 @@ Breast milk contains non-digestible oligosaccharides (HMOs - human milk oligosac
 
 Over 1200 genes are differentially regulated between breastfed and formula fed infants [[1](http://onlinelibrary.wiley.com/doi/10.1016/j.febslet.2014.07.008/abstract)].
 
+"The absence of breastfeeding may impart lasting effects on the gut microbiome well into childhood" (Jul 2020, adoption-sibling design, n=73) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235223 History of breastfeeding but not mode of delivery shapes the gut microbiome in childhood. 
+
 One month after birth, infants receiving Bovine Formula exhibited higher levels of inflammation compared to Breast Milk [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6022179/)].
 
 Breast milk, formula, the microbiome and overweight (2018): https://www.nature.com/articles/s41574-018-0066-5 Jessica D. Forbes and colleagues found that infants who received formula early in life were more likely to be overweight at 1 year of age than those exclusively breastfed. Formula feeding was associated with altered intestinal microbiome characteristics at 3 months. These findings link early-life formula feeding and an altered microbiome with subsequent overweight. 
