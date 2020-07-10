@@ -7,6 +7,7 @@
 * [[Genitourinary|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Genitourinary]]
 * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Liver]]
 * [[Lung|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Lung]]
+* [[Myeloma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Myeloma]]
 * [[Oral|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Oral]]
 * [[Pancreatic|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Pancreatic]]
 * [[Prostate|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Prostate]]
@@ -149,6 +150,14 @@ Bacteria promote lung tumor development, study suggests. https://news.mit.edu/20
 Modulation of Pulmonary Microbiota by Antibiotic or Probiotic Aerosol Therapy: A Strategy to Promote Immunosurveillance against Lung Metastases (mice, 2018): https://doi.org/10.1016/j.celrep.2018.08.090 "Aerosolized Lactobacillus rhamnosus strongly promoted immunity against B16 lung metastases as well. Furthermore, probiotics or antibiotics improved chemotherapy activity against advanced B16 metastases"
 
 Alterations of fecal bacterial communities in patients with lung cancer (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6220220/ "To our knowledge, this is the first study to evaluate the correlations between certain specific bacteria and inflammatory indicators"
+
+
+
+
+# Myeloma:
+
+Influence of gut microbiome on multiple myeloma: friend or foe? (Jun 2020) https://www.ajmc.com/newsroom/gut-microbiome-could-play-key-role-in-multiple-myeloma
+
 
 
 
