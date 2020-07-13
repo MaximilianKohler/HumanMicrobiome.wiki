@@ -906,6 +906,8 @@ Changes in Gut and Plasma Microbiome following Exercise Challenge in Myalgic Enc
 
 ## Celiac: 
 
+Review, Jul 2020: Role of the gut microbiota in the pathogenesis of coeliac disease and potential therapeutic implications https://link.springer.com/article/10.1007/s00394-020-02324-y "Dysbiotic microbiota may lead to a dysregulated immune response that may contribute to the pathogenesis of coeliac disease"
+
 Serendipity in Refractory Celiac Disease: Full Recovery of Duodenal Villi and Clinical Symptoms after Fecal Microbiota Transfer. (2016) https://www.ncbi.nlm.nih.gov/pubmed/27689204
 
 Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinctly Affect Gluten Breakdown and Immunogenicity (2016): http://www.sciencedirect.com/science/article/pii/S0016508516347138
