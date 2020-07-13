@@ -36,6 +36,8 @@ Gut dysbiosis induces the development of pre-eclampsia through bacterial translo
 
 The microbiota of the pregnant woman can vertically transmit to the offspring. The neonatal microbiota will affect the newborn’s physiology and future health. Initial colonisation and body site-specific differentiation of the neonatal microbiota may have taken place before birth. (2018): http://gut.bmj.com/content/early/2018/05/14/gutjnl-2018-315988
 
+Infants born to mothers with IBD present with altered gut microbiome that transfers abnormalities of the adaptive immune system to germ-free mice (Dec 2019, 73 mother-infant dyads) https://www.gutmicrobiotaforhealth.com/an-altered-gut-microbiota-in-mothers-with-ibd-can-be-transferred-to-their-offspring-and-involves-changes-in-mucosal-adaptive-immune-responses
+
 The maternal gut microbiome is the source of the majority of transmitted strains (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2
 
 Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
