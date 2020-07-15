@@ -374,6 +374,8 @@ A Guide for Ex Vivo Handling and Storage of Stool Samples Intended for Fecal Mic
 
 "Longer  durations  of  stool processing time, up to 3 hours, does not appear to promote a pathological microbial bloom or impact donor FMT effectiveness in CDI" - ([Openbiome, 2017](https://doi.org/10.1016/S0016-5085(17)33415-7)). Confirmed in 2020, again for C. Diff, along with storage duration of up to 520 days [[1](https://doi.org/10.1080/19490976.2020.1768777)]. 
 
+2020 study with 100 patients compared Openbiome's 23g of frozen fecal preparation delivered via lower route, vs 30-50g fresh stool obtained from patient-identified donors. Openbiome had an 86% success rate compared to 100% from fresh patient stool https://link.springer.com/article/10.1007/s10620-020-06459-0
+
 Meta Analysis and Systematic Review, Dec 2019: Proton pump inhibitor in upper gastrointestinal fecal microbiota transplant: A systematic review and analysis https://onlinelibrary.wiley.com/doi/10.1111/jgh.14958 "We did not find evidence supporting a clinically significant benefit from routine use of PPIs in FMT protocol"
 
 
