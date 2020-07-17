@@ -177,6 +177,8 @@ Oral microbial dysbiosis and its performance in predicting oral cancer (Jul 2020
 
 # Pancreatic:
 
+Review, Jul 2020: The Influence of Gut and Tumor Microbiome on Pancreatic Cancer Outcomes https://www.sciencedirect.com/science/article/abs/pii/S0016508520349295
+
 Review, Feb 2019: The role of the microbiome in immunologic development and its implication for pancreatic cancer immunotherapy https://doi.org/10.1053/j.gastro.2018.12.045 "In this review, we highlight the essential role of the microbiome in immune system development and maturation. We review how microbe-induced immune activation promotes oncogenesis, focusing particularly on pancreatic carcinogenesis, and show that modulation of the microbiome augments the anti-cancer immune response and enables successful immunotherapy against pancreatic cancer"
 
 Fungi (Malassezia) accelerate pancreatic cancer https://www.nature.com/articles/d41586-019-02892-y. The fungal mycobiome promotes pancreatic oncogenesis via activation of MBL (Oct 2019).
