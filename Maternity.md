@@ -40,7 +40,7 @@ Infants born to mothers with IBD present with altered gut microbiome that transf
 
 The maternal gut microbiome is the source of the majority of transmitted strains (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30317-2
 
-Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
+Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://web.archive.org/web/20190423130243/https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
 
 Prenatal stress alters gut bacteria to cause lifelong problems in offspring [[1](http://www.medicalnewstoday.com/articles/314124.php)][[2](http://www.sciencedirect.com/science/article/pii/S0889159116305670)][[3](https://www.nature.com/articles/s41598-019-40434-8)].
 
