@@ -145,6 +145,8 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+Comparison of Meconium Microbiome in Dizygotic and Monozygotic Twins Born by Caesarean Section (CS) (Jun 2020, n=56) https://www.frontiersin.org/articles/10.3389/fmicb.2020.01139/full
+
 Viable bacterial colonization is highly limited in the human intestine in utero (Feb 2020) https://www.nature.com/articles/s41591-020-0761-3
 
 Human fetal lungs harbor a microbiome signature (Jan 2020, n=31) https://www.uab.edu/news/research/item/11041-human-fetal-lungs-harbor-a-microbiome-signature
