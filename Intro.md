@@ -1355,7 +1355,13 @@ Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 
 ## Hormones:
 
+Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
+
 Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.tw/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
+
+Review, 2014: Gut Microbiota: The Neglected Endocrine Organ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414803/
+
+Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: https://www.nyas.org/ebriefings/microbial-influences-in-cardio-metabolic-diseases/
 
 The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019 "We also observed GM-dependent changes in androgen action in extra-intestinal tissues. Overall, these findings identify the GM as a major regulator of local androgen action in the intestine as well as in other peripheral tissues"
 
@@ -1428,7 +1434,7 @@ http://HumanMicrobiome.info/Maternity
 
 Gut microbes are responsible for: Synthesis of vitamins, absorption of minerals, production of epithelial nutrients such as SCFAs, degradation of food components, stimulation of immune system, production of digestive & protective enzymes, prevention of colonization by opportunistic & pathogenic microbes, and more. https://link.springer.com/article/10.1007%2Fs00394-017-1445-8 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3577372/ - https://www.ncbi.nlm.nih.gov/pubmed/28984235 
 
-Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: http://www.nyas.org/Publications/EBriefings/Detail.aspx?cid=d7b822c5-4688-4795-9d00-0b11a9719534 
+Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: https://www.nyas.org/ebriefings/microbial-influences-in-cardio-metabolic-diseases/
 
 Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
 
