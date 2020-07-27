@@ -85,6 +85,8 @@ I had no idea how important **stool type & consistency** was coming into this, b
  
 This [2017 study](https://www.gastrojournal.org/article/S0016-5085\(17\)32233-3/pdf) saying otherwise is only for c.diff (which requires much less strict donor criteria). And it's quite likely (looking at the donor criteria) that studies like that lacked high quality donors, so they may have only been comparing average/low quality donors with each other. Also I believe it is a matter of "the highest quality donors all have type 3 stools, but not every type 3 stool donor is high quality". 
 
+Currently I believe it's likely that deficiencies in bile acid metabolism (missing microbes) is what results in stool types other than dark type 3. 
+
 
 &#x200B;
 
