@@ -38,6 +38,8 @@ Review, 2016: Gut Bifidobacteria Populations in Human Health and Aging: http://j
 
 ## General:
 
+FMT **from elderly people and aged mice** caused significantly more severe cognitive impairment in transplanted young mice than those from young adults and mice. Severing the vagus nerve significantly inhibited the occurrence of cognitive impairment. Two bacteria species also singled out (Jul 2020) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00881-2 The extracellular vesicle of gut microbial Paenalcaligenes hominis is a risk factor for vagus nerve-mediated cognitive impairment.
+
 Age-related shifts in gut microbiota contribute to cognitive decline in aged rats (May 2020) https://www.aging-us.com/article/103093/text "FMT **from aged to young** rats. This study provides direct evidence for the contribution of gut microbiota to the cognitive decline during normal aging and suggests that restoring microbiota homeostasis in the elderly may improve cognitive function"
 
 Faecal microbiota transplant **from aged donor mice into young** recipients affects spatial learning and memory (Dec 2019, mice) https://www.biorxiv.org/content/10.1101/866459v1 "FMT from aged donors led to impaired spatial learning and memory in adult recipients; modulated the expression of a variety of proteins implicated in maintenance of synaptic plasticity and neurotransmission in the hippocampus of adult recipients. Microglia cells of the hippocampus fimbria acquired an ageing-like phenotype. We conclude that the age-associated alteration of the gut microbiota contributes to the decline of key functions of the CNS through the modulation of hippocampal synaptic plasticity-related proteins."
