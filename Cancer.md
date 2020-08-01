@@ -36,7 +36,7 @@ Review, 2018: Grow With the Challenge – Microbial Effects on Epithelial Prolif
 
 Review, 2018: Microbiota in cancer development and treatment https://link.springer.com/article/10.1007/s00432-018-2816-0 "In this review, the role of microbiota is explained in carcinogenesis, mechanisms of microbiota-mediated carcinogenesis, and role of gut microbiota in modulation of cancer therapy"
 
--
+
 
 The gut microbiome switches mutant p53 from tumour-suppressive to oncogenic. Moreover, a single metabolite derived from the gut microbiota—gallic acid—could reproduce the entire effect of the microbiome (Jul 2020, mice) https://www.nature.com/articles/s41586-020-2541-0
 
