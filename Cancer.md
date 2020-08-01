@@ -36,6 +36,10 @@ Review, 2018: Grow With the Challenge – Microbial Effects on Epithelial Prolif
 
 Review, 2018: Microbiota in cancer development and treatment https://link.springer.com/article/10.1007/s00432-018-2816-0 "In this review, the role of microbiota is explained in carcinogenesis, mechanisms of microbiota-mediated carcinogenesis, and role of gut microbiota in modulation of cancer therapy"
 
+-
+
+The gut microbiome switches mutant p53 from tumour-suppressive to oncogenic. Moreover, a single metabolite derived from the gut microbiota—gallic acid—could reproduce the entire effect of the microbiome (Jul 2020, mice) https://www.nature.com/articles/s41586-020-2541-0
+
 Researchers discover that a bacterial protein promotes cancer (Dec 2018, mice) https://medicalxpress.com/news/2018-12-bacterial-protein-cancer.html - Mycoplasma promotes malignant transformation in vivo, and its DnaK, a bacterial chaperon protein, has broad oncogenic properties https://doi.org/10.1073/pnas.1815660115
 
 A gut punch fights cancer and infection. Microorganisms in the human gut can affect immune-system cells. Gut bacterial strains have been discovered that boost immune cells that have cell-killing capacity and that can target cancer and protect against infection. (Jan 2019): https://www.nature.com/articles/d41586-019-00133-w
