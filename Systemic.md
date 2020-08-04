@@ -5,6 +5,7 @@ Including other body site's microbiomes.
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#General]]
 * [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
+* [[Lungs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Lungs]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
 
 
@@ -28,10 +29,6 @@ Mastitis, which affects nearly all lactating mammals including human, is general
 Human bacterial repertoire of the urinary tract: a potential paradigm shift (review, 2018): https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. The restoration of urinary tract health can occur following a fecal transplantation. The potential gut origin of the human bacterial microbiota has to be explored."
 
 Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of Urinary Tract Infections in Kidney Transplantation (2018): https://atcmeetingabstracts.com/abstract/gut-microbiota-dysbiosis-is-an-independent-risk-factor-for-development-of-urinary-tract-infections-in-kidney-transplantation/ 
-
-Fungus from the intestinal mucosa can affect lung health. Our microbiome can impair our immune system through the harmless fungus Candida albicans. https://eurekalert.org/pub_releases/2019-02/uoc-fft022219.php. Human Anti-fungal Th17 Immunity and Pathology Rely on Cross-Reactivity against Candida albicans (Feb 2019). 
-
-Can We Restore the Lung Microbiome with Fecal Microbiota Transplant (FMT)? (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254895/ "This murine model results suggest a potential role and effectiveness of gut FMT as a therapeutic measure for MDR bacterial infection in the lungs"
 
 Impact of gut colonization with butyrate producing microbiota on respiratory viral infection following allo-HCT (2018): https://doi.org/10.1182/blood-2018-01-828996 - "Patients with higher abundances of butyrate producing bacteria were a five-fold less likely to develop viral LRTI, independent of other factors (adjusted HR=0.22, 95% CI 0.04 - 0.69). Higher representation of butyrate-producing bacteria in the fecal microbiota is associated with increased resistance against respiratory viral infection with LRTI in allo-HCT patients."
 
@@ -134,6 +131,21 @@ Probiotics (Lactobacillus reuteri 6475) can protect the skeletons of older women
 Probiotics (Lactobacillus rhamnosus GG) increase bone volume in healthy mice (2018): https://medicalxpress.com/news/2018-11-probiotics-bone-volume-healthy-mice.html
 
 The Microbial Metabolite Butyrate Stimulates Bone Formation via T Regulatory Cell-Mediated Regulation of WNT10B Expression (2018): http://dx.doi.org/10.1016/j.immuni.2018.10.013
+
+
+
+
+---
+
+&#x200B;
+
+## Lungs:
+
+Review, Jul 2020: Gut microbiome a promising target for management of respiratory diseases https://portlandpress.com/biochemj/article-abstract/477/14/2679/225933/Gut-microbiome-a-promising-target-for-management
+
+Fungus from the intestinal mucosa can affect lung health. Our microbiome can impair our immune system through the harmless fungus Candida albicans. https://eurekalert.org/pub_releases/2019-02/uoc-fft022219.php. Human Anti-fungal Th17 Immunity and Pathology Rely on Cross-Reactivity against Candida albicans (Feb 2019). 
+
+Can We Restore the Lung Microbiome with Fecal Microbiota Transplant (FMT)? (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254895/ "This murine model results suggest a potential role and effectiveness of gut FMT as a therapeutic measure for MDR bacterial infection in the lungs"
 
 
 
