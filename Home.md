@@ -36,6 +36,8 @@ _Short link to this page_: [HumanMicrobiome.info](http://HumanMicrobiome.info)
 
 # General:
 
+_Short link to this section_: [HumanMicrobiome.info#General](http://HumanMicrobiome.info#General)
+
 Blog: Understanding Microbiome Research: https://microbiomethod.blogspot.co.uk/
 
 Researcher Elisabeth Bik's list of other sources of microbiome info: https://microbiomedigest.com/microbiome-papers-collection/microbiome-blogs-tweeps-and-books/
@@ -50,6 +52,8 @@ Use PubPeer's browser addon to see peer discussions of academic publications: ht
 ---
 
 ## Things which are detrimental:
+
+_Short link to this section_: [HumanMicrobiome.info#things-which-are-detrimental](http://HumanMicrobiome.info#things-which-are-detrimental)
 
 Acid suppression medicines [[1](https://archive.fo/Y9OTg)][[2](https://archive.is/2O2Ff)][[2](https://link.springer.com/article/10.1007%2Fs10620-017-4905-3)].
 
@@ -106,6 +110,8 @@ Tributyltin (TBT) [[1](https://www.sciencedirect.com/science/article/pii/S138266
 
 # Antibiotics:
 
+_Short link to this section_: [HumanMicrobiome.info#Antibiotics](http://HumanMicrobiome.info#Antibiotics)
+
 IV vs oral, which is more harmful: https://archive.is/9QV89
 
 Many studies showing long-term damage: http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics
@@ -128,6 +134,8 @@ In a lab, researchers created three new antibiotics that kill C. difficile by pr
 
 # Antimicrobial peptides:
 
+_Short link to this section_: [HumanMicrobiome.info#antimicrobial-peptides](http://HumanMicrobiome.info#antimicrobial-peptides)
+
 Peptides are [created by gut bacteria](https://www.ncbi.nlm.nih.gov/pubmed/22583565), as well as [by eukaryotic hosts during symbiotic interactions with bacteria](http://www.cell.com/trends/microbiology/fulltext/S0966-842X\(17\)30095-1). 
 
 AMPs are involved in aging: http://HumanMicrobiome.info/aging#Peptides
@@ -143,9 +151,13 @@ Review, 2018: Role of antimicrobial peptides in controlling symbiotic bacterial 
 
 # Diet:
 
+_Short link to this section_: [HumanMicrobiome.info#Diet](http://HumanMicrobiome.info#Diet)
+
 ***"What we eat becomes who we are."***
 
 ## Impacts & limitations:
+
+_Short link to this section_: [HumanMicrobiome.info#impacts--limitations](http://HumanMicrobiome.info#impacts--limitations)
 
 These studies explain the impacts and limitations of diet on shaping the gut microbiome:
 
@@ -207,6 +219,8 @@ See also http://HumanMicrobiome.info/Prebiotics and "obesity & diet" section of 
 
 ## Whole food > processed:
 
+_Short link to this section_: [HumanMicrobiome.info#whole-food--processed](http://HumanMicrobiome.info#whole-food--processed)
+
 Purified/processed fibers are not adequate (in regards to protecting mucus barrier)[[1](https://archive.fo/qzDo3),[2](https://archive.fo/WsVSz),[3](https://archive.fo/2ITWJ)]. And supplementing a low fiber/carb diet with prebiotics can actually have detrimental affects[[1](https://archive.fo/v5FwS)].  
 
 Whole grains > brans & refined grains [[1](https://archive.fo/RGPG5)][[2](http://www.councilchronicle.com/gut-microbiota-whole-grains/26629/)].
@@ -216,6 +230,8 @@ Gut microbiota and systemic inflammation changes after bread consumption. System
 ---
 
 ## Variation from person to person:
+
+_Short link to this section_: [HumanMicrobiome.info#variation-from-person-to-person](http://HumanMicrobiome.info#variation-from-person-to-person)
 
 There is a very significant variation from person to person (depending on their unique gut microbiome) regarding reactions to "generally healthy" foods. So you should definitely experiment for yourself and not force something that makes you feel worse but is very healthy for most other people [[1](http://msystems.asm.org/content/1/5/e00098-16)][[2](https://academic.oup.com/jcem/article/101/12/4681/2765040)][[3](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x)][[4](https://archive.fo/Lqv44)][[5](https://doi.org/10.1016/j.bbr.2018.09.012)][[6](https://www.livescience.com/65737-how-diet-affects-gut-microbioime.html)][[7](http://www.sciencedirect.com/science/article/pii/S1756464616304418)]. 
 
@@ -247,6 +263,9 @@ Be **extremely** skeptical of suggestions that detrimental impacts are actually 
 
 ## Protein & fat:
 
+_Short link to this section_: [HumanMicrobiome.info#protein--fat](http://HumanMicrobiome.info#protein--fat)
+
+
 Review, 2016: Gut microbiota role in dietary protein metabolism and health-related outcomes: The two sides of the coin https://www.sciencedirect.com/science/article/abs/pii/S0924224416303612
 
 [Rat study] Nitrogen availability (protein intake) is a main factor in shaping the gut microbiome & health [[1](https://archive.fo/4Chhf)]. Low protein, high carb diet associated with beneficial health markers: [[1](https://archive.is/xrC0v),[2](https://archive.is/YI4zg)]
@@ -272,6 +291,8 @@ http://HumanMicrobiome.info/Prebiotics
 
 # Fungi:
 
+_Short link to this section_: [HumanMicrobiome.info#Fungi](http://HumanMicrobiome.info#Fungi)
+
 Contribution of fungal microbiome to intestinal physiology, early-life immune development and mucosal inflammation in mice (Oct 2019) https://www.biorxiv.org/content/10.1101/819979v1.abstract "Our results demonstrate a dominant ecological and physiological role of bacteria in gut microbiomes, but highlight fungi as an ecological factor shaping the assembly of the bacterial community and a direct capacity to impact immune system and modulate disease susceptibility"
 
 Probiotic yeast may offer an effective treatment for drug-resistant fungal infections. Study shows that yeasts derived from food are effective in preventing infections and reducing the virulence of several Candida species https://www.eurekalert.org/pub_releases/2019-12/wpi-pym121019.php. Probiotic Yeasts Inhibit Virulence of Non-albicans Candida Species (Oct 2019). 
@@ -294,6 +315,8 @@ http://HumanMicrobiome.info/Probiotics
 ---
 
 # Testing:
+
+_Short link to this section_: [HumanMicrobiome.info#Testing](http://HumanMicrobiome.info#Testing)
 
 Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
 
@@ -342,6 +365,8 @@ Reproducibility and standards is a significant issue [[1](https://www.future-sci
 
 ## Commercial testing:
 
+_Short link to this section_: [HumanMicrobiome.info#commercial-testing](http://HumanMicrobiome.info#commercial-testing)
+
 Current (2018) commercial testing (16s) has **very** limited value. Here's a [great write up by a microbiologist about it](https://archive.is/gUXqF). More: [[1](https://doi.org/10.1007/s10620-018-5299-6)][[2](https://www.darkdaily.com/at-home-microbiology-tests-trigger-concerns-about-scientific-value-and-impact-from-microbiologists-and-clinical-laboratory-scientists-1016)][[3](https://www.technologyreview.com/s/603900/gut-check-scientists-are-wary-of-at-home-microbiome-tests/)][[4](https://doi.org/10.3945/ajcn.117.156380)] - including commentary from Rob Knight and others. A [real life example](https://archive.fo/qnuRs). Another [researcher/professor in the field agreeing](https://archive.is/YS2ds). Excellent [podcast that supports and gets into the details](https://archive.fo/6OfAd).
 
 A major factor is also that most testing is only for bacteria, but it's looking like phages might be more important. There's also fungi and archaea. 
@@ -379,11 +404,15 @@ Directlabs.com has a variety of tests: https://www.directlabs.com/pop/OrderTests
 
 # Viruses:
 
+_Short link to this section_: [HumanMicrobiome.info#Viruses](http://HumanMicrobiome.info#Viruses)
+
 The Intestinal Virome and Immunity (2018): https://doi.org/10.4049/jimmunol.1800631 
 
 
 
 ## Bacteriophages (phages):
+
+_Short link to this section_: [HumanMicrobiome.info#bacteriophages-phages](http://HumanMicrobiome.info#bacteriophages-phages)
 
 Review, 2018: Beyond Bacteria: Bacteriophage-Eukaryotic Host Interactions Reveal Emerging Paradigms of Health and Disease https://www.frontiersin.org/articles/10.3389/fmicb.2018.01394/full - "Phages may be naturally internalized into eukaryotic cells. As phages are significant reservoirs of genetic diversity and considering phages are capable of entering eukaryotic cells, this raises questions about the possibility of bidirectional trans-kingdom gene exchange between phages and their animal hosts."
 
