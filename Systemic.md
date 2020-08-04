@@ -16,35 +16,26 @@ Including other body site's microbiomes.
 
 Due to intestinal wall inflammation and degradation of intercellular tight junctions, gut-derived uremic toxins translocate into the bloodstream and exert systemic effects. In this review, we discuss the evidence supporting a role for gut-derived uremic toxins in promoting multiorgan dysfunction via inflammatory, oxidative stress, and apoptosis pathways. End-organ effects include vascular calcification, kidney fibrosis, anemia, impaired immune system, adipocyte dysfunction with insulin resistance, and low turnover bone disease (2018): http://www.clinsci.org/content/132/5/509 
 
-Bacterial Dissemination to the Brain in Sepsis. When Sepsis Patients Face Brain Impairment, Is Gut Bacteria to Blame? (2018): https://labblog.uofmhealth.org/lab-report/when-sepsis-patients-face-brain-impairment-gut-bacteria-to-blame - https://www.atsjournals.org/doi/abs/10.1164/rccm.201708-1559OC 
+Bacterial Dissemination to the Brain in **Sepsis**. When Sepsis Patients Face Brain Impairment, Is Gut Bacteria to Blame? (2018): https://labblog.uofmhealth.org/lab-report/when-sepsis-patients-face-brain-impairment-gut-bacteria-to-blame - https://www.atsjournals.org/doi/abs/10.1164/rccm.201708-1559OC 
 
-The [gut] Microbiome Regulates Pulmonary Responses to Ozone in Mice (2018): https://sci-hub.tw/https://doi.org/10.1165/rcmb.2017-0404OC "[gut] microbiome impacts allergic airway responses, including airway hyperresponsiveness, a characteristic feature of asthma. Here we examined the role of the microbiome in pulmonary responses to a non-allergic asthma trigger, ozone. Our data indicate that the [gut] microbiome contributes to ozone-induced airway hyperresponsiveness, likely via its ability to produce short chain fatty acids."
+Gut Microbiome Diversity Predicts **Blood Infections** in Pediatric Patients With Cancer (2018): http://www.ajmc.com/newsroom/gut-microbiome-diversity-associated-with-blood-infections-in-pediatric-patients-with-cancer 
 
-Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the eye) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
+Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the **eye**) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
 
-Alterations in gut bacterial and fungal microbiomes are associated with bacterial Keratitis, an inflammatory disease of the human eye (2018): https://www.ncbi.nlm.nih.gov/pubmed/30541945 
+Alterations in gut bacterial and fungal microbiomes are associated with bacterial Keratitis, an inflammatory disease of the human **eye** (2018): https://www.ncbi.nlm.nih.gov/pubmed/30541945 
 
-Mastitis, which affects nearly all lactating mammals including human, is generally thought to be caused by local infection of the mammary glands. Here, using bovine mastitis which is the most costly disease in the dairy industry as a model, we showed that intestinal microbiota alone can lead to mastitis https://doi.org/10.1186/s40168-018-0578-1 Cow-to-mouse fecal transplantations suggest intestinal microbiome as one cause of mastitis (2018). 
+Gut microbiome has been implicated in the pathogenesis of **uveitis**. This short review will summarize the few studies linking gut or oral microbiota to diabetic retinopathy (DR), glaucoma, and age-related macular degeneration (AMD). Finally, we will propose the **gut-retina axis**, related but distinct from the gut-brain axis. (2018): https://link.springer.com/chapter/10.1007%2F978-3-319-75402-4_53 | And Gut Fungal Microbiome in Uveitis (2019): https://iovs.arvojournals.org/article.aspx?articleid=2730240
 
-Human bacterial repertoire of the urinary tract: a potential paradigm shift (review, 2018): https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. The restoration of urinary tract health can occur following a fecal transplantation. The potential gut origin of the human bacterial microbiota has to be explored."
+**Mastitis**, which affects nearly all lactating mammals including human, is generally thought to be caused by local infection of the **mammary glands**. Here, using bovine mastitis which is the most costly disease in the dairy industry as a model, we showed that intestinal microbiota alone can lead to mastitis https://doi.org/10.1186/s40168-018-0578-1 Cow-to-mouse fecal transplantations suggest intestinal microbiome as one cause of mastitis (2018). 
 
-Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of Urinary Tract Infections in Kidney Transplantation (2018): https://atcmeetingabstracts.com/abstract/gut-microbiota-dysbiosis-is-an-independent-risk-factor-for-development-of-urinary-tract-infections-in-kidney-transplantation/ 
+Human bacterial repertoire of the **urinary** tract: a potential paradigm shift (review, 2018): https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. The restoration of urinary tract health can occur following a fecal transplantation. The potential gut origin of the human bacterial microbiota has to be explored."
 
-Impact of gut colonization with butyrate producing microbiota on respiratory viral infection following allo-HCT (2018): https://doi.org/10.1182/blood-2018-01-828996 - "Patients with higher abundances of butyrate producing bacteria were a five-fold less likely to develop viral LRTI, independent of other factors (adjusted HR=0.22, 95% CI 0.04 - 0.69). Higher representation of butyrate-producing bacteria in the fecal microbiota is associated with increased resistance against respiratory viral infection with LRTI in allo-HCT patients."
+Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of **Urinary Tract Infections** in Kidney Transplantation (2018): https://atcmeetingabstracts.com/abstract/gut-microbiota-dysbiosis-is-an-independent-risk-factor-for-development-of-urinary-tract-infections-in-kidney-transplantation/ 
 
-Antibiotics Increase Mouse Susceptibility to Dengue, West Nile, and Zika. The authors suggest the antibiotics may have compromised the animals’ immunity by altering their microbiomes. https://www.the-scientist.com/?articles.view/articleNo/52157/title/Antibiotics-Increase-Mouse-Susceptibility-to-Dengue--West-Nile--and-Zika/ 
-
-Gut microbiome has been implicated in the pathogenesis of uveitis. This short review will summarize the few studies linking gut or oral microbiota to diabetic retinopathy (DR), glaucoma, and age-related macular degeneration (AMD). Finally, we will propose the gut-retina axis, related but distinct from the gut-brain axis. (2018): https://link.springer.com/chapter/10.1007%2F978-3-319-75402-4_53 | And Gut Fungal Microbiome in Uveitis (2019): https://iovs.arvojournals.org/article.aspx?articleid=2730240
-
-The Microbiome and Tuberculosis: Early Evidence for Cross Talk (review, 2018): https://doi.org/10.1128/mBio.01420-18
-
-Alcohol-associated intestinal dysbiosis impairs pulmonary host defense against Klebsiella pneumoniae (2017): http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1006426 
-
-Gut Microbiome Diversity Predicts Blood Infections in Pediatric Patients With Cancer (2018): http://www.ajmc.com/newsroom/gut-microbiome-diversity-associated-with-blood-infections-in-pediatric-patients-with-cancer 
+Antibiotics Increase Mouse Susceptibility to **Dengue, West Nile, and Zika**. The authors suggest the antibiotics may have compromised the animals’ immunity by altering their microbiomes. https://www.the-scientist.com/?articles.view/articleNo/52157/title/Antibiotics-Increase-Mouse-Susceptibility-to-Dengue--West-Nile--and-Zika/ 
 
 Gut microbiota and host defense in critical illness (2017): https://doi.org/10.1097/MCC.0000000000000424 
 
-Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in intensive care patients (2017): https://doi.org/10.1093/cid/cix270
 
 
 Oral antibiotics for systemic infections/symptoms. 
@@ -125,6 +116,15 @@ Fungus from the intestinal mucosa can affect lung health. Our microbiome can imp
 
 Can We Restore the Lung Microbiome with Fecal Microbiota Transplant (FMT)? (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254895/ "This murine model results suggest a potential role and effectiveness of gut FMT as a therapeutic measure for MDR bacterial infection in the lungs"
 
+The [gut] Microbiome Regulates Pulmonary Responses to Ozone in Mice (2018): https://sci-hub.tw/https://doi.org/10.1165/rcmb.2017-0404OC "[gut] microbiome impacts allergic airway responses, including airway hyperresponsiveness, a characteristic feature of asthma. Here we examined the role of the microbiome in pulmonary responses to a non-allergic asthma trigger, ozone. Our data indicate that the [gut] microbiome contributes to ozone-induced airway hyperresponsiveness, likely via its ability to produce short chain fatty acids."
+
+Impact of gut colonization with butyrate producing microbiota on respiratory viral infection following allo-HCT (2018): https://doi.org/10.1182/blood-2018-01-828996 - "Patients with higher abundances of butyrate producing bacteria were a five-fold less likely to develop viral LRTI, independent of other factors (adjusted HR=0.22, 95% CI 0.04 - 0.69). Higher representation of butyrate-producing bacteria in the fecal microbiota is associated with increased resistance against respiratory viral infection with LRTI in allo-HCT patients."
+
+The Microbiome and Tuberculosis: Early Evidence for Cross Talk (review, 2018): https://doi.org/10.1128/mBio.01420-18
+
+Alcohol-associated intestinal dysbiosis impairs pulmonary host defense against Klebsiella pneumoniae (2017): http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1006426 
+
+Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in intensive care patients (2017): https://doi.org/10.1093/cid/cix270
 
 
 
