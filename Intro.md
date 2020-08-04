@@ -80,6 +80,8 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 
 # General articles:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#General-articles](http://HumanMicrobiome.info/Intro#General-articles)
+
 Fantastic microbiome 101 podcast by Yale: https://soundcloud.com/yaleuniversity/microbiome-episode-i || Other parts of series (not as good/accurate): https://archive.is/LPh4d 
 
 Excellent 2018 PBS NOVA documentary: NOVA Wonders What's Living in You? http://www.pbs.org/video/nova-wonders-whats-living-in-you-fnbfuy/
@@ -134,6 +136,8 @@ http://HumanMicrobiome.info/Aging
 
 
 # Brain function:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Brain-function](http://HumanMicrobiome.info/Intro#Brain-function)
 
 Gut bacteria produce and consume neurotransmitters [[1](https://www.sciencedirect.com/science/article/pii/S0006899318301501)][[2](https://www.nature.com/articles/s41586-020-2395-5)][[3](https://archive.is/IU5e3)], along with gasotransmitters [[1](https://archive.is/zeo4s)] that affect our brain, mind and behavior. As do gut fungi [[1](http://www.mdpi.com/2076-2607/6/1/22/htm)]. 
 
@@ -217,6 +221,8 @@ More in probiotic-specific page: http://HumanMicrobiome.info/Probiotics
 
 ## ADHD:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#ADHD](http://HumanMicrobiome.info/Intro#ADHD)
+
 Review, Jun 2020: "The purpose of this review is to evaluate the most recent literature on the role of the gut microbiome in ADHD" https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00623/full Current Limitations for the Assessment of the Role of the Gut Microbiome for Attention Deficit Hyperactivity Disorder (ADHD).
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
@@ -230,6 +236,8 @@ Gut microbiota from persons with attention-deficit/hyperactivity disorder affect
 
 
 ## ALS:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#ALS](http://HumanMicrobiome.info/Intro#ALS)
 
 Potential roles of gut microbiome and metabolites in modulating ALS in mice (July 2019) https://www.nature.com/articles/s41586-019-1443-5 "In humans, we identify distinct microbiome and metabolite configurations"
 
@@ -245,6 +253,8 @@ People with amyotrophic lateral sclerosis (ALS) have an altered composition of t
 
 
 ## Alzheimer’s:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Alzheimers](http://HumanMicrobiome.info/Intro#Alzheimers)
 
 Review, Mar 2019: The Role of Gut Microbiota in Pathogenesis of Alzheimer's Disease https://onlinelibrary.wiley.com/doi/abs/10.1111/jam.14264
 
@@ -291,6 +301,8 @@ Gut microbiome alterations in Alzheimer’s disease (2017). https://www.nature.c
 
 ## Autism:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Autism](http://HumanMicrobiome.info/Intro#Autism)
+
 Review, 2019: Crosstalk Between the Microbiome and Gestational Immunity in Autism-Related Disorders https://www.liebertpub.com/doi/full/10.1089/dna.2019.4653 "recent findings identify the immune system as a link between gut microbiota and the brain in neurodevelopmental disorders, and suggest that targeting the microbiome and maternal immune responses during gestation may offer strategies to limit autism development in at-risk pregnancies"
 
 Review, 2018: The Perturbance of Microbiome and Gut-Brain Axis in Autism Spectrum Disorders http://www.mdpi.com/1422-0067/19/8/2251/htm
@@ -320,6 +332,8 @@ ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https
 
 
 ## Depression and anxiety:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Depression-and-anxiety](http://HumanMicrobiome.info/Intro#Depression-and-anxiety)
 
 Systematic Review, Jun 2020: Altered Composition of Gut Microbiota in Depression: A Systematic Review https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00541/full
 
@@ -353,6 +367,8 @@ Effects of intestinal microbiota on anxiety-like behavior (2011): http://www.ncb
 
 ## Dementia:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Dementia](http://HumanMicrobiome.info/Intro#Dementia)
+
 Review, 2018: Gut microbiota, cognitive frailty and dementia in older individuals: a systematic review https://www.dovepress.com/gut-microbiota-cognitive-frailty-and-dementia-in-older-individuals-a-s-peer-reviewed-fulltext-article-CIA "Gut microbiota modulation of cognitive function represents a promising area of research for identifying novel preventive and treatment strategies against dementia"
 
 Analysis of the relationship between the gut microbiome and dementia: a cross-sectional study conducted in Japan (Jan 2019): https://www.nature.com/articles/s41598-018-38218-7 "We have shown that components of the gut microbiome, in particular Bacteroides and ‘other’ bacteria, are independently associated with dementia, and these associations are stronger than those of traditional dementia biomarkers"
@@ -367,6 +383,8 @@ Gastrointestinal tract microbiota are directly linked to dementia pathogenesis t
 ---
 
 ## Multiple sclerosis (MS):
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Multiple-sclerosis-ms](http://HumanMicrobiome.info/Intro#Multiple-sclerosis-ms)
 
 Review, 2018: The Gut Microbiome and Multiple Sclerosis - "We propose considering the gut microbiome as the major environmental risk factor for CNS demyelinating disease" http://perspectivesinmedicine.cshlp.org/content/early/2018/01/08/cshperspect.a029017
 
@@ -407,6 +425,8 @@ Fecal microbiota transplantation associated with 10 years of stability in a pati
 
 
 ## Parkinsons:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Parkinsons](http://HumanMicrobiome.info/Intro#Parkinsons)
 
 Review, 2019: The impact of indigenous microbes on Parkinson's disease https://doi.org/10.1016/j.nbd.2019.03.014 "the gastrointestinal microbiome influences every organ system in the body; there is growing appreciation for the roles of both gastrointestinal function and its resident microbes within this disease state"
 
@@ -457,6 +477,8 @@ Gut Microbiota Regulate Motor Deficits and Neuroinflammation in a Model of Parki
 
 ## PTSD:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#PTSD](http://HumanMicrobiome.info/Intro#PTSD)
+
 PTSD could be prevented with gut microbes (2016): http://www.medicalnewstoday.com/articles/309600.php
 
 Role of gut microbiome in posttraumatic stress disorder. The bacteria in your gut could hold clues to whether or not you will develop posttraumatic stress disorder (PTSD) after experiencing a traumatic event (2017): https://www.sciencedaily.com/releases/2017/10/171025103140.htm
@@ -468,6 +490,8 @@ Role of gut microbiome in posttraumatic stress disorder. The bacteria in your gu
 
 
 ## Schizophrenia and bipolar disorder:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Schizophrenia-and-bipolar-disorder](http://HumanMicrobiome.info/Intro#Schizophrenia-and-bipolar-disorder)
 
 Review, 2019: The gut microbiota promotes the pathogenesis of schizophrenia via multiple pathways https://www.sciencedirect.com/science/article/pii/S0006291X19303675
 
@@ -497,6 +521,8 @@ Case report: FMT success for curing bipolar (2019, Jane Dudley) https://mailchi.
 
 
 # Obesity & diet:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#obesity--diet](http://HumanMicrobiome.info/Intro#obesity--diet)
 
 Gut flora manipulate (through the vagus nerve) their host's eating patterns & cravings, behavior & mood, taste receptors, and more (Aug 2014): https://motherboard.vice.com/en_us/article/ezvbjp/gut-bacteria-controls-your-brain
 
@@ -603,7 +629,11 @@ Diet-induced extinctions in the gut microbiota compound over generations (Jan 20
 
 # Other conditions:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Other-conditions](http://HumanMicrobiome.info/Intro#Other-conditions)
+
 ## Allergy:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Allergy](http://HumanMicrobiome.info/Intro#Allergy)
 
 Review, 2018: Microbiome and Allergic Diseases https://www.frontiersin.org/articles/10.3389/fimmu.2018.01584/full "Recent research points to a central role of the microbiome"
 
@@ -655,6 +685,8 @@ Trans-maternal Helicobacter pylori exposure reduces allergic airway inflammation
 
 ## Autoimmunity:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Autoimmunity](http://HumanMicrobiome.info/Intro#Autoimmunity)
+
 Re-framing the Theory of Autoimmunity in the Era of the Microbiome: Persistent Pathogens, Autoantibodies, and Molecular Mimicry (2018): http://www.discoverymedicine.com/Amy-D-Proal/2018/06/autoimmunity-in-era-of-microbiome-persistent-pathogens-autoantibodies-molecular-mimicry/ - The theory of autoimmunity was developed at a time when the human body was regarded as largely sterile. Antibodies in patients with chronic inflammatory disease could consequently not be tied to persistent human pathogens. The concept of the "autoantibody" was created to reconcile this phenomenon. This calls for a paradigm shift in autoimmune disease treatment. 
 
 Review, 2019: Microbe-metabolite-host axis, two-way action in the pathogenesis and treatment of human autoimmunity https://www.sciencedirect.com/science/article/abs/pii/S156899721930059X "review summarizes the latest research of microbes and their related metabolites in AID. More importantly, it highlights novel and potential therapeutics, including fecal microbial transplantation, probiotics, prebiotics, and synbiotics"
@@ -671,6 +703,8 @@ New Link Between Autoimmune Diseases and a Gut Bacterium (b. fragilis). Antigeni
 
 
 ### Alopecia:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Alopecia](http://HumanMicrobiome.info/Intro#Alopecia)
 
 Review, Oct 2019: Hair regrowth following fecal microbiota transplantation in an elderly patient with alopecia areata: A case report and review of the literature: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6795734/
 
@@ -690,6 +724,8 @@ Upcoming FMT clinical trial for hair loss (Aug 2019, Hong Kong): https://www.bel
 
 ### Lupus:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Lupus](http://HumanMicrobiome.info/Intro#Lupus)
+
 The role of gut microbiota in lupus: what we know in 2018? https://doi.org/10.1080/1744666X.2018.1519395 "Current data demonstrates that, depending on the pattern of intestinal microorganisms or the presence of specific bacteria, different responses related to lupus physiology can be triggered. Fecal microbiota transplantation, live biotherapeutics, or dietary interventions targeting the microbiota will likely become a treatment for SLE."
 
 Disordered intestinal microbes are associated with the activity of Systemic Lupus Erythematosus (Mar 2019): http://www.clinsci.org/content/early/2019/03/13/CS20180841 "SLE patients, especially the active patients, show an obvious dysbiosis in gut microbiota and its related metabolic pathways. Furthermore, the random forest models are able to diagnose SLE and predict disease activity."
@@ -704,6 +740,8 @@ Disordered intestinal microbes are associated with the activity of Systemic Lupu
 
 
 ## Cardiovascular: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Cardiovascular](http://HumanMicrobiome.info/Intro#Cardiovascular)
 
 Review, 2018: Role of gut microbiota in chronic low‐grade inflammation as potential driver for atherosclerotic cardiovascular disease: a systematic review of human studies https://doi.org/10.1111/obr.12750
 
@@ -743,6 +781,8 @@ Gut Microbiome Associates With Lifetime Cardiovascular Disease Risk Profile Amon
 
 ### Atherosclerosis: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Atherosclerosis](http://HumanMicrobiome.info/Intro#Atherosclerosis)
+
 Commensal Microbe-specific Activation of B2 Cell Subsets Contributes to Atherosclerosis Development Independently of Lipid Metabolism: http://www.sciencedirect.com/science/article/pii/S2352396416304911 
 
 An Interleukin-23-Interleukin-22 Axis Regulates Intestinal Microbial Homeostasis to Protect from Diet-Induced Atherosclerosis (2018): https://doi.org/10.1016/j.immuni.2018.09.011
@@ -755,6 +795,8 @@ Bacterial butyrate prevents atherosclerosis by maintaining gut barrier function 
 
 
 ### Stroke and transient ischemic attack: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#stroke-and-transient-ischemic-attack](http://HumanMicrobiome.info/Intro#stroke-and-transient-ischemic-attack)
 
 Review, 2016: The Gut Microbiome as Therapeutic Target in Central Nervous System Diseases: Implications for Stroke: https://link.springer.com/article/10.1007/s13311-016-0475-x - "Transplantation of balanced microbiota after cerebral ischemia improved stroke outcome"
 
@@ -773,6 +815,8 @@ Dysbiosis of Gut Microbiota With Reduced Trimethylamine‐N‐Oxide Level in Pat
 
 
 ### Heart failure: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#heart-failure](http://HumanMicrobiome.info/Intro#heart-failure)
 
 Review, 2018: The gut microbiome and heart failure https://journals.lww.com/co-cardiology/Abstract/publishahead/The_gut_microbiome_and_heart_failure.99129.aspx "exact mechanisms of action remain unclear; investigating the gut microbiome as a potential strategy for clinical intervention is highly warranted"
 
@@ -796,6 +840,8 @@ Heart failure: Destroying gut bacteria could improve outcomes. Gut microbiota de
 
 ### Cholesterol: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#cholesterol](http://HumanMicrobiome.info/Intro#cholesterol)
+
 Bacteria pill is 'better than statins' in the war on cholesterol, say researchers. Trials of the new treatment showed cholesterol falling 37% in patients who were suffering from harmfully high levels in their system: http://www.mirror.co.uk/science/bacteria-pill-better-statins-war-7841790 
 
 A link has been discovered between bacteria in the gut and body weight, triglyceride and good cholesterol levels. Researchers identified 34 specific digestive tract microorganism species that influence weight and lipid metabolism: https://www.sciencedaily.com/releases/2015/09/150910164220.htm 
@@ -809,6 +855,8 @@ Cholesterol Metabolism by Uncultured Human Gut Bacteria Influences Host Choleste
 
 
 ### Blood pressure: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#blood-pressure](http://HumanMicrobiome.info/Intro#blood-pressure)
 
 Review, 2017: "In this review, we compile the recent findings and hypotheses describing the interplay between the microbiome and blood pressure": http://journal.frontiersin.org/article/10.3389/fped.2017.00138/full 
 
