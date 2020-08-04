@@ -3,9 +3,9 @@ Including other body site's microbiomes.
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#General]]
-* [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
 * [[Lungs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Lungs]]
+* [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
 
 
@@ -48,28 +48,6 @@ Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in int
 
 
 Oral antibiotics for systemic infections/symptoms. 
-
-
----
-
-&#x200B;
-
-## Wound healing:
-
-The beneficial effects of probiotic administration on wound healing and metabolic status in patients with diabetic foot ulcer: A randomized, double-blind, placebo-controlled trial (2017): https://onlinelibrary.wiley.com/doi/pdf/10.1002/dmrr.2970
-
-Microbial Symbionts Accelerate Wound Healing via the Neuropeptide Hormone Oxytocin (2013): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898 
-
-The Probiotic Mixture VSL#3 Accelerates Gastric Ulcer Healing by Stimulating Vascular Endothelial Growth Factor (2013): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058671
-
-"wounds tend to heal faster on a germ-free animal than they do in a mouse full of bacteria. But even more intriguingly, mice with a skin wound that are fed a live probiotic appear to heal faster than those fed dead bacteria. This suggests that our old friend the immune system may be responding to the gut bacterial infusion and somehow stimulating wound healing." - Jack Gilbert & Rob Knight, but no citation provided. 
-
-Role of gut microbiota in intestinal wound healing and barrier function (2018): https://doi.org/10.1080/21688370.2018.1539595
-
-The microbiome and its relevance in complex wounds (2019): https://www.ncbi.nlm.nih.gov/pubmed/30670371 
-
-Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing Wounds (2019): https://doi.org/10.1177%2F1534734619832754
-
 
 
 
@@ -147,6 +125,28 @@ Fungus from the intestinal mucosa can affect lung health. Our microbiome can imp
 
 Can We Restore the Lung Microbiome with Fecal Microbiota Transplant (FMT)? (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254895/ "This murine model results suggest a potential role and effectiveness of gut FMT as a therapeutic measure for MDR bacterial infection in the lungs"
 
+
+
+
+---
+
+&#x200B;
+
+## Wound healing:
+
+The beneficial effects of probiotic administration on wound healing and metabolic status in patients with diabetic foot ulcer: A randomized, double-blind, placebo-controlled trial (2017): https://onlinelibrary.wiley.com/doi/pdf/10.1002/dmrr.2970
+
+Microbial Symbionts Accelerate Wound Healing via the Neuropeptide Hormone Oxytocin (2013): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898 
+
+The Probiotic Mixture VSL#3 Accelerates Gastric Ulcer Healing by Stimulating Vascular Endothelial Growth Factor (2013): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058671
+
+"wounds tend to heal faster on a germ-free animal than they do in a mouse full of bacteria. But even more intriguingly, mice with a skin wound that are fed a live probiotic appear to heal faster than those fed dead bacteria. This suggests that our old friend the immune system may be responding to the gut bacterial infusion and somehow stimulating wound healing." - Jack Gilbert & Rob Knight, but no citation provided. 
+
+Role of gut microbiota in intestinal wound healing and barrier function (2018): https://doi.org/10.1080/21688370.2018.1539595
+
+The microbiome and its relevance in complex wounds (2019): https://www.ncbi.nlm.nih.gov/pubmed/30670371 
+
+Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing Wounds (2019): https://doi.org/10.1177%2F1534734619832754
 
 
 
