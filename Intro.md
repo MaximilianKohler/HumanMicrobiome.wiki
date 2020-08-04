@@ -872,6 +872,8 @@ Critical Role of the Interaction Gut Microbiota – Sympathetic Nervous System i
 
 ## Cancer:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#cancer](http://HumanMicrobiome.info/Intro#cancer)
+
 Review, 2018: The Complex Interplay between Chronic Inflammation, the Microbiome, and Cancer: Understanding Disease Progression and What We Can Do to Prevent It. "To date, microbes can be linked to almost every cancer, including colon, pancreatic, gastric, and even prostate." http://www.mdpi.com/2072-6694/10/3/83/htm 
 
 Review, 2017: The human microbiome and cancer: http://cancerpreventionresearch.aacrjournals.org/content/10/4/226 - http://sci-hub.tw/10.1158/1940-6207.CAPR-16-0249
@@ -882,28 +884,9 @@ Review, 2016: Microbiota dysbiosis: a new piece in the understanding of the carc
 
 Review, 2013: The microbiome and cancer: http://www.nature.com/nrc/journal/v13/n11/abs/nrc3610.html 
 
-Gastrointestinal microbial populations can distinguish pediatric and adolescent Acute Lymphoblastic Leukemia (ALL) at the time of disease diagnosis: http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-2965-y 
-
-Breast Microbiome Changes May Alter Breast Cancer Risks: http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
-
-Microbiome Makeup Determines Whether Rats Get Colon Cancer: https://www.alnmag.com/news/2016/07/microbiome-makeup-determines-whether-rats-get-colon-cancer 
-
-Gut bacteria could help prevent cancer. New research offers evidence that anti-inflammatory 'health beneficial' gut bacteria can slow or stop the development of some types of cancer: https://www.sciencedaily.com/releases/2016/04/160413151108.htm 
-
-Microbes Meet Cancer. Understanding cancer’s relationship with the human microbiome could transform immune-modulating therapies: http://www.the-scientist.com/?articles.view/articleNo/45616/title/Microbes-Meet-Cancer/ 
-
-
-What gut bacteria can teach us about cancer treatment. Studies probe link between gut bacteria and treatment effectiveness: http://www.mnn.com/health/fitness-well-being/blogs/what-gut-bacteria-can-teach-us-about-cancer-treatment 
-
-How Gut Bacteria Are Shaking Up Cancer Research: https://web.archive.org/web/20170127012130/https://www.bloomberg.com/news/articles/2016-03-14/how-gut-bacteria-are-shaking-up-cancer-research
-
-Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breast Cancer: http://www.oncologynurseadvisor.com/breast-cancer/effect-of-estrobolome-on-breast-cancer-evaluated/article/494462/ 
-
-Anticancer immunotherapy by CTLA-4 blockade relies on the gut microbiota (2015): https://doi.org/10.1126/science.aad1329
-
 &#x200B;
 
-More:  http://HumanMicrobiome.info/Cancer
+More: http://HumanMicrobiome.info/Cancer
 
 &#x200B;
 
@@ -914,6 +897,8 @@ More:  http://HumanMicrobiome.info/Cancer
 
 
 ## CFS/ME: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#cfsme](http://HumanMicrobiome.info/Intro#cfsme)
 
 Review, 2018: Myalgic Encephalomyelitis/Chronic Fatigue Syndrome in the Era of the Human Microbiome: Persistent Pathogens Drive Chronic Symptoms by Interfering With Host Metabolism, Gene Expression, and Immunity https://doi.org/10.3389/fped.2018.00373
 
@@ -954,6 +939,8 @@ Changes in Gut and Plasma Microbiome following Exercise Challenge in Myalgic Enc
 
 ## Celiac: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Celiac](http://HumanMicrobiome.info/Intro#Celiac)
+
 Review, Jul 2020: Role of the gut microbiota in the pathogenesis of coeliac disease and potential therapeutic implications https://link.springer.com/article/10.1007/s00394-020-02324-y "Dysbiotic microbiota may lead to a dysregulated immune response that may contribute to the pathogenesis of coeliac disease"
 
 Serendipity in Refractory Celiac Disease: Full Recovery of Duodenal Villi and Clinical Symptoms after Fecal Microbiota Transfer. (2016) https://www.ncbi.nlm.nih.gov/pubmed/27689204
@@ -982,6 +969,9 @@ Who Has the Guts for Gluten? (2013): https://www.nytimes.com/2013/02/24/opinion/
 
 ## C.Diff: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#cdiff](http://HumanMicrobiome.info/Intro#cdiff)
+
+
 Antibiotics disrupt the beneficial bacteria found in the gut and make patients more likely to get C. difficile: http://www.cavalierdaily.com/article/2016/08/u-va-researchers-make-important-discovery-about-dangerous-bacteria
 
 
@@ -1004,6 +994,8 @@ http://HumanMicrobiome.info/Diabetes
 
 
 ## HIV: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#HIV](http://HumanMicrobiome.info/Intro#HIV)
 
 Review, 2018: Gut microbiota in diabetes and HIV: Inflammation is the link https://www.ebiomedicine.com/article/S2352-3964(18)30512-7/fulltext 
 
@@ -1033,6 +1025,8 @@ Extracellular vesicles from symbiotic vaginal lactobacilli inhibit HIV-1 infecti
 
 
 ## IBD:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#IBD](http://HumanMicrobiome.info/Intro#IBD)
 
 Gaps in knowledge and future directions for the use of faecal microbiota transplant in the treatment of inflammatory bowel disease (Nov 2019) https://journals.sagepub.com/doi/10.1177/1756284819891038
 
@@ -1070,6 +1064,8 @@ Breakdown products from microcin B17, a well-known toxin produced by E. coli, se
 
 ## Crohns: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Crohns](http://HumanMicrobiome.info/Intro#Crohns)
+
 Malassezia (skin fungus) Is Associated with Crohn’s Disease and Exacerbates Colitis in Mouse Models (Mar 2019) https://www.sciencedirect.com/science/article/pii/S1931312819300459 "Collectively, these results suggest that targeting specific commensal fungi may be a therapeutic strategy for IBD"
 
 Multiple fresh fecal microbiota transplants induces and maintains clinical remission in Crohn’s disease complicated with inflammatory mass (2017): https://www.nature.com/articles/s41598-017-04984-z
@@ -1093,6 +1089,8 @@ A role for bacterial urease in gut dysbiosis and Crohn’s disease. Bacterial (E
 
 
 ## Ulcerative Colitis:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#ulcerative-colitis](http://HumanMicrobiome.info/Intro#ulcerative-colitis)
 
 Review, Jun 2016: Fecal Microbiota Transplantation for Ulcerative Colitis: A Systematic Review and Meta-Analysis: http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0157259
 
@@ -1122,6 +1120,8 @@ Gut mucosal virome alterations in ulcerative colitis (Mar 2019): https://gut.bmj
 
 ## IBS: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#IBS](http://HumanMicrobiome.info/Intro#IBS)
+
 Numerous studies & reviews: 
 
 https://old.reddit.com/r/ibs/search?q=author%3Amaximiliankohler&restrict_sr=on&sort=relevance&t=all
@@ -1131,6 +1131,8 @@ https://archive.fo/eMV7m
 &#x200B;
 
 ### FMT for IBS:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#FMT-for-IBS](http://HumanMicrobiome.info/Intro#FMT-for-IBS)
 
 Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/early/2019/12/18/gutjnl-2019-319630 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" 
 
@@ -1173,6 +1175,8 @@ Norwegian medical researchers have shown that the intestines of IBS patients do 
 
 
 ## Inflammation & arthritis: 
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#inflammation--arthritis](http://HumanMicrobiome.info/Intro#inflammation--arthritis)
 
 Gut bacteria can cause, predict and prevent rheumatoid arthritis (2016): http://www.eurekalert.org/pub_releases/2016-07/mc-sgb071116.php 
 
@@ -1218,6 +1222,8 @@ Intestinal Microbiota Distinguish Gout Patients from Healthy Humans: http://www.
 
 ## Kidney:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Kidney](http://HumanMicrobiome.info/Intro#Kidney)
+
 Review, 2019: Immunity, microbiota and kidney disease https://www.nature.com/articles/s41581-019-0118-7
 
 Review, 2019: Modulation of the Gut Microbiota by Resistant Starch as a Treatment of Chronic Kidney Diseases: Evidence of Efficacy and Mechanistic Insights: https://doi.org/10.1093/advances/nmy068
@@ -1244,6 +1250,8 @@ Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure 
 
 
 ## Liver:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Liver](http://HumanMicrobiome.info/Intro#Liver)
 
 Review, 2019: Indoles: metabolites produced by intestinal bacteria capable of controlling liver disease manifestation https://onlinelibrary.wiley.com/doi/full/10.1111/joim.12892
 
@@ -1298,6 +1306,8 @@ Genetically Obese Human Gut Microbiota Induces Liver Steatosis in Germ-Free Mice
 
 ## Microbiota Control of Malaria, Dengue, and Zika: 
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#microbiota-control-of-malaria-dengue-and-zika](http://HumanMicrobiome.info/Intro#microbiota-control-of-malaria-dengue-and-zika)
+
 Bacteria Block Mosquitoes from Transmitting Zika, Brazilian Study Says. Wolbachia bacteria have already been used to control dengue: http://www.scientificamerican.com/article/bacteria-block-mosquitoes-from-transmitting-zika-brazilian-study-says/ 
 
 Wolbachia Bacteria Could Be Answer To Malaria, Dengue: Bill Gates: http://www.ndtv.com/health/wolbachia-bacteria-could-be-answer-to-malaria-dengue-bill-gates-1280579
@@ -1314,6 +1324,8 @@ Composition of the gut microbiota modulates the severity of malaria: http://www.
 
 
 ## Pancreas:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Pancreas](http://HumanMicrobiome.info/Intro#Pancreas)
 
 Review, Dec 2019: Microbiota in pancreatic health and disease: the next frontier in microbiome research https://www.nature.com/articles/s41575-019-0242-7
 
@@ -1346,6 +1358,8 @@ Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 ## Vagina:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Vagina](http://HumanMicrobiome.info/Intro#Vagina)
+
 Summary post for /r/Healthyhooha (2020): https://archive.vn/wip/IRyFP
 
 Review, Aug 2019: An Updated Conceptual Model on the Pathogenesis of Bacterial Vaginosis https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiz342/5542783 "It may be that healthy women are colonized by nonpathogenic Gardnerella species, whereas virulent strains are involved in BV development. As well as roles of Prevotella bivia and Atopobium vaginae"
@@ -1361,6 +1375,8 @@ Review, June 2019: The vaginal microbiota, HPV and cervical dysplasia: a systema
 
 
 # Misc:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Misc](http://HumanMicrobiome.info/Intro#Misc)
 
 Effect of the Gut Microbiota on Obesity, gut permeability, inflammation, immune system, metabolism, probiotics, diet, FMT: an Update (2015) http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
 
@@ -1380,7 +1396,9 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 
 ## Bile:
 
-[Bile is a major player in shaping the gut microbiome and its influence on various disease states](http://HumanMicrobiome.info/Bile). Bile acid metabolism & absorption is also a gut-microbe-mediated process. 
+http://HumanMicrobiome.info/Bile
+
+
 
 ---
 
@@ -1404,6 +1422,8 @@ Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 
 
 ## Hormones:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Hormones](http://HumanMicrobiome.info/Intro#Hormones)
 
 Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
 
@@ -1478,6 +1498,8 @@ http://HumanMicrobiome.info/Maternity
 
 
 ## Mechanisms:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#Mechanisms](http://HumanMicrobiome.info/Intro#Mechanisms)
 
 **Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
 
@@ -1569,6 +1591,8 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 
 ## More effects of antibiotics:
+
+_Short link to this section_: [HumanMicrobiome.info/Intro#more-effects-of-antibiotics](http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics)
 
 Review, 2018: Fire in the Forest: Adverse Effects of Antibiotics on the Healthy Human Gut Microbiome http://www.ijmedrev.com/article_76662.html "Short-term antibiotic treatment is able to change the richness and diversity of species into a long-term dysbiotic state"
 
