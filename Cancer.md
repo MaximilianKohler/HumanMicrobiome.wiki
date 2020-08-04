@@ -5,6 +5,7 @@
 * [[Colorectal|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Colorectal]]
 * [[Gastric|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Gastric]]
 * [[Genitourinary|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Genitourinary]]
+* [[Leukemia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Leukemia]]
 * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Liver]]
 * [[Lung|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Lung]]
 * [[Myeloma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Myeloma]]
@@ -53,6 +54,11 @@ Interplay between viruses and bacterial microbiota in cancer development (2017):
 Causal Link Between Anticancer Immunity and Gut Microbiome Identified https://www.genengnews.com/news/causal-link-between-anticancer-immunity-and-gut-microbiome-identified/. Gut microbiota dependent anti-tumor immunity restricts melanoma growth in Rnf5−/− mice (April 2019): 
 https://www.nature.com/articles/s41467-019-09525-y
 
+How Gut Bacteria Are Shaking Up Cancer Research: https://web.archive.org/web/20170127012130/https://www.bloomberg.com/news/articles/2016-03-14/how-gut-bacteria-are-shaking-up-cancer-research
+
+What gut bacteria can teach us about cancer treatment. Studies probe link between gut bacteria and treatment effectiveness: http://www.mnn.com/health/fitness-well-being/blogs/what-gut-bacteria-can-teach-us-about-cancer-treatment 
+
+Gut bacteria could help prevent cancer. New research offers evidence that anti-inflammatory 'health beneficial' gut bacteria can slow or stop the development of some types of cancer: https://www.sciencedaily.com/releases/2016/04/160413151108.htm 
 
 
 
@@ -70,6 +76,9 @@ Review, April 2019: The power of small changes: Comprehensive analyses of microb
 
 Unhealthy gut promotes spread of breast cancer. (May 2019, mice) Pre-existing commensal dysbiosis is a host-intrinsic regulator of tissue inflammation and tumor cell dissemination in hormone receptor-positive breast cancer https://medicalxpress.com/news/2019-06-unhealthy-gut-breast-cancer.html
 
+Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breast Cancer: http://www.oncologynurseadvisor.com/breast-cancer/effect-of-estrobolome-on-breast-cancer-evaluated/article/494462/ 
+
+Breast Microbiome Changes May Alter Breast Cancer Risks: http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
 
 
 
@@ -113,6 +122,8 @@ Gut microbiota-stimulated cathepsin K secretion mediates TLR4-dependent M2 macro
 
 Two meta-analysis of metagenomes papers discovering predictive and diagnostic markers for colorectal cancer (April 2019): https://www.nature.com/articles/s41591-019-0406-6 - https://www.nature.com/articles/s41591-019-0405-7
 
+Microbiome Makeup Determines Whether Rats Get Colon Cancer: https://www.alnmag.com/news/2016/07/microbiome-makeup-determines-whether-rats-get-colon-cancer 
+
 
 
 
@@ -128,6 +139,13 @@ Review, 2018: Microbial community reshaped in gastric cancer https://www.europea
 # Genitourinary:
 
 Review, 2019: The Microbiome and Genitourinary Cancer: A Collaborative Review https://doi.org/10.1016/j.eururo.2018.12.043 "There is preliminary evidence to implicate the members of the genitourinary microbiota as causative factors or cofactors in genitourinary malignancy. Clinical trials, such as fecal microbiota transplant to increase the efficacy of immunotherapy, are currently underway"
+
+
+
+# Leukemia:
+
+Gastrointestinal microbial populations can distinguish pediatric and adolescent Acute Lymphoblastic Leukemia (ALL) at the time of disease diagnosis: http://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-2965-y 
+
 
 
 
@@ -269,6 +287,9 @@ Review, 2018: Roles of intestinal microbiota in response to cancer immunotherapy
 
 Review, 2018: The intimate relationship between gut microbiota and cancer immunotherapy https://doi.org/10.1080/19490976.2018.1527167
 
+Anticancer immunotherapy by CTLA-4 blockade relies on the gut microbiota (2015): https://doi.org/10.1126/science.aad1329
+
+Microbes Meet Cancer. Understanding cancer’s relationship with the human microbiome could transform immune-modulating therapies: http://www.the-scientist.com/?articles.view/articleNo/45616/title/Microbes-Meet-Cancer/ 
 
 
 
