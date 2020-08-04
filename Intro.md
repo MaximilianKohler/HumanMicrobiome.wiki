@@ -31,7 +31,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
   * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
   * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Schizophrenia-and-bipolar-disorder]]
 
-* [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/#obesity--diet]]
+* [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet]]
 * [[Other conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions]]
   * [[Allergy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy]]
   * [[Autoimmunity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autoimmunity]]
