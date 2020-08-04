@@ -1296,7 +1296,7 @@ Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 ## Vagina:
 
-Summary post for /r/TheGirlSurvivalGuide (Feb 2019): https://archive.fo/RLDg9#selection-809.0-809.1
+Summary post for /r/Healthyhooha (2020): https://archive.vn/wip/IRyFP
 
 Review, Aug 2019: An Updated Conceptual Model on the Pathogenesis of Bacterial Vaginosis https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiz342/5542783 "It may be that healthy women are colonized by nonpathogenic Gardnerella species, whereas virulent strains are involved in BV development. As well as roles of Prevotella bivia and Atopobium vaginae"
 
