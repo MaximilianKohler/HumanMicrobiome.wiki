@@ -914,6 +914,8 @@ Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinc
 
 Bacteria from celiac patients influence gluten’s digestion and its ability to provoke an immune response (2016): http://www.gutmicrobiotaforhealth.com/en/bacteria-celiac-patients-influence-glutens-digestion-ability-provoke-immune-response/
 
+Researchers discover enzyme created by oral bacteria (Rothia) that break down gluten, preventing the exaggerated immune response associated with celiac (2016) https://www.sciencedaily.com/releases/2016/09/160906085840.htm
+
 "These findings suggest that enzymes produced by opportunistic pathogens and certain bacteria within the gut can trigger host immune responses that could increase susceptibly to food sensitivities" https://www.gutmicrobiotaforhealth.com/en/advances-in-the-understanding-of-how-microbes-promote-food-sensitivity/ Advances in the understanding of how microbes promote food sensitivity (2019)
 
 Celiac disease may be partly triggered by bacterial infection. Protein fragments from these bacteria are very similar to fragments from gluten. That means once the immune system finishes fighting off these bugs, it’s still all riled up when gluten proteins start showing up (Dec 2019, in vitro) https://newatlas.com/health-wellbeing/celiac-disease-triggered-bacterial-infection/ T cell receptor cross-reactivity between gliadin and bacterial peptides in celiac disease.
