@@ -176,6 +176,9 @@ Does antibiotic choice for the treatment of suspected late-onset sepsis in prema
 Stool from infants with NEC triggers NEC in mice, proving it's the gut microbiome at cause (2018): https://www.hopkinsmedicine.org/news/newsroom/news-releases/in-mice-johns-hopkins-researchers-find-the-cause-of-and-cure-for-brain-injury-associated-with-gut-condition-in-preemies - http://dx.doi.org/10.1126/scitranslmed.aan0237
 
 
+Transient neonatal antibiotic exposure **increases susceptibility to late-onset sepsis** driven by microbiota-dependent suppression of type 3 innate lymphoid cells (Jul 2020, mice) https://www.nature.com/articles/s41598-020-69797-z
+
+
 **Antibiotic exposure was found to be independently predictive of postpartum depressive symptoms at 1‐month and 2‐months postpartum after controlling for baseline predictors:**
 
 Maternal peripartum antibiotic exposure and the risk of postpartum depression (2018): https://onlinelibrary.wiley.com/doi/full/10.1002/nur.21881
