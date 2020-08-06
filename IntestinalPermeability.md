@@ -18,6 +18,8 @@ Mucus organisation is shaped by colonic content; a new view (2017): https://www.
 
 &#x200B;
 
+"Of note, the organisms that were present in the liver and spleen in LE mice, Enterobacter and Enterococcus, matched those that were increased in the intestine, implying that the intestine is the source of bacterial invasion" (Jul 2020, sepsis) https://www.nature.com/articles/s41598-020-69797-z
+
 Antibodies Set Boundaries Limiting Microbial Metabolite Penetration and the Resultant Mammalian Host Response (2018): https://doi.org/10.1016/j.immuni.2018.08.004 
 
 The study demonstrated that loss of TET2 [gene] expression leads to defects in the intestinal barrier, allowing bacteria living in the gut to spread into the blood and peripheral organs (2018): https://medicalxpress.com/news/2018-05-conditions-bacterial-stage-leukemia.html 
