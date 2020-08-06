@@ -8,7 +8,7 @@ _Short link to this page_: [HumanMicrobiome.info](http://HumanMicrobiome.info)
 
 [Probiotic guide](http://HumanMicrobiome.info/Probiotic-Guide). 
 
-[Fecal Microbiota Transplants](http://HumanMicrobiome.info/FMT) -- [FMT questionnaire](http://HumanMicrobiome.info/FMTquestionnaire).
+[Fecal Microbiota Transplants (FMT)](http://HumanMicrobiome.info/FMT) -- [FMT questionnaire](http://HumanMicrobiome.info/FMTquestionnaire).
 
 [FAQ](http://HumanMicrobiome.info/FAQ).
 
