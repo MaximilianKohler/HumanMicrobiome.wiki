@@ -643,7 +643,7 @@ More info on learning what donor quality means and why it's so hard to find high
 
 ### Taymount Clinic (multiple locations - UK, Bahamas): 
 
-After many people reported detrimental outcomes at Taymount they started making patients sign an NDA, agreeing not to publish any comments on social media without Taymount's approval: https://web.archive.org/web/20200814155507/https://taymount.com/taymount-docs/QM090-03-Client-Agreement.pdf
+After many people reported detrimental outcomes at Taymount they started making patients sign an NDA, agreeing not to publish any comments on social media without Taymount's approval: https://web.archive.org/web/20200814155507/https://taymount.com/taymount-docs/QM090-03-Client-Agreement.pdf. There have also been reports of patients being sent legal threats by Taymount after reporting poor outcomes at the clinic. 
 
 Procedure details: https://www.youtube.com/watch?v=HxgME7hbnJc&t=57m30s 
 
