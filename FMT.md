@@ -41,6 +41,8 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 
 # Screening:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Screening)
+
 FMT screening questionnaire: http://HumanMicrobiome.info/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
 European consensus guidelines tests: http://gut.bmj.com/content/66/4/569#boxed-text-3 
@@ -108,6 +110,8 @@ See the "impact factors" section under "scientific info" heading for more on don
 
 # Procedure:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Procedure)
+
 Check out the video on this page for a good overview of ASU's recent FMT study, which was one of the best I've seen: https://autism.asu.edu/ - they used both oral and rectal routes. 
 
 The most common/major flaws with FMT studies/procedures are: 
@@ -150,6 +154,8 @@ To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or di
 
 ## Treatment length:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#treatment-length)
+
 Length is unknown and depends on the condition being treated, procedure quality, and donor quality. For some conditions like IBS, as little as one enema has been reported to be effective. For the recent ASU autism study [[1](https://autism.asu.edu/),[2](http://www.readcube.com/articles/10.1186/s40168-016-0225-7)] daily oral FMTs were done over a period of 10 weeks, and gradual improvements were seen throughout, which suggests that 10 weeks or longer might be necessary in some cases. However, there were many procedure & donor deficiencies in their study, so treatment length should decrease if one is able to rectify those deficiencies. 
 
 For CDI: "A single FMT was needed in 30 (52.6%) patients, 2 FMTs in 16 (28.1%) patients, 3 FMTs in 4 patients (7%), and 4–5 FMTs in 2 (3.5%) patients to achieve clinical cure" (2016) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479393/
@@ -162,6 +168,8 @@ For CDI: "A single FMT was needed in 30 (52.6%) patients, 2 FMTs in 16 (28.1%) p
 
 
 ## Upper vs lower routes:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#upper-vs-lower-routes)
 
 *Upper, also known as "top down" or oral, can be done directly, or via capsules, or via naso tube.* 
 
@@ -180,6 +188,8 @@ For worries about SIBO see the SIBO section below.
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
 ### Regarding safety: 
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#regarding-safety)
 
 https://archive.is/JRWmc - https://archive.is/0fNsW
 
@@ -201,6 +211,8 @@ Long-term impact of fecal transplantation in healthy volunteers (Dec 2019, n=3, 
 ---
 
 ### Before the procedure:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#before-the-procedure)
 
 Depending on the condition, it **might** be helpful to take an **antibiotic** *(for at least a few days, but they're typically prescribed for 1-2 weeks I believe)* in order to clear out the current microbes so the new ones have an easier time to establish themselves [[1](http://gut.bmj.com/content/66/4/569#sec-25)][[2](http://www.nature.com/mi/journal/vaop/ncurrent/full/mi2016123a.html)][[3](https://doi.org/10.1093/cid/cix511)][[4](http://journal.frontiersin.org/article/10.3389/fmicb.2017.01208/full)][[5](https://doi.org/10.1016/j.cell.2018.08.047)]. But [the evidence for most conditions isn't here yet](https://archive.fo/UQVJ7), and antibiotics can have [a wide range of severe, long term detriments](http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics). 
 
@@ -239,6 +251,8 @@ Taking a bunch of multi-strain probiotics prior did not seem to have any benefit
 
 ### Diet:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Diet)
+
 Diet's role in FMT is not established. 
 
 A few studies showed that FMT success depends on changing bile acid metabolism [[1](http://HumanMicrobiome.info/bile)], and this is very much inline with my own experiences. I did not notice a major impact from donor diet, except for when one donor ate nuts (which harm me), they were not fully digested and the undigested nuts in their stool also harmed me. 
@@ -254,6 +268,8 @@ In cases of bile acid metabolism issues (which can cause a variety of things inc
 ---
 
 ## Upper route:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#upper-route)
 
 Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com//dp/B00F9EZQJC), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
 
@@ -300,6 +316,8 @@ In ASU's 2017 FMT Autism study they used the oral route (filtered out most of th
 
 ### Lower route:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#lower-route)
+
 Donor poops in ziplock bag
 
 ![ziplock bag](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
@@ -337,6 +355,8 @@ Regarding how long to stay in each position while trying to get it to flow throu
 
 # Scientific info:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#scientific-info)
+
 Review, Aug 2020: Fecal transplants as a microbiome-based therapeutic https://www.sciencedirect.com/science/article/pii/S1369527420300679?dgcid=author
 
 Review, Jan 2015: Wide benefit from fecal transplants http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
@@ -359,6 +379,8 @@ Review, Jan 2019: Systematic review with meta‐analysis: review of donor featur
 
 
 ## Methodology/procedure:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#methodologyprocedure)
 
 FMT methodology has major impact. FMT with patient's own feces results in significant changes. Possibly due to exposure to aerobic conditions. High rate of adverse events in this group: http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext 
 
@@ -385,6 +407,8 @@ Meta Analysis and Systematic Review, Dec 2019: Proton pump inhibitor in upper ga
 
 
 ### Freezing:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Freezing)
 
 Effects of the long-term storage of human fecal microbiota samples collected in RNAlater (2019): https://www.nature.com/articles/s41598-018-36953-5 "Overall, long-term stool storage at -80?°C had only limited effects on the microbiota composition of human feces" 
 
@@ -413,6 +437,8 @@ For IBD: "my colleagues and I used both fresh and frozen stool in our study, and
 
 ### Dose:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Dose)
+
 This 2017 review comments on a C. diff study where a small dose (few capsules) was as effective as much larger doses: http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1316447 - this is in line with my own experiences. 
 
 Jan 2019 Q&A/overview of IBD studies mentions that low doses were as effective or more effective than larger ones: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6423689/
@@ -433,6 +459,8 @@ Efficacy of faecal microbiota transplantation for patients with irritable bowel 
 
 ### Frequency:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Frequency)
+
 We then compared four different strategies based on the frequency of FMT over four weeks: (1) twice a week; (2) once a week; (3) two FMTs; (4) one FMT. We were able to transfer human bacteria to mice, irrespective of the strategy used. We detected human bacteria after four weeks, even if only one FMT was performed, but there was a shift of the microbiota over time. FMT twice a week for four weeks was too frequent and perturbed the stability of the newly formed ecosystem. FMT once a week appears to be the best compromise as it allowed engraftment of Faecalibacterium, and a higher diversity of bacteria belonging to the Bacteroidales order. FMT was given orally. (2018): https://www.nature.com/articles/s41598-018-25300-3 
 
 For UC/IBD: "As for the frequency of FMT administration, once a week seemed to work in our study. The efficacy was similar in the Australian studies, in which FMT was performed 5 times a week for 8 weeks. Therefore, I think that FMT definitely needs to be given more than once, probably repeatedly over at least 6 weeks, unlike with C difficile infection" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
@@ -442,6 +470,8 @@ For UC/IBD: "As for the frequency of FMT administration, once a week seemed to w
 
 
 ## Impact factors:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#impact-factors)
 
 Donor species richness determines FMT success for IBD (2015): https://doi.org/10.1093/ecco-jcc/jjv203 | The taxonomic composition of the donor intestinal microbiota is a major factor influencing the efficacy of faecal microbiota transplantation in therapy refractory ulcerative colitis (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14387/abstract
 
@@ -499,6 +529,8 @@ According to their safety publications, OpenBiome has at least 1 donor with a 10
 
 ## Outcomes:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Outcomes)
+
 FMT changes to gut microbiome last long-term [[1](https://doi.org/10.1186/s12916-016-0698-z)][[2](https://medicalxpress.com/news/2017-06-donor-microbes-persist-years-fecal.html)][[3](https://www.sciencenews.org/article/gut-microbes-autism-symptoms)]
 
 Not all donor microbes colonize the recipient. Two studies in March 2019 looked at which ones colonized [[1](https://www.nature.com/articles/s41467-019-09267-x)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214085)]. 
@@ -523,6 +555,8 @@ Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transpl
 ---
 
 ## General FMT articles & videos:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#general-fmt-articles--videos)
 
 Article covering OpenBiome stool bank, one of their donors, and the need for more donors: http://news.wgbh.org/2017/04/13/science-and-technology/why-central-square-stool-bank-paying-40-poop-donation
 
@@ -563,6 +597,8 @@ Guy does DIY FMT for IBS (does some extreme & unnecessary things): http://www.th
 
 ## SIBO:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#SIBO)
+
 Some claim using quick release capsules can cause SIBO [[1](http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant?page=5)][[2](https://web.archive.org/web/20160319035656/http://thepowerofpoop.com/epatients/fecal-transplant-instructions/how-to-make-fecal-transplant-capsules/)]. But it's more likely due to inadequate donor screening/selection. Top-down methods that empty into the stomach or small intestine are common/standard in all types of official and experimental FMT practice [[1](https://link.springer.com/article/10.1208/s12249-020-1637-z)], and there is no evidence that they cause or worsen "SIBO". 
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
@@ -591,6 +627,8 @@ SIBO - valid term or misnomer based on incorrect understanding of the gut microb
 ---
 
 # FMT Clinics:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#fmt-clinics)
 
 There are a large amount of clinics/doctors that provide stool and/or do the procedure themselves for **c.diff**:
 
@@ -621,7 +659,7 @@ Some of these clinics seem to be over-processing the stool. I have not seen any 
 
 &#x200B;
 
-I just created this sub for people to share their experiences: https://old.reddit.com/r/FMTClinics
+I created this sub for people to share their experiences: https://old.reddit.com/r/FMTClinics
 
 
 
@@ -642,6 +680,8 @@ More info on learning what donor quality means and why it's so hard to find high
 &#x200B;
 
 ### Taymount Clinic (multiple locations - UK, Bahamas): 
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#taymount-clinic-multiple-locations---uk-bahamas)
 
 After many people reported detrimental outcomes at Taymount they started making patients sign an NDA, agreeing not to publish any comments on social media without Taymount's approval: https://web.archive.org/web/20200814155507/https://taymount.com/taymount-docs/QM090-03-Client-Agreement.pdf. There have also been reports of patients being sent legal threats by Taymount after reporting poor outcomes at the clinic. 
 
@@ -675,6 +715,8 @@ Here's an example of the kind of clueless, deceptive/highly biased type of perso
 
 ### Dove Clinic, UK
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#dove-clinic-uk)
+
 https://www.doveclinic.com/
 
 Dove clinic uses stool/donors provided by Taymount. 
@@ -688,6 +730,8 @@ A Retrospective Outcome Study of 42 Patients with Chronic Fatigue Syndrome, 30 o
 &#x200B;
 
 ### ~~RDS infusions, Florida~~:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#rds-infusions-florida)
 
 **Reportedly they've closed** as of early-mid 2019. You can still order directly from their donors. 
 
@@ -724,6 +768,8 @@ This interview has some info: https://web.archive.org/web/20140329071536/http://
 
 ### Melbourne FMT, Australia:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#melbourne-fmt-australia)
+
 http://www.melbournefmt.com.au/donors_selection_screening.html - criteria seem weak. No mention of stool type. 11/25/2017
 
 They give multiple antibiotics prior, for 10 days: http://www.melbournefmt.com.au/fmt_procedure.html
@@ -732,6 +778,8 @@ They give multiple antibiotics prior, for 10 days: http://www.melbournefmt.com.a
 &#x200B;
 
 ### Queensland FMT, Australia:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#queensland-fmt-australia)
 
 https://www.qldfmt.com/patients/
 
@@ -748,6 +796,8 @@ Donor criteria look poor.
 &#x200B;
 
 ### Center for Digestive Diseases (CDD), Sydney, Australia:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#center-for-digestive-diseases-cdd-sydney-australia)
 
 Thomas Borody's (a leading FMT researcher) clinic. 
 
@@ -774,6 +824,8 @@ https://centrefordigestivediseases.com/cdd-fmt-protocol
 
 ### Microbioma.org
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#microbiomaorg)
+
 [Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but was started up due to these major deficiencies with FMT clinics as well as major deficiencies in clinical trials. Microbioma.org tries to find high quality donors and connect them with clinics, doctors, clinical trials, and individuals. It started off as a volunteer project that aimed to get the community involved in finding donors, but due to lack of participation from the hundreds of people wanting donors the model was changed and is now functioning as somewhat of a business. The people in charge use their own money to purchase advertisements to find donors, and then charge recipients for connections/stool shipments. 
 
 
@@ -781,6 +833,8 @@ https://centrefordigestivediseases.com/cdd-fmt-protocol
 &#x200B;
 
 ### ~~Newbery Medicine, Argentina~~:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#newbery-medicine-argentina)
 
 **Newberry is closing down 4/18/2018.**
 
@@ -803,6 +857,8 @@ FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/2018020
 
 ### FMT Solution LLC, Mexico:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#fmt-solution-llc-mexico)
+
 [Jason Klop](https://archive.fo/QmJmC) (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) is said to be involved at some level. 
 
 http://fmtsolution.com/
@@ -823,6 +879,8 @@ Follow up article stating the B.C. Naturopathic Association (BCNA) voted to susp
 
 ### Dr Jorge Llamas, Mexico:
 
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#dr-jorge-llamas-mexico)
+
 https://www.facebook.com/DrJorgeLlamas/ <br>
 Paseo Ensenada 1912, Playas de Tijuana <br>
 Tijuana, Baja California 22000 <br>
@@ -838,6 +896,8 @@ It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) 
 ---
 
 # Experiences:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT#Experiences)
 
 Experiences from clinics only: https://old.reddit.com/r/FMTClinics/
 
