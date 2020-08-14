@@ -643,6 +643,8 @@ More info on learning what donor quality means and why it's so hard to find high
 
 ### Taymount Clinic (multiple locations - UK, Bahamas): 
 
+After many people reported detrimental outcomes at Taymount they started making patients sign an NDA, agreeing not to publish any comments on social media without Taymount's approval: https://web.archive.org/web/20200814155507/https://taymount.com/taymount-docs/QM090-03-Client-Agreement.pdf
+
 Procedure details: https://www.youtube.com/watch?v=HxgME7hbnJc&t=57m30s 
 
 12/09/2018: Some very useful info about Taymount's donors: https://archive.fo/UtDaL - pretty much confirms all my concerns about their donors. There's a 0 percent chance all those people are safe and effective donors. That many donors coming and going certainly helps to explain some of the widely varying results people get from them. And Taymount's protocol of using a different donor each day for 10 days doesn't allow them to know which donors are safe or effective. It also gives us a peek at their questionnaire, which of course is also a joke - "no chemotherapy in last 3 months". My god. 
