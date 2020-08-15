@@ -225,6 +225,8 @@ Deep microbial analysis of multiple placentas shows no evidence for a placental 
 
 Lack of Evidence for Microbiota in the Placental and Fetal Tissues of Rhesus Macaques (May 2020) https://msphere.asm.org/content/5/3/e00210-20 
 
+Evidence for contamination as the origin for bacteria found in human placenta rather than a microbiota (Aug 2020) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237232
+
 
 
 
