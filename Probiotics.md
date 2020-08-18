@@ -155,6 +155,8 @@ Seven cases of Saccharomyces fungaemia related to use of probiotics, India (2017
 
 Eating a lot of fiber could improve some cancer treatments. The same can’t be said for taking probiotics. Probiotic and antibiotic use associated with lower diversity https://www.sciencenews.org/article/eating-lot-fiber-could-improve-some-cancer-treatments. The gut microbiome (GM) and immunotherapy response are influenced by host lifestyle factors (Mar 2019). 
 
+Ingestion of Lactobacillus intestinalis and Lactobacillus reuteri causes depression- and anhedonia-like phenotypes in antibiotic-treated mice via the vagus nerve (Aug 2020) https://jneuroinflammation.biomedcentral.com/articles/10.1186/s12974-020-01916-z
+
 
 ---
 
