@@ -304,7 +304,7 @@ And squeeze into capsules similar to how you apply frosting:
 
 [[ https://www.lifeasastrawberry.com/wp-content/uploads/2013/07/IMG_3201-650x379.jpg | height = 300px ]]
 
-That's a two handed method that might require a [capsule holding tray](https://www.amazon.com/Size-Capsule-Holding-Tray-Capsuline/dp/B01KKPS6WI). Make sure the tray matches the sizes of your capsules. 
+That's a two handed method that might require a [capsule holding tray](https://capsuline.com/collections/accessories-supplies/purpose_capsule-filling). Make sure the tray matches the sizes of your capsules. 
 
 
 If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
