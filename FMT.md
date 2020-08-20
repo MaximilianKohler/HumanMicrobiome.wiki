@@ -277,6 +277,8 @@ For me it seems like with quick release methods, taking small amounts *(maybe 10
 
 Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
+Optionally, you can use two sizes of capsules and double encapsulate. 
+
 
 
 
@@ -286,11 +288,11 @@ Donor poops in ziplock bag:
 
 ![ziplock bag](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
 
-Then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe](https://www.amazon.com/gp/product/B01LWX4FEC) like this seems to be the best way:
+Then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe](https://www.amazon.com/gp/product/B01LWX4FEC) like this might be the easiest way:
 
 ![syringe](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL300_.jpg?w=100)
 
-You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a drill bit or nail. And keep some toothpicks on hand to unstick the opening. 
+You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a sterilized nail. And keep some toothpicks on hand to unclog the opening. 
 
 Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
 
