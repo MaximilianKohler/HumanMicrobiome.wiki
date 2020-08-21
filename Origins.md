@@ -87,7 +87,9 @@ Lactobacillus strains can be transferred to the breast milk following oral intak
 
 Shared and Distinct Features of Human Milk and Infant Stool Viromes (2018): https://www.frontiersin.org/articles/10.3389/fmicb.2018.01162/full - "**viral** communities were mostly distinguishable between milk and infant stool, but each was quite distinct from adult stool, urine, and salivary viromes. There were significant differences in viral families in the infant stool (abundant bacteriophages from the family Siphoviridae) compared to milk (abundant bacteriophages from the family Myoviridae), which may reflect significant differences in the bacterial families identified from both sites. Despite the differences in viral taxonomy, we identified a significant number of shared viruses in the milk and stool from all mother-infant pairs"
 
-"breastfeeding **duration** in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
+"breastfeeding **duration** in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z 
+
+See also: http://HumanMicrobiome.info/Maternity#breastfeeding
 
 
 
