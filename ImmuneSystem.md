@@ -145,6 +145,8 @@ Rectal Microbiome Composition Correlates with Humoral Immunity to HIV-1 in Vacci
 
 ## Gut microbiome influence on vaccines:
 
+Review, 2020: The Impact of the Microbiome on Immunity to Vaccination in Humans https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(20)30355-3
+
 Review, 2018: The influence of the intestinal microbiome on vaccine responses https://www.sciencedirect.com/science/article/pii/S0264410X18305632
 
 Review, 2018: Role of nutrition, infection, and the microbiota in the efficacy of oral vaccines http://www.clinsci.org/content/132/11/1169 "seems likely that oral vaccine failure in resource-poor regions is affected by alterations to the immune response driven by dysbiotic changes to the microbiota"
