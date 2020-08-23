@@ -61,6 +61,8 @@ Unfortunately, less than 1% of Amazon reviewers actually say whether a product h
 
 **These show what the most science-backed strains/products are:**
 
+AGA Clinical Practice Guidelines on the Role of Probiotics in the Management of Gastrointestinal Disorders (Jun 2020) https://www.gastrojournal.org/article/S0016-5085(20)34729-6/fulltext - the newest one, but I didn't see them mention the previous reviews and why we should rank their recommendations higher than the previous ones. 
+
 http://www.worldgastroenterology.org/guidelines/global-guidelines/probiotics-and-prebiotics/probiotics-and-prebiotics-english
 
 https://sci-hub.tw/https://doi.org/10.1097/MCG.0000000000000420 - 2015 one from Yale & Harvard
