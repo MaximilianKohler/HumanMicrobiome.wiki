@@ -1,5 +1,6 @@
 _Short link to this page_: http://HumanMicrobiome.info/Genetics
 
+---
 
 It is known that certain genes, which are shared by both Crohn’s disease (CD) and ulcerative colitis (UC) patients, may show a predisposition to the development of IBD. A new study reveals that the IBD disease risk previously related to genetics is partly mediated by the gut microbiome. (Mar 2019) https://www.gutmicrobiotaforhealth.com/en/new-research-sheds-light-on-the-effects-of-inflammatory-bowel-disease-risk-alleles-on-gut-bacterial-taxa/
 
