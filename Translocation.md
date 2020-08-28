@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Translocation_
+
+---
+
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#General]]
