@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Cancer_
+
+---
+
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#General]]
 * [[Brain|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Brain]]
 * [[Breast|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Breast]]
