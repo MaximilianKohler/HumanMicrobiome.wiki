@@ -1,6 +1,6 @@
 # FAQ - Frequently Asked Questions:
 
-_Short link to this page_: [HumanMicrobiome.info/FAQ](http://HumanMicrobiome.info/FAQ)
+_Short link to this page_: http://HumanMicrobiome.info/FAQ
 
 &#x200B;
 
