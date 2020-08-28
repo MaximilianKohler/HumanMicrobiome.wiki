@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Origins_
+
+---
+
 **Summary/opinion**: Much of the microbiome is heritable, but it's not entirely clear how it gets passed to the infant. 
 
 
