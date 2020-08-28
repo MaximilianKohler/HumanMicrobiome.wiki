@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Prebiotics_
+
+---
+
 **Prebiotics: [a substrate that is selectively utilized by host microorganisms conferring a health benefit](https://archive.fo/DfON6)**.
 
 
