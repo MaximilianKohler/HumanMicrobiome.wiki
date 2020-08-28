@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Bile_
+
+---
+
 **Summary**: Bile metabolism and absorption are gut microbiome-mediated processes. Bile and bile metabolism can have major impacts on the gut microbiome and host health. 
 
 ---
