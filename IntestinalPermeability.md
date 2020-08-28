@@ -1,3 +1,6 @@
+_Short link to this page: http://HumanMicrobiome.info/IntestinalPermeability_
+
+---
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#General]]
 * [[In diseases|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#In-diseases]]
