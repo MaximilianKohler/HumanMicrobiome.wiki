@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Skin_
+
+---
+
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#General]]
 * [[Acne|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Acne]]
