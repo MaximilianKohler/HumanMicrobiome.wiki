@@ -1,3 +1,7 @@
+_Short link to this page: http://HumanMicrobiome.info/Diabetes_
+
+---
+
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes#General]]
 * [[Type 1|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes#Type-1]]
 * [[Type 2|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Diabetes#Type-2]]
