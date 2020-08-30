@@ -538,7 +538,7 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#Outcomes](http://HumanMi
 
 FMT changes to gut microbiome last long-term [[1](https://doi.org/10.1186/s12916-016-0698-z)][[2](https://medicalxpress.com/news/2017-06-donor-microbes-persist-years-fecal.html)][[3](https://www.sciencenews.org/article/gut-microbes-autism-symptoms)]
 
-Not all donor microbes colonize the recipient. Two studies in March 2019 looked at which ones colonized [[1](https://www.nature.com/articles/s41467-019-09267-x)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214085)]. 
+Not all donor microbes colonize the recipient. Two studies in March 2019 looked at which ones colonized [[1](https://www.nature.com/articles/s41467-019-09267-x)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214085)]. [2020 study](https://www.gastrojournal.org/article/S0016-5085(20)35116-7/abstract) finds 38% of FMT-driven changes were strain replacements. 
 
 Recipient viromes resembled those of their donors for up to 12 months. Tracking individual bacteriophage colonisation revealed that engraftment of individual bacteriophages was dependent on specific donor-recipient pairings. Specifically, multiple recipients from a single donor displayed highly individualised virus colonisation patterns  ([2018](https://doi.org/10.1186/s40168-018-0598-x)).
 
