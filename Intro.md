@@ -503,6 +503,8 @@ From Infection to the Microbiome: An Evolving Role of Microbes in Schizophrenia 
 
 Metagenome-wide association of gut microbiome features for schizophrenia (Mar 2020, n=171) https://www.nature.com/articles/s41467-020-15457-9 "Transplantation of a schizophrenia-enriched bacterium, Streptococcus vestibularis, appear to induce deficits in social behaviors, and alters neurotransmitter levels in peripheral tissues in recipient mice"
 
+Altered gut microbiota associated with symptom severity in schizophrenia (n=82, July 2020) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7395597/
+
 Transcriptome analysis in whole blood reveals increased microbial diversity in schizophrenia (2018): https://www.nature.com/articles/s41398-018-0107-9
 
 The gut microbiome from patients with schizophrenia modulates the glutamate-glutamine-GABA cycle and schizophrenia-relevant behaviors in mice (2019): http://advances.sciencemag.org/content/5/2/eaau8317
