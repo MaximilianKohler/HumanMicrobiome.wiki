@@ -72,6 +72,8 @@ General article on resistant starches: http://www.theglobeandmail.com/life/healt
 
 # SCFAs:
 
+Review, Aug 2020: Short chain fatty acids in human gut and metabolic health https://www.wageningenacademic.com/doi/10.3920/BM2020.0057
+
 The role of short-chain fatty acids (SCFAs) - a group of molecules that result from fermentation of dietary fibers by the gut microbiota. https://fityourself.club/the-role-of-short-chain-fatty-acids-41fa3f14409f
 
 SCFAs are thought to play a key role in increasing the host capacity to harvest excess energy from the diet. SCFAs, however, can exert their effects on the host metabolism via multiple complementary pathways. Metabolic, inflammatory, and neural pathways can be regulated by SCFAs, which can act by sensing nutritional status, thereby maintaining body energy homeostasis (Mar 2019): https://link.springer.com/article/10.1007/s42000-019-00100-0
