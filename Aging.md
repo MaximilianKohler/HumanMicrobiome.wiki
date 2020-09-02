@@ -6,6 +6,8 @@ _Short link to this page_: [HumanMicrobiome.info/Aging](http://HumanMicrobiome.i
 
 * [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Reviews]]
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#general]]
+* [[Age Prediction|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Age-Prediction]]
+* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#FMT]]
 * [[Microbial signatures|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Microbial-signatures]]
 * [[Peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Peptides]]
 
@@ -38,23 +40,9 @@ Review, 2016: Gut Bifidobacteria Populations in Human Health and Aging: http://j
 
 ## General:
 
-FMT **from elderly people and aged mice** caused significantly more severe cognitive impairment in transplanted young mice than those from young adults and mice. Severing the vagus nerve significantly inhibited the occurrence of cognitive impairment. Two bacteria species also singled out (Jul 2020) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00881-2 The extracellular vesicle of gut microbial Paenalcaligenes hominis is a risk factor for vagus nerve-mediated cognitive impairment.
-
-Age-related shifts in gut microbiota contribute to cognitive decline in aged rats (May 2020) https://www.aging-us.com/article/103093/text "FMT **from aged to young** rats. This study provides direct evidence for the contribution of gut microbiota to the cognitive decline during normal aging and suggests that restoring microbiota homeostasis in the elderly may improve cognitive function"
-
-Faecal microbiota transplant **from aged donor mice into young** recipients affects spatial learning and memory (Dec 2019, mice) https://www.biorxiv.org/content/10.1101/866459v1 "FMT from aged donors led to impaired spatial learning and memory in adult recipients; modulated the expression of a variety of proteins implicated in maintenance of synaptic plasticity and neurotransmission in the hippocampus of adult recipients. Microglia cells of the hippocampus fimbria acquired an ageing-like phenotype. We conclude that the age-associated alteration of the gut microbiota contributes to the decline of key functions of the CNS through the modulation of hippocampal synaptic plasticity-related proteins."
-
 Functional microbiome deficits associated with ageing: Chronological age threshold (Nov 2019, n=83) https://onlinelibrary.wiley.com/doi/10.1111/acel.13063 "synthesis of proteins involved in tryptophan and indole production and the faecal concentrations of these metabolites are directly correlated and progressively decrease with age. An age threshold for a 50% decrease is observed ca. 11–31 years old, and a greater than 90% reduction is observed from the ages of 34–54 years"
 
-Age‐related changes in the gut microbiota influence systemic inflammation and stroke outcome (May 2018). https://doi.org/10.1002/ana.25250 Aged biome increased the levels of systemic proinflammatory cytokines. We conclude that the gut microbiota can be modified to positively impact outcomes from age‐related diseases. 
-
 Suppression of the gut microbiome ameliorates age-related arterial dysfunction and oxidative stress in mice (Feb 2019): https://doi.org/10.1113/JP277336
-
-Gut Microbes Contribute to Age-Associated Inflammation in Mice. A mouse study reveals a causal link between changes in intestinal microbiota and increasing inflammation as the rodents age (2017): http://www.the-scientist.com/?articles.view/articleNo/49189/title/Gut-Microbes-Contribute-to-Age-Associated-Inflammation-in-Mice 
-
-Gut bacteria from old mice induce age-related chronic inflammation when transplanted into young mice (2017): https://www.eurekalert.org/pub_releases/2017-11/f-nlf103117.php
-
-Study suggests age-related immune system decline is not irreversible. Fecal transplants **from young mice to old mice** resulted in significant improvements to the animal's gut immune system. Heterochronic faecal transplantation boosts gut germinal centres in aged mice (Jun 2019) https://newatlas.com/gut-bacteria-microbiome-aging-immune-system/59979/
 
 Age-associated Impairment of the Mucus Barrier Function is Associated with Profound Changes in Microbiota and Immunity (2019): https://www.nature.com/articles/s41598-018-35228-3 "The physiological and immunological changes we observed in the intestine in old age, could have **major consequences beyond the gut**."
 
@@ -62,23 +50,51 @@ Mid-life microbiota crises: middle age is associated with pervasive neuroimmune 
 
 Age-related Alterations in Microbiota-Gut-Brain Axis (2017): http://www.sciencedirect.com/science/article/pii/S088915911730034X *"These changes suggest that changes in the gut microbiota and associated increases in gut permeability and peripheral inflammation may be important mediators of the impairments in behavioral, affective and cognitive functions seen in aging."*
 
-Researchers studying the gut bacteria of thousands of people around the globe have come to one conclusion: The microbiome is a surprisingly accurate biological clock, able to **predict the age** of most people within years https://www.sciencemag.org/news/2019/01/bacteria-your-gut-may-reveal-your-true-age - Human microbiome aging clocks based on deep learning and tandem of permutation feature importance and accumulated local effects (2018): https://doi.org/10.1101/507780 
-
-An Investigation Into Physical Frailty as a Link Between the Gut Microbiome and Cognitive Health (Dec 2018) https://www.frontiersin.org/articles/10.3389/fnagi.2018.00398/full "**first human study** that links cognitive performance to gut microbiome in ageing adults. highlights importance of role of physical frailty when investigating cognitive performance"
+An Investigation Into Physical Frailty as a Link Between the Gut Microbiome and Cognitive Health (Dec 2018) https://www.frontiersin.org/articles/10.3389/fnagi.2018.00398/full "**first human study** that links cognitive performance to gut microbiome in ageing adults. Highlights importance of role of physical frailty when investigating cognitive performance"
 
 Greater Microbial Translocation & Vulnerability to Metabolic Disease in Healthy Aged Female Monkeys. (2018): https://www.nature.com/articles/s41598-018-29473-9 Ageing may lead to lower control over colonization at the mucosal surface, & reduced clearance of pathogens resulting in microbial translocation & inflammation. 
 
 We provide novel evidence that microbiota may control intestinal epithelial stem cell (IESC) proliferation in part through microRNAs (miRNAs) (2017): http://www.jbc.org/content/early/2017/01/04/jbc.M116.770099.long. Review on gut microbiota & intestinal stem cells(2017): http://journal.frontiersin.org/article/10.3389/fimmu.2017.00599/full
 
-‘Young poo’ makes aged fish live (40%) longer. The gut microbes of young killifish can extend the lifespans of older fish – hinting at the microbiome’s role in aging (2017): http://www.nature.com/news/young-poo-makes-aged-fish-live-longer-1.21770 
-
-Age-Associated Microbial Dysbiosis Promotes Intestinal Permeability, Systemic Inflammation, and Macrophage Dysfunction (2017): http://www.sciencedirect.com/science/article/pii/S1931312817301129. *"These data suggest that aging-associated microbiota promote inflammation and that reversing these age-related microbiota changes represents a potential strategy for reducing age-associated inflammation and the accompanying morbidity."* 
-
-Microbiome and Longevity: Gut Microbes Send Signals to Host Mitochondria (2017): http://www.sciencedirect.com/science/article/pii/S0092867417306414. Related article: [Gut Bacteria May Help Slow Down Process of Ageing](http://food.ndtv.com/health/a-way-to-slow-down-ageing-with-the-help-of-gut-bacteria-soon-study-1713420)
+Microbiome and Longevity: Gut Microbes Send Signals to Host Mitochondria (2017): http://www.sciencedirect.com/science/article/pii/S0092867417306414. Related article: [Gut Bacteria May Help Slow Down Process of Ageing](http://food.ndtv.com/health/a-way-to-slow-down-ageing-with-the-help-of-gut-bacteria-soon-study-1713420).
 
 A Tiny Tweak to Gut Bacteria Can Extend an Animal’s Life (2017): https://www.theatlantic.com/science/archive/2017/06/a-tiny-tweak-to-gut-bacteria-can-extend-an-animals-life/530364
 
 Chemical Compound That Gives Poop Its Stink Extends Healthy Lifespan in Animals: https://gizmodo.com/chemical-compound-that-gives-poop-its-stink-extends-hea-1798156486
+
+
+
+
+
+## Age prediction:
+
+Human Skin, Oral, and Gut Microbiomes Predict Chronological Age (Feb 2020) https://www.gutmicrobiotaforhealth.com/the-skin-microbiome-is-more-predictive-of-age-than-the-gut-microbiome/ "the skin microbiome provides the best prediction of age. In total, this represents the most comprehensive investigation of microbiome and age, with 8,959 samples from 10 studies"
+
+Researchers studying the gut bacteria of thousands of people around the globe have come to one conclusion: The microbiome is a surprisingly accurate biological clock, able to **predict the age** of most people within years https://www.sciencemag.org/news/2019/01/bacteria-your-gut-may-reveal-your-true-age - Human microbiome aging clocks based on deep learning and tandem of permutation feature importance and accumulated local effects (2018): https://doi.org/10.1101/507780 
+
+
+
+
+## FMT:
+
+FMT **from elderly people and aged mice** caused significantly more severe cognitive impairment in transplanted young mice than those from young adults and mice. Severing the vagus nerve significantly inhibited the occurrence of cognitive impairment. Two bacteria species also singled out (Jul 2020) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00881-2 The extracellular vesicle of gut microbial Paenalcaligenes hominis is a risk factor for vagus nerve-mediated cognitive impairment.
+
+Age-related shifts in gut microbiota contribute to cognitive decline in aged rats (May 2020) https://www.aging-us.com/article/103093/text "FMT **from aged to young** rats. This study provides direct evidence for the contribution of gut microbiota to the cognitive decline during normal aging and suggests that restoring microbiota homeostasis in the elderly may improve cognitive function"
+
+Faecal microbiota transplant **from aged donor mice into young** recipients affects spatial learning and memory (Dec 2019, mice) https://www.biorxiv.org/content/10.1101/866459v1 "FMT from aged donors led to impaired spatial learning and memory in adult recipients; modulated the expression of a variety of proteins implicated in maintenance of synaptic plasticity and neurotransmission in the hippocampus of adult recipients. Microglia cells of the hippocampus fimbria acquired an ageing-like phenotype. We conclude that the age-associated alteration of the gut microbiota contributes to the decline of key functions of the CNS through the modulation of hippocampal synaptic plasticity-related proteins."
+
+Study suggests age-related immune system decline is not irreversible. Fecal transplants **from young mice to old mice** resulted in significant improvements to the animal's gut immune system. Heterochronic faecal transplantation boosts gut germinal centres in aged mice (Jun 2019) https://newatlas.com/gut-bacteria-microbiome-aging-immune-system/59979/
+
+Age‐related changes in the gut microbiota influence systemic inflammation and stroke outcome (May 2018). https://doi.org/10.1002/ana.25250 Aged biome increased the levels of systemic proinflammatory cytokines. We conclude that the gut microbiota can be modified to positively impact outcomes from age‐related diseases. 
+
+Gut bacteria from old mice induce age-related chronic inflammation when transplanted into young mice (2017): https://www.eurekalert.org/pub_releases/2017-11/f-nlf103117.php
+
+Age-Associated Microbial Dysbiosis Promotes Intestinal Permeability, Systemic Inflammation, and Macrophage Dysfunction (2017): http://www.the-scientist.com/?articles.view/articleNo/49189/title/Gut-Microbes-Contribute-to-Age-Associated-Inflammation-in-Mice *"These data suggest that aging-associated microbiota promote inflammation and that reversing these age-related microbiota changes represents a potential strategy for reducing age-associated inflammation and the accompanying morbidity."* 
+
+‘Young poo’ makes aged fish live (40%) longer. The gut microbes of young killifish can extend the lifespans of older fish – hinting at the microbiome’s role in aging (2017): http://www.nature.com/news/young-poo-makes-aged-fish-live-longer-1.21770 
+
+
+
 
 
 ## Microbial signatures:
