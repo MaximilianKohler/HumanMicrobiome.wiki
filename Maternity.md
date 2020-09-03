@@ -150,6 +150,8 @@ Amoxicillin Use During Infancy May Be Linked To **Tooth Enamel Defects** https:/
 
 Infants given the drugs were prone to infections and obesity in childhood, researchers say (2016): https://www.webmd.com/children/news/20160613/antibiotics-may-blunt-breast-feedings-benefits#1 
 
+"Even one day of antibiotics was associated with profound changes in the microbiota of breast milk [..] prolonged effects on the diversity and abundance" (Sep 2020, n=86) https://www.eurekalert.org/pub_releases/2020-09/uot-aab090320.php
+
 
 **Stop the growth of new brain cells:**
 
