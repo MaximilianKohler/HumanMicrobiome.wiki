@@ -74,6 +74,8 @@ New study finds Zika vaccine can treat brain tumors. The virus infection trigger
 
 # Breast:
 
+Review, Aug 2020: Breast and Gut Microbiota Action Mechanisms in Breast Cancer Pathogenesis and Treatment https://www.mdpi.com/2072-6694/12/9/2465/htm
+
 Review, Mar 2019: Microbiome—Microbial Metabolome—Cancer Cell Interactions in Breast Cancer—Familiar, but Unexplored https://www.mdpi.com/2073-4409/8/4/293/htm
 
 Review, April 2019: The power of small changes: Comprehensive analyses of microbial dysbiosis in breast cancer https://www.sciencedirect.com/science/article/pii/S0304419X19300423 "In conclusion, breast harbors a community of microbes that can communicate with the host cells inducing downstream signaling pathways and modulating various aspects of breast cancer growth and metastatic progression and an improved understanding of microbial dysbiosis can potentially reduce breast cancer risk and improve outcomes of breast cancer patients"
