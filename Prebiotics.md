@@ -51,6 +51,8 @@ Fiber Supplements Derived From Sugarcane Stem, Wheat Dextrin and Psyllium Husk H
 
 # Synbiotics: 
 
+"[a mixture comprising live microorganisms and substrate(s) selectively utilized by host microorganisms that confers a health benefit on the host](https://www.nature.com/articles/s41575-020-0344-2)" 
+
 [Taking probiotics in the same meal as prebiotics can change the impact of the prebiotic](https://archive.fo/ytICC). 
 
 
