@@ -224,6 +224,7 @@ Tongue microbiome could help identify patients with early-stage pancreatic cance
 
 Review, Mar 2019: The Human Microbiota and Prostate Cancer: Friend or Foe? https://www.mdpi.com/2072-6694/11/4/459/htm
 
+Influence of Intratumor Microbiome on Clinical Outcome and Immune Processes in Prostate Cancer (Sep 2020, n=294) https://www.mdpi.com/2072-6694/12/9/2524/htm "We also identified microbes that contribute to tumor growth and are positively correlated with genomic alterations, dysregulated immune-associated (IA) genes, and prostate cancer stem cells (PCSC) genes"
 
 
 
