@@ -78,6 +78,8 @@ Immune-modulatory genomic properties differentiate gut microbiota of infants wit
 
 Eczema-associated bacteria may be kept in check by a different microbe https://www.newscientist.com/article/2201439-eczema-associated-bacteria-may-be-kept-in-check-by-a-different-microbe. Quorum sensing between bacterial species on the skin protects against epidermal injury in atopic dermatitis (May 2019): https://stm.sciencemag.org/content/11/490/eaat8329 
 
+"Twice weekly for three months and every other day for an additional month, children or their caregivers sprayed a solution of sugar water containing live Roseomonas mucosa onto areas of skin with eczema. Most children in the study experienced substantial improvements in their skin and overall wellbeing following R. mucosa therapy." (Sep 2020, n=20) https://www.nih.gov/news-events/news-releases/probiotic-skin-therapy-improves-eczema-children-nih-study-suggests 
+
 
 
 
