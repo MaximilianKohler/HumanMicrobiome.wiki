@@ -151,6 +151,8 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+The meconium microbiota shares more features with the amniotic fluid microbiota than the maternal fecal and vaginal microbiota (Aug 2020, n=39 maternal-neonate pairs) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1794266 "results strongly suggested that the meconium microbiota was seeded from multiple maternal body sites, and the amniotic fluid microbiota contributed most to the seeding of the meconium microbiota among the investigated maternal body sites"
+
 Comparison of Meconium Microbiome in Dizygotic and Monozygotic Twins Born by Caesarean Section (CS) (Jun 2020, n=56) https://www.frontiersin.org/articles/10.3389/fmicb.2020.01139/full
 
 Viable bacterial colonization is highly limited in the human intestine in utero (Feb 2020) https://www.nature.com/articles/s41591-020-0761-3
