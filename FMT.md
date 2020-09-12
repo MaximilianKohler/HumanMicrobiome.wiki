@@ -139,7 +139,7 @@ with ice packs & ziplock bags in it that the donor keeps with them during the da
 
 &#x200B;
 
-**Freezing** the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. You can make a 3:1 ratio mixture of maltodextrin & saline. 3tbls maltodextrin for 1tbls saline. Though depending on the consistency you're aiming for you might have to adjust that. 
+**Freezing** the stool for either shipping or storage is common. **Glycerol** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for many people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. You can make a 3:1 ratio mixture of maltodextrin & saline. 3tbls maltodextrin for 1tbls saline. Though depending on the consistency you're aiming for you might have to adjust that. My recommendation would be to mix saline in with the stool, in the ziplock bag the stool was collected in, to create a milkshake-like consistency, then add maltodextrin till it's a doughy consistency, which can then be encapsulated or frozen straight. 
 
 
 
