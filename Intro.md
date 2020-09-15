@@ -1612,6 +1612,8 @@ The long-term consequences of antibiotic therapy: Role of colonic short-chain fa
 
 According to a modelling study by UCL researchers, a single course of antibiotics can change the composition of oral and gut microbiomes for at least a year, perhaps permanently. https://www.ucl.ac.uk/news/2019/mar/how-antibiotics-change-human-microbiome-diversity-long-term - Modelling microbiome recovery after antibiotics using a stability landscape framework (Mar 2019) https://www.nature.com/articles/s41396-019-0392-1
 
+Antibiotics create a shift from mutualism to competition in human gut communities with a longer-lasting impact on fungi than bacteria (Sep 2020, n=12) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00899-6
+
 Antibiotic Scars Left on the Gut Microbiota from the Stringent Response (2018): https://www.cell.com/trends/microbiology/fulltext/S0966-842X(18)30138-0 -  *"Current research is primarily focused on compositional shifts and alterations in the metabolic status of the gut microbiota to elucidate the damage caused by antibiotics. However, the impact of the stringent response, which is governed by a global gene regulatory system conserved in most gut bacteria, should not be overlooked."*
 
 "Alterations to microbial metabolic capacity occurred following antimicrobial exposure even in participants without substantial taxonomic disruption. Our findings suggest that metabolic potential is an important consideration for complete assessment of antimicrobial impact on the microbiome" (2018): https://msphere.asm.org/content/3/6/e00588-18
