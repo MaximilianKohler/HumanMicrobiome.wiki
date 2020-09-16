@@ -39,7 +39,7 @@ Babies/toddlers might work but are a bit more risky since it's harder to judge t
 
 Age? 
 
-Please see this stool chart and note your stool type: https://www.continence.org.au/data/images/bristol_stool_chart.gif
+Please see this stool chart and note your stool type: https://www.continence.org.au/sites/default/files/images/bristol_stool_chart.png
 
 How consistently are your stools each type? Are there foods that cause changes in the type of stool you have? If so, which foods cause what changes?
 
@@ -128,7 +128,7 @@ Do you get sick often? When under stress?
 This summary & list of studies give a good idea of the kind of things that affect a child's health: http://HumanMicrobiome.info/Maternity
 
 
-Please see this stool chart and note your stool type: https://www.continence.org.au/data/images/bristol_stool_chart.gif
+Please see this stool chart and note your stool type: https://www.continence.org.au/sites/default/files/images/bristol_stool_chart.png
 
 How consistently are your stools each type? Are there foods that cause changes in the type of stool you have? If so, which foods cause what changes?
 
