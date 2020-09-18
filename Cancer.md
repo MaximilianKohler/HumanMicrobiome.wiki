@@ -82,6 +82,8 @@ Review, April 2019: The power of small changes: Comprehensive analyses of microb
 
 Unhealthy gut promotes spread of breast cancer. (May 2019, mice) Pre-existing commensal dysbiosis is a host-intrinsic regulator of tissue inflammation and tumor cell dissemination in hormone receptor-positive breast cancer https://medicalxpress.com/news/2019-06-unhealthy-gut-breast-cancer.html
 
+Pattern of gut bacteria linked to effectiveness of chemotherapy in breast cancer patients (Sep 2020) https://medicalxpress.com/news/2020-09-pattern-gut-bacteria-linked-effectiveness.html
+
 Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breast Cancer: http://www.oncologynurseadvisor.com/breast-cancer/effect-of-estrobolome-on-breast-cancer-evaluated/article/494462/ 
 
 Breast Microbiome Changes May Alter Breast Cancer Risks: http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
