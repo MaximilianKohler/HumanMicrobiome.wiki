@@ -8,6 +8,7 @@ Including other body site's microbiomes.
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#General]]
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
+* [[Eyes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Eyes]]
 * [[Lungs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Lungs]]
 * [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
@@ -24,17 +25,7 @@ Bacterial Dissemination to the Brain in **Sepsis**. When Sepsis Patients Face Br
 
 Gut Microbiome Diversity Predicts **Blood Infections** in Pediatric Patients With Cancer (2018): http://www.ajmc.com/newsroom/gut-microbiome-diversity-associated-with-blood-infections-in-pediatric-patients-with-cancer 
 
-Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the **eye**) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
-
-Alterations in gut bacterial and fungal microbiomes are associated with bacterial Keratitis, an inflammatory disease of the human **eye** (2018): https://www.ncbi.nlm.nih.gov/pubmed/30541945 
-
-Gut microbiome has been implicated in the pathogenesis of **uveitis**. This short review will summarize the few studies linking gut or oral microbiota to diabetic retinopathy (DR), glaucoma, and age-related macular degeneration (AMD). Finally, we will propose the **gut-retina axis**, related but distinct from the gut-brain axis. (2018): https://link.springer.com/chapter/10.1007%2F978-3-319-75402-4_53 | And Gut Fungal Microbiome in Uveitis (2019): https://iovs.arvojournals.org/article.aspx?articleid=2730240
-
 **Mastitis**, which affects nearly all lactating mammals including human, is generally thought to be caused by local infection of the **mammary glands**. Here, using bovine mastitis which is the most costly disease in the dairy industry as a model, we showed that intestinal microbiota alone can lead to mastitis https://doi.org/10.1186/s40168-018-0578-1 Cow-to-mouse fecal transplantations suggest intestinal microbiome as one cause of mastitis (2018). 
-
-Human bacterial repertoire of the **urinary** tract: a potential paradigm shift (review, 2018): https://doi.org/10.1128/JCM.00675-18 "Most pathogenic bacteria are part of the commensal human urinary tract bacteria and their pathogenicity may occur following any imbalance of this microbiota. The restoration of urinary tract health can occur following a fecal transplantation. The potential gut origin of the human bacterial microbiota has to be explored."
-
-Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of **Urinary Tract Infections** in Kidney Transplantation (2018): https://atcmeetingabstracts.com/abstract/gut-microbiota-dysbiosis-is-an-independent-risk-factor-for-development-of-urinary-tract-infections-in-kidney-transplantation/ 
 
 Antibiotics Increase Mouse Susceptibility to **Dengue, West Nile, and Zika**. The authors suggest the antibiotics may have compromised the animals’ immunity by altering their microbiomes. https://www.the-scientist.com/?articles.view/articleNo/52157/title/Antibiotics-Increase-Mouse-Susceptibility-to-Dengue--West-Nile--and-Zika/ 
 
@@ -107,6 +98,19 @@ The Microbial Metabolite Butyrate Stimulates Bone Formation via T Regulatory Cel
 
 
 
+---
+
+&#x200B;
+
+## Eyes:
+
+Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the **eye**) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
+
+Alterations in gut bacterial and fungal microbiomes are associated with bacterial Keratitis, an inflammatory disease of the human **eye** (2018): https://www.ncbi.nlm.nih.gov/pubmed/30541945 
+
+Gut microbiome has been implicated in the pathogenesis of **uveitis**. This short review will summarize the few studies linking gut or oral microbiota to diabetic retinopathy (DR), glaucoma, and age-related macular degeneration (AMD). Finally, we will propose the **gut-retina axis**, related but distinct from the gut-brain axis. (2018): https://link.springer.com/chapter/10.1007%2F978-3-319-75402-4_53 | And Gut Fungal Microbiome in Uveitis (2019): https://iovs.arvojournals.org/article.aspx?articleid=2730240
+
+
 
 ---
 
@@ -160,6 +164,10 @@ Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing W
 
 ## Other:
 
+See also:
+* http://HumanMicrobiome.info/Urobiome
+* http://HumanMicrobiome.info/Translocation
+* http://HumanMicrobiome.info/Skin
 
 **Some other items also listed in other wiki pages**:
 
