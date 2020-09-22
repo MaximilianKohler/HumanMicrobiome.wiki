@@ -105,7 +105,7 @@ Smoked or lived with smokers?
 
 Issues with sleep such as insomnia, frequent waking during night, nightmares, sleep paralysis, etc.? Do you dream every night and remember them when you wake? How would you rate the quality of your sleep? 
 
-Skin (dryness, excess sweating, rashes, eczema, dandruff, dermatitis, etc.)?
+Skin (dryness, excess sweating, rashes, eczema, dandruff, dermatitis, psoriasis, etc.)?
 
 Any problems with hair, eye sight, teeth/mouth (including cavities & fillings - when was the last time you went to dentist?), ears/hearing, body odors including bad breath, weight/fitness issues, sex drive, heart, lungs/breathing, bladder, hormonal, any kind of sensitivities, issues during/with menstruation.
 
@@ -178,7 +178,7 @@ Prescription or OTC drugs or supplements?
 
 Issues with sleep such as insomnia, frequent waking during night, nightmares, sleep paralysis, etc.? Do you dream every night and remember them when you wake? How would you rate the quality of your sleep? 
 
-Skin (dryness, excess sweating, rashes, eczema, dandruff, etc.)?
+Skin (dryness, excess sweating, rashes, eczema, dandruff, dermatitis, psoriasis, etc.)?
 
 Any problems with hair, eye sight, teeth/mouth (including cavities & fillings - when was the last time you went to dentist?), ears/hearing, body odors including bad breath, weight/fitness issues, heart, lungs/breathing, bladder, hormonal, any kind of sensitivities.
 
@@ -220,7 +220,7 @@ History of antibiotic, antiviral, or antifungal usage? How near to time of conce
 
 Drug use around time of conception?
 
-Skin (dryness, excess sweating, rashes, eczema, dandruff, etc.)?
+Skin (dryness, excess sweating, rashes, eczema, dandruff, dermatitis, psoriasis, etc.)?
 
 Mental/emotional health, happiness, mood, anxiety, depression, or any other neurological or psychiatric conditions?
 
@@ -256,7 +256,7 @@ Any drug use? While pregnant/breast feeding?
 
 Issues with sleep such as insomnia, frequent waking during night, nightmares, sleep paralysis, etc.? How would you rate the quality of your sleep? 
 
-Skin (dryness, excess sweating, rashes, eczema, dandruff, etc.)?
+Skin (dryness, excess sweating, rashes, eczema, dandruff, dermatitis, psoriasis, etc.)?
 
 Weight/fitness issues, heart, lungs, bladder, etc., hormonal, any kind of sensitivities.
 
