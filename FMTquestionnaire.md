@@ -11,6 +11,9 @@ http://gut.bmj.com/content/66/4/569 <br>
 http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf 
 
 
+**Alternative questionnaire** that gets sent to HumanMicrobes.org, but you can choose to be sent a copy: https://docs.google.com/forms/d/e/1FAIpQLScmHLc4H6kqKXoOz2N0A9dr0Si-WS8M9FeMYWl8nBIZ6bIE6Q/viewform
+
+
 
 # FMT screening questionnaire:
 
@@ -28,6 +31,8 @@ Currently I believe kids are ideal donors for 3 reasons:
 3) They're unlikely to have picked up an STD. 
 
 Babies/toddlers might work but are a bit more risky since it's harder to judge their health & development till they get closer to adolescence. For these cases the health & diet of the parents becomes more important: http://HumanMicrobiome.info/Maternity
+
+
 
 
 * [[Questionnaire for an adult donor|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire#questionnaire-for-an-adult-donor]]
