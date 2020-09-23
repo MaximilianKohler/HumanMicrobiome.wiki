@@ -11,9 +11,6 @@ http://gut.bmj.com/content/66/4/569 <br>
 http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf 
 
 
-**Alternative questionnaire** that gets sent to HumanMicrobes.org, but you can choose to be sent a copy: https://docs.google.com/forms/d/e/1FAIpQLScmHLc4H6kqKXoOz2N0A9dr0Si-WS8M9FeMYWl8nBIZ6bIE6Q/viewform
-
-
 
 # FMT screening questionnaire:
 
