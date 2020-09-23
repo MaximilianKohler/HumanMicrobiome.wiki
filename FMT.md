@@ -131,11 +131,11 @@ It's common for the recipient to feel feverish & chills, and possibly some initi
 
 
 
-The less **delay** between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use an [insulated lunch bag like this](https://www.target.com/p/insulated-cooler-lunch-bag-embark-153/-/A-51359801):
+The less **delay** between the donor having the BM and the recipient using it, the better. 15 minutes or less might be ideal, but it can be hard to always be there when your donor has a BM, so it's possible to use an [insulated lunch bag like this](https://archive.vn/LuvUi):
 
 ![Insulated lunch bag](https://target.scene7.com/is/image/Target/GUEST_3ae77046-30b0-481e-9e57-5a4937445ae2?wid=200&fmt=pjpeg)
 
-with ice packs & ziplock bags in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
+with [ice packs](https://archive.vn/cavkl) & [ziplock bags](https://archive.vn/PuUGl) in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
 
 &#x200B;
 
