@@ -26,7 +26,7 @@ Main list at http://HumanMicrobiome.info/Intro
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
-UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](http://dx.doi.org/10.1016/j.biopsych.2017.06.021), [3](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
+UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
 
 Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019): https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
 
@@ -45,6 +45,8 @@ Loss of microbial diversity in the mother appears to be cumulative over succeedi
 Prenatal stress alters gut bacteria to cause lifelong problems in offspring [[1](http://www.medicalnewstoday.com/articles/314124.php)][[2](http://www.sciencedirect.com/science/article/pii/S0889159116305670)][[3](https://www.nature.com/articles/s41598-019-40434-8)].
 
 Immunology: Mum’s microbes boost baby’s immunity [[1](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature17895.html)].
+
+The maternal microbiome modulates fetal neurodevelopment in mice ([Sep 2020](https://www.nature.com/articles/s41586-020-2745-3)) 
 
 Early-life exercise may promote lasting brain and metabolic health through gut bacterial metabolites[[1](http://www.nature.com/icb/journal/v94/n2/abs/icb2015113a.html)][[2](http://www.genengnews.com/gen-news-highlights/gut-microbiome-influenced-by-early-life-exercise/81252160)].
 
