@@ -46,7 +46,7 @@ Prenatal stress alters gut bacteria to cause lifelong problems in offspring [[1]
 
 Immunology: Mum’s microbes boost baby’s immunity [[1](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature17895.html)].
 
-The maternal microbiome modulates fetal neurodevelopment in mice ([Sep 2020](https://www.nature.com/articles/s41586-020-2745-3)) 
+The maternal microbiome modulates fetal neurodevelopment in mice ([Sep 2020](https://www.nature.com/articles/s41586-020-2745-3)). 
 
 Early-life exercise may promote lasting brain and metabolic health through gut bacterial metabolites[[1](http://www.nature.com/icb/journal/v94/n2/abs/icb2015113a.html)][[2](http://www.genengnews.com/gen-news-highlights/gut-microbiome-influenced-by-early-life-exercise/81252160)].
 
