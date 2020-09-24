@@ -28,7 +28,9 @@ _Short link to this page_: [HumanMicrobiome.info](http://HumanMicrobiome.info)
   * [[Candida|http://HumanMicrobiome.info/Candida]]
 * [[Probiotics|http://HumanMicrobiome.info/Probiotics]]
 * [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
+  * [[Limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#limitations]]
   * [[Commercial testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#commercial-testing]]
+  * [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#SIBO]]
 * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
   * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Bacteriophages-phages]]
 
@@ -318,6 +320,8 @@ http://HumanMicrobiome.info/Probiotics
 
 _Short link to this section_: [HumanMicrobiome.info#Testing](http://HumanMicrobiome.info#Testing)
 
+## Limitations:
+
 Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
 
 This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional, or 16s commercial testing. 
@@ -398,6 +402,16 @@ Example report from [Diagnostic Solutions GI Map](https://www.diagnosticsolution
 Directlabs.com has a variety of tests: https://www.directlabs.com/pop/OrderTests/tabid/35269/language/en-US/Default.aspx - The "Comprehensive Digestive Stool Analysis 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful one from them. 
 
 [This](https://archive.is/OK57W) is essentially the best input you can expect to get from sharing your results. 
+
+
+---
+
+## SIBO:
+
+https://medium.com/@MaximilianKohler/sibo-valid-term-or-misnomer-based-on-incorrect-understanding-of-the-gut-microbiome-f26c74be141b
+
+
+
 
 
 ---
