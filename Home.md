@@ -408,7 +408,7 @@ Directlabs.com has a variety of tests: https://www.directlabs.com/pop/OrderTests
 
 ## SIBO:
 
-https://medium.com/@MaximilianKohler/sibo-valid-term-or-misnomer-based-on-incorrect-understanding-of-the-gut-microbiome-f26c74be141b
+Breath testing is unreliable, symptoms are non-specific, and the term itself is likely erroneous: https://medium.com/@MaximilianKohler/sibo-valid-term-or-misnomer-based-on-incorrect-understanding-of-the-gut-microbiome-f26c74be141b
 
 
 
