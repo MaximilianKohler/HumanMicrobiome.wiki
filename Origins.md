@@ -151,6 +151,8 @@ Review, 2019: Neonatal microbiome – a brief review https://www.tandfonline.com
 
 Review, 2018: The Prenatal Microbiome: A New Player for Human Health https://www.mdpi.com/2571-5135/7/4/38/htm
 
+Meconium microbiome and its relation to neonatal growth and head circumference catch-up in preterm infants (Sep 2020, n=63) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0238632
+
 The meconium microbiota shares more features with the amniotic fluid microbiota than the maternal fecal and vaginal microbiota (Aug 2020, n=39 maternal-neonate pairs) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1794266 "results strongly suggested that the meconium microbiota was seeded from multiple maternal body sites, and the amniotic fluid microbiota contributed most to the seeding of the meconium microbiota among the investigated maternal body sites"
 
 Comparison of Meconium Microbiome in Dizygotic and Monozygotic Twins Born by Caesarean Section (CS) (Jun 2020, n=56) https://www.frontiersin.org/articles/10.3389/fmicb.2020.01139/full
