@@ -32,10 +32,12 @@ What can I do generally to try and **maintain or develop** a healthy gut microbi
 * ### Answer: 
 When targeting the gut microbiome we all have the same few options:
 
-1. [Personalized diet (via elimination diet) & fasting](http://HumanMicrobiome.info#Diet). 
+1. [Personalized diet (via elimination diet) and fasting](http://HumanMicrobiome.info#Diet). 
 2. [Probiotic experimentation](http://HumanMicrobiome.info/Probiotic-Guide). 
 3. [FMT](http://HumanMicrobiome.info/FMT). 
 
+
+The current microbiome science generally supports a diet high in a variety of fibrous whole foods, however, there is large person to person variation based on each person's unique gut microbiome. 
 
 For FMT, help push for high quality donor availability [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)][[2](https://archive.fo/I3wSb#selection-2007.56-2007.57)]. 
 
