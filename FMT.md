@@ -28,6 +28,7 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
     * [[Frequency|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Frequency]]
   * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
   * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
+  * [[Autologous|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Autologous]]
 * [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
 * [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#SIBO]]
 * [[FMT Clinics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#FMT-Clinics]]
@@ -564,6 +565,27 @@ FMT can transfer not only microbiota but also the donors’ intestinal innate im
 "By profiling bacteria coated with IgA, we identified IgA-coated bacteria associated with inflammation, and we found that microbial interactions with the host immune system can be transferred across people. This transfer of immune function is likely critical for gut microbiome therapeutics for immune-related diseases." (May 2019) https://www.biorxiv.org/content/10.1101/649384v1.full. Dynamic colonization of microbes and their functions after fecal microbiota transplantation for inflammatory bowel disease.
 
 Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transplantation in Subjects with Recurrent Clostridium difficile Infection (Mar 2019): https://www.sciencedirect.com/science/article/pii/S1075996419300459 "low calprotectin and high indole is associated with successful FMT in RCDI in both IBD positive and negative patients. We suggest that the ratio of calprotectin/indole should be evaluated for predicting outcome in FMT in RCDI"
+
+
+---
+
+
+
+## Autologous:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT#Autologous](http://HumanMicrobiome.info/FMT#Autologous)
+
+FMT with patient's own feces results in significant changes. Possibly due to exposure to aerobic conditions. High rate of adverse events in this group (2015): http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext 
+
+Review, Feb 2019: Transforming medicine with the microbiome https://archive.fo/IuuPB#selection-1981.0-1997.1 "as microbiomes from individuals who may appear healthy could harbor causal factors of the condition to be treated, resulting in unforeseen resurgence of the disease" http://stm.sciencemag.org/content/11/477/eaaw1815 
+
+Review, Jun 2020: Autologous fecal microbiota transplantation for the treatment of inflammatory bowel disease: https://www.sciencedirect.com/science/article/pii/S1931524420301110 
+
+Allogenic Fecal Microbiota Transplantation in Patients With Nonalcoholic Fatty Liver Disease Improves Abnormal Small Intestinal Permeability
+A Randomized Control Trial (May 2020, n=21) https://journals.lww.com/ajg/Abstract/2020/07000/Allogenic_Fecal_Microbiota_Transplantation_in.19.aspx - allogenic (n = 15) or autologous (n = 6). Significant reduction in small intestinal permeability 6 weeks after allogenic FMT. Forty-six potential donors were screened to find 3 suitable donors for this study.
+
+Autologous FMT, collected during the weight loss phase and administrated in the regain phase, might preserve weight loss and glycemic control. (Aug 2020, n=90) Effects of Diet-Modulated Autologous Fecal Microbiota Transplantation on Weight Regain https://archive.vn/WXdFd - no adverse events. 
+
 
 
 ---
