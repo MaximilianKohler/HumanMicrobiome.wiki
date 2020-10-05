@@ -1533,6 +1533,8 @@ TLR2 may act in intestinal pathophysiology, not only by its inherent innate immu
 
 Bacterial Signaling to the Nervous System via Toxins and Metabolites: http://www.sciencedirect.com/science/article/pii/S0022283617300141 
 
+Gut microbial metabolites as multi-kingdom intermediates (Sep 2020 review) https://www.nature.com/articles/s41579-020-0438-4
+
 Immunoregulatory circuits engaging epithelial and mesenchymal cells in the intestine, airways, and skin. Immune communications with hematopoietic cells and the microbiota orchestrate local immune homeostasis and inflammation: http://www.sciencedirect.com/science/article/pii/S0092867416316506 
 
 Multi-omics Comparative Analysis Reveals Multiple Layers of Host Signaling Pathway Regulation by the Gut Microbiota (2017): http://msystems.asm.org/content/2/5/e00107-17 
