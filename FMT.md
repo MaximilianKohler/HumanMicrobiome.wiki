@@ -727,6 +727,8 @@ Procedure details: https://www.youtube.com/watch?v=HxgME7hbnJc&t=57m30s
 
 This July 2019 publication gives additional info/confirmation about donor screening/criteria: https://www.sciencedirect.com/science/article/pii/S2452231719300077
 
+Sep 2020 case report for Multiple Sclerosis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7506051/
+
 They do FMT via enema only. Prep is colon cleansing via magnesium oxide salts, then colon hydrotherapy. 
 They use the technique that replaces air with nitrogen when filtering the microbes during donor stool prep. They homogenize & filter out all the food almost down to microbe level size. They use a centrifuge to separate microbes. Then freeze. 
 
@@ -736,7 +738,7 @@ Taymount's standard procedure is to do 1 transplant from a different donor each 
 
 Sounds likely that it's over-processed: https://www.youtube.com/watch?v=lvz_P_TYdGA - https://www.youtube.com/watch?v=fOXoZGxvUzM 
 
-Adrienne Grierson, who is making a film on FMT says that both Taymount locations use the same donors, and the stool is shipped to the Bahamas from the UK, but there is no verification of this on their site. 11/25/2017
+Adrienne Grierson, who is making a film on FMT, says that both Taymount locations use the same donors, and the stool is shipped to the Bahamas from the UK, but there is no verification of this on their site. 11/25/2017
 
 5/13/2018: Taymount announces (via facebook) that they're opening a new location in Canada, and they'll be using frozen stool shipped from the UK location (so same donors). 
 
