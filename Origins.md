@@ -139,6 +139,8 @@ Commentary: Uterine Microbiota: Residents, Tourists, or Invaders? (2018): https:
 
 Initial microbial community of the neonatal stomach immediately after birth (2018): https://www.tandfonline.com/doi/full/10.1080/19490976.2018.1520578 "Total microbial content was low in many samples, with a substantial number sharing taxonomic composition with negative controls. qPCR targeting the 16S rRNA gene showed that infants delivered vaginally had a higher microbial load than infants delivered by C-section. Samples from many infants had low microbial load near the edge of the detection limit."
 
+In utero human intestine harbors unique metabolomic features including bacterial metabolites (Oct 2020) https://insight.jci.org/articles/view/138751
+
 Review, 2018: Uterine microbiome—low biomass and high expectations  https://doi.org/10.1093/biolre/ioy257
 
 Review, Jan 2020: https://www.frontiersin.org/articles/10.3389/fimmu.2019.02823/full#h11 - see conclusion. 
