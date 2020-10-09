@@ -526,7 +526,8 @@ FUT2 genotype and secretory status are not associated with fecal microbial compo
 
 FMT success may depend on changing bile acid metabolism: http://HumanMicrobiome.info/bile
 
-Gut fungal dysbiosis correlates with reduced efficacy of fecal microbiota transplantation in Clostridium difficile infection (2018): https://doi.org/10.1038/s41467-018-06103-6 "High abundance of C. albicans in donor stool correlates with reduced FMT efficacy. Furthermore, C. albicans reduces FMT efficacy in a mouse model of CDI, while antifungal treatment reestablishes its efficacy, supporting a potential causal relationship between gut fungal dysbiosis and FMT outcome."
+Gut fungal composition of both donors and recipients: http://humanmicrobiome.info/Candida#FMT
+
 
 &#x200B;
 
