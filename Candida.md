@@ -44,13 +44,15 @@ Expansion of a certain species of house dust fungus (Wallemia mellicola) can occ
 
 # FMT:
 
-Gut fungal dysbiosis correlates with reduced efficacy of fecal microbiota transplantation in Clostridium difficile infection (2018): https://doi.org/10.1038/s41467-018-06103-6 
+_Short link to this section_: http://HumanMicrobiome.info/Candida#FMT
+
+Gut fungal dysbiosis correlates with reduced efficacy of fecal microbiota transplantation in Clostridium difficile infection (2018): https://www.nature.com/articles/s41467-018-06103-6 "donor-derived fungal colonization in recipients is associated with FMT response. FMT “nonresponders” and individuals treated with antibiotics display a dominant presence of Candida. High abundance of C. albicans in donor stool also correlates with reduced FMT efficacy. Furthermore, C. albicans reduces FMT efficacy in a mouse model of CDI, while antifungal treatment reestablishes its efficacy" 
 
 "The patient had high levels of Candida and Streptococci that have normalized after the FMT." http://www.scirp.org/journal/PaperInformation.aspx?paperID=75761 
 
 83 - Fecal Microbiota Transplantation alters the GUT Mycobiome (Fungome) which Correlates with Treatment Outcome in Clostridium Difficile Infection (2018): https://sci-hub.tw/https://doi.org/10.1016/S0016-5085(18)30559-6 
 
-"High gut Candida before FMT is associated with clinical response in ulcerative colitis" (Apr 2020, n=39) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(20)30170-0
+"High gut Candida before FMT is associated with clinical response in ulcerative colitis" (Apr 2020, n=39(?)) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(20)30170-0
 
 
 
@@ -59,6 +61,8 @@ So candida overgrowth is a symptom of gut dysbiosis and gut dysbiosis is fixed v
 
 
 # Probiotics: 
+
+_Short link to this section_: http://HumanMicrobiome.info/Candida#Probiotics
 
 Probiotic yeast may offer an effective treatment for drug-resistant fungal infections. Study shows that yeasts derived from food are effective in preventing infections and reducing the virulence of several Candida species https://www.eurekalert.org/pub_releases/2019-12/wpi-pym121019.php. Probiotic Yeasts Inhibit Virulence of Non-albicans Candida Species (Oct 2019).
 
