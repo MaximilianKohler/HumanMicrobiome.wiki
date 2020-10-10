@@ -296,11 +296,11 @@ Optionally, you can use two sizes of capsules and double encapsulate.
 
 Donor poops in ziplock bag:
 
-![ziplock bag](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
+![ziplock bag image](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
 
 Then ASAP (within a few minutes) the stool is put in capsules, and capsules are swallowed. Using a [60ml Catheter Tip Disposable Syringe](https://www.amazon.com/gp/product/B01LWX4FEC) like this might be the easiest way:
 
-![syringe](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL300_.jpg?w=100)
+![syringe image](https://images-na.ssl-images-amazon.com/images/I/51BiW6-y%2BjL._SL300_.jpg?w=100)
 
 You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a sterilized nail. And keep some toothpicks on hand to unclog the opening. 
 
@@ -335,11 +335,11 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#lower-route](http://Huma
 
 Donor poops in ziplock bag
 
-![ziplock bag](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
+![ziplock bag image](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
 
 Distilled/filtered water or saline is added, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended *(so stool doesn't get stuck)* turkey baster:
 
-![wide-ended turkey baster](https://i0.wp.com/thegranfields.com/wp-content/uploads/2015/07/turkey-baster-or-nose-sucker.jpg)
+![wide-ended turkey baster image](https://images-eu.ssl-images-amazon.com/images/I/31J2Ox0pWaL._SL500_AC_SS350_.jpg)
 
 Use lube. 
 
@@ -349,7 +349,7 @@ Look at an image of the colon:
 
 to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: 
 
-![positions](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg?w=200)
+![positions image](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg?w=200)
 
 And/or decline yourself off a couch/bed with your hips on the bed and your head on the floor. 
 
@@ -360,7 +360,14 @@ Try to hold it in overnight. You can use Imodium if needed. Once you get the liq
 
 Regarding how long to stay in each position while trying to get it to flow through the whole colon depends on a variety of factors, including how much liquid you've added, whether your colon is cleared out, whether a person has structural defects in their colon, etc.. I generally do the retention enema after a BM (when colon is most empty) and use about 3-5 turkey basters worth (each baster is about 1.75 fl oz/52ml) and can feel the liquid flow into the top of my colon within ~10 seconds of being up side down on inversion table. In other cases you might have to lie on each side for ~15 minutes. 
 
+--
 
+**Why you should use a turkey baster + gravity instead of other methods with tubes:**
+
+1. This method is more simple and quick. No need for more complicated ones. 
+2. It gets the entire colon. If you use tubing methods without gravity you will not get the whole colon. 
+3. Tubes are an unnecessary risk (scraping, perforation, detachment).
+4. Smaller width = gets blocked/clogged easier, and thus requires filtering/straining which simply takes up unnecessary time and increases oxygen exposure.
 
 
 
