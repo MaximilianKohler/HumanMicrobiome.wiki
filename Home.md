@@ -379,7 +379,7 @@ Commercial tests are currently using 16s sequencing, which is mostly only accura
 
 Here are a few articles questioning the accuracy of these tests: [[1](https://mrheisenbug.wordpress.com/2014/04/24/dear-american-gut-ubiome-you-have-some-explaining-to-do)][[2](https://www.sciencenews.org/article/big-data-studies-come-replication-challenges )][[3](https://www.sciencenews.org/blog/gory-details/here%E2%80%99s-poop-getting-your-gut-microbiome-analyzed)]
 
-Here are [examples of the same stool sample sequenced by two different companies, showing different results](https://archive.is/ZNanA). 
+Here are [examples of the same stool sample sequenced by two different companies, showing different results](https://archive.is/ZNanA). And even major differences for the same stool sample from the same company, done at the same time [[1](https://cfsremission.com/2020/10/10/one-stool-two-samples-one-lab-what-the-shit/)].
 
 Nonsensical results like [this](https://archive.is/VVfpa) are common. And these two studies [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134802)] explain why. Essentially, many people's stools are not uniform, thus depending on which part of the stool you sample, you'll get different results. Thus homogenizing the stool prior to sampling will give more consistent results, but also changes the proportions of the results. This is likely a major problem with uBiome for instance, who use a swab method rather than whole stool. 
 
