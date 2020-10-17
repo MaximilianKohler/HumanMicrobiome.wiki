@@ -34,6 +34,8 @@ Ultraviolet radiation, both UVA and UVB, influences the composition of the skin 
 
 The human skin microbiota is a rich source of bacteriocin producing staphylococci which kill human pathogens. (2018): https://doi.org/10.1093/femsec/fiy241
 
+**Heterogeneity/variability across skin sites**: Microbial and transcriptional differences elucidate atopic dermatitis heterogeneity across skin sites (Oct 2020) https://onlinelibrary.wiley.com/doi/10.1111/all.14606
+
 
 
 
