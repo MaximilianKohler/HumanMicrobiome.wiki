@@ -19,6 +19,8 @@ Review, 2018: Urobiome updates: advances in urinary microbiome research https://
 
 &#x200B;
 
+Deciphering the Urinary Microbiota Repertoire by Culturomics Reveals Mostly Anaerobic Bacteria From the Gut (Oct 2020, n=435) https://www.frontiersin.org/articles/10.3389/fmicb.2020.513305/full "results suggest that many members of the microbiota in the urinary tract are in fact derived from the gut, and a paradigm shift is thus needed in our understanding"
+
 Faecal microbiota transplantations and urinary tract infections (Jan 2020) https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)32992-7/fulltext
 
 Fecal transplant modifies urine chemistry risk factors for urinary stone disease (Feb 2019, mice) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6383111/
