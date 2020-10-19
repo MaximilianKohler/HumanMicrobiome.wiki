@@ -2,7 +2,7 @@
 
 _Short link to this page_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT)
 
-[Microbioma.org](https://microbioma.org/en/home-eng/) is a volunteer-based project to find high quality FMT donors and connect them with doctors, researchers, and individuals who need FMT. [/r/Microbioma](https://old.reddit.com/r/Microbioma). 
+&#x200B;
 
 [/r/FMTClinics](https://old.reddit.com/r/FMTClinics) and [/r/fecaltransplant](https://old.reddit.com/r/fecaltransplant) are related subs. 
 
@@ -43,6 +43,8 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 # Screening:
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#Screening](http://HumanMicrobiome.info/FMT#Screening)
+
+&#x200B;
 
 FMT screening questionnaire: http://HumanMicrobiome.info/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
