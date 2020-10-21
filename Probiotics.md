@@ -125,7 +125,9 @@ Review, 2019: Probiotics: If It Does Not Help It Does Not Do Any Harm. Really? h
 
 &#x200B;
 
-Pathogenic relevance of Lactobacillus: a retrospective review of over 200 cases (2005). Lactobacillus was found to be frequently associated with endocarditis and bacteremia. Lactobacillus was also associated with a variety of other infections including, but not limited to, peritonitis, abscesses, and meningitis. The species casei and rhamnosus were the most common. The overall mortality rate was nearly 30%. https://link.springer.com/article/10.1007%2Fs10096-004-1253-y
+Pathogenic relevance of Lactobacillus: a retrospective review of over 200 cases (2004) https://link.springer.com/article/10.1007%2Fs10096-004-1253-y - Lactobacillus was found to be frequently associated with endocarditis and bacteremia. Lactobacillus was also associated with a variety of other infections including, but not limited to, peritonitis, abscesses, and meningitis. The species casei and rhamnosus were the most common. The overall mortality rate was nearly 30%. 
+
+Researchers from the University of Vermont (UVM) have found that a species of gut microbiome bacteria called Lactobacillus reuteri—which is commonly used in probiotics— can increase disease severity in a mouse model of multiple sclerosis (MS), but only in genetically susceptible animals (2020) https://www.genengnews.com/news/role-of-gut-microbiome-in-multiple-sclerosis-depends-on-genetic-makeup-study-in-mice-suggests/
 
 L. reuteri exacerbates TLR7-dependent lupus in conventional and germ-free mice (2018): https://doi.org/10.1016/j.chom.2018.11.009
 
