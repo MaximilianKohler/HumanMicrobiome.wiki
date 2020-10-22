@@ -745,6 +745,8 @@ Disordered intestinal microbes are associated with the activity of Systemic Lupu
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Cardiovascular](http://HumanMicrobiome.info/Intro#Cardiovascular)
 
+Review, 2020: The Role of the Gut Microbiota in Coronary Heart Disease https://link.springer.com/article/10.1007/s11883-020-00892-2 "Gut microbiota are causally associated with coronary heart disease." 
+
 Review, 2018: Role of gut microbiota in chronic low‐grade inflammation as potential driver for atherosclerotic cardiovascular disease: a systematic review of human studies https://doi.org/10.1111/obr.12750
 
 Review, 2018: Effects of products designed to modulate the gut microbiota on hyperlipidaemia https://doi.org/10.1007/s00394-018-1821-z "Products designed to modulate the gut microbiota results in changes of the plasma lipid concentrations and these changes may protect against cardiovascular disease"
