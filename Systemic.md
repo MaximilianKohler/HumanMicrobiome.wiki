@@ -19,6 +19,8 @@ Including other body site's microbiomes.
 
 "These results indicate that the commensal mycobiome may be a crucial factor in gut and systemic immunological disorders, based on systemic diffusion of either cytokines, fungal products or metabolites, or micromycetous translocation" (2018): http://www.mdpi.com/2076-2607/6/1/22/htm 
 
+"They suggest that ASD likely develops in children due to a gut microbiome impact on the detoxification process in the gut. And this, in turn, allows environmental toxins to enter the bloodstream where they injure mitochondria in brain cells, leading to symptoms related to ASD." (Oct 2020) https://medicalxpress.com/news/2020-10-evidence-link-gut-microbe-deficiency.html
+
 Due to intestinal wall inflammation and degradation of intercellular tight junctions, gut-derived uremic toxins translocate into the bloodstream and exert systemic effects. In this review, we discuss the evidence supporting a role for gut-derived uremic toxins in promoting multiorgan dysfunction via inflammatory, oxidative stress, and apoptosis pathways. End-organ effects include vascular calcification, kidney fibrosis, anemia, impaired immune system, adipocyte dysfunction with insulin resistance, and low turnover bone disease (2018): http://www.clinsci.org/content/132/5/509 
 
 Bacterial Dissemination to the Brain in **Sepsis**. When Sepsis Patients Face Brain Impairment, Is Gut Bacteria to Blame? (2018): https://labblog.uofmhealth.org/lab-report/when-sepsis-patients-face-brain-impairment-gut-bacteria-to-blame - https://www.atsjournals.org/doi/abs/10.1164/rccm.201708-1559OC 
