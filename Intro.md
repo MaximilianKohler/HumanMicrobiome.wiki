@@ -904,11 +904,11 @@ More: http://HumanMicrobiome.info/Cancer
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#cfsme](http://HumanMicrobiome.info/Intro#cfsme)
 
-Review, 2018: Myalgic Encephalomyelitis/Chronic Fatigue Syndrome in the Era of the Human Microbiome: Persistent Pathogens Drive Chronic Symptoms by Interfering With Host Metabolism, Gene Expression, and Immunity https://doi.org/10.3389/fped.2018.00373
+Review, 2018: Myalgic Encephalomyelitis/Chronic Fatigue Syndrome in the Era of the Human Microbiome: Persistent Pathogens Drive Chronic Symptoms by Interfering With Host Metabolism, Gene Expression, and Immunity https://www.frontiersin.org/articles/10.3389/fped.2018.00373/full
 
 Review, 2018: Does the microbiome and virome contribute to myalgic encephalomyelitis/chronic fatigue syndrome? This article provides a comprehensive review of the current evidence supporting microbiome alterations in ME/CFS patients. http://www.clinsci.org/content/132/5/523
 
-Review, 2016: A Role for the Intestinal Microbiota and Virome in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)? http://www.mdpi.com/2077-0383/5/6/55
+Review, 2016: A Role for the Intestinal Microbiota and Virome in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)? https://www.mdpi.com/2077-0383/5/6/55/htm
 
 A Retrospective Outcome Study of 42 Patients with Chronic Fatigue Syndrome, 30 of Whom had Irritable Bowel Syndrome. Half were treated with oral approaches, and half were treated with Faecal Microbiome Transplantation (Jul 2019, Dove, Taymount) https://www.sciencedirect.com/science/article/pii/S2452231719300077 "the FMT group improved to a greater extent"
 
