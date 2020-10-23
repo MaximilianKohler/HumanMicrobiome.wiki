@@ -76,6 +76,8 @@ Review, 2018: An insight into the intestinal web of mucosal immunity, microbiota
 
 Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S0188440918300262 "the findings so far indicate that the regulation of the immune response by viruses and other members of the microbiome can affect the outcome of infections" 
 
+Fecal microbiota transplantation from warthog to pig confirms the influence of the gut microbiota on African swine fever susceptibility (Oct 2020) https://www.nature.com/articles/s41598-020-74651-3
+
 Mucosal or systemic microbiota exposures shape the B cell repertoire (Aug 2020, mice) https://www.genengnews.com/news/gut-microbiome-influences-b-cell-and-antibody-repertoire/
 
 The microbiome controls immune system fitness. The cells effectively lack the fuel needed to respond to pathogens. (May 2020, mice) https://medicalxpress.com/news/2020-05-microbiome-immune.html Microbiota-Induced Type I Interferons Instruct a Poised Basal State of Dendritic Cells.
