@@ -338,6 +338,8 @@ Mothers self-administering probiotics during breastfeeding, as well as directly 
 
 Administration of Infloran (Bifidobacterium bifidum BB07 and Lactobacillus acidophilus LA37), associated with a significantly decreased risk of NEC and late-onset sepsis in our neonatal unit, and no safety issues. https://medicalxpress.com/news/2019-11-billions-bacteria-boost-gut-health.html. Incidence of necrotising enterocolitis before and after introducing routine prophylactic Lactobacillus and Bifidobacterium probiotics (Oct 2019).
 
+Two probiotic mixtures of bifidobacteria and lactobacilli reduce incidence of NEC in preterm neonates (Oct 2020, n=80) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1826747 Influence of probiotic supplementation on the developing microbiota in human preterm neonates. 
+
 Babies who took a L. plantarum ATCC-202195 + FOS synbiotic concoction had a significantly lower risk of developing sepsis—a life-threatening condition where infections trigger body-wide inflammation (2017): https://archive.fo/oJvvP
 
 As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
