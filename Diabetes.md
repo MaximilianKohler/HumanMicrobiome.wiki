@@ -64,6 +64,8 @@ Review, 2018: Modulation of the immune system by the gut microbiota in the devel
 
 Review, 2017: Microbiota: Diet can protect against type 1 diabetes: http://www.ncbi.nlm.nih.gov/pubmed/28422177 
 
+Faecal microbiota transplantation halts progression of human new-onset type 1 diabetes in a randomised controlled trial (Oct 2020, n=20) https://gut.bmj.com/content/early/2020/10/25/gutjnl-2020-322630 Three autologous or allogenic (healthy donor) FMTs over a period of 4 months, 12 month follow up.
+
 Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
 
 Clostridial Butyrate Biosynthesis Enzymes Are Significantly Depleted in the Gut Microbiota of Nonobese Diabetic Mice (2018). https://msphere.asm.org/content/3/5/e00492-18 "results support a model for gut microbiota influence on T1D development involving bacterium-produced metabolites as butyrate"
