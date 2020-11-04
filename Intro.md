@@ -151,7 +151,7 @@ Gut bacteria essential for neurogenesis; Antibiotics that kill gut bacteria also
 
 Neuron destruction processes in the brain could be triggered by proteins produced by gut microbiota: http://www.ctvnews.ca/health/gut-microbiota-may-have-role-in-neurodegenerative-diseases-study-1.3107349
 
-The intestinal microbiota affect central levels of brain-derived neurotropic factor and behavior in mice: http://www.ncbi.nlm.nih.gov/pubmed/21683077
+The intestinal microbiota affect central levels of brain-derived neurotropic factor and behavior in mice: https://www.gastrojournal.org/article/S0016-5085(11)00607-X/fulltext
 
 The adoptive transfer of behavioral phenotype via the intestinal microbiota: experimental evidence and clinical implications (2013): https://doi.org/10.1016/j.mib.2013.06.004 "raising the possibility of using FMT for disorders of the central nervous system, and prompting caution in the selection of FMT donors"
 
@@ -185,17 +185,17 @@ Review, 2016: Cognitive Function and the Microbiome, International Review of Neu
 
 Review, 2015: Serotonin, tryptophan metabolism and the brain-gut-microbiome axis: http://www.sciencedirect.com/science/article/pii/S0166432814004768
 
-Review, 2015: The impact of gut microbiota on brain and behaviour: implications for psychiatry: http://www.ncbi.nlm.nih.gov/pubmed/26372511 - "The current narrative suggests that certain neuropsychiatric disorders might be treated by targeting the microbiota either by microbiota transplantation, antibiotics or psychobiotics."
+Review, 2015: The impact of gut microbiota on brain and behaviour: implications for psychiatry: https://doi.org/10.1097/MCO.0000000000000221 - "The current narrative suggests that certain neuropsychiatric disorders might be treated by targeting the microbiota either by microbiota transplantation, antibiotics or psychobiotics."
 
-Review, 2014: The effects of inflammation, infection and antibiotics on the microbiota-gut-brain axis: http://www.ncbi.nlm.nih.gov/pubmed/24997039
+Review, 2014: The effects of inflammation, infection and antibiotics on the microbiota-gut-brain axis: https://link.springer.com/chapter/10.1007%2F978-1-4939-0897-4_13
 
 Review, 2013: Microbial Endocrinology in the Microbiome-Gut-Brain Axis: How Bacterial Production and Utilization of Neurochemicals Influence Behavior: http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1003726
 
 Review, 2013: The role of gut microbiota in the gut-brain axis: current challenges and perspectives: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4875553/
 
-Review, 2012: The impact of the gut microbiota on brain and behaviour: http://www.ncbi.nlm.nih.gov/pubmed/22968153
+Review, 2012: The impact of the gut microbiota on brain and behaviour: https://www.nature.com/articles/nrn3346
 
-Review, 2012: Regulation of the stress response by the gut microbiota: implications for psychoneuroendocrinology: http://www.ncbi.nlm.nih.gov/pubmed/22483040
+Review, 2012: Regulation of the stress response by the gut microbiota: implications for psychoneuroendocrinology: https://www.sciencedirect.com/science/article/abs/pii/S0306453012000935
 
 Review, 2011: The microbiome-gut-brain axis: from bowel to behavior: http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2982.2010.01664.x/full
 
@@ -290,7 +290,7 @@ The gut microbiota-derived metabolite trimethylamine N-oxide [that has been impl
 
 Reduction of Abeta amyloid pathology in APPPS1 transgenic mice in the absence of gut microbiota (2017): http://www.nature.com/articles/srep41802
 
-Protective Roles of Intestinal Microbiota derived Short Chain Fatty Acids in Alzheimer's Disease-type Beta-Amyloid Neuropathological Mechanisms (2017): https://www.ncbi.nlm.nih.gov/pubmed/29095058 
+Protective Roles of Intestinal Microbiota derived Short Chain Fatty Acids in Alzheimer's Disease-type Beta-Amyloid Neuropathological Mechanisms (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5958896/ 
 
 Gut microbiome alterations in Alzheimer’s disease (2017). https://www.nature.com/articles/s41598-017-13601-y
 
@@ -317,7 +317,7 @@ Correlation of Gut Microbiome Between ASD Children and Mothers and Potential Bio
 
 Dysbiotic microbiota in autistic children and their mothers: persistence of fungal and bacterial wall-deficient L-form variants in blood (Sep 2019): https://www.nature.com/articles/s41598-019-49768-9 "autistic children may be born already colonized with fungi, while a “silent aspergillosis” could contribute or even be a leading cause for neurodevelopmental disorders in the early childhood"
 
-The microbiota modulates gut physiology and behavioral abnormalities associated with autism/neurodevelopmental disorders (2013): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3897394/ - http://www.ncbi.nlm.nih.gov/pubmed/24315484
+The microbiota modulates gut physiology and behavioral abnormalities associated with autism/neurodevelopmental disorders (2013): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3897394/ 
 
 Alteration of gut microbiota-associated epitopes (MEs) in children with autism spectrum disorders (2018): https://doi.org/10.1016/j.bbi.2018.10.006 "thirty-four MEs identified were potential biomarker of ASD, and alterations in MEs may contribute to abnormalities in gut immunity and/or homeostasis in ASD children"
 
@@ -464,7 +464,7 @@ Parkinsons disease and bacteriophages as its overlooked contributors (2018): htt
 
 A specific gut bacterium directly induces PD symptoms and dopaminergic neuronal damage in the mouse brain (2018): https://www.nature.com/articles/s41598-018-19646-x
 
-Gut microbiota are related to Parkinson's disease and clinical phenotype: http://www.ncbi.nlm.nih.gov/pubmed/25476529 - http://www.prd-journal.com/article/S1353-8020(16)30323-6/abstract - https://jneuroinflammation.biomedcentral.com/articles/10.1186/s12974-019-1528-y 
+Gut microbiota are related to Parkinson's disease and clinical phenotype: https://onlinelibrary.wiley.com/doi/abs/10.1002/mds.26069 - http://www.prd-journal.com/article/S1353-8020(16)30323-6/abstract - https://jneuroinflammation.biomedcentral.com/articles/10.1186/s12974-019-1528-y 
 
 Gut Microbiota Regulate Motor Deficits and Neuroinflammation in a Model of Parkinson’s Disease (2016): https://archive.is/WaXjI || Good article coverage: https://scienceofparkinsons.com/2016/12/03/gut-reaction-to-parkinsons-disease/
 
@@ -947,7 +947,7 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Celiac](http://HumanMi
 
 Review, Jul 2020: Role of the gut microbiota in the pathogenesis of coeliac disease and potential therapeutic implications https://link.springer.com/article/10.1007/s00394-020-02324-y "Dysbiotic microbiota may lead to a dysregulated immune response that may contribute to the pathogenesis of coeliac disease"
 
-Serendipity in Refractory Celiac Disease: Full Recovery of Duodenal Villi and Clinical Symptoms after Fecal Microbiota Transfer. (2016) https://www.ncbi.nlm.nih.gov/pubmed/27689204
+Serendipity in Refractory Celiac Disease: Full Recovery of Duodenal Villi and Clinical Symptoms after Fecal Microbiota Transfer. (2016) https://www.jgld.ro/jgld/index.php/jgld/article/view/1077
 
 Duodenal Bacteria From Patients With Celiac Disease and Healthy Subjects Distinctly Affect Gluten Breakdown and Immunogenicity (2016): http://www.sciencedirect.com/science/article/pii/S0016508516347138
 
@@ -959,7 +959,7 @@ Researchers discover enzyme created by oral bacteria (Rothia) that break down gl
 
 Celiac disease may be partly triggered by bacterial infection. Protein fragments from these bacteria are very similar to fragments from gluten. That means once the immune system finishes fighting off these bugs, it’s still all riled up when gluten proteins start showing up (Dec 2019, in vitro) https://newatlas.com/health-wellbeing/celiac-disease-triggered-bacterial-infection/ T cell receptor cross-reactivity between gliadin and bacterial peptides in celiac disease.
 
-Experimental hookworm infection and gluten microchallenge promote tolerance in celiac disease (2015): https://www.ncbi.nlm.nih.gov/pubmed/25248819 - https://www.iflscience.com/health-and-medicine/parasitic-worms-trialed-treatment-celiac-disease/
+Experimental hookworm infection and gluten microchallenge promote tolerance in celiac disease (2015): https://www.jacionline.org/article/S0091-6749(14)01010-0/fulltext - https://www.iflscience.com/health-and-medicine/parasitic-worms-trialed-treatment-celiac-disease/
 
 Association Between Antibiotics in the First Year of Life and Celiac Disease (Mar 2019): https://www.gastrojournal.org/article/S0016-5085(19)32507-7/fulltext
 
@@ -1441,7 +1441,7 @@ The gut microbiota is a major regulator of androgen metabolism in intestinal con
 
 Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
 
-Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: http://www.ncbi.nlm.nih.gov/pubmed/23609838 
+Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: https://academic.oup.com/jcem/article/98/7/2944/2537145 
 
 Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
 
@@ -1508,7 +1508,7 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Mechanisms](http://Hum
 **Mechanisms whereby the gut microbiome impacts, regulates, & interacts with the entire body:**
 
 
-Gut microbes are responsible for: Synthesis of vitamins, absorption of minerals, production of epithelial nutrients such as SCFAs, degradation of food components, stimulation of immune system, production of digestive & protective enzymes, prevention of colonization by opportunistic & pathogenic microbes, and more. https://link.springer.com/article/10.1007%2Fs00394-017-1445-8 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3577372/ - https://www.ncbi.nlm.nih.gov/pubmed/28984235 
+Gut microbes are responsible for: Synthesis of vitamins, absorption of minerals, production of epithelial nutrients such as SCFAs, degradation of food components, stimulation of immune system, production of digestive & protective enzymes, prevention of colonization by opportunistic & pathogenic microbes, and more. https://link.springer.com/article/10.1007%2Fs00394-017-1445-8 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3577372/ - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5873327/ 
 
 Humans have evolved enzymes, receptors, and transporters for the compounds produced by our microbial communities so that the microbiome functions essentially as an endocrine organ: https://www.nyas.org/ebriefings/microbial-influences-in-cardio-metabolic-diseases/
 
@@ -1666,7 +1666,7 @@ Alter and deplete the virome (DNA viruses, RNA viruses, phages, 2019): https://a
 
 In antibiotics-treated mice, serotonin, tryptophan hydroxylase 1, and secondary bile acids levels were decreased: https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-016-1105-4 Antibiotics-induced depletion of mice microbiota induces changes in host serotonin biosynthesis and intestinal motility (2017). 
 
-Depletion of the gut microbiome by antibiotics impairs the body's ability to eliminate toxins like [arsenic](https://www.nature.com/articles/s41467-018-07803-9) and [mercury](https://www.ncbi.nlm.nih.gov/pubmed/7342686).
+Depletion of the gut microbiome by antibiotics impairs the body's ability to eliminate toxins like [arsenic](https://www.nature.com/articles/s41467-018-07803-9) and [mercury](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1600-0773.1981.tb00903.x).
 
 &#x200B;
 
