@@ -596,7 +596,9 @@ A Randomized Control Trial (May 2020, n=21) https://journals.lww.com/ajg/Abstrac
 
 Autologous FMT, collected during the weight loss phase and administrated in the regain phase, might preserve weight loss and glycemic control. (Aug 2020, n=90) Effects of Diet-Modulated Autologous Fecal Microbiota Transplantation on Weight Regain https://archive.vn/WXdFd - no adverse events. 
 
+&#x200B;
 
+Regarding freezing your own stool before antibiotics then using it for auto-FMT afterwards, see the FAQ: http://HumanMicrobiome.info/FAQ#question-2
 
 ---
 
