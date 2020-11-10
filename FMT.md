@@ -199,6 +199,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#regarding-safety](http:/
 Some links and discussion: https://archive.is/JRWmc - https://archive.is/0fNsW
 
 
+Nov 2020: Systematic review: the global incidence of faecal microbiota transplantation‐related adverse events from 2000 to 2020 https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.16148
+
 Oct 2020: AGA releases largest real-world report on safety and effectiveness of fecal microbiota transplantation (FMT). Ninety percent of patients tracked in the AGA FMT National Registry were cured of C. difficile infection with few serious side effects. https://gastro.org/press-releases/aga-releases-largest-real-world-report-on-safety-and-effectiveness-of-fecal-microbiota-transplantation-fmt-2/
 
 Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation (Jan 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
