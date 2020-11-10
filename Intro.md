@@ -327,6 +327,8 @@ A single species of gut bacteria can reverse autism-related social behavior in m
 
 ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0225-7 | 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
 
+Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
+
 
 ---
 
