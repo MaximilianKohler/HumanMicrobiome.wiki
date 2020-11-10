@@ -576,6 +576,7 @@ FMT can transfer not only microbiota but also the donors’ intestinal innate im
 
 Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transplantation in Subjects with Recurrent Clostridium difficile Infection (Mar 2019): https://www.sciencedirect.com/science/article/pii/S1075996419300459 "low calprotectin and high indole is associated with successful FMT in RCDI in both IBD positive and negative patients. We suggest that the ratio of calprotectin/indole should be evaluated for predicting outcome in FMT in RCDI"
 
+Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
 
 ---
 
