@@ -247,7 +247,7 @@ Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger
 
 **Vaginal seeding**: Swabbing cesarean-born babies with vaginal fluids potentially unsafe and unnecessary. "this difference is most likely caused by **antibiotics** administered to mothers delivering by C-section rather than not being exposure to vaginal microbes". https://medicalxpress.com/news/2018-05-swabbing-cesarean-born-babies-vaginal-fluids.html | A Critical Review of the Bacterial Baptism Hypothesis and the Impact of Cesarean Delivery on the Infant Microbiome (Review, 2018): https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full
 
-"The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were not determined by bacteria found in the vaginal canal they encountered during birth. The finding calls into question the controversial practice of vaginal swabbing or “seeding”. “There’s no evidence that it works,” says David Eschenbach, professor of obstetrics and gynecology at the University of Washington School of Medicine" (Sep 2019) https://archive.fo/v6wHA#selection-799.0-799.1
+"The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were not determined by bacteria found in the vaginal canal they encountered during birth. The finding calls into question the controversial practice of **vaginal swabbing** or “seeding”. “There’s no evidence that it works,” says David Eschenbach, professor of obstetrics and gynecology at the University of Washington School of Medicine" (Sep 2019) https://archive.fo/v6wHA#selection-799.0-799.1
 
 "we assess the effect of delivery mode on gut microbiota, **independent of intrapartum antibiotics**, by postponing routine antibiotic administration to mothers. This difference seemed independent of the IV antibiotics administered to the mothers" https://archive.ph/t7EaR Impact of delivery mode-associated gut microbiota dynamics on health in the first year of life (Nov 2019, 120 children) "Perhaps therefore not solely vaginal microbiota seeding but also **fecal microbiota seeding** during vaginal delivery is instrumental in shaping the newborn’s gut microbial environment"
 
@@ -260,6 +260,8 @@ Editorial, 2018: Caesarean-Section and Neonatal Gut Microbiome: Short and Long T
 Review, 2018: C-section and the Neonatal Gut Microbiome Acquisition: Consequences for Future Health: https://www.karger.com/Article/FullText/490843
 
 Review, 2018: Birth Mode-Related Differences in Gut Microbiota Colonization and Immune System Development: https://www.karger.com/Article/FullText/490842 "Given that the first months of life represent a crucial time window in the ontogenesis of the immune system and the establishment of tolerance, C-section delivery will impact on the lifelong risk of developing immune disease."
+
+Delivery mode and gut microbial changes correlate with an increased risk of childhood asthma (Nov 2020, n=700) https://stm.sciencemag.org/content/12/569/eaax9929 - https://www.eurekalert.org/pub_releases/2020-11/uoc-roc111220.php
 
 ~~Non-elective vs elective c-sections affect the bacterial composition of breast milk~~ [[1](http://femsre.oxfordjournals.org/content/37/5/664)]. Contradicted by [newer study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702315/) (2016).
 
