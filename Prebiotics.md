@@ -176,19 +176,25 @@ Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Ass
 
 Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-reported Non-celiac Gluten Sensitivity: http://www.gastrojournal.org/article/S0016-5085(17)36302-3/pdf
 
-The short-chain fatty acid propionate increases glucagon and FABP4 production, impairing insulin action in mice and humans (April 2019): https://stm.sciencemag.org/content/11/489/eaav0120
-
-Acetate mediates a microbiome-brain-β cell axis promoting metabolic syndrome: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4922538/
-
 Sialic acid (acidic oligosaccharides) may contribute to cancer formation: https://archive.is/Ag7r7
 
-In an infectious condition, SCFAs may exert a detrimental effect on the host by inhibiting neutrophil's effector functions: http://onlinelibrary.wiley.com/doi/10.1111/cmi.12720/abstract
-
 Both FOS & inulin can feed opportunistic microbes & worsen SIBO symptoms for some people: http://fixyourgut.com/dont-recommend-use-foss-improving-gut-health/
+
+### Butyrate:
 
 The metabolism of butyrate, known to reduce plasma glucose levels, was significantly downregulated in the GOS-fed mice, an effect potentially detrimental to the glucose metabolism of the host (2018): http://pubs.rsc.org/en/content/articlelanding/2018/fo/c7fo01720k#!divAbstract
 
 Fructooligosaccharide (FOS) and Galactooligosaccharide (GOS) Increase Bifidobacterium but Reduce Butyrate Producing Bacteria with Adverse Glycemic Metabolism in healthy young population (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5603605/ 
 
+### Other SCFAs:
+
+In an infectious condition, SCFAs may exert a detrimental effect on the host by inhibiting neutrophil's effector functions: http://onlinelibrary.wiley.com/doi/10.1111/cmi.12720/abstract
+
+The short-chain fatty acid propionate increases glucagon and FABP4 production, impairing insulin action in mice and humans (April 2019): https://stm.sciencemag.org/content/11/489/eaav0120
+
+Acetate mediates a microbiome-brain-β cell axis promoting metabolic syndrome: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4922538/
+
 Increase in serum SCFAs was associated with increased tuberculosis susceptibility in HIV patients on antiretroviral therapy (Mar 2017): https://doi.org/10.1016/j.chom.2017.03.003
+
+"high blood levels of certain short-chain fatty acids (acetate and valerate) were associated with both large amyloid deposits in the brain" (2020) https://medicalxpress.com/news/2020-11-link-alzheimer-disease-gut-microbiota.html
 
