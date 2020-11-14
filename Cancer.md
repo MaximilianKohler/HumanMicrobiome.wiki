@@ -181,6 +181,8 @@ Modulation of Pulmonary Microbiota by Antibiotic or Probiotic Aerosol Therapy: A
 
 Alterations of fecal bacterial communities in patients with lung cancer (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6220220/ "To our knowledge, this is the first study to evaluate the correlations between certain specific bacteria and inflammatory indicators"
 
+Lower airway dysbiosis affects lung cancer progression (Nov 2020) https://cancerdiscovery.aacrjournals.org/content/early/2020/11/05/2159-8290.CD-20-0263
+
 
 
 
