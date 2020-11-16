@@ -94,7 +94,9 @@ More at: http://HumanMicrobiome.info/Intro#More-effects-of-antibiotics
 
 Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://doi.org/10.1093/femsre/fuy018
 
-Antibiotics for GBS (Group B Strep): https://archive.vn/K3jSN#wiki_gbs_.28group-b_strep.29.3A
+&#x200B;
+
+Antibiotics for **GBS (Group B Strep)**: https://archive.vn/K3jSN#wiki_gbs_.28group-b_strep.29.3A
 
 The 2019 US guidelines ignored those systematic reviews, and downplayed the harms of antibiotics: https://archive.vn/EUpRv
 
