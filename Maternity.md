@@ -67,6 +67,8 @@ It is currently unknown whether the womb is sterile or not [[1](http://HumanMicr
 
 # Allergy & asthma:
 
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Allergy--asthma
+
 Early infancy is a window during which gut microbiota may shape food allergy outcomes in childhood [[1](http://www.jacionline.org/article/S0091-6749%2816%2930268-8/abstract)]. 
 
 Newborn Gut Microbiome Predicts Later Allergy and Asthma [[1](https://scienceblog.com/487931/newborn-gut-microbiome-predicts-later-allergy-asthma-study-finds/)].
@@ -85,6 +87,8 @@ http://HumanMicrobiome.info/Probiotics#Allergies
 
 
 # Antibiotics:
+
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Antibiotics
 
 **Lasting, long-term detriments**, especially during early life and pregnancy:
 
@@ -204,6 +208,8 @@ Maternal peripartum antibiotic exposure and the risk of postpartum depression (2
 
 # Breastfeeding:
 
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Breastfeeding
+
 Review, 2018: Human Breast Milk Bacteriome in Health and Disease https://www.mdpi.com/2072-6643/10/11/1643/htm
 
 Review, 2019: "Variations in human milk (HM) immune and microbial composition may in part explain the controversies that are evidenced in studies that aim to evaluate the prevalence of allergy by prolonged and exclusive breastfeeding" https://academic.oup.com/nutritionreviews/advance-article-abstract/doi/10.1093/nutrit/nuz019/5492496 Reviewing the evidence on breast milk composition and immunological outcomes. 
@@ -249,6 +255,8 @@ Breastmilk sugars, long believed to be fixed in their composition, differ in pre
 
 # C-section vs Vaginal birth:
 
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#c-section-vs-vaginal-birth
+
 Time to consider the risks of caesarean delivery for long term child health (2015): https://doi.org/10.1136/bmj.h2410
 
 Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger.com/Article/FullText/492168 "Microbial dysbiosis caused by Caesarean-section delivery has been associated with an increased risk of conditions such as asthma, obesity, food allergies, type 1 diabetes (T1D), systemic connective tissue disorders, juvenile arthritis, inflammatory bowel disease (IBD), and leukemia." 
@@ -291,6 +299,8 @@ Contradictory April 2020 study of 33,226 women born by cesarean section found th
 
 # Diet:
 
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Diet
+
 Maternal diet alters the breast milk microbiome and microbial gene content [[1](http://www.eurekalert.org/pub_releases/2016-02/sfmm-ssm020216.php)], breast microbiome [[1](https://doi.org/10.1016/j.celrep.2018.08.078)], and influences the child's food allergy risk [[1](https://www.sciencedaily.com/releases/2013/12/131223181813.htm)].
 
 Maternal diet during pregnancy is related with the infant stool microbiome in a delivery mode-dependent manner (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0490-8
@@ -314,6 +324,8 @@ Review, 2018: Epigenetic Mechanisms Link Maternal Diets and Gut Microbiome to Ob
 
 # Obesity:
 
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Obesity
+
 BMI of adopted children correlates with the BMI of their biological parents, not their adoptive parents. Shows obesity/BMI is transferred from biological mother [[1](http://www.sciencedirect.com/science/article/pii/S1570677X1630106X)][[2](http://www.ncbi.nlm.nih.gov/pubmed/1317833)][[3](http://www.ncbi.nlm.nih.gov/pubmed/19006043)].
 
 Maternal obesity has variety of adverse health impacts on child [[1](http://www.thelancet.com/journals/landia/article/PIIS2213-8587\(16\)30107-3/fulltext)].
@@ -333,6 +345,8 @@ Contradictory April 2020 study of 33,226 women born by cesarean section found th
 
 
 # Probiotics:
+
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Probiotics
 
 Systematic review, Dec 2019: Effect of Probiotic Supplementation in Pregnant Women: A Meta-analysis of Randomized Controlled Trials https://archive.ph/Y2Ovv - some probiotics were helpful for some people/conditions, but not others.
 
@@ -371,6 +385,8 @@ In my opinion the current evidence suggests that general/random probiotic usage 
 
 
 # Vaginal Microbiome:
+
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Vaginal-Microbiome
 
 Diet plays important role in determining vaginal microbiome [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01936/abstract)].
 
