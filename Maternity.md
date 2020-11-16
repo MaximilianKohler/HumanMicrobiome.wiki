@@ -94,6 +94,12 @@ More at: http://HumanMicrobiome.info/Intro#More-effects-of-antibiotics
 
 Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://doi.org/10.1093/femsre/fuy018
 
+Antibiotics for GBS (Group B Strep): https://archive.vn/K3jSN#wiki_gbs_.28group-b_strep.29.3A
+
+The 2019 US guidelines ignored those systematic reviews, and downplayed the harms of antibiotics: https://archive.vn/EUpRv
+
+&#x200B;
+
 Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
 
 Maternal antimicrobial use at delivery has a stronger impact than mode of delivery on bifidobacterial colonization in infants: a pilot study (2018): https://www.nature.com/articles/s41372-018-0172-1
