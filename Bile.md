@@ -57,7 +57,7 @@ Bile acid is a significant host factor shaping the gut microbiome of diet-induce
 
 The gut microbiota drives the impact of bile acids and fat source in diet on mouse metabolism (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0510-8
 
-Up to 50% of cases of chronic diarrhea/IBS-D is Bile Acid Malabsorption: https://archive.is/HGfvh
+Up to 50% of cases of chronic diarrhea/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
 
 A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
 
