@@ -693,6 +693,8 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Autoimmunity](http://H
 
 Re-framing the Theory of Autoimmunity in the Era of the Microbiome: Persistent Pathogens, Autoantibodies, and Molecular Mimicry (2018): http://www.discoverymedicine.com/Amy-D-Proal/2018/06/autoimmunity-in-era-of-microbiome-persistent-pathogens-autoantibodies-molecular-mimicry/ - The theory of autoimmunity was developed at a time when the human body was regarded as largely sterile. Antibodies in patients with chronic inflammatory disease could consequently not be tied to persistent human pathogens. The concept of the "autoantibody" was created to reconcile this phenomenon. This calls for a paradigm shift in autoimmune disease treatment. 
 
+Review, 2020: Intestinal Dysbiosis in, and Enteral Bacterial Therapies for, Systemic Autoimmune Diseases https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655733/
+
 Review, 2019: Microbe-metabolite-host axis, two-way action in the pathogenesis and treatment of human autoimmunity https://www.sciencedirect.com/science/article/abs/pii/S156899721930059X "review summarizes the latest research of microbes and their related metabolites in AID. More importantly, it highlights novel and potential therapeutics, including fecal microbial transplantation, probiotics, prebiotics, and synbiotics"
 
 Review, 2018: Antibiotics and autoimmune and allergy diseases: Causative factor or treatment? https://www.sciencedirect.com/science/article/pii/S1567576918304752 "Antibiotics use in children promotes the development of allergic disorders, whereas antibiotics use in adults seems to ameliorate inflammatory responses and reduce the severity of autoimmune diseases"
