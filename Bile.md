@@ -61,7 +61,7 @@ Up to 50% of cases of chronic diarrhea/IBS-D may be due to Bile Acid Malabsorpti
 
 A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
 
-Treating mice with antibiotics changes antitumor immune function in the liver due to changes in bile acid metabolism (2018): /r/HumanMicrobiome/comments/8m4fh4 - "one bacterial species, Clostridium scindens, controls metabolism of bile acids in the mouse gut—and ultimately CXCL16 expression, NKT cell accumulation, and tumor growth in the liver"
+Treating mice with antibiotics changes antitumor immune function in the liver due to changes in bile acid metabolism (2018): https://old.reddit.com/r/HumanMicrobiome/comments/8m4fh4/ - "one bacterial species, Clostridium scindens, controls metabolism of bile acids in the mouse gut—and ultimately CXCL16 expression, NKT cell accumulation, and tumor growth in the liver"
 
 Gut microbiota bile acid metabolism controls cancer immunosurveillance (2018): https://www.nature.com/articles/s41579-018-0053-9
 
