@@ -16,6 +16,8 @@ Including other body site's microbiomes.
 
 # General:
 
+Review, 2020: Intestinal Dysbiosis in, and Enteral Bacterial Therapies for, Systemic Autoimmune Diseases https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655733/
+
 
 "These results indicate that the commensal mycobiome may be a crucial factor in gut and systemic immunological disorders, based on systemic diffusion of either cytokines, fungal products or metabolites, or micromycetous translocation" (2018): http://www.mdpi.com/2076-2607/6/1/22/htm 
 
