@@ -681,6 +681,8 @@ SIBO - valid term or misnomer based on incorrect understanding of the gut microb
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#fmt-clinics](http://HumanMicrobiome.info/FMT#fmt-clinics)
 
+* **There is no official source of FMT that can be blindly trusted**. Including stool banks, clinical trials, hospitals, etc.. All official sources of FMT have had significant deficits in donor quality for many years [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)]. None provide proof of donor quality, and the clinics do not track and report results. You **must** learn what it means to be a high quality donor and verify that the provided donor is high quality. If they will not verify that information with you, do not use them. 
+
 There are a large amount of clinics/doctors that provide stool and/or do the procedure themselves for **c.diff**:
 
 Providers & trials (US & worldwide): https://web.archive.org/web/20191222020326/http://thefecaltransplantfoundation.org/providers-trials - site seems to be down in 2020, but archive link works. 
@@ -689,7 +691,7 @@ List of doctors in the US who do FMT: https://mygijourney.org/c-diff-help/
 
 https://web.archive.org/web/20170515194927/http://thepowerofpoop.com/epatients/where-to-get-fecal-transplant - some entries are outdated/undependable/no longer offering assistance with FMT. 
 
-OpenBiome (stool bank - c.diff only, you can use their site to find doctors): http://slice.mit.edu/2015/10/29/podcast-gross-science/ – http://www.openbiome.org/ | Analysis of OpenBiome's safety and efficacy (2018): https://archive.fo/qBk8g | 2019 follow up showing Openbiome donors are causing IBS in patients: https://archive.fo/eIm25 
+OpenBiome (stool bank - c.diff only. You can use their site to find doctors): http://slice.mit.edu/2015/10/29/podcast-gross-science/ – http://www.openbiome.org/ | Analysis of OpenBiome's safety and efficacy (2018): https://archive.vn/xkQGU
 
 ---
 
