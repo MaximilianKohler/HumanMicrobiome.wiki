@@ -1,6 +1,6 @@
 # Fecal Microbiota Transplants (FMT)
 
-_Short link to this page_: [HumanMicrobiome.info/FMT](http://HumanMicrobiome.info/FMT)
+_Short link to this page_: http://HumanMicrobiome.info/FMT
 
 &#x200B;
 
