@@ -1449,12 +1449,6 @@ The gut microbiota is a major regulator of androgen metabolism in intestinal con
 
 Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
 
-Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: https://academic.oup.com/jcem/article/98/7/2944/2537145 
-
-Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
-
-Study reveals connection between gut bacteria and vitamin D levels. Link between active vitamin D and overall microbiome diversity, plus 12 types of bacteria (Nov 2020, n=567) https://medicalxpress.com/news/2020-11-reveals-gut-bacteria-vitamin-d.html Vitamin D metabolites and the gut microbiome in older men. 
-
 Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
 
 Probiotic Microbes Sustain Youthful Serum Testosterone Levels and Testicular Size in Aging Mice (L. reuteri, 2014) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877
@@ -1466,6 +1460,16 @@ Gut microbiota induce IGF-1 and promote bone formation and growth (in mice). In 
 Researchers find, correct a cause of rhino infertility. Gut microbes in the female southern white rhino metabolize phytoestrogens, estrogenlike plant compounds, in a way that reduces fertility (Apr 2019) https://www.gazettextra.com/news/nation_world/researchers-find-correct-a-cause-of-rhino-infertility/article_4f99d9e8-f949-516a-a39f-52e101e60ab6.html
 
 In humans, eradicating H. pylori affects the regulation of two hormones produced in the stomach and involved in energy balance, ghrelin and leptin (2011) https://www.nature.com/articles/476393a - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2435636/
+
+### Vitamin D:
+
+Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: a post hoc analysis of a randomized controlled trial: https://academic.oup.com/jcem/article/98/7/2944/2537145 
+
+Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
+
+Study reveals connection between gut bacteria and vitamin D levels. Link between active vitamin D and overall microbiome diversity, plus 12 types of bacteria (Nov 2020, n=567) https://medicalxpress.com/news/2020-11-reveals-gut-bacteria-vitamin-d.html Vitamin D metabolites and the gut microbiome in older men. 
+
+
 
 
 ---
