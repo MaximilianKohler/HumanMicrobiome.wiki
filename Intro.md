@@ -1453,6 +1453,8 @@ Oral supplementation with probiotic L. reuteri NCIMB 30242 increases mean circul
 
 Gut microbes may partner with a protein to help regulate vitamin D (2018): https://news.psu.edu/story/525922/2018/06/28/research/gut-microbes-may-partner-protein-help-regulate-vitamin-d
 
+Study reveals connection between gut bacteria and vitamin D levels. Link between active vitamin D and overall microbiome diversity, plus 12 types of bacteria (Nov 2020, n=567) https://medicalxpress.com/news/2020-11-reveals-gut-bacteria-vitamin-d.html Vitamin D metabolites and the gut microbiome in older men. 
+
 Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
 
 Probiotic Microbes Sustain Youthful Serum Testosterone Levels and Testicular Size in Aging Mice (L. reuteri, 2014) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877
