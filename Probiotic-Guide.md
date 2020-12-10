@@ -295,7 +295,7 @@ The recommendations for neonates are essentially the same as adults: https://www
 
 
 
-Attempting to extend/boost probiotics with home ferments part 1: https://archive.is/Y6Ku3. Part 2: https://archive.is/goMOR (tldr: failed). [More info](https://archive.fo/lCfjh). [[How-to with yogurt](https://archive.fo/9gijH#selection-1599.11-1603.0)].
+Attempting to extend/boost probiotics with home ferments part 1: https://archive.is/Y6Ku3. Part 2: https://archive.is/goMOR (tldr: failed). [More info](https://archive.fo/lCfjh). [[How-to with yogurt](https://archive.fo/9gijH#selection-1599.11-1603.0)]. [Another how-to](https://archive.vn/hOYN5).
 
 
 
