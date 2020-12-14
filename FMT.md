@@ -273,6 +273,8 @@ A few studies showed that FMT success depends on changing bile acid metabolism [
 
 This 2017 article says OpenBiome said "[their own data suggests that diet has no bearing on whether or not an otherwise healthy individual gives successful stool](https://www.popsci.com/vegans-poop-for-fecal-matter-transplants)". The data was presented at [this DDW conference](http://www.openbiome.org/press-releases/2017/5/23/openbiome-presented-data-on-donor-efficacy-factors-and-pediatric-access-at-ddw) then published in [this abstract](https://doi.org/10.1016/S0016-5085(17)32234-5). 
 
+A small [2016 study](https://www.researchgate.net/publication/306531546_Dietary_Predictors_of_Fecal_Microbiota_Transplantation_Success) concluded that patients with successful FMT for c. diff reported higher fruit and fiber consumption, compared to patients who's FMTs failed. 
+
 Prebiotics and other whole foods that harmed me prior to FMT also harmed me during & after FMT with ineffective donors. I do not think you should/can introduce previously unsafe foods until you're pretty much in complete recovery. My experience with this says it is misguided to try and feed the new bacteria from the FMT. In my opinion you should continue to eat the foods which were the most beneficial to you prior to FMT. And also be aware that low quality donors may cause you to develop new food intolerances. 
 
 In cases of bile acid metabolism issues (which can cause a variety of things including diarrhea), a certain donor was able to correct/greatly improve that without doing anything special, when other donors had no impact. Donor quality seems to be the #1 factor for everything. 
