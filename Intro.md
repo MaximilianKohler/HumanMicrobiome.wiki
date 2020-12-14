@@ -1,4 +1,4 @@
-_Short link to this page_: [HumanMicrobiome.info/Intro](http://HumanMicrobiome.info/Intro)
+_Short link to this page_: http://HumanMicrobiome.info/Intro
 
 *For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub.ee](http://sci-hub.ee/) can be used to bypass paywalls. 
 
