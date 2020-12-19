@@ -291,7 +291,7 @@ Using quick release capsules (Size 000 - largest possible: [1](https://www.amazo
 
 For me it seems like with quick release methods, taking small amounts *(maybe 10-15 capsules depending on their size, 1oz or less)* on an empty stomach *(2-3 hours after a meal and 1/2-1 hour before a meal)* first thing in the morning with lots of water is more effective than taking it with a meal. Even when the meals contained prebiotics. This is likely due to various digestive system secretions triggered by meals *(including large amounts of stool)*. Enteric coated capsules could be better but I haven't tried them, nor have I seen anyone else report doing a comparison, nor have I seen an FMT study do a comparison. 
 
-Virtually all microbes in a donor's stool would have gotten into the donor's colon via the donor's mouth first. So microbes that are evolved to thrive in the human gut should be able to make the trip from the mouth to the colon. Most probiotics are not human-sourced/human-native, so studies showing probiotics not making it through stomach acid aren't reliable for this. 
+If the womb is sterile, virtually all microbes in a donor's stool would have gotten into the donor's colon via the donor's mouth first. So microbes that are evolved to thrive in the human gut should be able to make the trip from the mouth to the colon. Most probiotics are not human-sourced/human-native, so studies showing probiotics not making it through stomach acid aren't reliable for this. 
 
 Size 00 enteric coated: https://www.amazon.com/gp/product/B06XGM6HK9
 
