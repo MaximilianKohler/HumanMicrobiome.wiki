@@ -6,6 +6,8 @@ _Short link to this page_: http://HumanMicrobiome.info/FMT
 
 [/r/FMTClinics](https://old.reddit.com/r/FMTClinics) and [/r/fecaltransplant](https://old.reddit.com/r/fecaltransplant) are related subs. 
 
+[HumanMicrobes.org](https://www.humanmicrobes.org/) is trying to find the fewer than 0.1% of people who qualify to be a stool donor. 
+
 You can use the sidebar flair here to browse FMT studies, and more: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27FMT%27&sort=new&restrict_sr=on
 
 ---
