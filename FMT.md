@@ -921,15 +921,17 @@ FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/2018020
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#fmt-solution-llc-mexico](http://HumanMicrobiome.info/FMT#fmt-solution-llc-mexico)
 
-[Jason Klop](https://archive.fo/QmJmC) (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) is said to be involved at some level. 
-
 http://fmtsolution.com/
+
+[Jason Klop](https://archive.fo/QmJmC) (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) was said to be involved at some level previously. 
 
 Mark Davis: https://archive.fo/JgB8W - https://web.archive.org/web/20190817083746/https://drruscio.com/fecal-transplant-therapy-with-dr-mark-davis-nd/
 
-Very very expensive. $15,000 for 10 days of treatment. No info about donor quality. 
+Very very expensive. ~~$15,000 for 10 days of treatment~~. As of 2020 it's now $15,000 for 16 weeks of treatment. No info about donor quality. 
 
 12/10/2017: Not willing to help patients verify donor & procedure quality prior to the transplants. Not willing to help reduce costs in any way. 
+
+People have reported that he promised to provide them donor quality information **after they paid**, and then did not, even once at the FMT retreat. 
 
 Jan 2020 CBC article: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-1.5420048
 
