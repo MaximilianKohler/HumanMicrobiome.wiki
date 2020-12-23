@@ -283,6 +283,8 @@ Delivery mode and gut microbial changes correlate with an increased risk of chil
 
 Birth mode results in distinctly different infant gut virome/phageome communities, with spontaneous vaginal delivery (SVD) infants having greater viral and bacteriophage diversity (2018): https://peerj.com/articles/4694/
 
+Cesarean delivery is associated with decreased beneficial gut microbes and increased pathobionts and butyrate excretion: a longitudinal study over the first year of life (Dec 2020, n=70) https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.16633
+
 Altered microbiome after caesarean section impacts baby's immune system (2018): https://www.sciencedaily.com/releases/2018/11/181130094328.htm
 
 Birth mode is associated with earliest strain-conferred gut microbiome functions and immunostimulatory potential (2018): https://www.nature.com/articles/s41467-018-07631-x "c-section disrupts mother-to-neonate transmission of specific microbial strains, linked functional repertoires and immune-stimulatory potential during a critical window for neonatal immune system priming"
