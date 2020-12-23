@@ -303,7 +303,7 @@ Contradictory April 2020 study of 33,226 women born by cesarean section found th
 
 _Short link to this section_: http://HumanMicrobiome.info/Maternity#Diet
 
-Maternal diet alters the breast milk microbiome and microbial gene content [[1](http://www.eurekalert.org/pub_releases/2016-02/sfmm-ssm020216.php)], breast microbiome [[1](https://doi.org/10.1016/j.celrep.2018.08.078)], and influences the child's food allergy risk [[1](https://www.sciencedaily.com/releases/2013/12/131223181813.htm)].
+Maternal diet alters the breast milk microbiome and microbial gene content [[1](http://www.eurekalert.org/pub_releases/2016-02/sfmm-ssm020216.php)], oligosaccharide composition [[1](https://www.nature.com/articles/s41598-020-79022-6)], breast microbiome [[1](https://doi.org/10.1016/j.celrep.2018.08.078)], and influences the child's food allergy risk [[1](https://www.sciencedaily.com/releases/2013/12/131223181813.htm)].
 
 Maternal diet during pregnancy is related with the infant stool microbiome in a delivery mode-dependent manner (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0490-8
 
