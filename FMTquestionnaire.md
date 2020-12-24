@@ -18,7 +18,7 @@ The gut microbiome impacts/regulates the entire body, is [shaped by genetics, an
 
 [[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
 
-Keep in mind there are numerous highly accomplished athletes who have significant health problems and thus wouldn't qualify. And there are many unaccomplished athletes who would. 
+Keep in mind there are numerous highly accomplished athletes who wouldn't qualify. And there are many unaccomplished athletes, and even non-athletes, who would. 
 
 The following is not exhaustive. If you think of something else please include it. If there is something you don't want to disclose then please state that, instead of being untruthful about it.
 
