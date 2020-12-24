@@ -18,6 +18,8 @@ The gut microbiome impacts/regulates the entire body, is [shaped by genetics, an
 
 [[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
 
+Keep in mind there are numerous highly accomplished athletes who have significant health problems and thus wouldn't qualify. And there are many unaccomplished athletes who would. 
+
 The following is not exhaustive. If you think of something else please include it. If there is something you don't want to disclose then please state that, instead of being untruthful about it.
 
 For example, one person [contracted their donor's sweet tooth](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff), another person started having sleeping trouble after their FMT, others have [contracted obesity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438885) from their obese donors, others have reported hair loss or [hair regrowth](https://archive.fo/icIFa), another [contracted their donor's cramping issues, ear issues, some body odors, food intolerances, etc](https://docs.google.com/document/d/1cagQpzRCa7Uy8QZYV6NiywDhPELBlzHxUk1OWPR3kNM).. 
