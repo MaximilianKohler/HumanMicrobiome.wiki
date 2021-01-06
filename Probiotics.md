@@ -211,6 +211,8 @@ Screening selected strains of probiotic lactic acid bacteria for their ability t
 
 # Fermented foods:
 
+New publication clarifies the concept of fermented foods and specifies how they differ from probiotics (Jan 2021) https://www.eurekalert.org/pub_releases/2021-01/isaf-eao010521.php The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods. 
+
 Review, 2019: Fermented Foods: Definitions and Characteristics, Impact on the Gut Microbiota and Effects on Gastrointestinal Health and Disease https://www.mdpi.com/2072-6643/11/8/1806/htm "there is very limited clinical evidence for the effectiveness of most fermented foods in gastrointestinal health and disease"
 
 
