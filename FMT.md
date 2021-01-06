@@ -325,6 +325,8 @@ And squeeze into capsules similar to how you apply frosting:
 
 [[ https://www.lifeasastrawberry.com/wp-content/uploads/2013/07/IMG_3201-650x379.jpg | height = 300px ]]
 
+Local stores (dollar store, supermarket, etc.) should have icing piping nozzles of various sizes that would work well. 
+
 That's a two handed method that might require a [capsule holding tray](https://capsuline.com/collections/accessories-supplies/purpose_capsule-filling). Make sure the tray matches the sizes of your capsules. 
 
 
