@@ -315,7 +315,7 @@ Then ASAP (within a few minutes) the stool is put in capsules, and capsules are 
 
 You can shovel the whole stool into the syringe without any dilution. You may have to cut off the tip of the syringe and widen the opening by stretching the plastic with a sterilized nail. And keep some toothpicks on hand to unclog the opening. 
 
-Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A [fast food straw](https://cdn.instructables.com/FCF/5KVB/HJKBUHAQ/FCF5KVBHJKBUHAQ.LARGE.jpg) split down the middle making a canoe shape might be a little better. 
+Without the syringe, a toothpick used as a shovel worked fine for me (about 20 capsules in ~10 minutes). A fast food straw split down the middle making a canoe shape might be a little better. 
 
 Another method is to snip the corner off the bag:
 
