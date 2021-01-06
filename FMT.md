@@ -151,7 +151,7 @@ with [ice packs](https://archive.vn/cavkl) & [ziplock bags](https://archive.vn/P
 
 When adding liquid, **saline** should be used instead of pure water. Saline provides osmotic protection for microbial cells, helping to maintain cell integrity and viability.
 
-To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or distilled water. Or 1/4th teaspoon of salt for 1 cup of water.
+To create saline: Add 1 teaspoon of non-iodized salt to 2 cups of filtered or distilled water. Or 1/2 teaspoon of salt for 1 cup of water.
 
 
 &#x200B;
