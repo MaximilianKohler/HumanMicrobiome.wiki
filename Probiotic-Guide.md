@@ -38,6 +38,7 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 * Not all probiotics need to be specially coated (enteric coated) to survive in the gut. If a probiotic/microbe isn't making it through the digestive system/juices it likely hasn't evolved to be host/human-native. Not every "probiotic" belongs/thrives in humans. 
 * Take before, or with a meal. 
 * You can take probiotics 2-4 hours after antibiotics [[1](https://journals.lww.com/jcge/Abstract/2008/07001/Probiotics_for_Prevention_of_Antibiotic_associated.4.aspx)]. Not every antibiotic will kill every bacteria/probiotic. S. boulardii is generally resistant to antibiotics [[1](https://www.sciencedirect.com/science/article/pii/S0399077X16307764)], and could thus even be taken at the same time. 
+* Most probiotics do not colonize, but despite that, many people report permanent changes (often detrimental), which certainly is plausible due to probiotics having a variety of mechanisms whereby they can change and disrupt the gut microbiome. 
 
 Citations & more info: http://HumanMicrobiome.info/Probiotics
 
@@ -89,7 +90,7 @@ A major downside is that you can't find a single product with a bunch of differe
 
 # Spore formers, soil-based bacteria:
 
-Just a **warning** that some [spore-forming bacteria like these soil-based ones](http://www.thecandidadiet.com/soil-based-organisms) in [Prescript-Assist](https://web.archive.org/web/20151225100606/http://www.amazon.com/Prescript-Assist-Probiotic-B0049NW9UI-Prescript-Assist/dp/B00JB2GOFI), are very risky since they can take over the gut. I've had [extremely severe detrimental affects ^((additional citations included)^)](https://archive.fo/lC93l) from this one, and haven't yet been able to get rid of it. 
+Just a warning that some [spore-forming bacteria like these soil-based ones](http://www.thecandidadiet.com/soil-based-organisms) in [Prescript-Assist](https://web.archive.org/web/20151225100606/http://www.amazon.com/Prescript-Assist-Probiotic-B0049NW9UI-Prescript-Assist/dp/B00JB2GOFI), are very risky since they can take over the gut. I've had [extremely severe detrimental affects ^((additional citations included)^)](https://archive.fo/lC93l) from this one, and haven't yet been able to get rid of it. 
 
 Additional citations against SBOs on the probiotic wiki page: http://HumanMicrobiome.info/Probiotics 
 
