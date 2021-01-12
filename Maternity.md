@@ -1,4 +1,4 @@
-_Short link to this page_: [HumanMicrobiome.info/Maternity](http://HumanMicrobiome.info/Maternity)
+_Short link to this page_: http://HumanMicrobiome.info/Maternity
 
 # Summary: 
 
