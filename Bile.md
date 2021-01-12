@@ -43,11 +43,24 @@ Review, 2017: Interactions between Bacteria and Bile Salts in the Gastrointestin
 
 &#x200B;
 
+Altered bile acid profile associates with cognitive impairment in **Alzheimer's** disease—An emerging role for gut microbiome (Oct 2018): https://doi.org/10.1016/j.jalz.2018.07.217
+
+Gut Microbiota Dysbiosis Is Associated with Elevated Bile Acids in **Parkinson’s** Disease (Jan 2021, n=28) https://www.mdpi.com/2218-1989/11/1/29/htm
+
+Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
+
+A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
+
+
+Bile-mediated dysbiosis as a cause of **carcinogenesis**: Secondary bile acid‐induced dysbiosis promotes intestinal carcinogenesis (2017): http://onlinelibrary.wiley.com/doi/10.1002/ijc.30643/abstract - It's not directly caused by the bile, but by the dysbiosis the bile (secondary bile acids) causes.
+
+Treating mice with antibiotics changes antitumor immune function in the liver due to changes in bile acid metabolism (2018): https://old.reddit.com/r/HumanMicrobiome/comments/8m4fh4/ - "one bacterial species, Clostridium scindens, controls metabolism of bile acids in the mouse gut—and ultimately CXCL16 expression, NKT cell accumulation, and tumor growth in the liver"
+
+Gut microbiota bile acid metabolism controls cancer immunosurveillance (2018): https://www.nature.com/articles/s41579-018-0053-9
+
 The study led by EMBL scientists focuses on a process in which certain gut bacteria turn bile acids that are part of our digestive juices into metabolites that can be carcinogenic (April 2019): https://medicalxpress.com/news/2019-04-global-microbial-signatures-colorectal-cancer.html - https://www.nature.com/articles/s41591-019-0406-6. 
 
-Altered bile acid profile associates with cognitive impairment in Alzheimer's disease—An emerging role for gut microbiome (Oct 2018): https://doi.org/10.1016/j.jalz.2018.07.217
-
-Bile-mediated dysbiosis as a cause of carcinogenesis: Secondary bile acid‐induced dysbiosis promotes intestinal carcinogenesis (2017): http://onlinelibrary.wiley.com/doi/10.1002/ijc.30643/abstract - It's not directly caused by the bile, but by the dysbiosis the bile (secondary bile acids) causes.
+Bile Acids, the Microbiome, Immunity, and Liver Tumors (2018): https://www.nejm.org/doi/10.1056/NEJMcibr1807106 Bile acids affect the expression of a chemokine ligand by liver sinusoidal endothelial cells, which in turn affects the extent to which a type of natural killer cell is present in and diminishes the burden of hepatocellular carcinomas in a mouse model of the disease.
 
 Gallbladder-derived surfactant protein D (delivered to the intestine via bile) regulates gut commensal bacteria for maintaining intestinal homeostasis: http://www.pnas.org/content/early/2017/09/05/1712837114.abstract
 
@@ -56,15 +69,5 @@ Pharmacological Activation of PXR and CAR Down-regulates Distinct Bile Acid-meta
 Bile acid is a significant host factor shaping the gut microbiome of diet-induced obese mice (2017): https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-017-0462-7
 
 The gut microbiota drives the impact of bile acids and fat source in diet on mouse metabolism (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0510-8
-
-Up to 50% of cases of chronic diarrhea/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
-
-A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
-
-Treating mice with antibiotics changes antitumor immune function in the liver due to changes in bile acid metabolism (2018): https://old.reddit.com/r/HumanMicrobiome/comments/8m4fh4/ - "one bacterial species, Clostridium scindens, controls metabolism of bile acids in the mouse gut—and ultimately CXCL16 expression, NKT cell accumulation, and tumor growth in the liver"
-
-Gut microbiota bile acid metabolism controls cancer immunosurveillance (2018): https://www.nature.com/articles/s41579-018-0053-9
-
-Bile Acids, the Microbiome, Immunity, and Liver Tumors (2018): https://www.nejm.org/doi/10.1056/NEJMcibr1807106 Bile acids affect the expression of a chemokine ligand by liver sinusoidal endothelial cells, which in turn affects the extent to which a type of natural killer cell is present in and diminishes the burden of hepatocellular carcinomas in a mouse model of the disease.
 
 &#x200B;
