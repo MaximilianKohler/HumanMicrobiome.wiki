@@ -60,6 +60,8 @@ Review, 2017: Gut Microbiota, Immune System, and Bone https://link.springer.com/
 Review, 2017: From Osteoimmunology to Osteomicrobiology: How the Microbiota and the Immune System Regulate Bone https://link.springer.com/article/10.1007%2Fs00223-017-0321-0
 
 
+The gut microbiota is a transmissible determinant of skeletal maturation (Jan 2021, mice) https://elifesciences.org/articles/64237
+
 Specific Commensal Bacterium Critically Regulates Gut Microbiota Osteoimmunomodulatory Actions During Normal Post‐Pubertal Skeletal Growth and Maturation (Jan 2020, mice) https://www.eurekalert.org/pub_releases/2020-01/muos-btt012820.php
 
 Unintended side effects: Antibiotic disruption of the gut microbiome dysregulates skeletal health (Jan 2019, mice) https://medicalxpress.com/news/2019-01-unintended-side-effects-antibiotic-disruption.html - Antibiotic Perturbation of Gut Microbiota Dysregulates Osteoimmune Cross Talk in Postpubertal Skeletal Development https://doi.org/10.1016/j.ajpath.2018.10.017
