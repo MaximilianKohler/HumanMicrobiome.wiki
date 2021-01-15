@@ -141,7 +141,7 @@ The less **delay** between the donor having the BM and the recipient using it, t
 
 ![Insulated lunch bag](https://target.scene7.com/is/image/Target/GUEST_3ae77046-30b0-481e-9e57-5a4937445ae2?wid=200&fmt=pjpeg)
 
-with [ice packs](https://archive.vn/cavkl) & [ziplock bags](https://archive.vn/PuUGl) in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
+with [ice packs](https://archive.vn/cavkl) & [ziplock freezer bags](https://archive.vn/ZCNIV) in it that the donor keeps with them during the day. Then just make sure to flatten the air out before zipping it shut and putting it back in the ice bag. 
 
 &#x200B;
 
