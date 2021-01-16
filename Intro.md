@@ -345,6 +345,8 @@ Review, 2018: Gut microbiome and depression: what we know and what we need to kn
 
 Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depression https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00669/full
 
+The gut microbiome regulates the increases in depressive-type behaviors and in inflammatory processes in the ventral hippocampus of stress vulnerable rats (Mar 2019) https://www.eurekalert.org/pub_releases/2019-05/chop-tgb050619.php
+
 The effect of fecal microbiota transplantation on psychiatric symptoms among patients with irritable bowel syndrome, functional diarrhea and functional constipation: An open-label observational study (2018): https://www.jad-journal.com/article/S0165-0327(18)30193-9/fulltext - FMT improves psych symptoms even when it doesn't change IBS symptoms. 
 
 FMT transfer of depression-like behavior; this study demonstrates that dysbiosis of the gut microbiome may have a causal role in the development of depressive-like behaviors (2016): http://www.nature.com/mp/journal/vaop/ncurrent/full/mp201644a.html
