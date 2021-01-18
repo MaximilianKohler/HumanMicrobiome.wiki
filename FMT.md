@@ -392,8 +392,6 @@ Regarding how long to stay in each position while trying to get it to flow throu
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#scientific-info](http://HumanMicrobiome.info/FMT#scientific-info)
 
-Review, Aug 2020: Fecal transplants as a microbiome-based therapeutic https://www.sciencedirect.com/science/article/pii/S1369527420300679?dgcid=author
-
 Review, Jan 2015: Wide benefit from fecal transplants http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4284325/
 
 Review, Mar 2016: Fecal Microbiota Transplantation: Current Applications, Effectiveness, and Future Perspectives https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4895930/
