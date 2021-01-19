@@ -12,6 +12,8 @@ _Short link to this page: http://HumanMicrobiome.info/ImmuneSystem_
 
 Crosstalk between cells allows Listeria bacteria to hijack immune system https://news.yale.edu/2019/06/26/crosstalk-between-cells-allows-listeria-bacteria-hijack-immune-system. IL-10-Dependent Crosstalk between Murine Marginal Zone B Cells, Macrophages, and CD8α+ Dendritic Cells Promotes Listeria monocytogenes Infection (June 2019, mice).
 
+Biogeography of the Relationship between the Child Gut Microbiome and Innate Immune System (Jan 2021) https://mbio.asm.org/content/12/1/e03079-20 "This study addressed this knowledge gap by identifying relationships between distinct bacterial taxa and cytokine responses to specific microbial agonists across highly diverse settings. Furthermore, we provide evidence that immunomodulatory effects of region-specific stool microbiomes can be partially recapitulated in germfree mice"
+
 
 
 # Impact of immune system:
