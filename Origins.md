@@ -129,6 +129,8 @@ Human milk fungi: environmental determinants and inter-kingdom associations with
 
 # Placental microbiome:
 
+Lessons learned from the prenatal microbiome controversy (Jan 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00946-2 "Microbiome has asked experts to discuss these issues and provide their thoughts on the implications. To allow for a broader perspective of this discussion, we have specifically selected scientists, who have a long-standing expertise in microbiome sciences but who have not directly been involved in the debate so far"
+
 Well-to-Well Contamination as an Additional Confounder in Microbiome Sequence Analyses. "This finding has profound importance in the field, as many current techniques to “decontaminate” a data set simply rely on an assumption that microbial reads found in blanks are contaminants from “outside,” namely, the reagents or consumables". June 2019. [Study](https://msystems.asm.org/content/4/4/e00186-19). [Commentary](https://msystems.asm.org/content/4/4/e00362-19). 
 
 Article: Could baby’s first bacteria take root before birth? The womb was thought to be sterile, but some scientists argue that it’s where the microbiome begins. (2018): https://www.nature.com/articles/d41586-018-00664-8 
