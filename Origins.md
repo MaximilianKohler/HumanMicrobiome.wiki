@@ -129,7 +129,7 @@ Human milk fungi: environmental determinants and inter-kingdom associations with
 
 # Placental microbiome:
 
-Lessons learned from the prenatal microbiome controversy (Jan 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00946-2 "Microbiome has asked experts to discuss these issues and provide their thoughts on the implications. To allow for a broader perspective of this discussion, we have specifically selected scientists, who have a long-standing expertise in microbiome sciences but who have not directly been involved in the debate so far"
+Jan 2021 collection "The prenatal microbiome controversy", with commentary and papers for and against: https://www.biomedcentral.com/collections/prenatal
 
 Well-to-Well Contamination as an Additional Confounder in Microbiome Sequence Analyses. "This finding has profound importance in the field, as many current techniques to “decontaminate” a data set simply rely on an assumption that microbial reads found in blanks are contaminants from “outside,” namely, the reagents or consumables". June 2019. [Study](https://msystems.asm.org/content/4/4/e00186-19). [Commentary](https://msystems.asm.org/content/4/4/e00362-19). 
 
@@ -240,8 +240,6 @@ Deep microbial analysis of multiple placentas shows no evidence for a placental 
 Lack of Evidence for Microbiota in the Placental and Fetal Tissues of Rhesus Macaques (May 2020) https://msphere.asm.org/content/5/3/e00210-20 
 
 Evidence for contamination as the origin for bacteria found in human placenta rather than a microbiota (Aug 2020) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237232
-
-Batch effects account for the main findings of an in utero human intestinal bacterial colonization study (Jan 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00949-z
 
 
 
