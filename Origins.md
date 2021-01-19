@@ -239,6 +239,8 @@ Lack of Evidence for Microbiota in the Placental and Fetal Tissues of Rhesus Mac
 
 Evidence for contamination as the origin for bacteria found in human placenta rather than a microbiota (Aug 2020) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237232
 
+Batch effects account for the main findings of an in utero human intestinal bacterial colonization study (Jan 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00949-z
+
 
 
 
