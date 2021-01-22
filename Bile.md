@@ -52,6 +52,11 @@ Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabso
 A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
 
 
+
+Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to **Cholera** Infection. Colonization resistance is mediated through the **bile salt hydrolase** enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
+
+
+
 Bile-mediated dysbiosis as a cause of **carcinogenesis**: Secondary bile acid‐induced dysbiosis promotes intestinal carcinogenesis (2017): http://onlinelibrary.wiley.com/doi/10.1002/ijc.30643/abstract - It's not directly caused by the bile, but by the dysbiosis the bile (secondary bile acids) causes.
 
 Treating mice with antibiotics changes antitumor immune function in the liver due to changes in bile acid metabolism (2018): https://old.reddit.com/r/HumanMicrobiome/comments/8m4fh4/ - "one bacterial species, Clostridium scindens, controls metabolism of bile acids in the mouse gut—and ultimately CXCL16 expression, NKT cell accumulation, and tumor growth in the liver"
@@ -70,8 +75,6 @@ Bile acid is a significant host factor shaping the gut microbiome of diet-induce
 
 The gut microbiota drives the impact of bile acids and fat source in diet on mouse metabolism (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0510-8
 
--
 
-Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to Cholera Infection. Colonization resistance is mediated through the bile salt hydrolase enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
 
 &#x200B;
