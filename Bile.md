@@ -70,4 +70,8 @@ Bile acid is a significant host factor shaping the gut microbiome of diet-induce
 
 The gut microbiota drives the impact of bile acids and fat source in diet on mouse metabolism (2018): https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-018-0510-8
 
+-
+
+Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to Cholera Infection. Colonization resistance is mediated through the bile salt hydrolase enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
+
 &#x200B;
