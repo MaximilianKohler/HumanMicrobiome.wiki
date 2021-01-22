@@ -4,7 +4,7 @@ _Short link to this page_: http://HumanMicrobiome.info/Maternity
 
 The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the parents (largely mother), along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
 
-Paywalls can be bypassed with http://sci-hub.tw 
+Paywalls can be bypassed with [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub). 
 
 Main list at http://HumanMicrobiome.info/Intro
 
