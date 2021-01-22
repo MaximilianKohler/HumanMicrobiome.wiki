@@ -22,6 +22,8 @@ Review, 2015: On the origin of species: Factors shaping the establishment of inf
 
 Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
 
+Microbial Species that Initially Colonize the Human Gut at Birth or in Early Childhood Can Stay in Human Body for Lifetime (Jan 2021, n=1004) https://link.springer.com/article/10.1007/s00248-020-01636-0
+
 A team led by UCLA researchers says it has developed a faster and more accurate way to determine where the many bacteria that live in, and on, humans come from. FEAST: fast expectation-maximization for microbial source tracking (Jun 2019) https://archive.fo/9fhcB#selection-799.0-799.1 "we can estimate if taxa in the infant gut originate from the birth canal, or if they are derived from some other external source at a later time point. We found that for over 83% of the sink samples, the top contributing sources were from the same family"
 
 Strain-Level Analysis of Mother-to-Child Bacterial Transmission during the First Few Months of Life (2018): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(18)30319-6 Varying inheritance, likely driven by functional selection. 
