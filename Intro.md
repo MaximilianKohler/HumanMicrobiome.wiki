@@ -1,6 +1,6 @@
 _Short link to this page_: http://HumanMicrobiome.info/Intro
 
-*For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub.ee](http://sci-hub.ee/) can be used to bypass paywalls. 
+*For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub) can be used to bypass paywalls. 
 
 **If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
 
@@ -175,7 +175,7 @@ Review, 2018: Microorganisms’ Footprint in Neurodegenerative Diseases https://
 
 Review, 2018: The Brain-Gut-Microbiome Axis https://www.cmghjournal.org/article/S2352-345X(18)30060-2/fulltext
 
-Review, 2017: Neuromicrobiology: how microbes influence the brain: http://pubs.acs.org/doi/pdfplus/10.1021/acschemneuro.7b00373 | via sci-hub: http://pubs.acs.org.sci-hub.ee/doi/pdfplus/10.1021/acschemneuro.7b00373
+Review, 2017: Neuromicrobiology: how microbes influence the brain: http://pubs.acs.org/doi/pdfplus/10.1021/acschemneuro.7b00373 | via sci-hub: http://pubs.acs.org.sci-hub.se/doi/pdfplus/10.1021/acschemneuro.7b00373
 
 Review, 2017: Gut reactions: How the blood–brain barrier connects the microbiome and the brain: http://journals.sagepub.com/doi/10.1177/1535370217743766
 
@@ -888,7 +888,7 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#cancer](http://HumanMi
 
 Review, 2018: The Complex Interplay between Chronic Inflammation, the Microbiome, and Cancer: Understanding Disease Progression and What We Can Do to Prevent It. "To date, microbes can be linked to almost every cancer, including colon, pancreatic, gastric, and even prostate." http://www.mdpi.com/2072-6694/10/3/83/htm 
 
-Review, 2017: The human microbiome and cancer: http://cancerpreventionresearch.aacrjournals.org/content/10/4/226 - http://sci-hub.ee/10.1158/1940-6207.CAPR-16-0249
+Review, 2017: The human microbiome and cancer: http://cancerpreventionresearch.aacrjournals.org/content/10/4/226 - http://sci-hub.se/10.1158/1940-6207.CAPR-16-0249
 
 Review, 2017: Research now suggests that the microbiota — commensal microorganisms including bacteria, fungi, and viruses that inhabit an organism — plays an important role in carcinogenesis, cancer progression, and treatment response: http://www.cancertherapyadvisor.com/fact-sheets/microbiota-cancer-oncology-fact-sheet/article/733468/
 
@@ -1441,7 +1441,7 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Hormones](http://Human
 
 Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
 
-Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.ee/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
+Review, 2017: Steroids, Stress, and the Gut Microbiome-Brain Axis. "steroids can influence the gut microbiota, and in turn the gut microbiota can influence hormone levels" https://sci-hub.se/http://onlinelibrary.wiley.com/doi/10.1111/jne.12548/abstract
 
 Review, 2014: Gut Microbiota: The Neglected Endocrine Organ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414803/
 
@@ -1590,7 +1590,7 @@ More virus-host genome interactions: https://doi.org/10.1101/142604
 
 Bacterium orchestrates gastric epithelial stem cells and gland homeostasis: https://medicalxpress.com/news/2017-08-stem-cells-link-bacteria-cancer.html 
 
-Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.ee/http://www.nature.com/nrmicro/journal/vaop/ncurrent/full/nrmicro.2017.112.html
+Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.se/http://www.nature.com/nrmicro/journal/vaop/ncurrent/full/nrmicro.2017.112.html
 
 Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
 
@@ -1642,7 +1642,7 @@ Antibiotic Scars Left on the Gut Microbiota from the Stringent Response (2018): 
 
 "We find that antibiotics can drive rapid shifts in the genetic composition of individual species. Interestingly, genetic changes frequently occur in species without obvious changes in relative species abundance, emphasizing the importance of monitoring diversity below the species level" (2019) https://www.biorxiv.org/content/10.1101/2019.12.21.886093v1
 
-Pre-transplant recovery of microbiome diversity without recovery of the original microbiome (2018): https://sci-hub.ee/https://www.nature.com/articles/s41409-018-0414-z "our findings suggest that recovery of diversity alone is not an adequate surrogate for microbiome recovery. Microbiota composition and its potential functionality should be considered along with diversity in drawing conclusions from microbiome studies"
+Pre-transplant recovery of microbiome diversity without recovery of the original microbiome (2018): https://sci-hub.se/https://www.nature.com/articles/s41409-018-0414-z "our findings suggest that recovery of diversity alone is not an adequate surrogate for microbiome recovery. Microbiota composition and its potential functionality should be considered along with diversity in drawing conclusions from microbiome studies"
 
 **Antifungals** also do collateral damage: Disruption of Intestinal Fungi Leads to Increased Severity of Inflammatory Disease https://news.weill.cornell.edu/news/2016/06/disruption-of-intestinal-fungi-leads-to-increased-severity-of-inflammatory-disease. Immunological Consequences of Intestinal Fungal Dysbiosis (2016). 
 
