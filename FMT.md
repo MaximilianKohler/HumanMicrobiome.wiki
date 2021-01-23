@@ -723,6 +723,8 @@ Some of these clinics seem to be over-processing the stool. I have not seen any 
 
 I created this sub for people to share their experiences: https://old.reddit.com/r/FMTClinics
 
+I started up [HumanMicrobes.org](https://www.humanmicrobes.org/) in late 2020 due to the significant deficiencies covered in this wiki section. 
+
 
 
 ---
@@ -890,31 +892,10 @@ https://centrefordigestivediseases.com/cdd-fmt-protocol
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://HumanMicrobiome.info/FMT#microbiomaorg)
 
-[Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but was started up due to these major deficiencies with FMT clinics as well as major deficiencies in clinical trials. Microbioma.org tries to find high quality donors and connect them with clinics, doctors, clinical trials, and individuals. It started off as a volunteer project that aimed to get the community involved in finding donors, but due to lack of participation from the hundreds of people wanting donors the model was changed and is now functioning as somewhat of a business. The people in charge use their own money to purchase advertisements to find donors, and then charge recipients for connections/stool shipments. 
+[Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but ships stool worldwide. It's run by someone in Spain. Results are not being systematically tracked and reported, and thus, like the other options, it cannot be trusted. 
 
 
 
-&#x200B;
-
-### ~~Newbery Medicine, Argentina~~:
-
-_Short link to this section_: [HumanMicrobiome.info/FMT#newbery-medicine-argentina](http://HumanMicrobiome.info/FMT#newbery-medicine-argentina)
-
-**Newberry is closing down 4/18/2018.**
-
-http://newberymedicine.com/faqs/
-
-"*Healthy stool is mixed with saline solution and then ultra-filtered to extract everything except the microorganisms*." Via rectal route only. 
-
-I emailed them about their procedure & donor quality and they wouldn't provide info. 11/25/2017
-
-This interview has some info: https://web.archive.org/web/20161103183641/http://thepowerofpoop.com/interview-dr-silvio-najt/ - looks like they have a preference for fresh stool, which is good, but they said they're building a frozen bank. And not enough info about donor selection. 
-
-This guy is doing FMT at Newbery for Ulcerative Colitis: https://medium.com/@scottsundvor
-
-Mediocre improvements from 5 implants: https://robbwolf.com/2017/01/13/what-happened-when-i-got-a-fecal-transplant/
-
-FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/20180203231309/http://www.ibsgroup.org/forums/topic/344097-my-fmt-for-ibs-d-at-newbery-medicine/
 
 
 &#x200B;
@@ -955,6 +936,29 @@ www.intaai.com.mx <br>
 
 It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) that this doctor treated 20 families. Only one person saw improvements. The doctor wouldn't answer questions or give evidence of donor quality. The patients had a sample of donor stool tested and said it was "lacking diversity, the bacterial count was reduced, the bacterial viability was almost null ( mostly all dead bacteria ) and the Ph was off". [Permalink](https://www.facebook.com/groups/1676427302597468/permalink/2371817133058478/).
 
+
+
+&#x200B;
+
+### ~~Newbery Medicine, Argentina~~:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT#newbery-medicine-argentina](http://HumanMicrobiome.info/FMT#newbery-medicine-argentina)
+
+**Newberry is closing down 4/18/2018.**
+
+http://newberymedicine.com/faqs/
+
+"*Healthy stool is mixed with saline solution and then ultra-filtered to extract everything except the microorganisms*." Via rectal route only. 
+
+I emailed them about their procedure & donor quality and they wouldn't provide info. 11/25/2017
+
+This interview has some info: https://web.archive.org/web/20161103183641/http://thepowerofpoop.com/interview-dr-silvio-najt/ - looks like they have a preference for fresh stool, which is good, but they said they're building a frozen bank. And not enough info about donor selection. 
+
+This guy is doing FMT at Newbery for Ulcerative Colitis: https://medium.com/@scottsundvor
+
+Mediocre improvements from 5 implants: https://robbwolf.com/2017/01/13/what-happened-when-i-got-a-fecal-transplant/
+
+FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/20180203231309/http://www.ibsgroup.org/forums/topic/344097-my-fmt-for-ibs-d-at-newbery-medicine/
 
 
 &#x200B;
