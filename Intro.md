@@ -347,6 +347,8 @@ Review, 2018: Gut microbiome and depression: what we know and what we need to kn
 
 Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depression https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00669/full
 
+Fecal microbiota transplantation in an elderly patient with mental depression (Feb 2019) https://www.cambridge.org/core/journals/international-psychogeriatrics/article/fecal-microbiota-transplantation-in-an-elderly-patient-with-mental-depression/F60C1C353A935643E2328A4858928DEC
+
 The gut microbiome regulates the increases in depressive-type behaviors and in inflammatory processes in the ventral hippocampus of stress vulnerable rats (Mar 2019) https://www.eurekalert.org/pub_releases/2019-05/chop-tgb050619.php
 
 The effect of fecal microbiota transplantation on psychiatric symptoms among patients with irritable bowel syndrome, functional diarrhea and functional constipation: An open-label observational study (2018): https://www.jad-journal.com/article/S0165-0327(18)30193-9/fulltext - FMT improves psych symptoms even when it doesn't change IBS symptoms. 
@@ -521,7 +523,7 @@ He Got Schizophrenia. He Got Cancer. And Then He Got Cured. (2018): https://www.
 
 Case study: Bartonella and sudden-onset adolescent schizophrenia (Mar 2019): https://www.eurekalert.org/pub_releases/2019-03/ncsu-csb031819.php - https://doi.org/10.1177/1179573519832014
 
-Case report: FMT success for curing bipolar (2019, Jane Dudley) https://mailchi.mp/d9cd395d592e/still-symptom-free-after-fmt-fecal-microbiota-transplant
+Case report: FMT success for curing bipolar (2019, Jane Dudley) https://mailchi.mp/d9cd395d592e/still-symptom-free-after-fmt-fecal-microbiota-transplant - A case report looking at the effects of faecal microbiota transplantation in a patient with bipolar disorder (Mar 2020) https://journals.sagepub.com/doi/10.1177/0004867420912834
 
 
 
