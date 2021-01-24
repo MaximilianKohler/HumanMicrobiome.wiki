@@ -403,6 +403,8 @@ Review, Mar 2016: Fecal Microbiota Transplantation: Current Applications, Effect
 
 Review, Mar 2017: Novel Indications for Fecal Microbial Transplantation: Update and Review of the Literature https://link.springer.com/article/10.1007%2Fs10620-017-4535-9
 
+Review, Jan 2021: Fecal Microbiota Transplantation: A New Therapeutic Attempt from the Gut to the Brain https://www.hindawi.com/journals/grp/2021/6699268/
+
 Guidelines: European consensus conference on faecal microbiota transplantation in clinical practice (2017): http://gut.bmj.com/content/66/4/569
 
 Guidelines: The use of faecal microbiota transplant as treatment for recurrent or refractory Clostridium difficile infection and other potential indications: joint British Society of Gastroenterology (BSG) and Healthcare Infection Society (HIS) guidelines (2018): http://dx.doi.org/10.1136/gutjnl-2018-316818
