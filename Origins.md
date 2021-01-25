@@ -79,6 +79,8 @@ Bifidobacteria isolated from **vaginal and gut** microbiomes are indistinguishab
 
 The influence of maternal **vaginal** flora on the intestinal colonization in newborns and 3-month-old infants (2018): https://doi.org/10.1080/14767058.2017.1319352 "Vaginal flora is a potent factor influencing the development of bacterial flora in the neonatal and infantile gut"
 
+Modeling transfer of vaginal microbiota from mother to infant in early life (Jan 2021, 665 mother–child dyads from the COPSAC cohort) https://elifesciences.org/articles/57051#s3
+
 
 
 ### Breast milk:
