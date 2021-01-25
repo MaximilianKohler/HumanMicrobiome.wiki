@@ -169,6 +169,8 @@ In short, diet changes the percentages of microbes already there, based on which
 
 Influence of early life exposure, host genetics and diet on the mouse gut microbiome and metabolome (2016): http://www.nature.com/articles/nmicrobiol2016221
 
+Long-term dietary intake from infancy to late adolescence is associated with gut microbiota composition in young adulthood (Jan 2021, n=128) https://academic.oup.com/ajcn/advance-article/doi/10.1093/ajcn/nqaa340/6104796
+
 Long-term dietary intervention reveals resilience of the gut microbiota despite changes in diet and weight (Mar 2020, n=49) https://academic.oup.com/ajcn/advance-article-abstract/doi/10.1093/ajcn/nqaa046/5809430
 
 Macronutrient differences impact western gut microbiome, but not Hadza gut microbiomes (Jeff Leach 2018): https://youtu.be/tjLW_DaQ9qI?t=2305
