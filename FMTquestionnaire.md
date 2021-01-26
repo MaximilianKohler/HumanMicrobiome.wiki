@@ -22,7 +22,7 @@ Keep in mind there are numerous highly accomplished athletes who wouldn't qualif
 
 The following is not exhaustive. If you think of something else please include it. If there is something you don't want to disclose then please state that, instead of being untruthful about it.
 
-For example, one person [contracted their donor's sweet tooth](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff), another person started having sleeping trouble after their FMT, others have [contracted obesity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438885) from their obese donors, others have reported hair loss or [hair regrowth](https://archive.fo/icIFa), another [contracted their donor's cramping issues, ear issues, some body odors, food intolerances, etc](https://docs.google.com/document/d/1cagQpzRCa7Uy8QZYV6NiywDhPELBlzHxUk1OWPR3kNM).. 
+For example, one person [contracted their donor's sweet tooth](http://www.theverge.com/2016/5/4/11581994/fmt-fecal-matter-transplant-josiah-zayner-microbiome-ibs-c-diff), another person started having sleeping trouble after their FMT, others have [contracted obesity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4438885) from their obese donors, others have reported hair loss or [hair regrowth](https://archive.vn/LGKvQ), another [contracted their donor's cramping issues, ear issues, some body odors, food intolerances, etc](https://docs.google.com/document/d/1cagQpzRCa7Uy8QZYV6NiywDhPELBlzHxUk1OWPR3kNM).. 
 
 Currently I believe kids are ideal donors for 3 reasons: 
 1) Dysbiosis increases with age, often including an onset at puberty. 
