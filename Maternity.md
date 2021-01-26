@@ -114,6 +114,8 @@ Maternal antimicrobial use at delivery has a stronger impact than mode of delive
 
 Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease. The risk was lowest for sulfonamides and highest for penicillin"
 
+Neonatal antibiotic exposure impairs child growth during the first six years of life by perturbing intestinal microbial colonization (Jan 2021, n=12,422) https://medicalxpress.com/news/2021-01-neonatal-antibiotic-growth-boys.html
+
 Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
 
 Implications of intrapartum azithromycin on neonatal microbiota. (2017): https://archive.is/4L6Tj "Infant gut microbiota differed significantly with intrapartum antibiotic prophylaxis exposure", "antibiotic-induced alteration of physiological gut microflora has been shown to last into adulthood".
