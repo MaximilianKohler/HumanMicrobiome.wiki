@@ -167,6 +167,8 @@ Gut microbiome populations are associated with structure-specific changes in whi
 
 &#x200B;
 
+Review, Jan 2021: Gut microbiota alteration and modulation in psychiatric disorders: Current evidence on fecal microbiota transplantation https://www.sciencedirect.com/science/article/abs/pii/S0278584621000178 
+
 Review, Jan 2021: Fecal Microbiota Transplantation: A New Therapeutic Attempt from the Gut to the Brain https://www.hindawi.com/journals/grp/2021/6699268/
 
 Systematic Review, Jun 2020: Effect of fecal microbiota transplant on symptoms of psychiatric disorders: a systematic review https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-020-02654-5 "There appears to be strong evidence for the treatment and transmission of psychiatric illnesses through FMT"
