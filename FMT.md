@@ -145,7 +145,7 @@ with [ice packs](https://archive.vn/cavkl) & [ziplock freezer bags](https://arch
 
 &#x200B;
 
-**Freezing** the stool for either shipping or storage is common. **Glycerol/Glycerin** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for some people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. The ratios used in that study were approximately 1.5 tablespoons maltodextrin to 1/2 cup saline. Which can be mixed in with 2.5 tablespoons of stool at about a 4:1 ratio: 4 parts MD+saline, 1 part stool. <br>
+**Freezing** the stool for either shipping or storage is common. **Glycerol/Glycerin** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for some people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. [The ratios](https://pubpeer.com/publications/FE143476E31C213841B77436797ACD) used in that study were approximately 2 tablespoons maltodextrin to 1/2 cup saline. Which can be mixed in with 2 tablespoons of stool at about a 4:1 ratio: 4 parts MD+saline, 1 part stool. <br>
 You could probably mix saline in with the stool, in the ziplock bag the stool was collected in, to create a thick milkshake-like consistency, then add maltodextrin till it's a doughy/firm consistency, which can then be encapsulated or frozen straight. 
 
 Using glycerol is a bit more simple since it's a thick liquid. You would just pour it in by itself, estimating about 15% glycerol to 85% stool. 
