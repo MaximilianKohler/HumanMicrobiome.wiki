@@ -110,7 +110,7 @@ Depicting the composition of gut microbiota in a population with varied ethnic o
 
 # Epigenetics:
 
-Review, 2013: Microbial Genes, Brain & Behaviour - Epigenetic Regulation of the Gut-Brain Axis:  https://www.researchgate.net/publication/259001830_Microbial_Genes_Brain_Behaviour_-_Epigenetic_Regulation_of_the_Gut-Brain_Axis "To date, there is rapidly increasing evidence for host-microbe interaction on virtually all levels of complexity, ranging from direct cell-to-cell communication to extensive systemic signalling, and involving various organs and organ systems, including the central nervous system. As such, the discovery that differential microbial composition is associated with alterations in behavior and cognition has significantly contributed to establish the microbiota-gut-brain axis as an extension of the well-accepted gut-brain axis concept"
+Review, 2013: Microbial genes, brain & behaviour – epigenetic regulation of the gut–brain axis: https://onlinelibrary.wiley.com/doi/full/10.1111/gbb.12109 "To date, there is rapidly increasing evidence for host-microbe interaction on virtually all levels of complexity, ranging from direct cell-to-cell communication to extensive systemic signalling, and involving various organs and organ systems, including the central nervous system. As such, the discovery that differential microbial composition is associated with alterations in behavior and cognition has significantly contributed to establish the microbiota-gut-brain axis as an extension of the well-accepted gut-brain axis concept"
 
 Review, 2017: Host–microbiota interactions: epigenomic regulation https://www.sciencedirect.com/science/article/pii/S0952791516301558
 
