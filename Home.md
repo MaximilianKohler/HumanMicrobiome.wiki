@@ -171,6 +171,8 @@ Influence of early life exposure, host genetics and diet on the mouse gut microb
 
 Long-term dietary intake from infancy to late adolescence is associated with gut microbiota composition in young adulthood (Jan 2021, n=128) https://academic.oup.com/ajcn/advance-article/doi/10.1093/ajcn/nqaa340/6104796
 
+Study finds childhood diet has lifelong impact (Jan 2021, mice) https://www.eurekalert.org/pub_releases/2021-02/uoc--sfc020221.php
+
 Long-term dietary intervention reveals resilience of the gut microbiota despite changes in diet and weight (Mar 2020, n=49) https://academic.oup.com/ajcn/advance-article-abstract/doi/10.1093/ajcn/nqaa046/5809430
 
 Macronutrient differences impact western gut microbiome, but not Hadza gut microbiomes (Jeff Leach 2018): https://youtu.be/tjLW_DaQ9qI?t=2305
