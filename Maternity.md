@@ -319,6 +319,8 @@ Diet plays important role in determining vaginal microbiome [[1](http://journal.
 
 Solid foods take over shaping the gut after 9 months [[1](http://www.medicalnewstoday.com/articles/306313.php)], and early childhood diet influences food allergy risk [[1](http://www.nejm.org/doi/full/10.1056/NEJMoa1414850)].
 
+Study finds childhood diet has lifelong impact (Jan 2021, mice) https://www.eurekalert.org/pub_releases/2021-02/uoc--sfc020221.php
+
 Critical Windows for the Programming Effects of Early-Life Nutrition on Skeletal Muscle Mass (2018): https://www.karger.com/Article/FullText/486490
 
 Stunting is a largely irreversible outcome of inadequate nutrition (maternal and infant/child) and repeated bouts of infection during the first 1000 days of a child’s life. Stunting has long term effects on individuals and societies, including: diminished cognitive and physical development, reduced productive capacity and poor health, and an increased risk of degenerative diseases such as diabetes. http://www.who.int/nutrition/topics/globaltargets_stunting_policybrief.pdf - http://www.who.int/nutrition/healthygrowthproj_stunted_videos/en/ 
