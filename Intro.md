@@ -207,7 +207,7 @@ Review, 2011: The microbiome-gut-brain axis: from bowel to behavior: http://onli
 
 "In conclusion, we demonstrate a molecular basis for how the host microbiome is crucial for a normal behavioural response during social interaction. Our data further suggest that social behaviour is correlated with the gene-expression response in the amygdala, established during neurodevelopment as a result of host-microbe interactions." (2018) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5995540/ 
 
-A new pathway for the gut microbiota to modulate the brain: activation of pattern-recognition receptors by microbial products (peptidoglycan-sensing molecule Pglyrp2) (2017): http://www.nature.com/mp/journal/vaop/ncurrent/full/mp2016182a.html
+A new pathway for the gut microbiota to modulate the brain: activation of pattern-recognition receptors by microbial products (peptidoglycan-sensing molecule Pglyrp2) (2017): https://www.nature.com/articles/mp2016210
 
 Microbiota and host determinants of behavioural phenotype in maternally separated mice: http://www.nature.com/ncomms/2015/150728/ncomms8735/full/ncomms8735.html - "MS-induced changes in host physiology lead to intestinal dysbiosis"
 
@@ -355,7 +355,7 @@ The gut microbiome regulates the increases in depressive-type behaviors and in i
 
 The effect of fecal microbiota transplantation on psychiatric symptoms among patients with irritable bowel syndrome, functional diarrhea and functional constipation: An open-label observational study (2018): https://www.jad-journal.com/article/S0165-0327(18)30193-9/fulltext - FMT improves psych symptoms even when it doesn't change IBS symptoms. 
 
-FMT transfer of depression-like behavior; this study demonstrates that dysbiosis of the gut microbiome may have a causal role in the development of depressive-like behaviors (2016): http://www.nature.com/mp/journal/vaop/ncurrent/full/mp201644a.html
+FMT transfer of depression-like behavior; this study demonstrates that dysbiosis of the gut microbiome may have a causal role in the development of depressive-like behaviors (2016): https://www.nature.com/articles/mp201644
 
 The neuroactive potential of the human gut microbiota in quality of life and depression (2019): https://www.nature.com/articles/s41564-018-0337-x "Our results provide population-scale evidence for microbiome links to mental health, while emphasizing confounder importance"
 
@@ -1206,9 +1206,9 @@ Review, 2017: Role of Gut Microbiota in Rheumatoid Arthritis. "In summary, Prevo
 
 Review, 2017: Role of Gut Microbiota in Rheumatoid Arthritis: http://www.mdpi.com/2077-0383/6/6/60 
 
-Review, 2016: The metabolic role of the gut microbiota in health and rheumatic disease: mechanisms and interventions: http://www.nature.com/nrrheum/journal/vaop/ncurrent/full/nrrheum.2016.68.html 
+Review, 2016: The metabolic role of the gut microbiota in health and rheumatic disease: mechanisms and interventions: https://www.nature.com/articles/nrrheum.2016.68
 
-Review, 2016: How the microbiota shapes rheumatic diseases: http://www.nature.com/nrrheum/journal/vaop/ncurrent/full/nrrheum.2016.85.html
+Review, 2016: How the microbiota shapes rheumatic diseases: https://www.nature.com/articles/nrrheum.2016.85
 
 Review, 2016: Microbiota and Arthritis: Correlations or Cause? https://www.ncbi.nlm.nih.gov/pubmed/26814405 - http://www.medscape.com/viewarticle/858691_1 - http://www.medscape.com/viewarticle/858691_3 
 
@@ -1538,7 +1538,7 @@ Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springe
 
 In addition to secreting neuropeptides, enteroendocrine cells rapidly convey information about nutrients in the gut by releasing neurotransmitters (glutamate) to excite vagal and spinal sensory neurons. (2018): https://doi.org/10.1126/science.aau9973 "The finding that gut enteroendocrine cells form glutamatergic synapses identifies a first relay in the neural circuit through which the brain detects gastrointestinal contents, such as nutrients and microbes, to control satiety, metabolism, and digestion."
 
-Influence the activation of peripheral immune cells, which regulate responses to neuroinflammation, brain injury, autoimmunity and neurogenesis: http://www.nature.com/neuro/journal/vaop/ncurrent/full/nn.4476.html 
+Influence the activation of peripheral immune cells, which regulate responses to neuroinflammation, brain injury, autoimmunity and neurogenesis: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6960010/
 
 Amyloid produced by commensal bacteria may cause changes in protein folding and neuroinflammation in the central nervous system through the autonomic nervous system (particularly the vagus nerve), the trigeminal nerve in the mouth and nasopharynx, and the gut (including mouth, esophagus, stomach and intestines), as well as via the olfactory receptors in the roof of the nose. https://www.sciencedaily.com/releases/2017/12/171222090323.htm
 
@@ -1596,7 +1596,7 @@ More virus-host genome interactions: https://doi.org/10.1101/142604
 
 Bacterium orchestrates gastric epithelial stem cells and gland homeostasis: https://medicalxpress.com/news/2017-08-stem-cells-link-bacteria-cancer.html 
 
-Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.se/http://www.nature.com/nrmicro/journal/vaop/ncurrent/full/nrmicro.2017.112.html
+Maintain oxygen balance & homeostasis in the gut via peroxisome proliferator-activated receptor-γ (PPARγ) : https://sci-hub.se/10.1038/nrmicro.2017.112
 
 Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria: https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
 
