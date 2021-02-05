@@ -553,6 +553,8 @@ FMT success may depend on changing bile acid metabolism: http://HumanMicrobiome.
 
 Gut fungal composition of both donors and recipients: http://humanmicrobiome.info/Candida#FMT
 
+"the host’s inflammatory immune status can limit the efficacy of microbiota-based therapeutics to treat C. difficile infection" (Feb 2021, mice) https://www.nature.com/articles/s41467-020-20793-x
+
 
 &#x200B;
 
