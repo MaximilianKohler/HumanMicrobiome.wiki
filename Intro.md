@@ -1632,6 +1632,8 @@ Review, 2018: Antibiotics and autoimmune and allergy diseases: Causative factor 
 
 Review, 2017: Antibiotic use and microbiome function: http://www.sciencedirect.com/science/article/pii/S0006295216302866
 
+
+
 Some of the changes caused by antibiotics are transient and can be reversed at the end of the treatment, while others seem irreversible. Most importantly, it has been observed that gut bacteria present a lower capacity to produce proteins, as well as display deficiencies in key activities, during and after the antibiotic treatment. For instance, antibiotics decrease the ability to absorb iron, to digest certain foods and to produce essential molecules. Previously it was assumed that short-term antibiotic treatment would alter gut microbe composition only for a short time, however, this is not the case. Even a relatively short course of antibiotics can lead to alteration in gut microbiota, which in turn can lead to severe consequences such as inflammation, immune dysregulation, allergies, infections, cardiovascular diseases, diabetes, metabolic issues, GI disease such as Crohn’s, IBD, yeast overgrowth, chronic constipation and diarrhea (2018) https://www.frontiersin.org/articles/10.3389/fncel.2018.00256/full#h4
 
 The long-term consequences of antibiotic therapy: Role of colonic short-chain fatty acids (SCFA) system and intestinal barrier integrity (Aug 2019, rats, ceftriaxone) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220642 "first report on the role of the SCFA system in the long lasting side effects of antibiotic treatment and its implication in IBD development"
@@ -1671,6 +1673,8 @@ Infant antibiotic use linked to adult diseases (2015): https://www.sciencedaily.
 Incomplete recovery and individualized responses of the human distal gut microbiota to repeated antibiotic (ciprofloxacin) perturbation (2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3063582/
 
 Antibiotics that kill gut bacteria also stop growth of new brain cells: https://www.sciencedaily.com/releases/2016/05/160519130105.htm
+
+Long-term antibiotic use during early life and risks to mental traits: an observational study and gene–environment-wide interaction study in UK Biobank cohort (Aug 2020, n=158,444) https://www.nature.com/articles/s41386-020-00798-2
 
 Antibiotics impair murine hematopoiesis by depleting intestinal microbiota (2016): https://doi.org/10.1182/blood-2016-03-708594
 
