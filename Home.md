@@ -67,7 +67,7 @@ Alcohol: Generally [[1](https://archive.fo/HYl91#selection-303.63-303.64)]. Chro
 
 Antibiotics (see abx section below).
 
-Artificial sweeteners [[1](http://www.nature.com/nature/journal/v514/n7521/full/nature13793.html)][[2](https://www.eurekalert.org/pub_releases/2016-11/mgh-amp112216.php)][[3](https://www.scientificamerican.com/article/artificial-sweeteners-may-change-our-gut-bacteria-in-dangerous-ways/)]. 
+Artificial sweeteners [[1](https://www.nature.com/articles/nature13793)][[2](https://www.eurekalert.org/pub_releases/2016-11/mgh-amp112216.php)][[3](https://www.scientificamerican.com/article/artificial-sweeteners-may-change-our-gut-bacteria-in-dangerous-ways/)]. 
 
 Cadmium [[1](https://www.sciencedirect.com/science/article/pii/S0269749117346997)]. 
 
@@ -95,7 +95,7 @@ Pesticides: Organophosphates [[1](https://archive.fo/zldaP#selection-793.0-793.1
 
 Plastic: Polystyrene microplastics [[1](https://doi.org/10.1016/j.scitotenv.2018.03.051)][[2](https://doi.org/10.1016/j.scitotenv.2018.08.353)]. BPA [[1](http://msystems.asm.org/content/2/5/e00093-17)][[2](http://journals.sagepub.com/doi/abs/10.1177/1535370218782139)][[3](https://medicalxpress.com/news/2018-07-bpa-factor-inflammatory-bowel-disease.html)]. 
 
-Poor diet (which compounds over generations) [[1](http://www.cell.com/cell-metabolism/abstract/S1550-4131%2814%2900311-8)][[2](http://www.ncbi.nlm.nih.gov/pubmed/24939238)][[3](http://www.nature.com/nature/journal/vaap/ncurrent/full/nature20796.html)]. 
+Poor diet (which compounds over generations) [[1](http://www.cell.com/cell-metabolism/abstract/S1550-4131%2814%2900311-8)][[2](http://www.ncbi.nlm.nih.gov/pubmed/24939238)][[3](https://www.nature.com/articles/nature20796)]. 
 
 Stress [[1](https://www.medicalnewstoday.com/articles/319780.php)]. 
 
@@ -332,7 +332,7 @@ Current limitations and unknowns are extreme. There are a plethora of microbes w
 
 This recent study for example, showing one bacterial strain inducing liver damage (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262 - That kind of thing is absolutely not tested for with either conventional, or 16s commercial testing. 
 
-Till mid 2016 they were only able to culture an estimated 1% of gut microbes: https://archive.is/JnStd – http://www.nature.com/nature/journal/v533/n7604/full/nature17645.html 
+Till mid 2016 they were only able to culture an estimated 1% of gut microbes: https://archive.is/JnStd – https://www.nature.com/articles/nature17645 
 
 Only 35 to 65% of molecular species detected by sequencing have representative strains in culture (Apr 2017): http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1320468 
 
