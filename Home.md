@@ -217,7 +217,7 @@ Western diet regulates immune status and the response to LPS-driven sepsis indep
 
 Fiber intake is associated with gut microbial diversity, and gut microbial diversity is generally good. So a variety of whole, fibrous foods from legumes, fruits, and vegetables (including root veg) is generally recommended[[1](https://jissn.biomedcentral.com/articles/10.1186/s12970-016-0155-6)][[2](http://www.sciencedirect.com/science/article/pii/S193152441630264X)][[3](http://www.sciencedirect.com/science/article/pii/S0924224416305283)][[4](http://onlinelibrary.wiley.com/doi/10.1111/apt.13248/abstract)][[5](http://www.tandfonline.com/doi/full/10.1080/19490976.2016.1270809)][[6](https://www.ncbi.nlm.nih.gov/pubmed/28219317)]. **However**, since fiber feeds a broad range of microbes it can feed problematic ones as well. Thus "person to person variation" reigns supreme. One study showed that **removing fiber** from the diet improved all constipation symptoms and **increased BM frequency**[[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3435786/)]! 
 
-**Iron** [may be feeding pathogens in some people](https://archive.fo/9Tjco). Experiment with removing iron rich foods/supplements from your diet. 
+**Iron** may be feeding pathogens in some people [[1](https://archive.fo/9Tjco)][[2](https://www.tandfonline.com/doi/full/10.1080/19490976.2021.1874855)]. Experiment with removing iron rich foods/supplements from your diet. 
 
 See also http://HumanMicrobiome.info/Prebiotics and "obesity & diet" section of the intro page: http://HumanMicrobiome.wiki/Intro#obesity--diet
 
