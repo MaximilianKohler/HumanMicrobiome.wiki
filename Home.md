@@ -278,7 +278,7 @@ Review, 2016: Gut microbiota role in dietary protein metabolism and health-relat
 
 [Rat study] Nitrogen availability (protein intake) is a main factor in shaping the gut microbiome & health [[1](https://archive.fo/4Chhf)]. Low protein, high carb diet associated with beneficial health markers: [[1](https://archive.is/xrC0v),[2](https://archive.is/YI4zg)]
 
-Low protein diet is recommended based on the evidence that excessive protein intake adversely affect health [[1](https://www.ncbi.nlm.nih.gov/pubmed/28215168)][[2](http://www.mdpi.com/2072-6643/10/3/337/htm)][[3](https://www.mdpi.com/2072-6643/11/3/514)].
+Low protein diet is recommended based on the evidence that excessive protein intake adversely affect health [[1](https://www.ncbi.nlm.nih.gov/pubmed/28215168)][[2](http://www.mdpi.com/2072-6643/10/3/337/htm)][[3](https://www.mdpi.com/2072-6643/11/3/514)][[4](https://onlinelibrary.wiley.com/doi/10.1002/mnfr.202000851)].
 
 Worse inflammatory profile in omnivores than in vegetarians associates with the gut microbiota composition: https://dmsjournal.biomedcentral.com/articles/10.1186/s13098-017-0261-x
 
