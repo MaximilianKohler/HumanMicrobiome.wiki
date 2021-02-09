@@ -381,7 +381,9 @@ Current (2018) commercial testing (16s) has **very** limited value. Here's a [gr
 
 A major factor is also that most testing is only for bacteria, but it's looking like phages might be more important. There's also fungi and archaea. 
 
-Commercial tests are currently using 16s sequencing, which is mostly only accurate to the genus level. Data at this level is not especially useful [[1](https://archive.is/O39RL)][[2](https://archive.is/Np2Im)][[3](https://archive.is/mrkdX)][[4](https://archive.is/j3g8d)][[5](http://www.biorxiv.org/content/early/2017/08/15/176677)][[6](https://www.nature.com/articles/nm.4517)]. 
+Comparison between 16S rRNA and shotgun sequencing (Jan 2021) https://www.nature.com/articles/s41598-021-82726-y  
+
+Most commercial tests are currently using 16s sequencing, which is mostly only accurate to the genus level. Data at this level is not especially useful [[1](https://archive.is/O39RL)][[2](https://archive.is/Np2Im)][[3](https://archive.is/mrkdX)][[4](https://archive.is/j3g8d)][[5](http://www.biorxiv.org/content/early/2017/08/15/176677)][[6](https://www.nature.com/articles/nm.4517)]. But even when using shotgun sequencing, you get more details but the usefulness of those details is still limited and mostly not actionable. 
 
 Here are a few articles questioning the accuracy of these tests: [[1](https://mrheisenbug.wordpress.com/2014/04/24/dear-american-gut-ubiome-you-have-some-explaining-to-do)][[2](https://www.sciencenews.org/article/big-data-studies-come-replication-challenges )][[3](https://www.sciencenews.org/blog/gory-details/here%E2%80%99s-poop-getting-your-gut-microbiome-analyzed)]
 
