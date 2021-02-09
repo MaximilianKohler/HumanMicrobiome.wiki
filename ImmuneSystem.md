@@ -2,6 +2,7 @@ _Short link to this page: http://HumanMicrobiome.info/ImmuneSystem_
 
 ---
 
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#General]]
 * [[Impact of immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-immune-system]]
 * [[Impact of gut microbiome on immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-gut-microbiome-on-immune-system]]
 * [[Vaccines|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#Vaccines]]
@@ -9,6 +10,10 @@ _Short link to this page: http://HumanMicrobiome.info/ImmuneSystem_
   * [[Impact of vaccines on the microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/ImmuneSystem#impact-of-vaccines-on-the-microbiome]]
 
 &#x200B;
+
+# General:
+
+IL-17 controls central nervous system autoimmunity through the intestinal microbiome (Feb 2021) https://immunology.sciencemag.org/content/6/56/eaaz6563.long
 
 Crosstalk between cells allows Listeria bacteria to hijack immune system https://news.yale.edu/2019/06/26/crosstalk-between-cells-allows-listeria-bacteria-hijack-immune-system. IL-10-Dependent Crosstalk between Murine Marginal Zone B Cells, Macrophages, and CD8α+ Dendritic Cells Promotes Listeria monocytogenes Infection (June 2019, mice).
 
