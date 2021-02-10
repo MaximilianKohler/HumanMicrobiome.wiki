@@ -672,6 +672,8 @@ OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, nas
 
 This [9 person FMT trial that used a nasal tube & tested for SIBO, reported no severe adverse events](http://www.jnmjournal.org/journal/view.html?doi=10.5056/jnm16074). 
 
+Feb 2021 study showing FMT via capsules can treat SIBO: https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-021-01630-x
+
 In ASU's 2017 FMT Autism study they used the oral route *(filtered out most of the large particles so no taste, and then mixed it in with liquids that the patients drank)* in some patients and rectal in others and found no differences. 
 
 This case seems to prove SIBO is a donor problem rather than a "quick release capsule" problem: https://archive.is/ixi6Y - recipient develops SIBO from colon-only FMT.
