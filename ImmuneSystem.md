@@ -13,6 +13,8 @@ _Short link to this page: http://HumanMicrobiome.info/ImmuneSystem_
 
 # General:
 
+Review, Feb 2021: Diversity and dynamism of IgA−microbiota interactions https://www.nature.com/articles/s41577-021-00506-1
+
 IL-17 controls central nervous system autoimmunity through the intestinal microbiome (Feb 2021) https://immunology.sciencemag.org/content/6/56/eaaz6563.long
 
 Crosstalk between cells allows Listeria bacteria to hijack immune system https://news.yale.edu/2019/06/26/crosstalk-between-cells-allows-listeria-bacteria-hijack-immune-system. IL-10-Dependent Crosstalk between Murine Marginal Zone B Cells, Macrophages, and CD8α+ Dendritic Cells Promotes Listeria monocytogenes Infection (June 2019, mice).
