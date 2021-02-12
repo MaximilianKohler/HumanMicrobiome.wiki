@@ -1388,6 +1388,8 @@ Review, Aug 2019: An Updated Conceptual Model on the Pathogenesis of Bacterial V
 
 Review, June 2019: The vaginal microbiota, HPV and cervical dysplasia: a systematic review and network meta-analysis. https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15854 "Vaginal microbiota dominated by non-Lactobacilli species or Lactobacillus iners were associated with 3-5 times higher odds of any prevalent HPV and 2-3 times higher for high risk HPV and dysplasia/cervical cancer compared to Lactobacillus crispatus"
 
+Lactic acid-containing products for bacterial vaginosis and their impact on the vaginal microbiota: A systematic review (Feb 2021) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246953 "lack of high-quality evidence to support the use of lactic acid-containing products for BV cure or vaginal microbiota modulation"
+
 
 
 
