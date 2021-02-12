@@ -83,6 +83,8 @@ Review, 2018: An insight into the intestinal web of mucosal immunity, microbiota
 
 Review, 2017: Human Virome https://www.sciencedirect.com/science/article/pii/S0188440918300262 "the findings so far indicate that the regulation of the immune response by viruses and other members of the microbiome can affect the outcome of infections" 
 
+Human gut mycobiota tune immunity via CARD9-dependent induction of anti-fungal IgG antibodies (Feb 2021) https://www.cell.com/cell/fulltext/S0092-8674(21)00059-3
+
 Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to **Cholera** Infection. Colonization resistance is mediated through the **bile salt hydrolase** enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
 
 The gut microbiota is associated with immune cell dynamics in humans (Nov 2020) https://www.nature.com/articles/s41586-020-2971-8 "revealing a considerable influence of the gut microbiota—together and over time—on systemic immune cell dynamics. Our analysis establishes and quantifies the link between the gut microbiota and the human immune system, with implications for microbiota-driven modulation of immunity"
