@@ -48,6 +48,8 @@ Immunology: Mum’s microbes boost baby’s immunity [[1](http://www.nature.com/
 
 The maternal microbiome modulates fetal neurodevelopment in mice ([Sep 2020](https://www.nature.com/articles/s41586-020-2745-3)). 
 
+Microbiota control of maternal behavior regulates early postnatal growth of offspring (Jan 2021, mice) https://advances.sciencemag.org/content/7/5/eabe6563
+
 Early-life exercise may promote lasting brain and metabolic health through gut bacterial metabolites[[1](http://www.nature.com/icb/journal/v94/n2/abs/icb2015113a.html)][[2](http://www.genengnews.com/gen-news-highlights/gut-microbiome-influenced-by-early-life-exercise/81252160)].
 
 Gestational age, mode of birth and breastmilk feeding all influence acute early childhood gastroenteritis: a record-linkage cohort study [[1](http://link.springer.com/article/10.1186/s12887-016-0591-0)]. 
