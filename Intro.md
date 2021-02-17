@@ -155,6 +155,8 @@ The intestinal microbiota affect central levels of brain-derived neurotropic fac
 
 The adoptive transfer of behavioral phenotype via the intestinal microbiota: experimental evidence and clinical implications (2013): https://doi.org/10.1016/j.mib.2013.06.004 "raising the possibility of using FMT for disorders of the central nervous system, and prompting caution in the selection of FMT donors"
 
+Fecal Microbiota Transplantation Is a Promising Method to Restore Gut Microbiota Dysbiosis and Relieve Neurological Deficits after Traumatic Brain Injury (Feb 2021, rats) https://www.hindawi.com/journals/omcl/2021/5816837/ "FMT can [..] relieve neurological deficits possibly through the TMA-TMAO-MsrA signaling pathway after TBI"
+
 Correlation between gut microbiota and personality in adults: A cross-sectional study (2017): https://www.sciencedirect.com/science/article/pii/S0889159117305536
 
 Associations among diet, the gastrointestinal microbiota, and negative emotional states in adults (2019): https://www.tandfonline.com/doi/abs/10.1080/1028415X.2019.1582578 "results suggest GI microbes are related to mood in adults without diagnosed mood disorders and that these relationships differ by sex and are influenced by dietary fiber intake"
