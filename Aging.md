@@ -103,6 +103,8 @@ Age-Associated Microbial Dysbiosis Promotes Intestinal Permeability, Systemic In
 
 ## Microbial signatures:
 
+Gut microbiome pattern reflects healthy ageing and predicts survival in humans (Feb 2021, n>9000) https://www.nature.com/articles/s42255-021-00348-0
+
 Comparative analysis of the gut microbiota in centenarians and young adults shows a common signature across genotypically non-related populations (Feb 2019): https://www.sciencedirect.com/science/article/pii/S0047637418302057 "Akkermansia, Alistipes, and Ruminococcoaceae D16 as signature taxa of longevity"
 
 Age-Associated Changes in Gut Microbiota and Dietary Components Related with the Immune System in Adulthood and Old Age: A Cross-Sectional Study (July 2019) https://www.mdpi.com/2072-6643/11/8/1765/htm
