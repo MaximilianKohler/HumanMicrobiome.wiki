@@ -1216,6 +1216,8 @@ Review, 2016: How the microbiota shapes rheumatic diseases: https://www.nature.c
 
 Review, 2016: Microbiota and Arthritis: Correlations or Cause? https://www.ncbi.nlm.nih.gov/pubmed/26814405 - http://www.medscape.com/viewarticle/858691_1 - http://www.medscape.com/viewarticle/858691_3 
 
+Fecal microbiota transplantation for rheumatoid arthritis: A case report (Dec 2020) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869316/ "As far as we know, this is the first reported case that used FMT to treat RA successfully"
+
 The Microbiome in Pediatric Rheumatic Diseases (2016): http://www.the-rheumatologist.org/article/microbiome-pediatric-rheumatic-diseases/ 
 
 A single bacterium restores the microbiome dysbiosis to protect bones from destruction in a rat model of rheumatoid arthritis (July 2019). L. casei (ATCC334). https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0719-1
