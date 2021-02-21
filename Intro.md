@@ -1023,20 +1023,22 @@ Review, 2018: Gut microbiota in diabetes and HIV: Inflammation is the link https
 
 Review, 2016: Microbiome alterations in HIV infection a review: http://onlinelibrary.wiley.com/doi/10.1111/cmi.12588/abstract 
 
+Fecal microbiota transplantation in HIV: A pilot placebo-controlled study (Feb 2021, n=30) https://archive.vn/SScWt capsules (OpenBiome) or placebo for 8 weeks.
+
 Gut microbiota from high-risk men who have sex with men drive immune activation in gnotobiotic mice and in vitro HIV infection (April 2019): 
 https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1007611 "findings support a role for the gut microbiome in HIV transmission in MSM, and rationale for investigating the gut MB as a risk factor for HIV transmission"
 
 Fecal Microbiota Composition Drives Immune Activation in HIV-infected Individuals (2018): https://www.ebiomedicine.com/article/S2352-3964(18)30111-7/pdf
 
-Bacteria in our gut affects HIV—is there a solution? http://betablog.org/9074-2/ 
+Bacteria in our gut affects HIV—is there a solution? (2016) https://web.archive.org/web/20170430095421/http://betablog.org/9074-2/ 
 
-How Gut Microbiota Impacts HIV Disease. A new understanding of the role gut microbiota plays in HIV disease is beginning to emerge, suggesting potential new strategies to manage the infection: http://www.scientificamerican.com/article/how-gut-microbiota-impacts-hiv-disease/ 
+How Gut Microbiota Impacts HIV Disease. A new understanding of the role gut microbiota plays in HIV disease is beginning to emerge, suggesting potential new strategies to manage the infection (2016): http://www.scientificamerican.com/article/how-gut-microbiota-impacts-hiv-disease/ 
 
-Gut Bacteria Metabolism Impacts Immune Recovery in HIV-infected Individuals: http://www.sciencedirect.com/science/article/pii/S2352396416301761 
+Gut Bacteria Metabolism Impacts Immune Recovery in HIV-infected Individuals (2016, n=37): http://www.sciencedirect.com/science/article/pii/S2352396416301761 
 
-Understanding the Gut Microbiome and HIV: http://www.vaxreport.org/vax-april-2016/896-understanding-the-gut-microbiome-and-hiv 
+Understanding the Gut Microbiome and HIV (2016): http://www.vaxreport.org/vax-april-2016/896-understanding-the-gut-microbiome-and-hiv 
 
-Gut microbiota associated with HIV infection is significantly enriched in bacteria tolerant to oxygen: http://bmjopengastro.bmj.com/content/3/1/e000080
+Gut microbiota associated with HIV infection is significantly enriched in bacteria tolerant to oxygen (2016): http://bmjopengastro.bmj.com/content/3/1/e000080
 
 Low nadir CD4+ T-cell counts predict gut dysbiosis in HIV-1 infection (2018): https://doi.org/10.1038/s41385-018-0083-7 "low nadir CD4+ T-cell counts, rather than HIV-1 serostatus per se, predict the presence of gut dysbiosis in HIV-1 infected subjects. Such dysbiosis does not display obvious HIV-specific features; instead, it shares many similarities with other diseases featuring gut inflammation" 
 
