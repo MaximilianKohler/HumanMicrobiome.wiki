@@ -913,7 +913,7 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://Hu
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#fmt-solution-llc-mexico](http://HumanMicrobiome.info/FMT#fmt-solution-llc-mexico)
 
-http://fmtsolution.com/
+http://fmtsolution.com. Now also https://novelbiome.com. 
 
 [Jason Klop](https://archive.fo/QmJmC) (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) was said to be involved at some level previously. 
 
@@ -928,6 +928,8 @@ People have reported that he promised to provide them donor quality information 
 Jan 2020 CBC article: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-1.5420048
 
 Follow up article stating the B.C. Naturopathic Association (BCNA) voted to suspend Klop's membership https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-college-response-1.5425909
+
+In late 2020 Jason Klop started up another similar website: https://novelbiome.com
 
 
 
