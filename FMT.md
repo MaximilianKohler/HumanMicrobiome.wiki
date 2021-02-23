@@ -361,6 +361,12 @@ Distilled/filtered water or saline is added, mix gently (so as not to oxygenate 
 
 Use lube. 
 
+I use the knee-chest position in the shower:
+
+[[ https://upload.wikimedia.org/wikipedia/commons/6/60/Diseases_of_the_kidneys%2C_ureters_and_bladder%2C_with_special_reference_to_the_diseases_of_women_%281922%29_%2814763493624%29.jpg | height = 300px ]]
+
+One hand to hold the bag under me, and the other using the turkey baster. Then shower and get into position:
+
 Look at an image of the colon:
 
 ![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/300px-Blausen_0603_LargeIntestine_Anatomy.png) 
