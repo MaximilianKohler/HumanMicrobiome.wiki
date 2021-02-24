@@ -1392,6 +1392,8 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Vagina](http://HumanMi
 
 Summary post for /r/Healthyhooha (2020): https://archive.vn/wip/IRyFP
 
+Review, Feb 2021: Lactic acid-containing products for bacterial vaginosis and their impact on the vaginal microbiota: A systematic review https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246953 "There is a lack of high-quality evidence to support the use of lactic acid-containing products for BV cure or vaginal microbiota modulation"
+
 Review, Aug 2019: An Updated Conceptual Model on the Pathogenesis of Bacterial Vaginosis https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiz342/5542783 "It may be that healthy women are colonized by nonpathogenic Gardnerella species, whereas virulent strains are involved in BV development. As well as roles of Prevotella bivia and Atopobium vaginae"
 
 Review, June 2019: The vaginal microbiota, HPV and cervical dysplasia: a systematic review and network meta-analysis. https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.15854 "Vaginal microbiota dominated by non-Lactobacilli species or Lactobacillus iners were associated with 3-5 times higher odds of any prevalent HPV and 2-3 times higher for high risk HPV and dysplasia/cervical cancer compared to Lactobacillus crispatus"
