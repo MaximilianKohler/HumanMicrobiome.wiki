@@ -94,6 +94,8 @@ Breast Microbiome Changes May Alter Breast Cancer Risks: http://www.genengnews.c
 
 Vaginal dysbiosis, and the risk of human papillomavirus and cervical cancer: systematic review and meta-analysis (Dec 2018). "This study supports a causal link between vaginal dysbiosis and cervical cancer" https://archive.fo/Ztvup
 
+Gut microbiome diversity is an independent predictor of survival in cervical cancer patients receiving chemoradiation (Feb 2021) https://www.nature.com/articles/s42003-021-01741-x
+
 Relationship between the Cervical Microbiome, HIV Status, and Precancerous Lesions (Feb 2019): https://mbio.asm.org/content/10/1/e02785-18 "leads us to propose that Mycoplasma contributes to a cervical microbiome status that promotes HPV-related cervical lesions"
 
 
