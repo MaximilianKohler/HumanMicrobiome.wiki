@@ -402,6 +402,8 @@ Review, 2018: The Gut Microbiome and Multiple Sclerosis - "We propose considerin
 
 Review, 2017: Gut microbiome in multiple sclerosis: The players involved and the roles they play https://doi.org/10.1080/19490976.2017.1349041
 
+Inflammatory molecules can trigger multiple sclerosis by regulating the gut microbiota (Feb 2021, mice) https://microbiomepost.com/inflammatory-molecules-can-trigger-multiple-sclerosis-by-regulating-the-gut-microbiota/ IL-17 controls central nervous system autoimmunity through the intestinal microbiome. 
+
 A new study reports T cells are activated in the intestines and migrate to the brain, causing an inflammatory cascade that may lead to multiple sclerosis. Researchers say the gut microbiome may play a more significant role in the development and progression of MS than previously believed. (Oct 2018) https://neurosciencenews.com/multiple-sclerosis-gut-flora-10003/
 
 Researchers at the University of Toronto and UC San Francisco have discovered that the intestine is the source of immune cells that reduce brain inflammation in people with multiple sclerosis (MS) https://www.ucsf.edu/news/2018/12/412941/gut-immune-cells-cut-inflammation-multiple-sclerosis. Recirculating Intestinal IgA-Producing Cells Regulate Neuroinflammation via IL-10 (2019): https://doi.org/10.1016/j.cell.2018.11.035
@@ -422,7 +424,7 @@ Gut microbiota from multiple sclerosis patients enables spontaneous autoimmune e
 
 Human gut microbe may lead to treatment for multiple sclerosis. Research team tested gut microbial samples from patients on a mouse model of MS. Of three bacterial strains, they discovered that one microbe, Prevotella histicola, effectively suppressed immune disease in the preclinical model of MS. (2017) https://www.eurekalert.org/pub_releases/2017-08/mc-hgm080417.php
 
-High frequency of intestinal TH17 cells correlates with microbiota alterations and disease activity in multiple sclerosis. Our data demonstrate that brain autoimmunity is associated with specific microbiota modifications and excessive TH17 cell expansion in the human intestine. http://advances.sciencemag.org/content/3/7/e1700492
+High frequency of intestinal TH17 cells correlates with microbiota alterations and disease activity in multiple sclerosis. Our data demonstrate that brain autoimmunity is associated with specific microbiota modifications and excessive TH17 cell expansion in the human intestine. (2017) http://advances.sciencemag.org/content/3/7/e1700492
 
 Hidden herpes virus may play key role in MS, other brain disorders. The ubiquitous human herpesvirus 6 may play a critical role in impeding the brain's ability to repair itself in diseases like multiple sclerosis. (2017) https://www.sciencedaily.com/releases/2017/07/170710122959.htm
 
