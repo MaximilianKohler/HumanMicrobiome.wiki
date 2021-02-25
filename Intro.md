@@ -52,6 +52,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
   * [[Kidney|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney]]
   * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver]]
   * [[Microbiota Control of Malaria, Dengue, and Zika|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika]]
+  * [[Pancreas|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Pancreas]]
   * [[Skin|http://HumanMicrobiome.info/Skin]]
   * [[Urinary tract & bladder|http://HumanMicrobiome.info/Urobiome]]
   * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina]]
