@@ -479,6 +479,8 @@ For IBD: "my colleagues and I used both fresh and frozen stool in our study, and
 
 [Mar 2020 Systematic Review and Meta-Analysis of c. diff trials](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7) concluded no difference between fresh and frozen. 
 
+[Feb 2021 study](https://www.nature.com/articles/s41598-021-83638-7) tested engraftment using a maltodextrin:trehalose cocktail mixed with human feces, transplanted to germ-free mice, and found it was better than saline-only, but still worse than fresh. 
+
 
 
 ### Dose:
