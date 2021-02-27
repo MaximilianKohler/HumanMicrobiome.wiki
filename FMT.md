@@ -194,6 +194,8 @@ With the oral route, some people have concerns about stomach acids & bile killin
 
 [March 2020 systematic review of c. diff](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7) concludes FMT cure rates were colonoscopy 94.8%, capsule 92.1%, enema 87.2%, and NGT/NDT (naso tube) 78.1%.
 
+Lower endoscopic delivery of freeze-dried intestinal microbiota results in more rapid and efficient engraftment than oral administration (Feb 2021, 27 c. diff patients) https://www.nature.com/articles/s41598-021-84152-6
+
 For worries about SIBO see the SIBO section below. 
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
