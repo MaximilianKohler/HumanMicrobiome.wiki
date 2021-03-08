@@ -438,6 +438,8 @@ Oxygen tolerance of anaerobic bacteria isolated from human feces (1989): "Thirty
 
 2017 OpenBiome/MIT study confirms that oxygen exposure is the most important factor to reduce during processing: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170922 
 
+Contradictory 2018 result from Japanese researchers showing Anaerobic Stool Preparation Method for Fecal Microbiota Transplantation Is Not Superior to Conventional Aerobic Method in Preserving Anaerobic Bacteria: https://journals.lww.com/ajg/Fulltext/2018/02001/Anaerobic_Stool_Preparation_Method_for_Fecal.125.aspx 
+
 Feb 2019: https://doi.org/10.1016/j.ebiom.2019.02.023 "The practice of preparing material for faecal transplantation in ambient air profoundly affects viable microbial content, disproportionately reducing the abundance of anaerobic commensals and the capacity for biosynthesis of important anti-inflammatory metabolites. In contrast, while reducing overall levels of viable bacteria, freeze-thaw did not significantly alter viable microbiota composition." [Critique of this paper](https://doi.org/10.1016/j.ebiom.2019.03.024). 
 
 Impact of Different Fecal Processing Methods (homogenization & freezing) on Assessments of Bacterial Diversity in the Human Intestine (2016): http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full 
