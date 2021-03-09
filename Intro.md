@@ -61,6 +61,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
   * [[Bile|http://HumanMicrobiome.info/Bile]]
+  * [[Drugs|http://HumanMicrobiome.info/Drugs]]
   * [[Fecal Microbiota Transplants (FMT)|http://HumanMicrobiome.info/FMT]]
   * [[Genetics|http://HumanMicrobiome.info/Genetics]]
   * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
@@ -1434,6 +1435,79 @@ Google drive study archive – "substantial emerging literature on intestinal ov
 ## Bile:
 
 http://HumanMicrobiome.info/Bile
+
+
+---
+
+## Drugs:
+
+### Gut microbiome's impact on drugs:
+
+Gut microbiome interactions with drug metabolism, efficacy, and toxicity (Jan 2017): http://www.translationalres.com/article/S1931-5244(16)30159-1/abstract 
+
+Review, 2018: Gut microbiota modulates drug pharmacokinetics https://doi.org/10.1080/03602532.2018.1497647 
+
+Yale researchers identified human gut microbes that metabolize over 150 therapeutic drugs, a finding that highlights the role bacteria play in determining how well individuals respond to medications. Mapping human microbiome drug metabolism by gut bacteria and their genes (Jun 2019) https://news.yale.edu/2019/06/03/gut-check-yale-researchers-describe-role-bacteria-drug-response 
+
+Microbiome could be culprit when good drugs do harm https://news.yale.edu/2019/02/07/microbiome-could-be-culprit-when-good-drugs-do-harm. Separating host and microbiome contributions to drug pharmacokinetics and toxicity (Feb 2019). 
+
+"The gut microbiota has been shown to metabolize over 40 drugs and might contribute to the therapeutic efficacy of many more [62]." (Review, April 2019): https://www.sciencedirect.com/science/article/pii/S0304419X19300423?via%3Dihub#bb0310 
+
+Xenobiotic biotransformation (2018): https://link.springer.com/article/10.1007%2Fs00204-018-2332-7 
+
+Impact of gut microbiota on drug metabolism: an update for safe and effective use of drugs (2017): https://link.springer.com/article/10.1007%2Fs12272-017-0986-y 
+
+Antibiotics can limit body's ability to uptake analgesics. Manipulation of the Gut Microbiome Alters Acetaminophen Biodisposition in Mice (Mar 2020) https://old.reddit.com/r/HumanMicrobiome/comments/fpberu/antibiotics_can_limit_bodys_ability_to_uptake/ 
+
+An intact microbiota is required for the gastrointestinal toxicity of the immunosuppressant mycophenolate mofetil (2018): https://doi.org/10.1016/j.healun.2018.05.002 
+
+Gut Microbiota Modulation Attenuated the Hypolipidemic Effect of Simvastatin in High-Fat/Cholesterol-Diet Fed Mice: http://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00984 
+
+
+
+
+
+
+### Drug's impacts on the gut microbiome:
+
+General Anesthesia Alters the Diversity and Composition of the Intestinal Microbiota in Mice (2018): https://journals.lww.com/anesthesia-analgesia/Abstract/publishahead/General_Anesthesia_Alters_the_Diversity_and.96373.aspx 
+
+Anesthesia and surgery induce age-dependent changes in behaviors and microbiota (Jan 2020, mice) https://www.aging-us.com/article/102736/text 
+
+Wide range of drugs affect growth of gut microbes (2018): https://www.theguardian.com/science/2018/mar/19/wide-range-of-drugs-affect-gut-microbes-not-just-antibiotics and promote antibiotic resistance: https://www.economist.com/news/science-and-technology/21738985-they-may-also-though-be-source-new-antibiotics-non-antibiotic-drugs-promote 
+
+A key ingredient in common antidepressants such as Prozac could be causing antibiotic resistance https://www.uq.edu.au/news/article/2018/09/antidepressants-may-cause-antibiotic-resistance - Antidepressant fluoxetine induces multiple antibiotics resistance in Escherichia coli via ROS-mediated mutagenesis (2018): https://doi.org/10.1016/j.envint.2018.07.046 - maybe not relevant at the dosages studied: https://archive.fo/mXawg - https://web.archive.org/web/20180909020317/https://old.reddit.com/r/science/comments/9e51no/study_finds_antidepressants_may_cause_antibiotic/ 
+
+Cannabidiol is a powerful new antibiotic (June 2019) https://www.eurekalert.org/pub_releases/2019-06/asfm-cia061719.php 
+
+Perturbation of the human gut microbiome by a non-antibiotic drug contributes to the resolution of autoimmune disease (April 2019): https://www.biorxiv.org/content/10.1101/600155v1.abstract 
+
+Alterations of the Host Microbiome Affect Behavioral Responses to Cocaine (2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5067576/ - "Animals with reduced gut bacteria showed an enhanced sensitivity to cocaine reward and enhanced sensitivity to the locomotor-sensitizing effects of repeated cocaine administration. These behavioral changes were correlated with adaptations in multiple transcripts encoding important synaptic proteins in the brain’s reward circuitry. This study represents the first evidence that alterations in the gut microbiota affect behavioral response to drugs of abuse."
+
+Rosuvastatin significantly influenced the microbial community in both the caecum and faeces, causing a significant decrease in alpha diversity in the caecum and resulting in a reduction of several physiologically relevant bacterial groups. RSV treatment of mice significantly affected bile acid metabolism and impacted upon expression of inflammatory markers known to influence microbial community structure (including RegIIIγ and Camp) in the gut (2017): https://journals.physiology.org/doi/full/10.1152/ajpgi.00149.2016 
+
+Gut microbiota are very sensitive to drugs, diet, and even environmental pollutants (2017): https://www.sciencedirect.com/science/article/abs/pii/S0269749116322321 
+
+Acid suppression medicines associated with increased pathogens: https://archive.vn/Y9OTg 
+
+Omeprazole (PPI) caused considerable changes in stool culture results: http://www.sciencedirect.com/science/article/pii/S2210740117300384 
+
+
+
+
+### Cancer:
+
+Gut microbiome affects efficacy of cancer drugs: http://www.nature.com/nrgastro/journal/vaop/ncurrent/full/nrgastro.2017.20.html - http://www.umassmed.edu/news/news-archives/2017/04/examining-the-role-of-the-microbiome-in-the-effectiveness-of-colorectal-cancer-treatment/ 
+
+Microbiota: a key orchestrator of cancer therapy: http://www.nature.com/nrc/journal/vaop/ncurrent/abs/nrc.2017.13.html 
+
+Bacteria in the gut modulates response to immunotherapy in melanoma (FMT, 2017): https://medicalxpress.com/news/2017-11-bacteria-gut-modulates-response-immunotherapy.html 
+
+Researchers found certain bacteria hiding out among cancer cells, gobbling up chemotherapy drugs intended to demolish tumors. https://arstechnica.com/science/2017/09/see-jerkface-bacteria-hiding-in-tumors-and-gobbling-chemotherapy-drugs/ 
+
+Chemotherapy-driven dysbiosis in the intestinal microbiome. (2015): https://www.ncbi.nlm.nih.gov/pubmed/26147207 - https://www.drperlmutter.com/chemotherapy-microbiome/ 
+
+
 
 
 
