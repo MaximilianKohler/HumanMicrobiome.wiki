@@ -61,7 +61,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
   * [[Bile|http://HumanMicrobiome.info/Bile]]
-  * [[Drugs|http://HumanMicrobiome.info/Drugs]]
+  * [[Drugs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Drugs]]
   * [[Fecal Microbiota Transplants (FMT)|http://HumanMicrobiome.info/FMT]]
   * [[Genetics|http://HumanMicrobiome.info/Genetics]]
   * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
