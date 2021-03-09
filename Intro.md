@@ -1423,10 +1423,6 @@ Therapeutic opportunities in the human microbiome (2012): http://www.ncbi.nlm.ni
 Gut Microbes Can Evolve From Foe to Friend—And Do It Fast: http://phenomena.nationalgeographic.com/2016/03/28/microbes-can-quickly-evolve-to-protect-hosts-from-disease/
 
 
-
-Reddit search results (q&a's with researchers, etc.): https://old.reddit.com/search?q=microbiome&feature=legacy_search
-
-
 Google drive study archive – "substantial emerging literature on intestinal overgrowth, gut barrier permeability, endotoxemia, systemic inflammation, and chronic disease": https://archive.is/hdxjn
 
 
