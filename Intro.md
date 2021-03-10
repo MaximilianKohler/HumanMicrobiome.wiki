@@ -1437,6 +1437,8 @@ http://HumanMicrobiome.info/Bile
 
 ## Drugs:
 
+_Short link to this section_: [HumanMicrobiome.info/Intro#Drugs](http://HumanMicrobiome.info/Intro#Drugs)
+
 ### Gut microbiome's impact on drugs:
 
 Gut microbiome interactions with drug metabolism, efficacy, and toxicity (Jan 2017): http://www.translationalres.com/article/S1931-5244(16)30159-1/abstract 
