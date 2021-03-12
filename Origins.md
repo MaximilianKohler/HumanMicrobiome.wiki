@@ -20,6 +20,8 @@ _Short link to this page: http://HumanMicrobiome.info/Origins_
 
 Review, 2015: On the origin of species: Factors shaping the establishment of infant's gut microbiota: http://onlinelibrary.wiley.com/doi/10.1002/bdrc.21113/full 
 
+Strain inheritance and neonatal gut microbiota development: A meta-analysis (Feb 2021) https://www.sciencedirect.com/science/article/pii/S1438422121000126
+
 Loss of microbial diversity in the mother appears to be cumulative over succeeding generations (2018): https://www.mdedge.com/ccjm/article/189671/infectious-diseases/our-missing-microbes-short-term-antibiotic-courses-have-long
 
 Microbial Species that Initially Colonize the Human Gut at Birth or in Early Childhood Can Stay in Human Body for Lifetime (Jan 2021, n=1004) https://link.springer.com/article/10.1007/s00248-020-01636-0
