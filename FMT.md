@@ -460,6 +460,8 @@ Meta Analysis and Systematic Review, Dec 2019: Proton pump inhibitor in upper ga
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#Freezing](http://HumanMicrobiome.info/FMT#Freezing)
 
+Long-term storage of feces at −80 °C versus −20 °C is negligible for 16S rRNA amplicon profiling of the equine bacterial microbiome (Mar 2021) https://peerj.com/articles/10837/
+
 Effects of the long-term storage of human fecal microbiota samples collected in RNAlater (2019): https://www.nature.com/articles/s41598-018-36953-5 "Overall, long-term stool storage at -80?°C had only limited effects on the microbiota composition of human feces" 
 
 Interpersonal Variations in Gut Microbiota Profiles Supersedes the Effects of Differing Fecal Storage Conditions (2018) https://www.nature.com/articles/s41598-018-35843-0 "fecal samples can efficiently be stored in −20 °C freezers or in one of the presented storage buffers, without severe alterations in bacterial composition"
