@@ -2,19 +2,30 @@ _Short link to this page_: http://HumanMicrobiome.info/Genetics
 
 ---
 
-It is known that certain genes, which are shared by both Crohn’s disease (CD) and ulcerative colitis (UC) patients, may show a predisposition to the development of IBD. A new study reveals that the IBD disease risk previously related to genetics is partly mediated by the gut microbiome. (Mar 2019) https://www.gutmicrobiotaforhealth.com/en/new-research-sheds-light-on-the-effects-of-inflammatory-bowel-disease-risk-alleles-on-gut-bacterial-taxa/
 
-Gut microbiome partially mediates and coordinates the effects of genetics on anxiety-like behavior in Collaborative Cross mice (2021) https://www.nature.com/articles/s41598-020-79538-x
-
-HLA alleles associated with risk of ankylosing spondylitis and rheumatoid arthritis influence the gut microbiome (April 2019) https://www.rheumatologyadvisor.com/home/topics/ankylosing-spondylitis/hla-alleles-with-risk-for-ankylosing-spondylitis-rheumatoid-arthritis-affect-gut-microbiome/ "The results support the hypothesis that HLA alleles may cause or increase the risk for AS or RA by interaction with the intestinal microbiome"
-
----
-
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#General]]
 * [[Impact of genetics on the microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#impact-of-genetics-on-the-microbiome]]
   * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#For]]
   * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Against]]
   * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Other]]
 * [[Gut microbiome regulates epigenetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Epigenetics]]
+
+
+# General:
+
+It is known that certain genes, which are shared by both Crohn’s disease (CD) and ulcerative colitis (UC) patients, may show a predisposition to the development of IBD. A new study reveals that the IBD disease risk previously related to genetics is partly mediated by the gut microbiome. (Mar 2019) https://www.gutmicrobiotaforhealth.com/en/new-research-sheds-light-on-the-effects-of-inflammatory-bowel-disease-risk-alleles-on-gut-bacterial-taxa/
+
+Gut microbiome partially mediates and coordinates the effects of genetics on anxiety-like behavior in Collaborative Cross mice (2021) https://www.nature.com/articles/s41598-020-79538-x
+
+Dissecting the contribution of host genetics and the microbiome in complex behaviors (2021, mice) https://medicalxpress.com/news/2021-03-microbes-key-neurological-disorders.html
+
+HLA alleles associated with risk of ankylosing spondylitis and rheumatoid arthritis influence the gut microbiome (April 2019) https://www.rheumatologyadvisor.com/home/topics/ankylosing-spondylitis/hla-alleles-with-risk-for-ankylosing-spondylitis-rheumatoid-arthritis-affect-gut-microbiome/ "The results support the hypothesis that HLA alleles may cause or increase the risk for AS or RA by interaction with the intestinal microbiome"
+
+
+
+---
+
+
 
 
 # Impact of genetics on the microbiome:
