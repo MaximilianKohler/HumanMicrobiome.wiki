@@ -1098,6 +1098,8 @@ Breakdown products from microcin B17, a well-known toxin produced by E. coli, se
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Crohns](http://HumanMicrobiome.info/Intro#Crohns)
 
+Foodborne fungus impairs intestinal wound healing in Crohn's disease (Mar 2021) https://medicalxpress.com/news/2021-03-foodborne-fungus-impairs-intestinal-wound.html Debaryomyces is enriched in Crohn’s disease intestinal tissue and impairs healing in mice.
+
 Malassezia (skin fungus) Is Associated with Crohn’s Disease and Exacerbates Colitis in Mouse Models (Mar 2019) https://www.sciencedirect.com/science/article/pii/S1931312819300459 "Collectively, these results suggest that targeting specific commensal fungi may be a therapeutic strategy for IBD"
 
 Multiple fresh fecal microbiota transplants induces and maintains clinical remission in Crohn’s disease complicated with inflammatory mass (2017): https://www.nature.com/articles/s41598-017-04984-z
