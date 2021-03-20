@@ -131,6 +131,7 @@ Do you get sick often? When under stress?
 
 This summary & list of studies give a good idea of the kind of things that affect a child's health: http://HumanMicrobiome.info/Maternity
 
+Age? 
 
 Please see this stool chart and note your stool type: https://www.continence.org.au/sites/default/files/images/bristol_stool_chart.png
 
@@ -202,6 +203,8 @@ Do you get sick often? When under stress?
 
 ***Screening questions for the father*** (microbiomes run in families, are passed down from both parents (see zika for recent & popular example), and are shaped by genetics):
 
+Age at time of conception of child donor? 
+
 Health status/fitness?
 
 Have you had past and/or recent blood/medical tests? Any abnormal results?
@@ -237,6 +240,8 @@ Hormonal issues?
 
 
 ***Screening questions for the mother***:
+
+Age at time of conception of child donor? 
 
 Health status/fitness?
 
