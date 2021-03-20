@@ -205,7 +205,7 @@ Do you get sick often? When under stress?
 
 Age at time of conception of child donor? 
 
-Health status/fitness?
+Health status/fitness of self? Including physical fitness, body fat percentage, etc..
 
 Have you had past and/or recent blood/medical tests? Any abnormal results?
 
@@ -243,7 +243,7 @@ Hormonal issues?
 
 Age at time of conception of child donor? 
 
-Health status/fitness?
+Health status/fitness of self? Including physical fitness, body fat percentage, etc..
 
 Have you had past and/or recent blood/medical tests? Any abnormal results?
 
