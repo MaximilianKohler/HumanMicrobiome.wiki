@@ -196,6 +196,8 @@ With the oral route, some people have concerns about stomach acids & bile killin
 
 Lower endoscopic delivery of freeze-dried intestinal microbiota results in more rapid and efficient engraftment than oral administration (Feb 2021, 27 c. diff patients) https://www.nature.com/articles/s41598-021-84152-6
 
+March 2021 study showed that both routes together was more effective than either-or: https://www.dldjournalonline.com/article/S1590-8658(21)00090-6/fulltext
+
 For worries about SIBO see the SIBO section below. 
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
