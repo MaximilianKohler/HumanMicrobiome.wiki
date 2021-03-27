@@ -75,6 +75,8 @@ Four common probiotics related products obviously inhibited human colonic smooth
 
 Lactobacillus reuteri HCM2 protects mice against Enterotoxigenic Escherichia coli through modulation of gut microbiota (2018): https://www.nature.com/articles/s41598-018-35702-y
 
+Multiple mechanisms whereby Bifidobacterium bifidum G9-1 (BBG9-1) improves constipation symptoms (Mar 2021, rats): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0248584
+
 Eczema-protective probiotic alters infant gut microbiome functional capacity but not composition: sub-sample analysis from a RCT (2018): https://www.wageningenacademic.com/doi/abs/10.3920/BM2017.0191
 
 Pathogen (Staphylococcus aureus) elimination by probiotic Bacillus via signalling interference (2018): https://www.nature.com/articles/s41586-018-0616-y
