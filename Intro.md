@@ -640,6 +640,8 @@ Resistant Starch Alters the Microbiota-Gut Brain Axis: Implications for Dietary 
 
 Fast food fever: reviewing the impacts of the Western diet on immunity. Dietary impact on the gut microbiome and the mechanisms by which our poor dietary choices are encoded into our gut, our genes, and are passed to our offspring (Jun 2014): https://nutritionj.biomedcentral.com/articles/10.1186/1475-2891-13-61
 
+Mendelian Randomization Analysis Reveals Causal Effects of the Human Gut Microbiota on Abdominal Obesity (Mar 2021, n=1126 twin pairs) https://academic.oup.com/jn/advance-article-abstract/doi/10.1093/jn/nxab025/6188506 
+
 Diet-induced extinctions in the gut microbiota compound over generations (Jan 2016): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850918/
 
 
