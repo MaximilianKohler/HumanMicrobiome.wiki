@@ -2,7 +2,7 @@ _Short link to this page_: http://HumanMicrobiome.info/Intro
 
 *For feedback, edits, contributions, suggestions, etc. please use the [issues page](https://github.com/MaximilianKohler/HumanMicrobiome/issues).* [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub) can be used to bypass paywalls. 
 
-**If you're curious about a condition not listed here, do a google, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
+**If you're curious about a condition not listed here, do a web, [pubmed](https://www.ncbi.nlm.nih.gov/pubmed/), or [google scholar](https://scholar.google.com) search for "condition microbiome" or "condition dysbiosis".** 
 
 Research in the area of the microbiome is growing rapidly in recent years due to advances in detection/sequencing techniques:  
 
