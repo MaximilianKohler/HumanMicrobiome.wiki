@@ -63,6 +63,8 @@ Live commensal intestinal bacteria are present in the peripheral blood where the
 
 # Brain microbiome:
 
+Much ado about nothing? Off-target amplification can lead to false-positive bacterial brain microbiome detection in healthy and Parkinson’s disease individuals (Mar 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01012-1
+
 Brain microbiota disruption within inflammatory demyelinating lesions in multiple sclerosis (2016) https://www.nature.com/articles/srep37344
 
 Do gut bacteria make a second home in our brains? (2018) https://www.sciencemag.org/news/2018/11/do-gut-bacteria-make-second-home-our-brains
