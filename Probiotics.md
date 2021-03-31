@@ -189,7 +189,7 @@ http://fixyourgut.com/why-supplementing-with-probiotics-may-make-you-ill-part-4-
 
 GutPro and Custom probiotics: https://archive.is/d6LB0
 
-D-lactic acidosis PDF with list of D & L lactic acid producers: https://www.pdf-archive.com/2016/12/16/d-lactate-values-dr-lord/d-lactate-values-dr-lord.pdf
+D-lactic acidosis PDF with list of D & L lactic acid producers: https://web.archive.org/web/20200922055256/https://www.pdf-archive.com/2016/12/16/d-lactate-values-dr-lord/d-lactate-values-dr-lord.pdf
 
 ~~Brain fogginess, gas and bloating: a link between SIBO, probiotics and metabolic acidosis (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6006167/~~ A strong rebuttal: ‘Brain Fogginess’ and D-Lactic Acidosis: Probiotics Are Not the Cause (2018): https://www.nature.com/articles/s41424-018-0057-9
 
