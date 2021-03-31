@@ -191,7 +191,7 @@ GutPro and Custom probiotics: https://archive.is/d6LB0
 
 D-lactic acidosis PDF with list of D & L lactic acid producers: https://web.archive.org/web/20200922055256/https://www.pdf-archive.com/2016/12/16/d-lactate-values-dr-lord/d-lactate-values-dr-lord.pdf
 
-~~Brain fogginess, gas and bloating: a link between SIBO, probiotics and metabolic acidosis (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6006167/~~ A strong rebuttal: ‘Brain Fogginess’ and D-Lactic Acidosis: Probiotics Are Not the Cause (2018): https://www.nature.com/articles/s41424-018-0057-9
+~~Brain fogginess, gas and bloating: a link between SIBO, probiotics and metabolic acidosis (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6006167/~~ A strong rebuttal: ‘Brain Fogginess’ and D-Lactic Acidosis: Probiotics Are Not the Cause (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6155354/
 
 But the right probiotics can also eliminate D-Lactic acidosis, even when antibiotics cannot: D-lactic Acidosis: Successful Suppression of D-lactate–Producing Lactobacillus by Probiotics (2018): https://sci-hub.tw/https://doi.org/10.1542/peds.2018-0337 The strains used were L. GG, B. Lactis BS01, B. Breve BR03, B. Longum BL03. Found in this product: https://web.archive.org/web/20180902124727/https://www.spectrumceuticals.net/product/pro4-50-d-lactate-free-multistrain-probiotic-30-capsules/
 
