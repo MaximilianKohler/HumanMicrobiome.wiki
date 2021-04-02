@@ -118,7 +118,7 @@ Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergi
 
 Neonatal antibiotic exposure impairs child growth during the first six years of life by perturbing intestinal microbial colonization (Jan 2021, n=12,422) https://medicalxpress.com/news/2021-01-neonatal-antibiotic-growth-boys.html
 
-Early life exposure to antibiotics in utero and through mother’s milk disrupts beneficial gut bacteria, compromising T-cell development (Feb 2021, mice) https://www.rutgers.edu/news/infant-antibiotic-exposure-can-affect-future-immune-responses-toward-allergies "early-life acquisition of a dysbiotic microbiota has detrimental effects [..] that persist into adulthood" An Antibiotic-Impacted Microbiota Compromises the Development of Colonic Regulatory T Cells and Predisposes to Dysregulated Immune Responses. 
+Early life exposure to antibiotics **in utero and through mother’s milk** disrupts beneficial gut bacteria, compromising T-cell development (Feb 2021, mice) https://www.rutgers.edu/news/infant-antibiotic-exposure-can-affect-future-immune-responses-toward-allergies "early-life acquisition of a dysbiotic microbiota has detrimental effects [..] that persist into adulthood" An Antibiotic-Impacted Microbiota Compromises the Development of Colonic Regulatory T Cells and Predisposes to Dysregulated Immune Responses. 
 
 Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
 
