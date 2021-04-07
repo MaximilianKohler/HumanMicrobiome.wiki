@@ -118,7 +118,7 @@ _Short link to this section_: [HumanMicrobiome.info#Antibiotics](http://HumanMic
 
 IV vs oral, which is more harmful: https://archive.is/9QV89
 
-Many studies showing long-term damage: http://HumanMicrobiome.wiki/Intro#more-effects-of-antibiotics
+Many studies showing long-term damage: http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics
 
 Responses are individualized [[1](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0725-3)][[2](https://www.nature.com/articles/s41522-019-0103-8)]. [2020 study finds 21 bacterial species associated with ecological recovery post antibiotic therapy](https://www.nature.com/articles/s41559-020-1236-0). 
 
@@ -129,6 +129,8 @@ More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiom
 Why your doctor’s advice to take all your antibiotics may be wrong: https://archive.fo/qikfW
 
 Shorter (7 day vs 14 day), tailored antibiotic regimens shown effective at treating bacterial infections. 14 day regimens seem to be based on medical tradition rather than on sound scientific evidence (Jun 2020, n=504 adults) https://archive.vn/YRbzO
+
+Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians (Apr 2021) https://www.acpjournals.org/doi/10.7326/M20-7355
 
 Antibiotics from dentists/for dental work: https://archive.ph/aIshI#selection-1725.0-1725.1
 
