@@ -47,6 +47,8 @@ Oral antibiotics for systemic infections/symptoms.
 
 ## Bones:
 
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Bones
+
 Article: Bone and the Microbiome Have a Brittle Relationship. Animal studies and a few small clinical trials show it’s possible to get commensal microbes to protect against bone loss, rather than contribute to it. (July 2019) https://www.the-scientist.com/news-opinion/bone-and-the-microbiome-have-a-brittle-relationship-66116
 
 Commentary, 2019: A Link between the Gut and Bone: Bone Health Impacted by Changes in Gut Microbiota https://doi.org/10.1016/j.ajpath.2018.11.004
@@ -110,6 +112,8 @@ The Microbial Metabolite Butyrate Stimulates Bone Formation via T Regulatory Cel
 
 ## Eyes:
 
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Eyes
+
 Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the **eye**) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
 
 Alterations in gut bacterial and fungal microbiomes are associated with bacterial Keratitis, an inflammatory disease of the human **eye** (2018): https://www.ncbi.nlm.nih.gov/pubmed/30541945 
@@ -123,6 +127,8 @@ Gut microbiome has been implicated in the pathogenesis of **uveitis**. This shor
 &#x200B;
 
 ## Lungs:
+
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Lungs
 
 Review, Jul 2020: Gut microbiome a promising target for management of respiratory diseases https://portlandpress.com/biochemj/article-abstract/477/14/2679/225933/Gut-microbiome-a-promising-target-for-management
 
@@ -148,6 +154,8 @@ Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in int
 
 ## Wound healing:
 
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Wound-healing
+
 The beneficial effects of probiotic administration on wound healing and metabolic status in patients with diabetic foot ulcer: A randomized, double-blind, placebo-controlled trial (2017): https://onlinelibrary.wiley.com/doi/pdf/10.1002/dmrr.2970
 
 Microbial Symbionts Accelerate Wound Healing via the Neuropeptide Hormone Oxytocin (2013): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078898 
@@ -169,6 +177,8 @@ Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing W
 &#x200B;
 
 ## Other:
+
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Other
 
 See also:
 * http://HumanMicrobiome.info/Urobiome
