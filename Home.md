@@ -213,6 +213,8 @@ Review, 2017: Gut microbiota functions: metabolism of nutrients and other food c
 
 Review, 2018: Mechanisms by which gut microorganisms influence food sensitivities https://www.nature.com/articles/s41575-018-0064-z
 
+Gut immune cells respond directly to nutrients (Apr 2021) https://old.reddit.com/r/HumanMicrobiome/comments/mmojt4/mysterious_immune_cells_change_the_gut_lining_to/
+
 Western diet regulates immune status and the response to LPS-driven sepsis independent of diet-associated microbiome (2019): https://www.pnas.org/content/116/9/3688 "suggesting that diet may be directly regulating innate immunity"
 
 [Resistant starches](https://www.precisionnutrition.com/all-about-resistant-starch) can be a powerful tool. 
