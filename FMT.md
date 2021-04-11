@@ -839,7 +839,7 @@ Video coverage of the clinic, one of their donors, and some of their processing 
 
 Michael Garcia, one of their donors, deals directly with people as well and has his own website: https://archive.fo/qGpMx
 
-Their other known donor is "AR" [[1](https://archive.fo/vTIP0)][[2](https://archive.fo/nfHF6)]. 
+Their other known donor is "AR" [[1](https://old.reddit.com/r/FMTClinics/search?sort=new&restrict_sr=on&q=flair%3ARDS%2Binfusions%2C%2BFlorida)]. 
 
 For anything other than c.diff they will not do the FMT, but will refer you to their tested donors. 11/25/2017
 
