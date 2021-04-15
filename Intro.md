@@ -1670,6 +1670,8 @@ Redox signaling mediated by the gut microbiota. Redox imbalances have been corre
 
 **miRNAs**:
 
+"These results provide novel and provocative evidence that modulation of the gut microbiome via FMT induces alterations in circulating and intestinal tissue miRNAs" (Apr 2021) https://www.gastrojournal.org/article/S0016-5085(21)00577-1/fulltext
+
 microRNAs (miRNAs) act at the epicenter of the signaling networks regulating intestinal homeostasis: http://onlinelibrary.wiley.com/doi/10.1002/bies.201600200/full - https://doi.org/10.1053/j.gastro.2017.11.076
 
 Commensal microbiota-induced microRNA modulates intestinal epithelial permeability through a small GTPase ARF4: http://www.jbc.org/content/early/2017/07/31/jbc.M117.788596 
