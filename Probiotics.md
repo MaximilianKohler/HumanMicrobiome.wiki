@@ -1,4 +1,4 @@
-_Short link to this page_: [HumanMicrobiome.info/Probiotics](http://HumanMicrobiome.info/Probiotics)
+_Short link to this page_: http://HumanMicrobiome.info/Probiotics
 
 *Work in progress, [feel free to help improve it](https://github.com/MaximilianKohler/HumanMicrobiome/issues)!*
 
