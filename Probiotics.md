@@ -61,6 +61,8 @@ Most probiotics are labeled inaccurately: https://archive.is/wmEN6
 
 # Mechanisms:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Mechanisms
+
 Review, 2019: Mechanisms and immunomodulatory properties of pre- and probiotics https://www.wageningenacademic.com/doi/abs/10.3920/BM2018.0066
 
 Probiotics can alleviate depression induced by constipation through protecting neuronal health via activation of the AKT signaling pathway (2018): https://link.springer.com/article/10.1007%2Fs11011-018-0269-4
@@ -109,6 +111,8 @@ Oral supplementation of B. longum strain BR-108 alters cecal microbiota by stimu
 
 # Via rectal enema:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Via-rectal-enema
+
 Randomised clinical trial: the effectiveness of Lactobacillus reuteri ATCC 55730 rectal enema in children with active distal ulcerative colitis (2011, n=31) https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2036.2011.04939.x "effective in improving mucosal inflammation and changing mucosal expression levels of some cytokines involved in the mechanisms of inflammatory bowel disease" - note they did not compare with oral administration. 
 
 
@@ -118,6 +122,8 @@ Randomised clinical trial: the effectiveness of Lactobacillus reuteri ATCC 55730
 
 
 # Harms/safety:
+
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Harmssafety
 
 Review, 2018: Harms Reporting in Probiotics, Prebiotics, and Synbiotics Trials "Harms reporting is often lacking or inadequate. We cannot broadly conclude that these interventions are safe without reporting safety data." http://annals.org/aim/article-abstract/2687953/harms-reporting-randomized-controlled-trials-interventions-aimed-modifying-microbiota-systematic
 
@@ -213,6 +219,8 @@ Screening selected strains of probiotic lactic acid bacteria for their ability t
 
 # Fermented foods:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Fermented-foods
+
 New publication clarifies the concept of fermented foods and specifies how they differ from probiotics (Jan 2021) https://www.eurekalert.org/pub_releases/2021-01/isaf-eao010521.php The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods. 
 
 Review, 2019: Fermented Foods: Definitions and Characteristics, Impact on the Gut Microbiota and Effects on Gastrointestinal Health and Disease https://www.mdpi.com/2072-6643/11/8/1806/htm "there is very limited clinical evidence for the effectiveness of most fermented foods in gastrointestinal health and disease"
@@ -285,6 +293,8 @@ Bacterial and fungal microbiota of spontaneously fermented Chinese products, Rub
 
 ## Allergies:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Allergies
+
 Probiotic gives long-standing protection against childhood eczema, study finds. https://www.otago.ac.nz/news/news/otago701886.html - Effects of Lactobacillus rhamnosus HN001 in early life on the cumulative prevalence of allergic disease to 11 years (2018): https://doi.org/10.1111/pai.12982
 
 Probiotic B. longum KACC 91563 has ability to reduce effects of food allergies: http://www.news-medical.net/news/20160316/Research-shows-probiotic-B-longum-KACC-91563-has-ability-to-reduce-effects-of-food-allergies.aspx
@@ -312,6 +322,8 @@ The Antiallergic Effect of [heat-killed] Kefir Lactobacilli (Lactobacillus kefir
 
 ## C. difficile
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#C-difficile
+
 Studies offer conflicting evidence on probiotics for CDI prevention (July 2019) https://www.healio.com/pediatrics/gastrointestinal-conditions/news/print/infectious-diseases-in-children/%7B3ee0068e-5691-4bb0-985c-de1f91a751b5%7D/studies-offer-conflicting-evidence-on-probiotics-for-cdi-prevention
 
 Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
@@ -325,6 +337,8 @@ Consortium of Probiotics Attenuates Colonization of Clostridioides difficile (De
 
 
 ## IBS:
+
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#IBS
 
 Review, Nov 2019: Gut microbiota and the use of probiotics in constipation in children and adolescents: systematic review http://dx.doi.org/10.1590/1984-0462/2020/38/2018123 "8 clinical trials with heterogeneous methodologies were found. 15 strains of probiotics were evaluated and only 1 was analyzed in more than one article. Irregular beneficial effects of probiotics have been demonstrated in some manifestations of constipation. In one clinical trial, a complete control of constipation without the use of laxatives was obtained." - maybe L. casei rhamnosus Lcr35. 
 
@@ -341,6 +355,8 @@ Multi-species trial shows effective for IBS. A Randomized, Double-blind, Placebo
 
 ## Lactose tolerance:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Lactose-tolerance
+
 The prebiotic GOS improved lactose tolerance (2017): http://www.pnas.org/content/114/3/E367.full
 
 Lactobacillus rhamnosus GG helps increase tolerance to cow's milk in some children (2015): http://www.medicalnewstoday.com/articles/299817.php - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4817673/
@@ -353,6 +369,8 @@ Lacto-Freedom's Proprietary L. acidophilus strain claims to end lactose intolera
 
 
 ## Mental health:
+
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Mental-health
 
 Review, 2019: Effect of probiotics on depressive symptoms: A meta-analysis of human studies https://www.sciencedirect.com/science/article/abs/pii/S0165178119312156 "Probiotics are effective in reducing depressive symptoms in human studies. It is essential to verify the efficacy of specific combinations or strains of probiotics for depressive symptoms by conducting studies with a larger sample size in the future"
 
@@ -430,6 +448,8 @@ Where to buy: http://naturalfactors.com/product/calmbiotic (**NO potato starch**
 
 ## Vagina:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Vagina
+
 Evidence-based mixture containing Lactobacillus strains (acidophilus GLA-14 and rhamnosus HN001) and lactoferrin to prevent recurrent bacterial vaginosis: a double blind, placebo controlled, randomised clinical trial (Dec 2018) https://www.wageningenacademic.com/doi/abs/10.3920/BM2018.0075 "symptoms were significantly improved"
 
 Efficacy of Lactobacillus Rhamnosus GR-1 and of Lactobacillus Reuteri RC-14 in the treatment and prevention of vaginoses and bacterial vaginitis relapses (2008): https://www.ncbi.nlm.nih.gov/pubmed/18854803 "results showed that 92% of the enrolled patients benefited from the treatment". 46 patients, taken orally. 
@@ -453,6 +473,8 @@ Bacterial vaginosis in pregnancy treated with yoghurt (1993): https://www.ncbi.n
 
 ## Weight:
 
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Weight
+
 Probiotic With or Without Fiber Controls Body Fat Mass, Associated With Serum Zonulin, in Overweight and Obese Adults—Randomized Controlled Trial: http://www.sciencedirect.com/science/article/pii/S2352396416304972
 
 The administration of Lactobacillus gasseri was shown to decrease fat mass (visceral and subcutaneous) and body mass index in obese and type 2 diabetic patients[71]. In a double blind randomized study, the administration of Lactobacillus spp. was shown to preserve insulin sensitivity, whereas it decreased in the placebo group[72]. Amar et al. conducted a 1-month probiotic treatment with Bifidobacterium animalis (strain B420), which resulted in decreased bacterial translocation and improved insulin sensitivity, suggesting that certain probiotic interventions can reverse the adverse metabolic phenotype induced by a high-fat diet[30]. http://www.besjournal.com/Articles/Archive/2015/No11/201512/t20151218_123660.html
@@ -467,6 +489,8 @@ Bifidobacteria attenuate the development of metabolic disorders, with inter- and
 
 
 ## Other:
+
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Other
 
 Review, Mar 2019: Importance of probiotics in the prevention and treatment of colorectal cancer https://onlinelibrary.wiley.com/doi/full/10.1002/jcp.28473 "Research in clinical trials encouraging findings that support a role of probiotics in CRC prevention and improve the safety and effectiveness of cancer therapy even though additional clinical research is still necessary"
 
@@ -495,6 +519,8 @@ Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in P
 
 
 # Strain-specific:
+
+_Short link to this section_: http://HumanMicrobiome.info/Probiotics#Strain-specific
 
 https://bioticsdb.herokuapp.com - Source code: https://github.com/kofronpi/bioticsdb
 
