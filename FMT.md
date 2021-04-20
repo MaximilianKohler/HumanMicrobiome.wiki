@@ -910,6 +910,9 @@ https://centrefordigestivediseases.com/questionnaire-for-potential-donors
 https://centrefordigestivediseases.com/cdd-fmt-protocol
 
 
+According to a patient, the cost in 2021 is $11,500. Includes Vancomycin 10 days before, colon washout, 30 enemas to do at home - recommended to start out with daily enemas for the first week, then taper off. 
+
+
 
 &#x200B;
 
