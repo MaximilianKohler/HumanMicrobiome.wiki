@@ -43,6 +43,8 @@ Review, 2018: Microbiota in cancer development and treatment https://link.spring
 
 
 
+Altering the microbiome inhibits tumorigenesis in a mouse model of oviductal high-grade serous carcinoma (Apr 2021) https://cancerres.aacrjournals.org/content/early/2021/04/16/0008-5472.CAN-21-0106
+
 The gut microbiome switches mutant p53 from tumour-suppressive to oncogenic. Moreover, a single metabolite derived from the gut microbiota—gallic acid—could reproduce the entire effect of the microbiome (Jul 2020, mice) https://www.nature.com/articles/s41586-020-2541-0
 
 Researchers discover that a bacterial protein promotes cancer (Dec 2018, mice) https://medicalxpress.com/news/2018-12-bacterial-protein-cancer.html - Mycoplasma promotes malignant transformation in vivo, and its DnaK, a bacterial chaperon protein, has broad oncogenic properties https://doi.org/10.1073/pnas.1815660115
