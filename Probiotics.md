@@ -535,7 +535,11 @@ Lactobacillus rhamnosus GG Intake Modifies Preschool Children’s Intestinal Mic
 Probiotic Lactobacillus rhamnosus GG (LGG) and prebiotic prevent neonatal inflammation-induced visceral hypersensitivity in adult rats: https://www.ncbi.nlm.nih.gov/pubmed/25298006
 
 
-L.Reuteri ATCC 6475 Sustains Youthful Serum Testosterone Levels and Testicular Size in Aging Mice http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877 and much more: https://archive.is/O6Fee
+
+L. plantarum 299v reduced the prevalence of iron deficiency (78% versus 59%) and iron deficiency anemia (21% versus 7.4%) towards the end of pregnancy (Apr 2021) https://medicalxpress.com/news/2021-04-probiotic-strain-pregnant-women-healthy.html
+
+
+L. Reuteri ATCC 6475 Sustains Youthful Serum Testosterone Levels and Testicular Size in Aging Mice http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084877 and much more: https://archive.is/O6Fee
 
 L. reuteri NCIMB 30242 increases mean circulating 25-hydroxyvitamin D: http://www.ncbi.nlm.nih.gov/pubmed/23609838
 
