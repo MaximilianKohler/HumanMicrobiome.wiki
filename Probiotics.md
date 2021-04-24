@@ -87,6 +87,8 @@ New lactic acid bacteria for skin health via oral intake of heat‐killed or liv
 
 Antidepressant-like activities of live and heat-killed Lactobacillus paracasei PS23 in chronic corticosterone-treated mice and possible mechanisms (2019): https://doi.org/10.1016/j.brainres.2019.01.025
 
+Ingestion of Bifidobacterium longum changes miRNA levels in the brains of mice (Apr 2021) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249817
+
 
 ## Interplay with immune system: 
 
