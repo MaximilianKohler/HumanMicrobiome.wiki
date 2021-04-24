@@ -41,7 +41,7 @@ The current microbiome science generally supports a diet high in a variety of fi
 
 For FMT, help push for high quality donor availability [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)][[2](https://archive.fo/I3wSb#selection-2007.56-2007.57)]. 
 
-And/or help take things into our own hands [[1](https://old.reddit.com/r/Microbioma/)]. 
+And/or help take things into our own hands [[1](https://www.humanmicrobes.org)]. 
 
 &#x200B;
 
