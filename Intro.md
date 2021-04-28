@@ -1398,9 +1398,9 @@ Urinary tract & bladder: http://HumanMicrobiome.info/Urobiome
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Vagina](http://HumanMicrobiome.info/Intro#Vagina)
 
-Probiotics section covering both oral and vaginal administration: http://HumanMicrobiome.info/Probiotics#Vagina
+**Probiotics** section covering both oral and vaginal administration: http://HumanMicrobiome.info/Probiotics#Vagina
 
-Summary post for /r/Healthyhooha (2020): https://archive.vn/IRyFP
+Summary post for /r/Healthyhooha (2019): https://archive.vn/IRyFP
 
 Review, Feb 2021: Lactic acid-containing products for bacterial vaginosis and their impact on the vaginal microbiota: A systematic review https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246953 "There is a lack of high-quality evidence to support the use of lactic acid-containing products for BV cure or vaginal microbiota modulation"
 
