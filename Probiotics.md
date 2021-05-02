@@ -462,6 +462,8 @@ Ingestion of yogurt containing Lactobacillus acidophilus as prophylaxis for cand
 
 Ingestion of yogurt containing Lactobacillus acidophilus compared with pasteurized yogurt as prophylaxis for recurrent candidal vaginitis and bacterial vaginosis (1996): https://www.ncbi.nlm.nih.gov/pubmed/8930233 "We concluded that daily ingestion of 150 mL of yogurt, enriched with live L acidophilus, was associated with an increased prevalence of colonization of the rectum and vagina by the bacteria, and this ingestion of yogurt may have reduced episodes of BV"
 
+Oral administration of Lactobacillus crispatus M247 to papillomavirus-infected women: results of a preliminary, uncontrolled, open trial (Apr 2021, n=35) https://archive.ph/sgkLx "After 90 days of oral treatment with a probiotic (L. crispatus M247) we observed a reduction of approximately 70% in HPV positivity"
+
 **Intravaginal**:
 
 The Comparison of vaginal cream of mixing yogurt, honey and clotrimazole on symptoms of vaginal candidiasis. (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803919 "Inside the vagina for 7 nights. This study indicated that the therapeutic effects of vaginal cream, yogurt and honey is not only similar with clotrimazole vaginal cream but is more effective in relieving some symptoms of vaginal candidiasis"
