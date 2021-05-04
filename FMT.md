@@ -98,7 +98,7 @@ Currently I believe it's likely that deficiencies in bile acid metabolism (missi
 
 &#x200B;
 
-The 4 basic steps to donor screening (in this order):
+**The 4 basic steps to donor screening** (in this order):
 
 1. A detailed [questionnaire](http://HumanMicrobiome.info/FMTquestionnaire). 
 2. Verification of stool type and physical fitness. Stool type should be verified over at least 3 consecutive days. 
