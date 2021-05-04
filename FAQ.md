@@ -22,6 +22,7 @@ What about **autologous FMT**? Freeze my stool before antibiotics then use it fo
 2. [The vast majority of the population is in poor health and have dysbiotic gut microbiomes](https://archive.vn/U8Lmz), and thus, the vast majority of the population would be better off not using their own stool for FMT, but rather FMT from someone who [qualifies as a high quality donor](http://humanmicrobiome.info/FMTquestionnaire). 
 3. [One study showed high rate of adverse events for autologous FMT](http://www.gastrojournal.org/article/S0016-5085%2815%2901581-4/fulltext). 
 
+A reasonable situation to use aFMT would be if you are in great health, have good [type 2-4](https://en.wikipedia.org/wiki/Bristol_stool_scale#/media/File:BristolStoolChart_(cropped).png) bowel movements, and you are prescribed prophylactic antibiotics for something. 
 
 
 ---
