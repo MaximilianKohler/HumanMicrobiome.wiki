@@ -934,7 +934,7 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://Hu
 They make unsupported ["super donor" claims](https://archive.ph/eYDsX), and put up other [seemingly-ungenuine testimonials](https://archive.ph/kbWwq) on their site. The sparse and brief experience reports on Facebook FMT groups have seemed 50/50 positive/negative. 
 
 I am including the following statement because I've seen people spreading baseless claims that have the potential to cause harm, and which have been the complete opposite of my experience and observations:<br>
-[I worked with Microbioma for ~2 years](https://archive.ph/4MNtB#selection-4047.9-4051.0). My personal experience with them was that they are unscientific, and not knowledgeable. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. 
+[I worked with Microbioma for ~2 years](https://archive.ph/4MNtB#selection-4047.9-4051.0). My personal experience with them was that they are not scientific or knowledgeable. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. Just because someone is willing to provide advice doesn't mean that advice is sound. 
 
 
 
