@@ -936,7 +936,7 @@ Review, 2016: A Role for the Intestinal Microbiota and Virome in Myalgic Encepha
 
 A Retrospective Outcome Study of 42 Patients with Chronic Fatigue Syndrome, 30 of Whom had Irritable Bowel Syndrome. Half were treated with oral approaches, and half were treated with Faecal Microbiome Transplantation (Jul 2019, Dove, Taymount) https://www.sciencedirect.com/science/article/pii/S2452231719300077 "the FMT group improved to a greater extent"
 
-Fecal Microbiota Transplantation for Fibromyalgia: A Case Report and Review of the Literature (2017) https://file.scirp.org/pdf/OJGas_2017042816271613.pdf
+Fecal Microbiota Transplantation for Fibromyalgia: A Case Report and Review of the Literature (2017) https://www.scirp.org/journal/paperinformation.aspx?paperid=75761
 
 Review, 2009: Leaky gut in chronic fatigue syndrome: A review https://www.researchgate.net/publication/280641339_R_E_V_I_E_W_Leaky_gut_in_chronic_fatigue_syndrome_A_review - "The purpose of this paper is to review the evidence that an increased translocation of gram negative bacteria is another inflammatory pathway that is involved in CFS"  
 
