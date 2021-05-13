@@ -247,6 +247,7 @@ Lack of Evidence for Microbiota in the Placental and Fetal Tissues of Rhesus Mac
 
 Evidence for contamination as the origin for bacteria found in human placenta rather than a microbiota (Aug 2020) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237232
 
+Fetal meconium does not have a detectable microbiota before birth (May 2021, n=20) https://www.eurekalert.org/pub_releases/2021-05/mu-bdn051021.php "no microbial signal distinct from negative controls was detected in fetal meconium by 16S. positive aerobic and anaerobic clinical cultures of fetal meconium were identified as likely skin contaminants"
 
 
 
