@@ -82,13 +82,15 @@ Review, Mar 2019: Microbiome—Microbial Metabolome—Cancer Cell Interactions i
 
 Review, April 2019: The power of small changes: Comprehensive analyses of microbial dysbiosis in breast cancer https://www.sciencedirect.com/science/article/pii/S0304419X19300423 "In conclusion, breast harbors a community of microbes that can communicate with the host cells inducing downstream signaling pathways and modulating various aspects of breast cancer growth and metastatic progression and an improved understanding of microbial dysbiosis can potentially reduce breast cancer risk and improve outcomes of breast cancer patients"
 
+Intestinal microbiota influences clinical outcome and side effects of early breast cancer treatment (May 2021, n=121) https://www.nature.com/articles/s41418-021-00784-1
+
 Unhealthy gut promotes spread of breast cancer. (May 2019, mice) Pre-existing commensal dysbiosis is a host-intrinsic regulator of tissue inflammation and tumor cell dissemination in hormone receptor-positive breast cancer https://medicalxpress.com/news/2019-06-unhealthy-gut-breast-cancer.html
 
 Pattern of gut bacteria linked to effectiveness of chemotherapy in breast cancer patients (Sep 2020) https://medicalxpress.com/news/2020-09-pattern-gut-bacteria-linked-effectiveness.html
 
-Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breast Cancer: http://www.oncologynurseadvisor.com/breast-cancer/effect-of-estrobolome-on-breast-cancer-evaluated/article/494462/ 
+Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breast Cancer (2016): http://www.oncologynurseadvisor.com/breast-cancer/effect-of-estrobolome-on-breast-cancer-evaluated/article/494462/ 
 
-Breast Microbiome Changes May Alter Breast Cancer Risks: http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
+Breast Microbiome Changes May Alter Breast Cancer Risks (2016): http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
 
 
 
