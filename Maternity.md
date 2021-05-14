@@ -148,6 +148,8 @@ Pediatric antibiotic administration can have long-term effects on child developm
 
 Impact of antibiotic treatment on infant gut microbiome revealed. Antibiotic treatment reduces stability, diversity of microbial population in the first 3 years of life (2016): https://www.sciencedaily.com/releases/2016/06/160615151708.htm - Natural history of the infant gut microbiome and impact of antibiotic treatment on bacterial strain diversity and stability http://dx.doi.org/10.1126/scitranslmed.aad0917
 
+Perinatal exposure to tetracycline contributes to lasting developmental effects on offspring (May 2021, mice) https://animalmicrobiome.biomedcentral.com/articles/10.1186/s42523-021-00099-z
+
 Early life antibiotic use enhances the pathogenicity of CD4+ T cells during intestinal inflammation (2016): https://jlb.onlinelibrary.wiley.com/doi/abs/10.1189/jlb.3MA0716-334RR
 
 Early-life Antibiotic Use Disrupts Gut Microbiota and Immune System, MS Rat Study Finds. Oral neonatal antibiotic treatment perturbs gut microbiota and aggravates central nervous system autoimmunity in Dark Agouti rats (Jan 2019) https://multiplesclerosisnewstoday.com/2019/02/13/early-life-antibiotic-use-disrupts-gut-microbiota-ms-rat-study/ - https://www.nature.com/articles/s41598-018-37505-7
