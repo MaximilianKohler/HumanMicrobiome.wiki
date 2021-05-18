@@ -68,6 +68,8 @@ Specific Commensal Bacterium Critically Regulates Gut Microbiota Osteoimmunomodu
 
 Unintended side effects: Antibiotic disruption of the gut microbiome dysregulates skeletal health (Jan 2019, mice) https://medicalxpress.com/news/2019-01-unintended-side-effects-antibiotic-disruption.html - Antibiotic Perturbation of Gut Microbiota Dysregulates Osteoimmune Cross Talk in Postpubertal Skeletal Development https://doi.org/10.1016/j.ajpath.2018.10.017
 
+Components of the Gut Microbiome that Influence Bone Tissue‐Level Strength (May 2021, mice) https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4341
+
 Microbiota regulates bone marrow mesenchymal stem cell lineage differentiation and immunomodulation (2017): https://stemcellres.biomedcentral.com/articles/10.1186/s13287-017-0670-7
 
 Mechanisms of gut microbiota-mediated bone remodeling (2018): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5914914/
