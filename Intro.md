@@ -454,6 +454,8 @@ Review, 2018: Can the gut be the missing piece in uncovering PD pathogenesis? ht
 
 Review, 2017: Microbes Tickling Your Tummy: the Importance of the Gut-Brain Axis in Parkinson’s Disease https://link.springer.com/article/10.1007%2Fs40473-017-0129-2
 
+Evaluation of fecal microbiota transplantation in Parkinson's disease patients with constipation (May 2021, n=11) https://archive.ph/6dFsJ "FMT might be a therapeutic potential for reconstructing the gut microbiota of PD patients and improving their motor and non-motor symptoms"
+
 Fecal microbiota transplantation therapy for Parkinson's disease. A preliminary study (Aug 2020, n=15) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458210/ "We conclude that FMT can relieve the motor and non-motor symptoms with acceptable safety in PD. Compared with nasointestinal FMT, colonic FMT seems better and preferable."
 
 Chinese case report of patient with Parkinsons and constipation, both of which improved after FMT: https://journals.lww.com/md-journal/fulltext/2019/06280/Fecal_microbiota_transplantation_to_treat.56.aspx Fecal microbiota transplantation to treat Parkinson's disease with constipation (Jun 2019). 
