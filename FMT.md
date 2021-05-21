@@ -982,6 +982,18 @@ It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) 
 
 
 
+
+&#x200B;
+
+### Dr. Dariusz Korolik, Poland:
+
+https://fecalmicrobiotatransplant.wordpress.com
+
+400 EUR for 1 deep retention enema. Not too much info on donors or outcomes. 
+
+
+
+
 &#x200B;
 
 ### ~~Newbery Medicine, Argentina~~:
