@@ -60,6 +60,8 @@ Minocycline for Acne Changes Skin Microbiota (Feb 2019): https://www.medpagetoda
 
 Review, 2018: Microbiome in the Gut-Skin Axis in Atopic Dermatitis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6021588/
 
+Gut microbiota restoration through fecal microbiota transplantation: a new atopic dermatitis therapy (May 2021, mice) https://www.nature.com/articles/s12276-021-00627-6
+
 Supplemental feeding of a gut microbial metabolite of linoleic acid, 10-hydroxy-cis-12-octadecenoic acid, alleviates spontaneous atopic dermatitis and modulates intestinal microbiota in NC/nga mice: http://www.tandfonline.com/doi/full/10.1080/09637486.2017.1318116 
 
 In this study we found that rural South African children had a high relative abundance of Prevotella copri which was linked to diet and protective for atopic dermatitis (2018): https://doi.org/10.1016/j.jaci.2018.11.034
