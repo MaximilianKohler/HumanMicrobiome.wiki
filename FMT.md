@@ -1025,9 +1025,13 @@ FMT for IBS-D at Newbery Medicine (failure): https://web.archive.org/web/2018020
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#Experiences](http://HumanMicrobiome.info/FMT#Experiences)
 
+&#x200B;
+
 Experiences from clinics only: https://old.reddit.com/r/FMTClinics/
 
-A variety of success stories: https://old.reddit.com/r/fmt/search?sort=new&restrict_sr=on&q=flair%3ASuccess%2BStory%2B%F0%9F%8E%89
+Experiences on /r/fecaltransplant: https://old.reddit.com/r/fecaltransplant/search?sort=new&restrict_sr=on&q=flair%3AExperience
+
+A variety of success stories on /r/FMT: https://www.reddit.com/r/fmt/search?sort=new&restrict_sr=on&q=flair%3ASuccess%2BStory
 
 Success stories on thepowerofpoop.com: https://web.archive.org/web/20170201034115/http://thepowerofpoop.com/fecal-transplant-success-stories/
 
