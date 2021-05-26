@@ -7,6 +7,7 @@ _Short link to this page: http://HumanMicrobiome.info/Bile_
 ---
 
 * [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#Reviews]]
+* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#FMT]]
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#Misc]]
 
 ## Reviews:
@@ -37,11 +38,17 @@ Review, 2017: Interactions between Bacteria and Bile Salts in the Gastrointestin
 
 
 
-## Misc:
+## FMT:
 
-**FMT**: Microbial bile salt hydrolases mediate the efficacy of faecal microbiota transplant in the treatment of recurrent Clostridioides difficile infection (Feb 2019): https://gut.bmj.com/content/early/2019/02/11/gutjnl-2018-317842 - [Video abstract](https://www.youtube.com/watch?v=SlZ1rIh7FrQ). Other previous studies pointing to fecal transplant success depending on changing bile acid metabolism: [[1](https://www.medpagetoday.com/meetingcoverage/ddw/65141 )][[2](https://www.biorxiv.org/node/41864.full)][[3](https://www.dldjournalonline.com/article/S1590-8658\(19\)30040-4/fulltext)][[4](https://insight.jci.org/articles/view/133410)].
+Microbial bile salt hydrolases mediate the efficacy of faecal microbiota transplant in the treatment of recurrent Clostridioides difficile infection (Feb 2019): https://gut.bmj.com/content/early/2019/02/11/gutjnl-2018-317842 - [Video abstract](https://www.youtube.com/watch?v=SlZ1rIh7FrQ). Other previous studies pointing to fecal transplant success depending on changing bile acid metabolism: [[1](https://www.medpagetoday.com/meetingcoverage/ddw/65141 )][[2](https://www.biorxiv.org/node/41864.full)][[3](https://www.dldjournalonline.com/article/S1590-8658\(19\)30040-4/fulltext)][[4](https://insight.jci.org/articles/view/133410)].
+
+Fecal microbiota from children with vitamin A deficiency impair colonic barrier function in germ-free mice: The possible role of alterative bile acid metabolites (Apr 2021) https://www.sciencedirect.com/science/article/abs/pii/S0899900721001362
+
+
 
 &#x200B;
+
+## Misc:
 
 Altered bile acid profile associates with cognitive impairment in **Alzheimer's** disease—An emerging role for gut microbiome (Oct 2018): https://doi.org/10.1016/j.jalz.2018.07.217
 
