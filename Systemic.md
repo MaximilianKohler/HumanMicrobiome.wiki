@@ -10,6 +10,7 @@ Including other body site's microbiomes.
 * [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
 * [[Eyes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Eyes]]
 * [[Lungs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Lungs]]
+* [[Muscles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Muscles]]
 * [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
 * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
 
@@ -147,6 +148,22 @@ The Microbiome and Tuberculosis: Early Evidence for Cross Talk (review, 2018): h
 Alcohol-associated intestinal dysbiosis impairs pulmonary host defense against Klebsiella pneumoniae (2017): http://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1006426 
 
 Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in intensive care patients (2017): https://doi.org/10.1093/cid/cix270
+
+
+
+
+---
+
+&#x200B;
+
+## Muscles:
+
+_Short link to this section_: http://HumanMicrobiome.info/Systemic#Muscles
+
+
+The intestinal microbiota contributes to the growth and physiological state of muscle tissue in piglets (May 2021) https://www.nature.com/articles/s41598-021-90881-5 
+
+
 
 
 
