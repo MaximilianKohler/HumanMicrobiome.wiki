@@ -193,7 +193,7 @@ I would recommend introducing each product one at a time (for a few days each) s
 
 * Super Human Probiotics - claims to have 15 human-sourced strains + 4 food sourced: https://elementalwizdom.com/products/super-human-probiotics - The testimonials/reviews don't look promising. 
 
-* Bifidobacterium lactis Bb-12: (available in Yo-Plus yogurt, LiveActive cheese) http://www.webmd.com/diet/features/answers-to-your-questions-about-probiotics#1 - https://www.trubiotics.com/immune-support-supplement.php
+* Bifidobacterium lactis Bb-12: (available in Yo-Plus yogurt, LiveActive cheese, TruBiotics, and Align Immunity Support) http://www.webmd.com/diet/features/answers-to-your-questions-about-probiotics#1 - https://www.trubiotics.com/immune-support-supplement.php - https://www.alignprobiotics.com/en-us/shop-probiotic-supplements/align-daily-immune-support
 
 * L. plantarum 299v: https://www.google.com/search?client=firefox-b-1-d&q=jarrow+299v Produces both D & L lactic acid: https://en.wikipedia.org/wiki/Lactobacillus_plantarum - Jarrow's contains potato starch, and reviewers are saying it worsens IBS-D, may help with IBS-C: https://www.amazon.com/Jarrow-Formulas-Organisms-Intestinal-Discomfort/product-reviews/B008OYII4E/ref=cm_cr_arp_d_viewopt_sr?ie=UTF8&filterByStar=two_star&reviewerType=all_reviews&pageNumber=1#reviews-filter-bar 
 
