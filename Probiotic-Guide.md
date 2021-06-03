@@ -74,6 +74,8 @@ https://www.optibacprobiotics.com/uk/professionals/probiotics-database
 
 https://bioticsdb.herokuapp.com/
 
+https://microbiomepost.com/probiotic-strain-database/
+
 Spreadsheet by /u/just_some_gal https://archive.fo/NcpWo
 
 
