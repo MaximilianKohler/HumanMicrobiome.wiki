@@ -8,6 +8,7 @@ _Short link to this page: http://HumanMicrobiome.info/Bile_
 
 * [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#Reviews]]
 * [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#FMT]]
+* [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#IBS]]
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/bile#Misc]]
 
 ## Reviews:
@@ -45,6 +46,17 @@ Microbial bile salt hydrolases mediate the efficacy of faecal microbiota transpl
 Fecal microbiota from children with vitamin A deficiency impair colonic barrier function in germ-free mice: The possible role of alterative bile acid metabolites (Apr 2021) https://www.sciencedirect.com/science/article/abs/pii/S0899900721001362
 
 
+&#x200B;
+
+# IBS:
+
+Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
+
+A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
+
+Faecal bile acids and colonic bile acid membrane receptor correlate with symptom severity of diarrhoea-predominant irritable bowel syndrome: A pilot study (May 2021) https://www.dldjournalonline.com/article/S1590-8658(21)00207-3/fulltext
+
+
 
 &#x200B;
 
@@ -53,10 +65,6 @@ Fecal microbiota from children with vitamin A deficiency impair colonic barrier 
 Altered bile acid profile associates with cognitive impairment in **Alzheimer's** disease—An emerging role for gut microbiome (Oct 2018): https://doi.org/10.1016/j.jalz.2018.07.217
 
 Gut Microbiota Dysbiosis Is Associated with Elevated Bile Acids in **Parkinson’s** Disease (Jan 2021, n=28) https://www.mdpi.com/2218-1989/11/1/29/htm
-
-Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
-
-A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
 
 
 
