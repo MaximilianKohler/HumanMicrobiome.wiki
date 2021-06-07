@@ -2,7 +2,7 @@ _Short link to this page_: http://HumanMicrobiome.info/Maternity
 
 # Summary: 
 
-The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the parents, along with birthing method, breast feeding, antibiotic use, & early diet of child, have huge impacts on the health and development of the child.
+The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the parents, along with birthing method, breast feeding, antibiotic use, & early diet of child, have major impacts on the health and development of the child.
 
 Paywalls can be bypassed with [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub). 
 
@@ -23,6 +23,8 @@ Main list at http://HumanMicrobiome.info/Intro
 **Reviews** on establishment and impact of gut microbiome on development & later health: [[2019](https://gut.bmj.com/content/68/6/1108)][[2018](https://www.cghjournal.org/article/S1542-3565(18)30946-7/fulltext)][[2018](https://www.sciencedirect.com/science/article/pii/S0006322318316056)][[2018](https://doi.org/10.1002/bdr2.1436)][[2017](http://www.tandfonline.com/doi/abs/10.1080/19490976.2016.1278104)][[2016](https://doi.org/10.1016/j.siny.2016.04.004)][[2018](http://www.mdpi.com/2076-3271/6/3/56/htm)]
 
 [Genetics have a major impact on the gut microbiome](http://HumanMicrobiome.info/Genetics). 
+
+**Key window in early life**: Early, but not late life engraftment of a single dominant Bacteroides strain of non-antibiotic treated IL-10-/- mice was sufficient to restore the development of the gut microbiome, promote immune tolerance, and prevent colitis in IL-10-/- mice that had antibiotic-induced dysbiosis (Jun 2021) https://www.eurekalert.org/pub_releases/2021-06/uocm-rgm060721.php
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
