@@ -940,19 +940,6 @@ I am including the following statement because I've seen people spreading basele
 
 &#x200B;
 
-### Steve Baskin's lastplace.org:
-
-_Short link to this section_: [HumanMicrobiome.info/FMT#Steve-Baskins-lastplaceorg](http://HumanMicrobiome.info/FMT#steve-baskins-lastplaceorg)
-
-Another project started up in the community that initially had wide community support, but then the founder went off the rails: https://web.archive.org/web/20210501081123/https://old.reddit.com/r/HumanMicrobiome/comments/n18p6b/in_response_to_criticism_about_steve_baskins/
-
-
-
-
-
-
-&#x200B;
-
 ### FMT Solution LLC, Mexico:
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#fmt-solution-llc-mexico](http://HumanMicrobiome.info/FMT#fmt-solution-llc-mexico)
@@ -1001,6 +988,21 @@ It was reported [on facebook](https://www.facebook.com/groups/1676427302597468) 
 https://fecalmicrobiotatransplant.wordpress.com
 
 400 EUR for 1 deep retention enema. Not too much info on donors or outcomes. 
+
+
+
+
+&#x200B;
+
+### ~~Steve Baskin's lastplace.org~~:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT#Steve-Baskins-lastplaceorg](http://HumanMicrobiome.info/FMT#steve-baskins-lastplaceorg)
+
+Another project started up in the community that initially had wide community support, but then the founder went off the rails: https://web.archive.org/web/20210501081123/https://old.reddit.com/r/HumanMicrobiome/comments/n18p6b/in_response_to_criticism_about_steve_baskins/
+
+06/06/2021: Apparently it's now shut down shortly after it started up. 
+
+
 
 
 
