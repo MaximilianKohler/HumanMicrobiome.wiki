@@ -6,11 +6,11 @@ _Short link to this page: http://HumanMicrobiome.info/Origins_
 
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#General]]
-  * [[Body site origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Body-Site-Origins]]
-    * [[Breast milk|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Breast-milk]]
-    * [[Delivery mode|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Delivery-mode]]
-  * [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Viruses]]
-  * [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Fungi]]
+* [[Body site origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Body-Site-Origins]]
+  * [[Breast milk|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Breast-milk]]
+  * [[Delivery mode|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Delivery-mode]]
+* [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Viruses]]
+* [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Fungi]]
 * [[Placental microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Placental-microbiome]]
   * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#For]]
   * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Against]]
@@ -48,6 +48,8 @@ Early‐life exposure to gut microbiota from disease protected mice does not imp
 
 Neonatal **gut and respiratory** microbiota: coordinated development through time and space (2018): https://doi.org/10.1186/s40168-018-0566-5 "community state types of any one body site was highly predictive of the CSTs at other body sites. Findings suggest that early microbiota is shaped by neonatal innate and adaptive developmental responses"
 
+The dynamics of a family’s gut microbiota reveal variations on a theme (2014) https://microbiomejournal.biomedcentral.com/articles/10.1186/2049-2618-2-25 "Although the children and mother shared essentially the identical diet and environment, the children’s microbiotas were not significantly more similar to their mother than they were to their father"
+
 &#x200B;
 
 
@@ -67,7 +69,7 @@ Researchers at Umeå university in Sweden have published a new study showing tha
 
 &#x200B;
 
-## Body Site Origins:
+# Body Site Origins:
 
 "The study authors also genetically sequenced the gut microbiomes of 175 mothers in addition to their babies and learned that the vaginally born infants’ guts were **not** determined by bacteria found in the **vaginal** canal they encountered during birth" (Sep 2019, 596 babies) https://archive.fo/v6wHA#selection-799.0-799.1. Stunted microbiota and opportunistic pathogen colonization in caesarean-section birth.
 
@@ -85,7 +87,7 @@ Modeling transfer of vaginal microbiota from mother to infant in early life (Jan
 
 
 
-### Breast milk:
+## Breast milk:
 
 30% of the gut microbiome is seeded from breast milk (July 2017): https://jamanetwork.com/journals/jamapediatrics/article-abstract/2625334 
 
@@ -103,7 +105,7 @@ See also: http://HumanMicrobiome.info/Maternity#breastfeeding
 
 
 
-### Delivery Mode:
+## Delivery Mode:
 
 "we assess the effect of delivery mode on gut microbiota, **independent of intrapartum antibiotics**, by postponing routine antibiotic administration to mothers. This difference seemed independent of the IV antibiotics administered to the mothers" https://archive.ph/t7EaR Impact of delivery mode-associated gut microbiota dynamics on health in the first year of life (Nov 2019, 120 children) "Perhaps therefore not solely vaginal microbiota seeding but also **fecal microbiota seeding** during vaginal delivery is instrumental in shaping the newborn’s gut microbial environment"
 
@@ -113,7 +115,7 @@ Vaginal birth did not result in infant **mycobiomes** that were more similar to 
 
 
 
-## Viruses:
+# Viruses:
 
 Acquisition, transmission and strain diversity of human gut-colonizing crAss-like phages (Jan 2020): https://www.nature.com/articles/s41467-019-14103-3
 
@@ -121,7 +123,7 @@ A prokaryotic viral sequence is expressed and conserved in mammalian brain (2017
 
 
 
-## Fungi:
+# Fungi:
 
 Analysis of 1,174 time-series metagenomes from 161 premature infants revealed fungal colonization of 13 infants, primarily in the first two weeks of life. Nearly all 24 NICU samples contained eukaryotes, and the most diverse communities were in NICU sinks. Highlighting the potential of hospital-associated fungi to colonize hospitalized infants (2018): https://www.biorxiv.org/content/early/2018/05/17/324566 
 
