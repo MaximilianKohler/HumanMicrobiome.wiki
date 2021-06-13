@@ -596,6 +596,8 @@ Transfer of Obesity via the Gut Microbiome is Mediated Specifically through Supp
 
 When researchers in China took a strain of E. cloacae (B29) from the gut of a volunteer who weighed in at 385 pounds and transplanted it into germ-free mice, the rodents themselves then became obese compared to similar mice fed an identical diet, but without the E. cloacae (Dec 2012): http://www.ubiomeblog.com/the-surprising-connection-between-you-and-a-giant-panda/ - https://www.nature.com/articles/ismej2012153
 
+Dysosmobacter welbionis is a newly isolated human commensal bacterium preventing diet-induced obesity and metabolic disorders in mice (Jun 2021) https://gut.bmj.com/content/early/2021/06/03/gutjnl-2020-323778
+
 Dietary modulation of gut microbiota contributes to alleviation of both genetic and simple obesity in children (Jul 2015): https://archive.is/zRg8p
 
 Nutrient poor environment causes bacteria to adapt, this causes host to store more fat. Direct communication with mitochondria (Apr 2017): https://www.sciencedaily.com/releases/2017/04/170424110844.htm 
