@@ -316,3 +316,7 @@ Microbes Meet Cancer. Understanding cancer’s relationship with the human micro
 
 Review, Mar 2019: Importance of probiotics in the prevention and treatment of colorectal cancer https://onlinelibrary.wiley.com/doi/full/10.1002/jcp.28473 "Research in clinical trials encouraging findings that support a role of probiotics in CRC prevention and improve the safety and effectiveness of cancer therapy even though additional clinical research is still necessary"
 
+Lactobacillus rhamnosus GG orchestrates an anti-tumor immune response (Jun 2021, mice) https://www.sciencedirect.com/science/article/pii/S2352345X21001156
+
+
+
