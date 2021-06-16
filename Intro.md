@@ -319,6 +319,10 @@ Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidan
 
 Review, 2016: Gut Microbiota and Autism: Key Concepts and Findings: http://link.springer.com/article/10.1007%2Fs10803-016-2960-9
 
+ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0225-7 | 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
+
+Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
+
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a result of microflora-associated calibration of gestational IL-17a (inflammatory molecule interleukin-17a) responses" (2018):  https://archive.fo/qKW3a - Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018) http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
 Correlation of Gut Microbiome Between ASD Children and Mothers and Potential Biomarkers for Risk Assessment (Apr 2019) https://www.sciencedirect.com/science/article/pii/S1672022919300634 "The identified patterns of mother–child gut microbiome profiles may be important for assessing risks during the early stage and planning of personalized treatment and prevention of ASD via microbiota modulation"
@@ -329,13 +333,11 @@ The microbiota modulates gut physiology and behavioral abnormalities associated 
 
 Alteration of gut microbiota-associated epitopes (MEs) in children with autism spectrum disorders (2018): https://doi.org/10.1016/j.bbi.2018.10.006 "thirty-four MEs identified were potential biomarker of ASD, and alterations in MEs may contribute to abnormalities in gut immunity and/or homeostasis in ASD children"
 
+A Novel and Reliable Rat Model of Autism (Mar 2021) https://www.frontiersin.org/articles/10.3389/fpsyt.2021.549810/full "We transplanted the fecal sample extract of ASD children into pregnant rats. The FMT autism rat model has high structural validity, and the FMT model is likely to be a new and reliable potential animal model of ASD"
+
 Autism, antibiotics & probiotics: http://jeffreydachmd.com/2015/05/curing-autism-with-antibiotics/ - http://www.healio.com/infectious-disease/pediatric-id/news/online/%7Bf49b2afe-1b1e-4f66-9a3f-ffc9f68b40bf%7D/baylor-investigates-antibiotic-use-childrens-improved-autism-symptoms
 
 A single species of gut bacteria can reverse autism-related social behavior in mice. Microbial Reconstitution Reverses Maternal Diet-Induced Social and Synaptic Deficits in Offspring (2016): https://www.sciencedaily.com/releases/2016/06/160616140723.htm | Nearly identical 2018 follow up study: Mechanisms Underlying Microbial-Mediated Changes in Social Behavior in Mouse Models of Autism Spectrum Disorder http://dx.doi.org/10.1016/j.neuron.2018.11.018
-
-ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0225-7 | 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
-
-Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
 
 
 ---
