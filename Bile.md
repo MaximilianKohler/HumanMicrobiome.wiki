@@ -56,6 +56,8 @@ A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominan
 
 Faecal bile acids and colonic bile acid membrane receptor correlate with symptom severity of diarrhoea-predominant irritable bowel syndrome: A pilot study (May 2021) https://www.dldjournalonline.com/article/S1590-8658(21)00207-3/fulltext
 
+Microbiome-encoded bile acid metabolism modulates colonic transit times (May 2021, mice) https://www.cell.com/iscience/fulltext/S2589-0042(21)00476-4
+
 
 
 &#x200B;
