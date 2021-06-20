@@ -371,6 +371,8 @@ Microbiota Modulate Anxiety-Like Behavior and Endocrine Abnormalities in Hypotha
 
 Immobilization stress-induced Escherichia coli causes anxiety by inducing NF-κB activation through gut microbiota disturbance (2018): https://www.nature.com/articles/s41598-018-31764-0 "However, the amelioration of gastrointestinal inflammation by treatment with probiotics including L. johnsonii can alleviate anxiety"
 
+The outer membrane protein Amuc_1100 of Akkermansia muciniphila alleviates the depression-like behavior of depressed mice induced by chronic stress (Jun 2021) https://www.sciencedirect.com/science/article/abs/pii/S0006291X21009347
+
 Link between intestinal bacteria, depression found (2015): https://www.sciencedaily.com/releases/2015/07/150728110734.htm 
 
 Effects of intestinal microbiota on anxiety-like behavior (2011): http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181531/
