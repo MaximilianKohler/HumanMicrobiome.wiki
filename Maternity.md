@@ -406,7 +406,7 @@ _Short link to this section_: http://HumanMicrobiome.info/Maternity#Vaginal-Micr
 
 Diet plays important role in determining vaginal microbiome [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01936/abstract)].
 
-Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.medicalnewstoday.com/articles/315543.php)][[2](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857766)][[3](http://www.sciencedirect.com/science/article/pii/S1726490116302519)][[4](http://indianexpress.com/article/lifestyle/health/iit-bombay-team-finds-bacteria-responsible-for-neonatal-deaths-3017475/)][[5](https://www.nih.gov/news-events/news-releases/nih-funded-study-links-microbiome-composition-preterm-birth-risk-among-african-american-women)]. 
+Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.medicalnewstoday.com/articles/315543.php)][[2](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857766)][[3](http://www.sciencedirect.com/science/article/pii/S1726490116302519)][[4](http://indianexpress.com/article/lifestyle/health/iit-bombay-team-finds-bacteria-responsible-for-neonatal-deaths-3017475/)][[5](https://www.nih.gov/news-events/news-releases/nih-funded-study-links-microbiome-composition-preterm-birth-risk-among-african-american-women)][[6](https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.16816)]. 
 
 Alteration of vaginal microbiota in patients with unexplained recurrent miscarriage (Mar 2019):  https://doi.org/10.3892/etm.2019.7337
 
