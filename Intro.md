@@ -1176,7 +1176,7 @@ https://archive.fo/eMV7m
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#FMT-for-IBS](http://HumanMicrobiome.info/Intro#FMT-for-IBS)
 
-Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/early/2019/12/18/gutjnl-2019-319630 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" 
+Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/69/5/859 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" - [1 year follow up](https://onlinelibrary.wiley.com/doi/10.1111/nmo.14200).
 
 Faecal microbiota transplantation versus placebo for moderate-to-severe irritable bowel syndrome: a double-blind, randomised, placebo-controlled, parallel-group, single-centre trial (2018): https://archive.fo/YDfsm
 
