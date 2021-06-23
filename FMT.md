@@ -465,6 +465,8 @@ Impact of time and temperature on gut microbiota and SCFA composition in stool s
 
 Meta Analysis and Systematic Review, Dec 2019: Proton pump inhibitor in upper gastrointestinal fecal microbiota transplant: A systematic review and analysis https://onlinelibrary.wiley.com/doi/10.1111/jgh.14958 "We did not find evidence supporting a clinically significant benefit from routine use of PPIs in FMT protocol"
 
+4-7 size 00 non-coated gelatine capsules, with no glycerol, stored in regular freezer was still effective for c. diff after a year (Jun 2021) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213398/
+
 
 
 ### Freezing:
