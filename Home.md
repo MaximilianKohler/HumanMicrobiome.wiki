@@ -378,6 +378,8 @@ Using advanced metagenomics techniques, researchers have found that conventional
 
 03/29/2021: Thousands of previously unknown phages discovered in whole-community human gut metagenomes https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01017-w
 
+24/06/2021: We found more than 54,000 viruses in people’s poo — and 92% were previously unknown to science (Jun 2021) https://theconversation.com/we-found-more-than-54-000-viruses-in-peoples-poo-and-92-were-previously-unknown-to-science-163258 Metagenomic compendium of 189,680 DNA viruses from the human gut microbiome. 
+
 
 
 Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)][[4](https://link.springer.com/article/10.1186/s13059-019-1843-8)][[5](https://cen.acs.org/biological-chemistry/microbiome/Standards-seekers-put-human-microbiome/97/i28)][[6](https://doi.org/10.1093/cvr/cvaa128)]. 
