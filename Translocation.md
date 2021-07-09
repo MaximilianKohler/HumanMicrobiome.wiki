@@ -58,6 +58,8 @@ Cultural Isolation and Characteristics of the Blood Microbiome of Healthy Indivi
 
 Live commensal intestinal bacteria are present in the peripheral blood where they can induce inflammation. High rate of bacterial DNA in the blood samples indicates translocation in inflammatory bowel disease (2017): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170034 
 
+Human Blood Harbors Cell-Free Microbial DNA (Jun 2021) https://www.the-scientist.com/news-opinion/human-blood-harbors-cell-free-microbial-dna-68961 Detection of cell-free microbial DNA using a contaminant-controlled analysis framework. 
+
 
 
 
