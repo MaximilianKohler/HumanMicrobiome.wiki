@@ -50,7 +50,7 @@ Fecal microbiota from children with vitamin A deficiency impair colonic barrier 
 
 # IBS:
 
-Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)]. 
+Up to 50% of cases of **chronic diarrhea**/IBS-D may be due to Bile Acid Malabsorption [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486326/)][[2](https://archive.is/HGfvh)][[3](http://dx.doi.org/10.1136/flgastro-2020-101436)]. 
 
 A Clostridia-rich microbiota enhances bile acid excretion in diarrhea-predominant irritable bowel syndrome (Dec 2019, n=345) https://www.jci.org/articles/view/130976
 
