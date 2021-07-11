@@ -1467,13 +1467,15 @@ Review, 2018: Gut microbiota modulates drug pharmacokinetics https://doi.org/10.
 
 Yale researchers identified human gut microbes that metabolize over 150 therapeutic drugs, a finding that highlights the role bacteria play in determining how well individuals respond to medications. Mapping human microbiome drug metabolism by gut bacteria and their genes (Jun 2019) https://news.yale.edu/2019/06/03/gut-check-yale-researchers-describe-role-bacteria-drug-response 
 
-Microbiome could be culprit when good drugs do harm https://news.yale.edu/2019/02/07/microbiome-could-be-culprit-when-good-drugs-do-harm. Separating host and microbiome contributions to drug pharmacokinetics and toxicity (Feb 2019). 
-
 "The gut microbiota has been shown to metabolize over 40 drugs and might contribute to the therapeutic efficacy of many more [62]." (Review, April 2019): https://www.sciencedirect.com/science/article/pii/S0304419X19300423?via%3Dihub#bb0310 
+
+Gut microbiota and intestinal FXR mediate the clinical benefits of metformin (2018): https://www.nature.com/articles/s41591-018-0222-4 
+
+Impact of gut microbiota on drug metabolism: an update for safe and effective use of drugs (2017): https://link.springer.com/article/10.1007%2Fs12272-017-0986-y 
 
 Xenobiotic biotransformation (2018): https://link.springer.com/article/10.1007%2Fs00204-018-2332-7 
 
-Impact of gut microbiota on drug metabolism: an update for safe and effective use of drugs (2017): https://link.springer.com/article/10.1007%2Fs12272-017-0986-y 
+Microbiome could be culprit when good drugs do harm https://news.yale.edu/2019/02/07/microbiome-could-be-culprit-when-good-drugs-do-harm. Separating host and microbiome contributions to drug pharmacokinetics and toxicity (Feb 2019). 
 
 Antibiotics can limit body's ability to uptake analgesics. Manipulation of the Gut Microbiome Alters Acetaminophen Biodisposition in Mice (Mar 2020) https://old.reddit.com/r/HumanMicrobiome/comments/fpberu/antibiotics_can_limit_bodys_ability_to_uptake/ 
 
