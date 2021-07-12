@@ -261,6 +261,8 @@ Another 2019 mouse study (STAMP) showed 3 out of 4 antibiotics (vancomycin, cefo
 
 "Pre-treatment with antibiotics before FMT did not have any significant impact on clinical outcomes in IBS-D patients" (June 2019) https://www.healio.com/gastroenterology/irritable-bowel-syndrome/news/online/%7Bb7ea1e6f-d12c-4b81-9978-2f0d64528018%7D/oral-fmt-with-antibiotics-does-not-improve-symptoms-of-ibs-d
 
+Pretreated with ciprofloxacin and metronidazole for 7 days and still got poor results for UC (Jul 2021) https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-021-01856-9
+
 Study in C. Diff patients using FMT as first-line treatment (instead of only after antibiotics fail) gets 98% cure rate (Sep 2020, n=54): https://archive.vn/QtQlM. It cites [this 2012 pooled analysis](https://www.tandfonline.com/doi/full/10.3109/00365521.2012.743585) (n=289) that found no difference in cure rates between antibiotic-treated or non-antibiotic. 
 
 --
