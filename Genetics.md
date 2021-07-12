@@ -32,6 +32,8 @@ HLA alleles associated with risk of ankylosing spondylitis and rheumatoid arthri
 
 ## For:
 
+Gut microbiome heritability is nearly universal but environmentally contingent (Jul 2021, wild baboons) https://science.sciencemag.org/content/373/6551/181 "Controlling for diet, age, and socioecological variation, 97% of microbiome phenotypes were significantly heritable. Heritability was typically low (mean = 0.068)"
+
 Associations of Genetic Variants Contributing to Gut Microbiota Composition in Immunoglobin A Nephropathy (Jan 2021) https://msystems.asm.org/content/6/1/e00819-20
 
 International study finds specific changes in DNA affected both the existence and amount of particular bacteria in the gut (Jun 2020, n=3890) Genome-wide associations of human gut microbiome variation and implications for causal inference analyses https://www.eurekalert.org/pub_releases/2020-06/uob-prr062220.php
