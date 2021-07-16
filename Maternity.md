@@ -104,9 +104,9 @@ Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://
 
 &#x200B;
 
-Antibiotics for **GBS (Group B Strep)**: https://archive.vn/K3jSN#wiki_gbs_.28group-b_strep.29.3A
+Antibiotics for **GBS (Group B Strep)**: https://old.reddit.com/r/Maternity/wiki/index#wiki_gbs_.28group-b_strep.29.3A
 
-The 2019 US guidelines ignored those systematic reviews, and downplayed the harms of antibiotics: https://archive.vn/EUpRv
+
 
 &#x200B;
 
