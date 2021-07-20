@@ -90,6 +90,8 @@ Excellent 2018 PBS NOVA documentary: NOVA Wonders What's Living in You? http://w
 
 Kurzgesagt – How Bacteria Rule Over Your Body – The Microbiome https://www.youtube.com/watch?v=VzPD009qTN4 - A good, simple intro, but some things might be wrong/outdated. 
 
+Missing Microbes with Dr Martin Blaser (American Society for Microbiology, 2016) https://www.youtube.com/watch?v=KwK_O0ahDKo
+
 Ed Yong's 2016 "I contain multitudes" book is excellent. 
 
 And Martin Blaser's (2014) "Missing Microbes". [Discussion, interviews, summary](https://archive.fo/9LDNI). 
