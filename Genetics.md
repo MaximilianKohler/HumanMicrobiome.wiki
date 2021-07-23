@@ -54,6 +54,10 @@ Fecal metabolome was found to be only modestly influenced by host genetics (heri
 
 Host genetics strongly influences the composition of vaginal microbiota. Host obesity significantly increased the diversity of the vaginal microbiota in association with Prevotella. (2017): https://www.sciencedirect.com/science/article/pii/S1931312816304887 
 
+Association between Human Genetic Variants and the Vaginal Bacteriome of Pregnant Women (Jul 2021, n= 359) https://journals.asm.org/doi/10.1128/mSystems.00158-21
+
+
+
 The effect of host genetics on the gut microbiome (2016): https://www.nature.com/articles/ng.3663 
 
 Genetic Association with Subgingival Bacterial Colonization in Chronic Periodontitis (2018): http://www.mdpi.com/2073-4425/9/6/271/htm "strong evidence supporting a direct connection between the host’s genetic profile and the occurrence of chronic periodontitis-associated bacteria"
