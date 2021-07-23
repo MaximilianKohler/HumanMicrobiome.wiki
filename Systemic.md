@@ -191,6 +191,8 @@ The microbiome and its relevance in complex wounds (2019): https://www.ncbi.nlm.
 
 Microbiome Imbalances: An Overlooked Potential Mechanism in Chronic Nonhealing Wounds (2019): https://doi.org/10.1177%2F1534734619832754
 
+Ear wound healing in MRL/MpJ mice is associated with gut microbiome composition and is transferable to non-healer mice via microbiome transplantation (Jul 2021) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0248322
+
 
 
 ---
