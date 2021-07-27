@@ -931,7 +931,7 @@ According to a patient, the cost in 2021 is $11,500. Includes Vancomycin 10 days
 
 &#x200B;
 
-### Microbioma.org
+### Microbioma.org:
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://HumanMicrobiome.info/FMT#microbiomaorg)
 
