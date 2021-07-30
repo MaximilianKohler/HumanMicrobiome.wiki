@@ -62,7 +62,7 @@ A Tiny Tweak to Gut Bacteria Can Extend an Animal’s Life (2017): https://www.t
 
 Chemical Compound That Gives Poop Its Stink Extends Healthy Lifespan in Animals: https://gizmodo.com/chemical-compound-that-gives-poop-its-stink-extends-hea-1798156486
 
-
+Novel bile acid biosynthetic pathways are enriched in the microbiome of centenarians (Jul 2021) https://www.nature.com/articles/s41586-021-03832-5
 
 
 
