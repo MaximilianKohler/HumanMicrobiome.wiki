@@ -73,6 +73,9 @@ Gut Microbiota Dysbiosis Is Associated with Elevated Bile Acids in **Parkinson‚Ä
 Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to **Cholera** Infection. Colonization resistance is mediated through the **bile salt hydrolase** enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
 
 
+Novel bile acid biosynthetic pathways are enriched in the microbiome of centenarians (Jul 2021) https://www.nature.com/articles/s41586-021-03832-5
+
+
 
 Bile-mediated dysbiosis as a cause of **carcinogenesis**: Secondary bile acid‚Äêinduced dysbiosis promotes intestinal carcinogenesis (2017): http://onlinelibrary.wiley.com/doi/10.1002/ijc.30643/abstract - It's not directly caused by the bile, but by the dysbiosis the bile (secondary bile acids) causes.
 
