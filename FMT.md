@@ -943,7 +943,8 @@ I am including the following statement because I've seen people spreading basele
 [I worked with Microbioma for ~2 years](https://archive.ph/4MNtB#selection-4047.9-4051.0). My personal experience with them was that they are not scientific or knowledgeable. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. Just because someone is willing to provide advice doesn't mean that advice is sound. 
 
 2021-07-20: [Microbioma.org WARNING. "Ivan Watson" alias of the person running it, has resorted to blatant lies in order to sell his product](https://web.archive.org/web/20210722074424/https://old.reddit.com/r/FMTClinics/comments/ookj1c/microbiomaorg_warning_ivan_watson_alias_of_the/). - [Archived](https://archive.ph/NDOYe). <br>
-He then tried to scrub the internet of all evidence exposing him. He got the reddit post removed https://archive.ph/tVRT0 for "posting personal information", and got the imgur links taken down (false copyright claim) https://archive.ph/FeTKU. 
+He then tried to scrub the internet of all evidence exposing him. He got the reddit post removed https://archive.ph/tVRT0 for "posting personal information", and got the imgur links taken down (false copyright claim) https://archive.ph/FeTKU. <br>
+2021-08-03: They hired a lawyer to threaten me to take down all the information. Obviously I will not. 
 
 
 &#x200B;
