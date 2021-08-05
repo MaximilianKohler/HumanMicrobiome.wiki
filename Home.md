@@ -417,6 +417,8 @@ Here's an [example report from BioScreen](https://archive.is/6uljJ), which goes 
 
 Here's an [example report from Biocollective.com](https://www.scribd.com/document/353870827/16s-Stool-Results-Biocollective-2016).
 
+[Sample report for Thryve](https://static.thryveinside.com/pdfs/thryve-sample-report.pdf).
+
 Example report from [Genova's GI Effects](http://www.smartnutrition.co.uk/wp-content/uploads/2014/10/Smart-Nutrition-GI-Effects-Microbial-Ecology-Sample-Report1.pdf). 
 
 Example report from [Diagnostic Solutions GI Map](https://www.diagnosticsolutionslab.com/tests/gi-map): https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf - this one seems very useful. 
