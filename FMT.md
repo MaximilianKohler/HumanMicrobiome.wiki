@@ -504,6 +504,8 @@ For IBD: "my colleagues and I used both fresh and frozen stool in our study, and
 
 [Feb 2021 study](https://www.nature.com/articles/s41598-021-83638-7) tested engraftment using a maltodextrin:trehalose cocktail mixed with human feces, transplanted to germ-free mice, and found it was better than saline-only, but still worse than fresh. 
 
+Effects of Different Treatment of Fecal Microbiota Transplantation Techniques on Treatment of Ulcerative Colitis in Rats (Jul 2021, 10% glycerol) https://www.frontiersin.org/articles/10.3389/fmicb.2021.683234/full "FMT is a feasible method for treating UC, with frozen FMT having a superior therapeutic effect than that of fresh FMT" 
+
 
 
 ### Dose:
