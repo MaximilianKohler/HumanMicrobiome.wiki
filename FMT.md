@@ -50,7 +50,9 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#Screening](http://HumanM
 
 FMT screening questionnaire: http://HumanMicrobiome.info/FMTquestionnaire - **FMT is only as safe as your donor is healthy**. [This is what healthy poop looks like](https://upload.wikimedia.org/wikipedia/commons/9/9e/BristolStoolChart.png). 
 
-European consensus guidelines tests: http://gut.bmj.com/content/66/4/569#boxed-text-3 
+International consensus conference on stool banking for faecal microbiota transplantation in clinical practice (Nov 2019) https://gut.bmj.com/node/226914.full#boxed-text-2
+
+European consensus guidelines tests (Mar 2017): http://gut.bmj.com/content/66/4/569#boxed-text-3 
 
 OpenBiome donor screening/testing info: http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf - http://www.openbiome.org/s/Quality-Metrics.pdf
 
