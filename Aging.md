@@ -77,6 +77,8 @@ Researchers studying the gut bacteria of thousands of people around the globe ha
 
 ## FMT:
 
+Microbiota from young mice counteracts selective age-associated behavioral deficits (Aug 2021, mice) https://www.newswise.com/articles/microbes-turn-back-the-clock-as-research-discovers-their-potential-to-reverse-aging-in-the-brain - https://www.nature.com/articles/s43587-021-00093-9 Microbes Turn Back the Clock as Research Discovers Their Potential to Reverse Aging in the Brain. 
+
 Gut microbiota dysbiosis promotes age-related atrial fibrillation by lipopolysaccharide and glucose-induced activation of NLRP3-inflammasome (Mar 2021) https://academic.oup.com/cardiovascres/advance-article-abstract/doi/10.1093/cvr/cvab114/6184135 "Herein, by using a fecal microbiota transplantation (FMT) rat model, we demonstrated that the high AF susceptibility of aged rats could be transmitted to a young host. Finally, aged rats colonized with youthful microbiota restored intestinal structure and atrial NLRP3-inflammasome activity, which suppressed the development of aged-related AF."
 
 Fecal microbiota transplant from aged donor mice affects spatial learning and memory via modulating hippocampal synaptic plasticity- and neurotransmission-related proteins in young recipients (Oct 2020) "In short, the young mice began to behave like older mice, in terms of their cognitive function" https://medicalxpress.com/news/2020-10-poo-transplant-day-secret-eternal.html
