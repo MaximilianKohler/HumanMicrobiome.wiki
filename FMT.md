@@ -157,11 +157,13 @@ with [ice packs](https://archive.vn/cavkl) & [ziplock freezer bags](https://arch
 &#x200B;
 
 **Freezing** the stool for either shipping or storage is common. **Glycerol/Glycerin** is the commonly used antifreeze additive, but it's also a laxative, and therefore problematic for some people. [Maltodextrin is a good alternative](https://www.nature.com/articles/s41598-019-45173-4). It can be bought in bulk online for around $4/lb. [The ratios](https://pubpeer.com/publications/FE143476E31C213841B77436797ACD) used in that study were approximately 2 tablespoons maltodextrin to 1/2 cup saline. Which can be mixed in with 2 tablespoons of stool at about a 4:1 ratio: 4 parts MD+saline, 1 part stool. <br>
-I found that 1/2 cup saline was way too much liquid, and thus you could add a much lesser amount of saline in with the stool *(closer to 1/2 tbls saline per 1 tbls stool)*, little by little, mixing them in the ziplock bag the stool was collected in, to create a thick yogurt/custard-like consistency, then add maltodextrin till it's a doughy/firm consistency, which can then be encapsulated or frozen straight. 
+I found that **1/2 cup saline was way too much liquid**, and **1tbls of saline to 2tbls maltodextrin** seems to work well, and ends up pretty close to the consistency of pure glycerol. Premix the saline & maltodextrin, then mix it in with 2tbls of stool.<br>
+Alternatively (but probably less ideal), you could mix in a little bit of saline *(close to 1/2 tbls saline per 1 tbls stool)*, little by little, mixing them in the ziplock bag the stool was collected in, to create a thick yogurt/custard-like consistency, then add maltodextrin till it's a doughy/firm consistency, which can then be encapsulated or frozen straight. 
 
-UPDATE: Here's a **video demonstration** https://www.youtube.com/watch?v=89FCAsqC8BY for **making capsules**, and mixing in the powder antifreeze. I actually found it difficult to mix the powder in well at the end. So if using maltodextrin I'd recommend mixing it with saline first, and then adding that mixture to the stool. 
+UPDATE: Here's a **video demonstration** https://www.youtube.com/watch?v=89FCAsqC8BY for **making capsules**, and mixing in the powder antifreeze. I found it difficult to mix the powder in well at the end, but I used a substitute powder, and maltodextrin mixes much easier. 
 
-Using glycerol is a bit more simple since it's a thick liquid. You could just pour it in by itself till you have the consistency you want, but this is not recommended due to the laxative effect. The recommended amount is 10-15% of the final concentration. Eg: 1/2 cup saline, 2 tablespoons stool, 2 tablespoons glycerol. 
+Using glycerol is a bit more simple since it's a thick liquid. You could just pour it in by itself till you have the consistency you want, but this is not recommended due to the laxative effect. The recommended amount is 10-15% of the final concentration. Eg: 1/2 cup saline, 2 tablespoons stool, 2 tablespoons glycerol. <br>
+But again, that amount of saline is way too much. So you can follow [this video demonstration](https://www.youtube.com/watch?v=w9XEt5myWOo) where a 1:1 ratio of glycerol:stool is used, and saline is only added as needed. 
 
 
 
