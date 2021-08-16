@@ -277,6 +277,12 @@ Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger
 
 "we assess the effect of delivery mode on gut microbiota, **independent of intrapartum antibiotics**, by postponing routine antibiotic administration to mothers. This difference seemed independent of the IV antibiotics administered to the mothers" https://archive.ph/t7EaR Impact of delivery mode-associated gut microbiota dynamics on health in the first year of life (Nov 2019, 120 children) "Perhaps therefore not solely vaginal microbiota seeding but also **fecal microbiota seeding** during vaginal delivery is instrumental in shaping the newborn’s gut microbial environment"
 
+Beneficial bacteria can be restored to C-section babies at birth (Jun 2021, n=177) https://archive.ph/4vrGo Naturalization of the microbiota developmental trajectory of Cesarean-born neonates after vaginal seeding.
+
+Oral administration of maternal vaginal microbes at birth to restore gut microbiome development in infants born by caesarean section: A pilot randomised placebo-controlled trial (Jun 2021, n=47) https://www.sciencedirect.com/science/article/pii/S235239642100236X "no observed differences in gut microbiome composition or functional potential at 1 mo or 3 mo of age"
+
+
+
 &#x200B;
 
 C-section babies have a higher risk of developing a variety of chronic illness vs children born vaginally [[1](http://www.nature.com/news/scientists-swab-c-section-babies-with-mothers-microbes-1.19275)]. In 2016 it seemed to be due to health problems in the mother which also caused the c-section, rather than the c-section itself causing problems with the child [[1](http://www.the-scientist.com/?articles.view/articleNo/47600/title/Infant-Microbiome--Vaginal-Delivery-Versus-C-Section)]. In 2018 (see above) it's said to be from the antibiotics. In 2019 a study controlled for intrapartum antibiotics and still found that c-section infants had different microbes, and those differences were not able to be overcome by breastfeeding [[1](https://www.nature.com/articles/s41467-019-13014-7)]. 
