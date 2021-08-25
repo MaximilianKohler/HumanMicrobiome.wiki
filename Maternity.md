@@ -30,7 +30,9 @@ Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting E
 
 UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
 
-Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019): https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
+Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019) https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
+
+The maternal microbiome modulates fetal neurodevelopment in mice (Sep 2020) https://www.nature.com/articles/s41586-020-2745-3 
 
 Gut dysbiosis induces the development of pre-eclampsia through bacterial translocation (Jan 2020, n=152 women, and mice) https://gut.bmj.com/content/early/2020/01/02/gutjnl-2019-319101 "This study suggests that the gut microbiome of patients with PE is dysbiotic and contributes to disease pathogenesis"
 
@@ -48,8 +50,6 @@ Prenatal stress alters gut bacteria to cause lifelong problems in offspring [[1]
 
 Immunology: Mum’s microbes boost baby’s immunity [[1](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature17895.html)].
 
-The maternal microbiome modulates fetal neurodevelopment in mice ([Sep 2020](https://www.nature.com/articles/s41586-020-2745-3)). 
-
 Microbiota control of maternal behavior regulates early postnatal growth of offspring (Jan 2021, mice) https://advances.sciencemag.org/content/7/5/eabe6563
 
 Early-life exercise may promote lasting brain and metabolic health through gut bacterial metabolites[[1](http://www.nature.com/icb/journal/v94/n2/abs/icb2015113a.html)][[2](http://www.genengnews.com/gen-news-highlights/gut-microbiome-influenced-by-early-life-exercise/81252160)].
@@ -64,7 +64,7 @@ It is currently unknown whether the womb is sterile or not [[1](http://HumanMicr
 
 "breastfeeding duration in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
 
-
+Early life gut microbiota is associated with rapid infant growth in Hispanics from Southern California (Aug 2021, n=132) https://www.tandfonline.com/doi/full/10.1080/19490976.2021.1961203
 
 
 
