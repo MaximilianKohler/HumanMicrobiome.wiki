@@ -981,6 +981,8 @@ Follow up article stating the B.C. Naturopathic Association (BCNA) voted to susp
 
 In late 2020 Jason Klop started up another similar website: https://novelbiome.com
 
+Aug 2021: Naturopath banned from selling pills, enemas made from feces after complaint they were made in 'household lab' https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-college-naturopathic-physicians-1.6159260
+
 
 
 &#x200B;
