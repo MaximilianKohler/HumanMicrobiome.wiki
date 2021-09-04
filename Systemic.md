@@ -163,8 +163,9 @@ Gastrointestinal carriage is a major reservoir of K. pneumoniae infection in int
 _Short link to this section_: http://HumanMicrobiome.info/Systemic#Muscles
 
 
-The intestinal microbiota contributes to the growth and physiological state of muscle tissue in piglets (May 2021) https://www.nature.com/articles/s41598-021-90881-5 
+Human gut microbiome impacts skeletal muscle mass via gut microbial synthesis of the short-chain fatty acid butyrate among healthy menopausal women (Sep 2021) https://onlinelibrary.wiley.com/doi/10.1002/jcsm.12788
 
+The intestinal microbiota contributes to the growth and physiological state of muscle tissue in piglets (May 2021) https://www.nature.com/articles/s41598-021-90881-5 
 
 
 
