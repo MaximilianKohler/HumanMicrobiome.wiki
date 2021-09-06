@@ -223,6 +223,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#regarding-safety](http:/
 
 Some links and discussion: https://archive.is/JRWmc - https://archive.is/0fNsW
 
+Aug 2021: Systematic review with meta-analysis: encapsulated faecal microbiota transplantation – evidence for clinical efficacy https://journals.sagepub.com/doi/10.1177/17562848211041004 "Encapsulated FMT is an effective and safe treatment of rCDI, with cure rates comparable to FMT delivered through other routes"
+
 Jan 2021: Oral Fecal Microbiota Transplant Capsules Are Safe and Effective for Recurrent Clostridioides difficile Infection
 A Systematic Review and Meta-Analysis https://journals.lww.com/jcge/Abstract/9000/Oral_Fecal_Microbiota_Transplant_Capsules_Are_Safe.97483.aspx "We found an overall efficacy of 82.1% with a low rate of serious adverse events"
 
@@ -230,7 +232,7 @@ Nov 2020: Systematic review: the global incidence of faecal microbiota transplan
 
 Oct 2020: AGA releases largest real-world report on safety and effectiveness of fecal microbiota transplantation (FMT). Ninety percent of patients tracked in the AGA FMT National Registry were cured of C. difficile infection with few serious side effects. https://gastro.org/press-releases/aga-releases-largest-real-world-report-on-safety-and-effectiveness-of-fecal-microbiota-transplantation-fmt-2/
 
-Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation (Jan 2019) https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
+Jan 2019: Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation. https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
 
 Adverse events in faecal microbiota transplant: a review of the literature (2015): https://doi.org/10.1016/j.jhin.2015.10.024
 
