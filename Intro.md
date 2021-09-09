@@ -1473,6 +1473,8 @@ Yale researchers identified human gut microbes that metabolize over 150 therapeu
 
 "The gut microbiota has been shown to metabolize over 40 drugs and might contribute to the therapeutic efficacy of many more [62]." (Review, April 2019): https://www.sciencedirect.com/science/article/pii/S0304419X19300423?via%3Dihub#bb0310 
 
+Common medications accumulate in gut bacteria, which may reduce drug effectiveness and alter the gut microbiome (Sep 2021) Bioaccumulation of therapeutic drugs by human gut bacteria https://medicalxpress.com/news/2021-09-common-medications-accumulate-gut-bacteria.html
+
 Gut microbiota and intestinal FXR mediate the clinical benefits of metformin (2018): https://www.nature.com/articles/s41591-018-0222-4 
 
 Impact of gut microbiota on drug metabolism: an update for safe and effective use of drugs (2017): https://link.springer.com/article/10.1007%2Fs12272-017-0986-y 
