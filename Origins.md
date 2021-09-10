@@ -85,6 +85,8 @@ The influence of maternal **vaginal** flora on the intestinal colonization in ne
 
 Modeling transfer of vaginal microbiota from mother to infant in early life (Jan 2021, 665 mother–child dyads from the COPSAC cohort) https://elifesciences.org/articles/57051#s3
 
+"maternal gut strains are significantly more likely to persist in the infant gut than other strains" https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(21)00251-2 Infant gut strain persistence is associated with maternal origin, phylogeny, and traits including surface adhesion and iron acquisition (Sep 2021).
+
 
 
 ## Breast milk:
