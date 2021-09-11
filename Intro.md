@@ -266,6 +266,8 @@ People with amyotrophic lateral sclerosis (ALS) have an altered composition of t
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Alzheimers](http://HumanMicrobiome.info/Intro#Alzheimers)
 
+Review, Sep 2021: Analysis the Link between Periodontal Diseases and Alzheimer’s Disease: A Systematic Review. "The current review suggests an association between periodontal disease and Alzheimer’s disease. The treatment of periodontal disease could be a way to explore Alzheimer’s disease prevention"
+
 Review, Mar 2019: The Role of Gut Microbiota in Pathogenesis of Alzheimer's Disease https://onlinelibrary.wiley.com/doi/abs/10.1111/jam.14264
 
 Review, 2018: The Gut Microbiome Alterations and Inflammation-Driven Pathogenesis of Alzheimer’s Disease—a Critical Review: https://link.springer.com/article/10.1007/s12035-018-1188-4
