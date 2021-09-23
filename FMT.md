@@ -471,6 +471,8 @@ A Guide for Ex Vivo Handling and Storage of Stool Samples Intended for Fecal Mic
 
 "Following 72 hours of storage, faecal microbial composition was assessed by 16 S rRNA amplicon sequencing. Refrigeration was associated with no significant alteration in faecal microbiota diversity or composition" (2015) https://www.nature.com/articles/srep16350
 
+"The bacterial diversity of the fecal flora and the total number of bacteria were significantly reduced after 8 and 24 hours at both room temperature and 4°C" https://www.sciencedirect.com/science/article/abs/pii/S0732889304001774
+
 "Longer  durations  of  stool processing time, up to 3 hours, does not appear to promote a pathological microbial bloom or impact donor FMT effectiveness in CDI" - ([Openbiome, 2017](https://doi.org/10.1016/S0016-5085(17)33415-7)). Confirmed in 2020, again for C. Diff, along with storage duration of up to 520 days [[1](https://doi.org/10.1080/19490976.2020.1768777)]. 
 
 Impact of time and temperature on gut microbiota and SCFA composition in stool samples (Aug 2020, n=10) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0236944 "values obtained for methanogens, L. reuteri and total bacteria are still representative even after storage for up to 48 hours at room temperature (20°C) or 4°C. The overall microbial composition and structure appeared to be influenced more by laboratory errors introduced during sample processing than by the actual effects of temperature and time. Although microbial activity was demonstrated by elevated SCFA at both 4°C and RT, SCFAs ratios were more stable over the different conditions"
