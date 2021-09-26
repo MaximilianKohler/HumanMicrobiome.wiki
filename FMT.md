@@ -186,6 +186,8 @@ For CDI (Clostridium difficile infection): "A single FMT was needed in 30 (52.6%
 
 Sep 2020 (n=54) study showing 2 consecutive FMTs achieves 98% cure rate for C. diff, and cites other studies showing more FMTs = higher cure rates: https://link.springer.com/article/10.1007/s40121-020-00339-w
 
+"periodic and repetitive FMT is required for a sustained effect" (Jul 2021, n=227) https://www.frontiersin.org/articles/10.3389/fmed.2021.710452/full Long-Term Follow-Up Results of Fecal Microbiota Transplantation for Irritable Bowel Syndrome: A Single-Center, Retrospective Study. 
+
 
 
 ---
