@@ -280,7 +280,7 @@ Review, 2016: Role of gut microbiota and nutrients in amyloid formation and path
 
 Transfer of a healthy microbiota reduces amyloid and tau pathology in an Alzheimer’s disease animal model (Aug 2019) https://gut.bmj.com/content/early/2019/08/29/gutjnl-2018-317431 "results indicate that microbiota-mediated intestinal and systemic immune aberrations contribute to the pathogenesis of AD"
 
-Cognitive function improvement after fecal microbiota transplantation in in Alzheimer’s dementia patient: a case report (Jul 2021) https://www.tandfonline.com/doi/full/10.1080/03007995.2021.1957807
+Cognitive function improvement after fecal microbiota transplantation in Alzheimer’s dementia patient: a case report (Jul 2021) https://www.tandfonline.com/doi/full/10.1080/03007995.2021.1957807
 
 Rapid improvement in Alzheimer’s disease symptoms following fecal microbiota transplantation: a case report (Jun 2020) https://journals.sagepub.com/doi/10.1177/0300060520925930
 
