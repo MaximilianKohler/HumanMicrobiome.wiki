@@ -96,7 +96,7 @@ http://HumanMicrobiome.info/Probiotics#Allergies
 
 _Short link to this section_: http://HumanMicrobiome.info/Maternity#Antibiotics
 
-Antibiotics for **GBS (Group B Strep)**: https://old.reddit.com/r/Maternity/wiki/index#wiki_gbs_.28group-b_strep.29.3A
+Antibiotics for **GBS (Group B Strep)**: https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep
 
 **Lasting, long-term detriments**, especially during early life and pregnancy:
 
