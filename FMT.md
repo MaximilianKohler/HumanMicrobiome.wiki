@@ -285,7 +285,7 @@ Xifaxan only targets the small intestine [[1](https://academic.oup.com/jac/artic
 
 I read somewhere that a Florida clinic (RDS Infusions) is giving Neomycin for 7 days prior to FMT. 
 
-You could also consider doing a colonoscopy prep[[1](http://gut.bmj.com/content/66/4/569#sec-27)], which includes inducing diarrhea to clear out the entire intestinal tract, but personal experience says it's not more effective than just doing the retention enema after a regular BM. Though inducing diarrhea itself may have some impacts/benefits [[1](https://www.cell.com/cell/fulltext/S0092-8674\(18\)30585-3 )][[2](https://doi.org/10.1186/s12864-018-5285-6)]. 
+You could also consider doing a colonoscopy prep [[1](http://gut.bmj.com/content/66/4/569#sec-27)], which includes inducing diarrhea to clear out the entire intestinal tract, but personal experience says it's not more effective than just doing the retention enema after a regular BM. Though inducing diarrhea itself may have some impacts, good or bad [[1](https://www.cell.com/cell/fulltext/S0092-8674\(18\)30585-3)][[2](https://doi.org/10.1186/s12864-018-5285-6)][[3](https://www.nature.com/articles/s41598-019-40182-9)][[4](https://archive.fo/R6c9G)][[5](https://journals.asm.org/doi/10.1128/mSphere.00629-21)][[6](https://www.nature.com/articles/s41564-020-0668-2)][[7](https://gut.bmj.com/content/64/10/1562)]. 
 
 Taking a bunch of multi-strain probiotics prior did not seem to have any benefits for me, and this 2018 study showed it can result in an increased rate of infection [[1](https://www.nature.com/articles/s41598-018-26423-3)]. 
 
