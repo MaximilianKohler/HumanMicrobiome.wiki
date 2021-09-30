@@ -8,7 +8,7 @@ Paywalls can be bypassed with [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub).
 
 Main list at http://HumanMicrobiome.info/Intro
 
-**General **maternity wiki here: https://github.com/MaximilianKohler/Archive/wiki/Maternity
+**General** maternity wiki here: https://github.com/MaximilianKohler/Archive/wiki/Maternity
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
