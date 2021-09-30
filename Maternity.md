@@ -281,6 +281,8 @@ Beneficial bacteria can be restored to C-section babies at birth (Jun 2021, n=17
 
 Oral administration of maternal vaginal microbes at birth to restore gut microbiome development in infants born by caesarean section: A pilot randomised placebo-controlled trial (Jun 2021, n=47) https://www.sciencedirect.com/science/article/pii/S235239642100236X "no observed differences in gut microbiome composition or functional potential at 1 mo or 3 mo of age"
 
+Maternal **Fecal Microbiota Transplantation** in Cesarean-Born Infants Rapidly Restores Normal Gut Microbial Development: A Proof-of-Concept Study (Oct 2020, n=7) https://archive.ph/OHfoK "our findings warn against unsupervised, parent-driven maternal microbiota transfer (vaginal or fecal) to neonates because the probability of transmitting harmful microbes appears to be high" - "**vaginal swabbing does not correct the CS-induced microbiota imbalance**"
+
 
 
 &#x200B;
