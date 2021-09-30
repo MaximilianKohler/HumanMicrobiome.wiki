@@ -627,6 +627,8 @@ FMT changes to gut microbiome last long-term [[1](https://doi.org/10.1186/s12916
 
 Not all donor microbes colonize the recipient. Two studies in March 2019 looked at which ones colonized [[1](https://www.nature.com/articles/s41467-019-09267-x)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214085)]. Similar [2021 study](https://pubmed.ncbi.nlm.nih.gov/33531405/) looking at Long-Term (6 months) Bacterial and Fungal Dynamics. [2020 study](https://www.gastrojournal.org/article/S0016-5085(20)35116-7/abstract) finds 38% of FMT-driven changes were strain replacements. 
 
+Precise quantification of bacterial strains after fecal microbiota transplantation delineates long-term engraftment and explains outcomes (Sep 2021) https://www.nature.com/articles/s41564-021-00966-0 
+
 Recipient viromes resembled those of their donors for up to 12 months. Tracking individual bacteriophage colonisation revealed that engraftment of individual bacteriophages was dependent on specific donor-recipient pairings. Specifically, multiple recipients from a single donor displayed highly individualised virus colonisation patterns  ([2018](https://doi.org/10.1186/s40168-018-0598-x)).
 
 Bacteriophages are associated with FMT treatment outcome [[2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5868238/)][[2019](https://www.tandfonline.com/doi/abs/10.1080/19490976.2019.1586037)].
