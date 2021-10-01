@@ -113,13 +113,25 @@ Comparative analysis of the gut microbiota in centenarians and young adults show
 
 Age-Associated Changes in Gut Microbiota and Dietary Components Related with the Immune System in Adulthood and Old Age: A Cross-Sectional Study (July 2019) https://www.mdpi.com/2072-6643/11/8/1765/htm
 
+Biological Aging and the Human Gut Microbiota (2017) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5861892/ "Increasing biological age in community-dwelling adults is associated with gastrointestinal dysbiosis"  
+
 Study Links Gut Microbiome With "Ridiculously Healthy" Aging (2017): https://www.psychologytoday.com/blog/the-athletes-way/201710/study-links-gut-microbiome-ridiculously-healthy-aging "the gut microbiota of persons in their 20s was distinct from those of other age cohorts. The major differences between groups in the gut microbiota profiles were found before age 20". The Gut Microbiota of Healthy Aged Chinese Is Similar to That of the Healthy Young. 
 
 Gut Microbiota and Extreme Longevity: we provide for the first time the phylogenetic microbiota analysis of semi-supercentenarians, i.e., 105–109 years old, in comparison to adults, elderly, and centenarians (2016): http://www.sciencedirect.com/science/article/pii/S0960982216303384 
 
 Gut microbiota signatures of longevity. We compare the gut microbiota of Chinese long-living people with younger age groups, and with the results from the Italian population, to identify gut-microbial signatures of healthy aging (2016): http://www.cell.com/current-biology/fulltext/S0960-9822(16)30927-7
 
-Study by Morinaga Milk, Confirms Age-Related Changes in Human Gut Microbiota (2017): http://www.businesswire.com/news/home/20170303005206/en 
+
+### Diversity:
+
+Human gut microbiome viewed across age and geography (2012) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3376388/ "bacterial diversity increased with age"  
+
+Bacterial diversity was increased with age (2018): https://doi.org/10.1371/journal.pone.0209209 Different host factors are associated with patterns in bacterial and fungal gut microbiota in Slovenian healthy cohort. 
+
+Diversity, compositional and functional differences between gut microbiota of children and adults (Jan 2020) https://www.nature.com/articles/s41598-020-57734-z 2,111 children (9 to 12), 1427 adults (46 to 88). Children had significantly lower gut microbiome diversity. 
+
+Links between environment, diet, and the hunter-gatherer microbiome (2018): https://sci-hub.tw/https://doi.org/10.1080/19490976.2018.1494103 Mixed results from various studies on diversity & age. Seems to be dictated by lifestyle/environment. 
+
 
 
 
