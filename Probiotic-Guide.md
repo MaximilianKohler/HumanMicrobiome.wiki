@@ -156,7 +156,7 @@ I have also benefited largely from [this phage product](https://archive.fo/Q4kUO
 
 
 
-In the past I have benefited from [Reuteri Pearls](https://www.naturesway.com/Product-Catalog/Primadophilus-Reuteri-Pearls-30-Pearls), plus [culturelle](https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29), plus [align](https://www.alignprobiotics.com/en-us), which seemed to be more effective when taken all together (with Jarrow's s.boulardii as well). Currently (Mar 2019) it seems that I'm able to get good benefits from these when I take them **while juice fasting**, but they're harmful otherwise. 
+In the past I have benefited from [Reuteri Pearls](https://www.naturesway.com/products/primadophilus-reuteri-pearls-probiotics), plus [culturelle](https://en.wikipedia.org/wiki/Lactobacillus_rhamnosus#Lactobacillus_rhamnosus_GG_.28ATCC_53103.29), plus [align](https://www.alignprobiotics.com/en-us), which seemed to be more effective when taken all together (with Jarrow's s.boulardii as well). Currently (Mar 2019) it seems that I'm able to get good benefits from these when I take them **while juice fasting**, but they're harmful otherwise. 
 
 I have seen benefits from [Bimuno](http://www.bimuno.com/) when other prebiotics were only harming me. But I do not take it at the moment. Bimuno is GOS (galacto-oligosaccharide). Oligosaccharides are long-chain sugars (fiber) that feed bacteria, usually bifido. 
 
