@@ -132,6 +132,8 @@ Diversity, compositional and functional differences between gut microbiota of ch
 
 Links between environment, diet, and the hunter-gatherer microbiome (2018): https://sci-hub.tw/https://doi.org/10.1080/19490976.2018.1494103 Mixed results from various studies on diversity & age. Seems to be dictated by lifestyle/environment. 
 
+Age and the aging process significantly alter the small bowel microbiome (Sep 2021) https://www.sciencedirect.com/science/article/pii/S2211124721012195 "Duodenal microbiome diversity decreases and coliforms increase in older subjects"
+
 
 
 
