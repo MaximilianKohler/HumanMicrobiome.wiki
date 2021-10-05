@@ -120,6 +120,8 @@ Faecal microbiota transplantation, a promising way to treat colorectal cancer (2
 
 Editing of the gut microbiota reduces carcinogenesis in mouse models of colitis-associated colorectal cancer (Jul 2019) https://www.utsouthwestern.edu/newsroom/articles/year-2019/precision-editing-gut-bacteria.html "The most significant finding in this study is that manipulating the intestinal microbiome is sufficient to affect the development of tumors"
 
+Gut bacteria identified in colorectal cancer patients promote tumourigenesis via butyrate secretion (Sep 2021) https://www.nature.com/articles/s41467-021-25965-x
+
 Endogenous murine microbiota member Faecalibaculum rodentium and its human homologue protect from intestinal tumour growth (Jan 2020, mice) https://www.nature.com/articles/s41564-019-0649-5 
 
 Single probiotic supplement (Lactobacillus helveticus NS8) suppresses colitis‐associated colorectal tumourigenesis by modulating inflammatory development and microbial homeostasis (mice, 2018): https://doi.org/10.1111/jgh.14516
