@@ -255,5 +255,8 @@ Evidence for contamination as the origin for bacteria found in human placenta ra
 
 Fetal meconium does not have a detectable microbiota before birth (May 2021, n=20) https://archive.ph/SoHUI "no microbial signal distinct from negative controls was detected in fetal meconium by 16S. positive aerobic and anaerobic clinical cultures of fetal meconium were identified as likely skin contaminants"
 
+Presence of distinctive microbiome in the first-pass meconium of newborn infants (Sep 2021, n=44) https://www.nature.com/articles/s41598-021-98951-4 "Our results did not support the existence of the placenta and amniotic fluid microbiota in healthy pregnancies. The first-pass meconium samples, formed in utero, appeared to harbor a microbiome that may be explained by perinatal colonization or intrauterine colonization via bacterial extracellular vesicles"
+
+
 
 
