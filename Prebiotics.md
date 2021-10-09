@@ -174,7 +174,9 @@ Low FODMAP diet is a popular diet that avoids prebiotic substances, since they a
 
 Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Associated With a Loss of Microbial Diversity and Increased Inflammation (2017): https://academic.oup.com/ibdjournal/article/24/1/101/4757510
 
-Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-reported Non-celiac Gluten Sensitivity: http://www.gastrojournal.org/article/S0016-5085(17)36302-3/pdf
+Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-Reported Non-Celiac Gluten Sensitivity (2017, n=59): https://www.gastrojournal.org/article/S0016-5085(17)36302-3/fulltext
+
+FODMAPs, but not gluten, elicit modest symptoms of irritable bowel syndrome: a double-blind, placebo-controlled, randomized three-way crossover trial (Oct 2021, n=110) https://academic.oup.com/ajcn/advance-article/doi/10.1093/ajcn/nqab337/6382986
 
 Sialic acid (acidic oligosaccharides) may contribute to cancer formation: https://archive.is/Ag7r7
 
