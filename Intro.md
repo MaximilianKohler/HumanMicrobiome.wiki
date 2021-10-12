@@ -1789,6 +1789,8 @@ Early life antibiotic exposure affects pancreatic islet development and metaboli
 
 Low-dose penicillin in early life induces long-term changes in murine gut microbiota, brain cytokines and behavior (2017): https://www.nature.com/articles/ncomms15062
 
+Association of doxycycline use with the development of gastroenteritis, irritable bowel syndrome and inflammatory bowel disease in Australians deployed abroad (2013) https://onlinelibrary.wiley.com/doi/10.1111/imj.12179
+
 Testosterone disruptor effect and gut microbiome perturbation in mice: Early life exposure to doxycycline (Jan 2019): https://www.sciencedirect.com/science/article/pii/S0045653519301110 "Early-life exposure to doxycycline shows negative outcomes of testis health in later-life. Early-life exposure to low-dose of doxycycline associates with increased risk of obesity."
 
 Infant antibiotic use linked to adult diseases (2015): https://www.sciencedaily.com/releases/2015/05/150513140929.htm - Antibiotics, Pediatric Dysbiosis, and Disease http://dx.doi.org/10.1016/j.chom.2015.04.006
