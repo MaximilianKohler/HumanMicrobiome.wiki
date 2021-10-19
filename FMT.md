@@ -997,6 +997,8 @@ In late 2020 Jason Klop started up another similar website: https://novelbiome.c
 
 Aug 2021: Naturopath banned from selling pills, enemas made from feces after complaint they were made in 'household lab' https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-college-naturopathic-physicians-1.6159260
 
+Oct 2021: The source of stool is his nephew: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-college-naturopathic-physicians-response-1.6216051
+
 
 
 &#x200B;
