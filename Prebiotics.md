@@ -172,11 +172,13 @@ Overall, inulin did not reduce hypercholesterolemia or atherosclerosis developme
 
 Low FODMAP diet is a popular diet that avoids prebiotic substances, since they are known to be detrimental for people with various types of gut dysbiosis: https://gut.bmj.com/content/66/8/1517 - https://www.ncbi.nlm.nih.gov/pubmed?term=FODMAP%5BTitle%5D
 
-Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Associated With a Loss of Microbial Diversity and Increased Inflammation (2017): https://academic.oup.com/ibdjournal/article/24/1/101/4757510
-
 Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-Reported Non-Celiac Gluten Sensitivity (2017, n=59): https://www.gastrojournal.org/article/S0016-5085(17)36302-3/fulltext
 
 FODMAPs, but not gluten, elicit modest symptoms of irritable bowel syndrome: a double-blind, placebo-controlled, randomized three-way crossover trial (Oct 2021, n=110) https://academic.oup.com/ajcn/advance-article/doi/10.1093/ajcn/nqab337/6382986
+
+Adult celiac disease with persistent IBS-type symptoms: a pilot study of an adjuvant FODMAP diet (2021, n=25) https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8514221/ "first study to demonstrate that an adjunct LFD is an effective dietary treatment for concurrent IBS in adult CD patients with biopsy-confirmed remission"
+
+Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Associated With a Loss of Microbial Diversity and Increased Inflammation (2017): https://academic.oup.com/ibdjournal/article/24/1/101/4757510
 
 Sialic acid (acidic oligosaccharides) may contribute to cancer formation: https://archive.is/Ag7r7
 
