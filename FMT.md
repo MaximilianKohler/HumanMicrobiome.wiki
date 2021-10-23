@@ -602,7 +602,7 @@ FUT2 genotype and secretory status are not associated with fecal microbial compo
 
 FMT success may depend on changing bile acid metabolism: http://HumanMicrobiome.info/bile
 
-"Instead of a focus on restoring secondary bile acid generation, restoring the organisms that produce 5-aminovalerate or consume proline / glycine are more important" https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010015 Bile acid-independent protection against Clostridioides difficile infection (Oct 2021)
+"Instead of a focus on restoring secondary bile acid generation, restoring the organisms that produce 5-aminovalerate or consume proline / glycine are more important" https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1010015 Bile acid-independent protection against Clostridioides difficile infection (Oct 2021, mice)
 
 Gut fungal composition of both donors and recipients: http://humanmicrobiome.info/Candida#FMT
 
