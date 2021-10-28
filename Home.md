@@ -332,6 +332,9 @@ http://HumanMicrobiome.info/Probiotics
 
 _Short link to this section_: [HumanMicrobiome.info#Testing](http://HumanMicrobiome.info#Testing)
 
+Lucy Mailing's comprehensive guide, comparing the various available tests: https://www.lucymailing.com/a-comprehensive-guide-to-stool-and-microbiome-testing/
+
+
 ## Limitations:
 
 Current limitations and unknowns are extreme. There are a plethora of microbes which are either unknown and/or not tested for currently. 16s only tests for bacteria, and not down to the strain level, which is of vital importance. 
