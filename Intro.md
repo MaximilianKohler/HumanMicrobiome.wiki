@@ -1309,6 +1309,8 @@ Kidneys sniff out signals from gut bacteria for cues to moderate blood pressure 
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Liver](http://HumanMicrobiome.info/Intro#Liver)
 
+Review, 2021: A New Perspective on Fecal Microbiota Transplantation in Liver Diseases https://onlinelibrary.wiley.com/doi/10.1111/jgh.15729
+
 Review, 2019: Indoles: metabolites produced by intestinal bacteria capable of controlling liver disease manifestation https://onlinelibrary.wiley.com/doi/full/10.1111/joim.12892
 
 Review, 2018: Liver–Microbiome Axis in Health and Disease. "a liver–microbiome bidirectional crosstalk appears to be critical in health and various liver diseases and could be therapeutically targeted, such as by fecal microbiota transplantation"  https://archive.fo/SINB4
