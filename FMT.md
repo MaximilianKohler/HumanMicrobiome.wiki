@@ -291,7 +291,7 @@ Taking a bunch of multi-strain probiotics prior did not seem to have any benefit
 
 **PPI** (proton pump inhibitor) use is not currently supported [[1](https://onlinelibrary.wiley.com/doi/full/10.1111/jgh.15103)]. 
 
-This 2021 study showed no benefit from fasting beforehand: https://web.archive.org/web/20211109131609/https://old.reddit.com/r/HumanMicrobiome/comments/qq3dp7/exclusive_enteral_nutrition_plus_immediate_vs/
+This [2021 study](https://web.archive.org/web/20211109131609/https://old.reddit.com/r/HumanMicrobiome/comments/qq3dp7/exclusive_enteral_nutrition_plus_immediate_vs/) showed no benefit from fasting beforehand.
 
 
 &#x200B;
@@ -314,7 +314,7 @@ A small [2016 study](https://www.researchgate.net/publication/306531546_Dietary_
 
 Prebiotics and other whole foods that harmed me prior to FMT also harmed me during & after FMT with ineffective donors. I do not think you should/can introduce previously unsafe foods until you're pretty much in complete recovery. My experience with this says it is misguided to try and feed the new bacteria from the FMT. In my opinion you should continue to eat the foods which were the most beneficial to you prior to FMT. And also be aware that low quality donors may cause you to develop new food intolerances. 
 
-This 2021 study showed no benefit from fasting beforehand: https://web.archive.org/web/20211109131609/https://old.reddit.com/r/HumanMicrobiome/comments/qq3dp7/exclusive_enteral_nutrition_plus_immediate_vs/
+This [2021 study](https://web.archive.org/web/20211109131609/https://old.reddit.com/r/HumanMicrobiome/comments/qq3dp7/exclusive_enteral_nutrition_plus_immediate_vs/) showed no benefit from fasting beforehand.
 
 In cases of bile acid metabolism issues (which can cause a variety of things including diarrhea), a certain donor was able to correct/greatly improve that without doing anything special, when other donors had no impact. Donor quality seems to be the #1 factor for everything. 
 
