@@ -1849,6 +1849,10 @@ Association between prior antibiotic therapy and subsequent risk of community-ac
 
 &#x200B;
 
+**Even FMT may not be able to reverse the damage done**: https://link.springer.com/article/10.1007/s00248-020-01525-6 _"we found that control mice did not restore disturbed microbial communities. Instead, mice with disturbed microbial communities induced disturbance in control mice"_
+
+&#x200B;
+
 More studies showing long-term negative affects here: http://HumanMicrobiome.info/Maternity and by using the "antibiotics" flair in the sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on. 
 
 
