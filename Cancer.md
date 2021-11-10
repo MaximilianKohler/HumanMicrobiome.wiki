@@ -94,6 +94,8 @@ Disparities in Gut Microbiome Could Lead to Biomarkers for Estrogen-driven Breas
 
 Breast Microbiome Changes May Alter Breast Cancer Risks (2016): http://www.genengnews.com/gen-news-highlights/breast-microbiome-changes-may-alter-breast-cancer-risks/81253051/ 
 
+Identification of a novel cancer microbiome signature for predicting prognosis of human breast cancer patients (Nov 2021) https://link.springer.com/article/10.1007%2Fs12094-021-02725-3
+
 
 
 # Cervical:
