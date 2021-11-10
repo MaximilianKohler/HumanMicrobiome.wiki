@@ -363,7 +363,7 @@ Review, 2018: Gut microbiome and depression: what we know and what we need to kn
 
 Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depression https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00669/full
 
-Faecal microbiota transplantation from patients with depression or healthy individuals into rats modulates mood-related behaviour (Nov 2021) https://www.nature.com/articles/s41598-021-01248-9
+Faecal microbiota transplantation from patients with depression or healthy individuals into rats modulates mood-related behaviour (Nov 2021) https://www.nature.com/articles/s41598-021-01248-9 "there was no difference in behaviour between FMT-MDD FRL rats and negative controls, indicating that FMT-Healthy FRL rats received beneficial bacteria"
 
 Fecal microbiota transplantation in an elderly patient with mental depression (Feb 2019) https://www.cambridge.org/core/journals/international-psychogeriatrics/article/fecal-microbiota-transplantation-in-an-elderly-patient-with-mental-depression/F60C1C353A935643E2328A4858928DEC
 
