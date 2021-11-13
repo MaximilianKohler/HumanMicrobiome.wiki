@@ -95,6 +95,8 @@ Innate Viral Receptor Signaling Determines Type 1 Diabetes Onset https://www.ncb
 
 # Type 2:
 
+Review, 2021: Reconstruction of intestinal microecology of Type 2 diabetes by fecal microbiota transplantation: Why and how https://pubmed.ncbi.nlm.nih.gov/34761734/
+
 Review, 2018: Inflammation and Gut-Brain Axis During Type 2 Diabetes: Focus on the Crosstalk Between Intestinal Immune Cells and Enteric Nervous System https://doi.org/10.3389/fnins.2018.00725
 
 By destroying the mucous membrane in the small intestine and causing a new one to develop, scientists stabilized the blood sugar levels of people with type 2 diabetes. https://www.theguardian.com/society/2018/oct/24/spectacular-diabetes-treatment-could-end-daily-insulin-injections Duodenal Mucosal Resurfacing Elicits Improvement in Glycemic and Hepatic Parameters in Type 2 Diabetes—One-Year Multicenter Study Results (2018): http://diabetes.diabetesjournals.org/content/67/Supplement_1/1137-P
