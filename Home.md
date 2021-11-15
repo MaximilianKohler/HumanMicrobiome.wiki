@@ -136,6 +136,7 @@ Antibiotics from dentists/for dental work: https://archive.ph/aIshI#selection-17
 
 In a lab, researchers created three new antibiotics that kill C. difficile by preventing the expression of bacterial genes that are important for its survival. This approach — called antisense therapy — allows the drug to kill only C. difficile, unlike many antibiotics that kill multiple forms of bacteria. (2018): http://news.psu.edu/story/523890/2018/06/06/research/killing-bacteria-silencing-genes-may-be-alternative-antibiotics
 
+Unravelling the collateral damage of antibiotics on gut bacteria (Oct 2021) https://www.nature.com/articles/s41586-021-03986-2 "These findings illluminate the activity spectra of antibiotics in commensal bacteria and suggest strategies to circumvent their adverse effects on the gut microbiota"
 
 
 ---
