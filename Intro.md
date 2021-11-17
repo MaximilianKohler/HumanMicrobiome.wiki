@@ -496,6 +496,8 @@ Transplantation of fecal microbiota, from normal mice on Fasting Mimicking Diet 
 
 Neuroprotective effects of fecal microbiota transplantation on MPTP-induced Parkinson’s disease mice: Gut microbiota, glial reaction and TLR4/TNF-α signaling pathway (2018): https://www.sciencedirect.com/science/article/pii/S0889159118300175
 
+Fecal microbiota transplantation protects rotenone-induced Parkinson’s disease mice via suppressing inflammation mediated by the lipopolysaccharide-TLR4 signaling pathway through the microbiota-gut-brain axis (Nov 2021) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01107-9
+
 Parkinsons disease and bacteriophages as its overlooked contributors (2018): https://www.nature.com/articles/s41598-018-29173-4
 
 A specific gut bacterium directly induces PD symptoms and dopaminergic neuronal damage in the mouse brain (2018): https://www.nature.com/articles/s41598-018-19646-x
