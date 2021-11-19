@@ -1005,6 +1005,8 @@ Aug 2021: Naturopath banned from selling pills, enemas made from feces after com
 
 Oct 2021: The source of stool is his nephew: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-college-naturopathic-physicians-response-1.6216051
 
+Nov 2021: Investigation widens into B.C. naturopath's fecal transplants for autism, court documents show https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-jason-klop-second-petition-1.6251579
+
 
 
 &#x200B;
