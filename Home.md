@@ -384,6 +384,8 @@ Using advanced metagenomics techniques, researchers have found that conventional
 
 24/06/2021: We found more than 54,000 viruses in people’s poo — and 92% were previously unknown to science (Jun 2021) https://theconversation.com/we-found-more-than-54-000-viruses-in-peoples-poo-and-92-were-previously-unknown-to-science-163258 Metagenomic compendium of 189,680 DNA viruses from the human gut microbiome. 
 
+11/18/2021: "We show substantial temporal variation for most major gut genera; we find that for 78% of microbial genera, day-to-day absolute abundance variation is substantially larger within than between individuals, with up to 100-fold shifts over the study period. Our results suggest that to increase diagnostic as well as target discovery power, studies could adopt a repeated measurement design and/or focus analysis on community-wide microbiome descriptors and indices" https://www.nature.com/articles/s41467-021-27098-7 
+
 
 
 Reproducibility and standards is a significant issue [[1](https://www.future-science.com/doi/10.2144/btn-2019-0096)][[2](https://academic.oup.com/femsec/article/95/5/fiz045/5435435)][[3](https://www.nature.com/articles/d42473-018-00136-7)][[4](https://link.springer.com/article/10.1186/s13059-019-1843-8)][[5](https://cen.acs.org/biological-chemistry/microbiome/Standards-seekers-put-human-microbiome/97/i28)][[6](https://doi.org/10.1093/cvr/cvaa128)]. 
