@@ -227,6 +227,8 @@ Some links and discussion: https://archive.is/JRWmc - https://archive.is/0fNsW
 
 Aug 2021: Systematic review with meta-analysis: encapsulated faecal microbiota transplantation – evidence for clinical efficacy https://journals.sagepub.com/doi/10.1177/17562848211041004 "Encapsulated FMT is an effective and safe treatment of rCDI, with cure rates comparable to FMT delivered through other routes"
 
+Jul 2021: Adverse events of fecal microbiota transplantation: a meta-analysis of high-quality studies https://pubmed.ncbi.nlm.nih.gov/34815646/
+
 Jan 2021: Oral Fecal Microbiota Transplant Capsules Are Safe and Effective for Recurrent Clostridioides difficile Infection
 A Systematic Review and Meta-Analysis https://journals.lww.com/jcge/Abstract/9000/Oral_Fecal_Microbiota_Transplant_Capsules_Are_Safe.97483.aspx "We found an overall efficacy of 82.1% with a low rate of serious adverse events"
 
