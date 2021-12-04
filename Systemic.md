@@ -117,6 +117,8 @@ The Microbial Metabolite Butyrate Stimulates Bone Formation via T Regulatory Cel
 
 _Short link to this section_: http://HumanMicrobiome.info/Systemic#Eyes
 
+Review, Nov 2021: The gut microbiota in retinal diseases https://www.sciencedirect.com/science/article/pii/S0014483521004334
+
 Fecal Microbial Transplant in Individuals with Immune-mediated Dry Eye (Jun 2021, n=10, Sjögren's) https://www.ajo.com/article/S0002-9394(21)00348-2/fulltext "Five individuals subjectively reported improved dry eye symptoms 3 months after FMT"
 
 Alterations in the gut bacterial microbiome in fungal Keratitis (inflammatory disease of the **eye**) patients (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199640 - "Our study demonstrates dysbiosis in the gut bacterial microbiomes of FK patients compared to HC. Further, based on inferred functions, it appears that dysbiosis in the gut of FK subjects is strongly associated with the disease phenotype with decrease in abundance of beneficial bacteria and increase in abundance of pro-inflammatory and pathogenic bacteria"
