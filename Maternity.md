@@ -30,6 +30,8 @@ Main list at http://HumanMicrobiome.info/Intro
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
+Research finds potential mechanism linking autism, intestinal inflammation https://medicalxpress.com/news/2021-12-potential-mechanism-linking-autism-intestinal.html Maternal gut bacteria drive intestinal inflammation in offspring with neurodevelopmental disorders by altering the chromatin landscape of CD4+ T cells (Dec 2021, mice)
+
 UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
 
 Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019) https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
