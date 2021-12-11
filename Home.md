@@ -122,6 +122,8 @@ Many studies showing long-term damage: http://HumanMicrobiome.info/Intro#more-ef
 
 Responses are individualized [[1](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0725-3)][[2](https://www.nature.com/articles/s41522-019-0103-8)]. [2020 study finds 21 bacterial species associated with ecological recovery post antibiotic therapy](https://www.nature.com/articles/s41559-020-1236-0). 
 
+Some evidence suggests you shouldn't give antibiotics while the target is nutrient starved [[1](https://www.eurekalert.org/pub_releases/2018-06/pues-tik062918.php)][[2](https://www.acsh.org/news/2018/01/11/spoonful-baking-soda-helps-antibiotics-go-down-12387)][[3](http://www.contagionlive.com/news/maple-syrup-extract-enhances-the-potency-of-certain-antibiotics)]. 
+
 Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
 
 More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on
