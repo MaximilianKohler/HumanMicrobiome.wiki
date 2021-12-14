@@ -978,6 +978,8 @@ I am including the following statement because I've seen people spreading basele
 He then tried to scrub the internet of all evidence exposing him. He got the reddit post removed https://archive.ph/tVRT0 for "posting personal information", and got the imgur links taken down (false copyright claim) https://archive.ph/FeTKU. <br>
 2021-08-03: [He hired a lawyer to threaten me to take down all the information](https://archive.ph/6sThR). Obviously I will not. Unfortunately, his legal threats have been successful in getting the Facebook FMT groups to censor themselves in his favor. 
 
+2021-12-14: [More people keep using Microbioma.org and getting eczema. Absolutely mindboggling](https://web.archive.org/web/20211214155051/https://old.reddit.com/r/FMTClinics/comments/rgabyt/more_people_keep_using_microbiomaorg_and_getting/).
+
 
 &#x200B;
 
