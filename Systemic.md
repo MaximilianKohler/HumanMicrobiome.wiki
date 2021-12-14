@@ -85,6 +85,8 @@ Osteomicrobiology: A New Cross-Disciplinary Research Field (2017): https://link.
 
 Commensal Microbiota Enhance Both Osteoclast and Osteoblast Activities. (2018) http://www.mdpi.com/1420-3049/23/7/1517/htm
 
+The gut microbiome and immune systems influence bone growth after mild TBI (Dec 2021) https://www.monash.edu/medicine/news/latest/2021-articles/the-roles-of-the-gut-microbiome-and-immune-systems-on-bone-growth-after-mild-tbi Gut microbiome depletion and repetitive mild traumatic brain injury differentially modify bone development in male and female adolescent rats. 
+
 
 
 
