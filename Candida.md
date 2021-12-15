@@ -11,7 +11,7 @@ _Short link to this page: http://HumanMicrobiome.info/Candida_
 
 Fungus from the intestinal mucosa can affect lung health. With this observation, we were able to show for the first time how a single member of the microbiome, Candida albicans, influences the specific immune response to a large group of other microbes https://eurekalert.org/pub_releases/2019-02/uoc-fft022219.php. Human Anti-fungal Th17 Immunity and Pathology Rely on Cross-Reactivity against Candida albicans (Feb 2019). 
 
-
+Candida tropicalis infection modulates the gut microbiome and confers enhanced susceptibility to colitis in mice (Dec 2021) https://pubmed.ncbi.nlm.nih.gov/34890843/
 
 # Overgrowth:
 
