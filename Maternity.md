@@ -360,6 +360,8 @@ BMI of adopted children correlates with the BMI of their biological parents, not
 
 Maternal obesity has variety of adverse health impacts on child [[1](http://www.thelancet.com/journals/landia/article/PIIS2213-8587\(16\)30107-3/fulltext)].
 
+Maternal pre-pregnancy overweight and neonatal gut bacterial colonization are associated with cognitive development and gut microbiota composition in pre-school-age offspring (Dec 2021, 90 families) https://www.sciencedirect.com/science/article/abs/pii/S0889159121006401
+
 Intestinal microbiome of children born to obese mothers significantly different from those born to mothers of healthy weight [[1](http://www.eurekalert.org/pub_releases/2016-05/uoca-bmh050416.php)]. 
 
 Pediatric obesity is associated with an altered gut microbiota [[1](http://onlinelibrary.wiley.com/doi/10.1111/1462-2920.13463/abstract)]. 
