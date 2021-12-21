@@ -1505,6 +1505,8 @@ Microbiome could be culprit when good drugs do harm https://news.yale.edu/2019/0
 
 Antibiotics can limit body's ability to uptake analgesics. Manipulation of the Gut Microbiome Alters Acetaminophen Biodisposition in Mice (Mar 2020) https://old.reddit.com/r/HumanMicrobiome/comments/fpberu/antibiotics_can_limit_bodys_ability_to_uptake/ 
 
+Oral and gut microbes can inactivate an antidiabetic drug (Nov 2021) https://medicalxpress.com/news/2021-12-oral-gut-microbes-inactivate-antidiabetic.html The human microbiome encodes resistance to the antidiabetic drug acarbose
+
 An intact microbiota is required for the gastrointestinal toxicity of the immunosuppressant mycophenolate mofetil (2018): https://doi.org/10.1016/j.healun.2018.05.002 
 
 Gut Microbiota Modulation Attenuated the Hypolipidemic Effect of Simvastatin in High-Fat/Cholesterol-Diet Fed Mice: http://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00984 
