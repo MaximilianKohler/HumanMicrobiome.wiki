@@ -62,6 +62,9 @@ Review, 2018: Microbiome in the Gut-Skin Axis in Atopic Dermatitis https://www.n
 
 Gut microbiota restoration through fecal microbiota transplantation: a new atopic dermatitis therapy (May 2021, mice) https://www.nature.com/articles/s12276-021-00627-6
 
+Clinical efficacy of fecal microbial transplantation treatment in adults with moderate-to-severe atopic dermatitis (Dec 2021, n=9) https://onlinelibrary.wiley.com/doi/10.1002/iid3.570 4 FMTs. 50% and 75% decrease was achieved by 7 (77%) and 4 (44%) patients. 
+
+
 Supplemental feeding of a gut microbial metabolite of linoleic acid, 10-hydroxy-cis-12-octadecenoic acid, alleviates spontaneous atopic dermatitis and modulates intestinal microbiota in NC/nga mice: http://www.tandfonline.com/doi/full/10.1080/09637486.2017.1318116 
 
 In this study we found that rural South African children had a high relative abundance of Prevotella copri which was linked to diet and protective for atopic dermatitis (2018): https://doi.org/10.1016/j.jaci.2018.11.034
