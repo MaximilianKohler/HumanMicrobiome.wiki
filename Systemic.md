@@ -213,6 +213,12 @@ See also:
 * http://HumanMicrobiome.info/Translocation
 * http://HumanMicrobiome.info/Skin
 
+&#x200B;
+
+Exploring the role of gut microbiome in male reproduction (review, Dec 2021) https://onlinelibrary.wiley.com/doi/10.1111/andr.13143 "Testicular microbiome and gut microbiome can interact to influence male reproductive function. This study discusses therapeutic options such as probiotics, prebiotics, and fecal microbiota transplantation"
+
+&#x200B;
+
 **Some other items also listed in other wiki pages**:
 
 "the gastrointestinal microbiome influences every organ system in the body" (Mar 2019): https://doi.org/10.1016/j.nbd.2019.03.014
