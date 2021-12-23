@@ -980,6 +980,8 @@ He then tried to scrub the internet of all evidence exposing him. He got the red
 
 2021-12-14: [More people keep using Microbioma.org and getting eczema. Absolutely mindboggling](https://web.archive.org/web/20211214155051/https://old.reddit.com/r/FMTClinics/comments/rgabyt/more_people_keep_using_microbiomaorg_and_getting/).
 
+2021-12-23: [More people getting worse from Microbioma. Plus, the admin of the biggest FMT facebook group seems to have been bought out.](https://web.archive.org/web/20211223121102/https://old.reddit.com/r/FMTClinics/comments/rmudoi/more_people_getting_worse_from_microbioma_plus/). 
+
 
 &#x200B;
 
