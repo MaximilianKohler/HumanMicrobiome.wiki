@@ -1783,6 +1783,8 @@ According to a modelling study by UCL researchers, a single course of antibiotic
 
 "Whereas microbial diversity recovered rapidly in lemurs, antibiotics caused long-term instability in community composition" (Nov 2020) https://www.biorxiv.org/content/10.1101/2020.11.11.378349v1
 
+"in other cases, the strains present after antibiotics were genetically different from those at the start even though the abundance of the species did not change" (2021) https://www.eurekalert.org/news-releases/938898
+
 Antibiotics create a shift from mutualism to competition in human gut communities with a longer-lasting impact on fungi than bacteria (Sep 2020, n=12) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00899-6
 
 Antibiotic Scars Left on the Gut Microbiota from the Stringent Response (2018): https://www.cell.com/trends/microbiology/fulltext/S0966-842X(18)30138-0 -  *"Current research is primarily focused on compositional shifts and alterations in the metabolic status of the gut microbiota to elucidate the damage caused by antibiotics. However, the impact of the stringent response, which is governed by a global gene regulatory system conserved in most gut bacteria, should not be overlooked."*
