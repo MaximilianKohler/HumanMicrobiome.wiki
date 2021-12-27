@@ -176,6 +176,8 @@ Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-Reported Non
 
 FODMAPs, but not gluten, elicit modest symptoms of irritable bowel syndrome: a double-blind, placebo-controlled, randomized three-way crossover trial (Oct 2021, n=110) https://academic.oup.com/ajcn/advance-article/doi/10.1093/ajcn/nqab337/6382986
 
+"Exacerbation of IBS symptoms after wheat and barley consumption is due to their fructan, and not related to their gluten content in most of the patients" (Dec 2021, n=49) https://clinicalnutritionespen.com/article/S2405-4577(21)01166-9/fulltext The Effect of Low FODMAP Diet with and without Gluten on Irritable Bowel Syndrome: A Double Blind, Placebo Controlled Randomized Clinical Trial. 
+
 Adult celiac disease with persistent IBS-type symptoms: a pilot study of an adjuvant FODMAP diet (2021, n=25) https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8514221/ "first study to demonstrate that an adjunct LFD is an effective dietary treatment for concurrent IBS in adult CD patients with biopsy-confirmed remission"
 
 Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Associated With a Loss of Microbial Diversity and Increased Inflammation (2017): https://academic.oup.com/ibdjournal/article/24/1/101/4757510
