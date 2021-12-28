@@ -217,7 +217,7 @@ See also:
 
 Exploring the role of gut microbiome in male reproduction (review, Dec 2021) https://onlinelibrary.wiley.com/doi/10.1111/andr.13143 "Testicular microbiome and gut microbiome can interact to influence male reproductive function. This study discusses therapeutic options such as probiotics, prebiotics, and fecal microbiota transplantation"
 
-Gut Microbiota Exceeds Cervical Microbiota for Early Diagnosis of Endometriosis (Dec 2021) https://www.frontiersin.org/articles/10.3389/fcimb.2021.788836/full
+Gut Microbiota Exceeds Cervical Microbiota for Early Diagnosis of Endometriosis (Dec 2021, n=41) https://www.frontiersin.org/articles/10.3389/fcimb.2021.788836/full
 
 &#x200B;
 
