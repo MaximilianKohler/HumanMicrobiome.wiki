@@ -367,6 +367,8 @@ Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depr
 
 "FMT not only improves the symptoms of constipation, but also relieves depression" https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-021-03152-2 Effect of fecal microbiota transplantation in patients with slow transit constipation and the relative mechanisms based on the protein digestion and absorption pathway (Dec 2021, n=8)
 
+The multiple effects of fecal microbiota transplantation on diarrhea-predominant irritable bowel syndrome (IBS-D) patients with anxiety and depression behaviors (Dec 2021, n=18) https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01720-1 "FMT can effectively alleviate the anxiety and depression behaviors of IBS-D patients and reduce the IBS-SSS score"
+
 Faecal microbiota transplantation from patients with depression or healthy individuals into rats modulates mood-related behaviour (Nov 2021) https://www.nature.com/articles/s41598-021-01248-9 "there was no difference in behaviour between FMT-MDD FRL rats and negative controls, indicating that FMT-Healthy FRL rats received beneficial bacteria"
 
 Fecal microbiota transplantation in an elderly patient with mental depression (Feb 2019) https://www.cambridge.org/core/journals/international-psychogeriatrics/article/fecal-microbiota-transplantation-in-an-elderly-patient-with-mental-depression/F60C1C353A935643E2328A4858928DEC
@@ -1201,6 +1203,8 @@ https://archive.fo/eMV7m
 _Short link to this section_: [HumanMicrobiome.info/Intro#FMT-for-IBS](http://HumanMicrobiome.info/Intro#FMT-for-IBS)
 
 Effect of fecal microbiota transplantation in patients with slow transit constipation and the relative mechanisms based on the protein digestion and absorption pathway (Dec 2021, n=8) https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-021-03152-2 "clinical improvement reached 62.5% and rates of patients’ clinical remission achieved 75% after the 3rd treatment"
+
+The multiple effects of fecal microbiota transplantation on diarrhea-predominant irritable bowel syndrome (IBS-D) patients with anxiety and depression behaviors (Dec 2021, n=18) https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01720-1 "FMT can effectively alleviate the anxiety and depression behaviors of IBS-D patients and reduce the IBS-SSS score"
 
 Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/69/5/859 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" - [1 year follow up](https://onlinelibrary.wiley.com/doi/10.1111/nmo.14200).
 
