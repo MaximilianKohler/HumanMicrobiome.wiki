@@ -177,6 +177,8 @@ Review, 2018: The Significance of the Intestinal Microbiome for Vaccinology: Fro
 
 Review, 2018: The potential of the microbiota to influence vaccine responses. "emerging evidence [...] suggests that the gut microbiome plays a key role in shaping systemic immune responses to both orally and parenterally administered vaccines" http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R - via sci-hub: https://sci-hub.cc/http://www.jleukbio.org/content/early/2017/08/30/jlb.5MR0617-216R
 
+Enteric virome negatively affects seroconversion following oral rotavirus vaccination in a longitudinally sampled cohort of Ghanaian infants (Dec 2021, n=122) https://www.sciencedirect.com/science/article/pii/S1931312821005679
+
 Gut Microbes Boost Flu Vaccine’s Success: Clinical Trial. Antibiotics-driven gut microbiome perturbation alters immunity to vaccines in humans (Sep 2019) https://www.the-scientist.com/news-opinion/gut-microbes-boost-flu-vaccines-success--clinical-trial-66391
 
 Gut Bacteria from Breastfeeding Linked to Improved Infant Response to Vaccines (June 2019) https://www.ars.usda.gov/news-events/news/research-news/2019/gut-bacteria-from-breastfeeding-linked-to-improved-infant-response-to-vaccines/
