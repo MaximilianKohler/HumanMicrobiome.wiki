@@ -225,6 +225,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#regarding-safety](http:/
 
 Some links and discussion: https://archive.is/JRWmc - https://archive.is/0fNsW
 
+Jan 2022: Fecal Microbiota Transplant for Clostridioides Difficile Infection Is Safe and Efficacious in an Immunocompromised Cohort https://link.springer.com/article/10.1007%2Fs10620-021-07347-x
+
 Aug 2021: Systematic review with meta-analysis: encapsulated faecal microbiota transplantation – evidence for clinical efficacy https://journals.sagepub.com/doi/10.1177/17562848211041004 "Encapsulated FMT is an effective and safe treatment of rCDI, with cure rates comparable to FMT delivered through other routes"
 
 Jul 2021: Adverse events of fecal microbiota transplantation: a meta-analysis of high-quality studies https://pubmed.ncbi.nlm.nih.gov/34815646/
