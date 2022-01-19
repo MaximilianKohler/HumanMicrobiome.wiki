@@ -988,6 +988,8 @@ He then tried to scrub the internet of all evidence exposing him. He got the red
 
 2021-12-23: [More people getting worse from Microbioma. Plus, the admin of the biggest FMT facebook group seems to have been bought out.](https://web.archive.org/web/20211223121102/https://old.reddit.com/r/FMTClinics/comments/rmudoi/more_people_getting_worse_from_microbioma_plus/). 
 
+2022-01-19: And again: https://web.archive.org/web/20220119154619/https://old.reddit.com/r/FMTClinics/comments/s773bv/another_person_getting_worse_from_microbiomaorg/ - plus, more retaliation. 
+
 
 &#x200B;
 
