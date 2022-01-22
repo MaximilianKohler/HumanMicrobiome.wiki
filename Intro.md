@@ -1624,6 +1624,8 @@ Gut microbes may partner with a protein to help regulate vitamin D (2018): https
 
 Study reveals connection between gut bacteria and vitamin D levels. Link between active vitamin D and overall microbiome diversity, plus 12 types of bacteria (Nov 2020, n=567) https://medicalxpress.com/news/2020-11-reveals-gut-bacteria-vitamin-d.html Vitamin D metabolites and the gut microbiome in older men. 
 
+Causal relationship between gut microbiota and serum vitamin D: evidence from genetic correlation and Mendelian randomization study (Jan 2022) https://www.nature.com/articles/s41430-021-01065-3 
+
 
 
 
