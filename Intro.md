@@ -233,6 +233,8 @@ More in probiotic-specific page: http://HumanMicrobiome.info/Probiotics
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#ADHD](http://HumanMicrobiome.info/Intro#ADHD)
 
+Review, Jan 2022: The Role of Gut Microbiota-Brain Axis in Pathophysiology of ADHD: A Systematic Review https://journals.sagepub.com/doi/10.1177/10870547211073474
+
 Review, Jun 2020: "The purpose of this review is to evaluate the most recent literature on the role of the gut microbiome in ADHD" https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00623/full Current Limitations for the Assessment of the Role of the Gut Microbiome for Attention Deficit Hyperactivity Disorder (ADHD).
 
 Gut microbiota signature in treatment-naïve attention-deficit/hyperactivity disorder (n=200, Jul 2021) https://www.nature.com/articles/s41398-021-01504-6 
