@@ -426,6 +426,8 @@ Premature birth risk linked to bacteria in vagina and cervix [[1](http://www.med
 
 Vaginal dysbiosis in pregnancy associates with risk of emergency caesarean section: a prospective cohort study (Sep 2021, n=738) https://science.ku.dk/english/press/news/2021/widespread-vaginal-condition-could-lead-to-emergency-caesarean-section/
 
+The composition of human vaginal microbiota transferred at birth affects offspring health in a mouse model (Nov 2021) https://www.sciencedaily.com/releases/2022/01/220127104217.htm 
+
 Alteration of vaginal microbiota in patients with unexplained recurrent miscarriage (Mar 2019):  https://doi.org/10.3892/etm.2019.7337
 
 The composition and function of the vaginal microbiota appear to play an important role in pregnancy and fertility treatment outcomes (2018) [[1](https://doi.org/10.1016/j.fertnstert.2018.06.036)]. 
