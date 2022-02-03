@@ -1602,6 +1602,9 @@ Humans have evolved enzymes, receptors, and transporters for the compounds produ
 
 The gut microbiota is a major regulator of androgen metabolism in intestinal contents (2019, mice and 8 healthy men) https://www.physiology.org/doi/abs/10.1152/ajpendo.00338.2019 "We also observed GM-dependent changes in androgen action in extra-intestinal tissues. Overall, these findings identify the GM as a major regulator of local androgen action in the intestine as well as in other peripheral tissues"
 
+3β-Hydroxysteroid dehydrogenase expressed by gut microbes degrades testosterone and is linked to depression in males (Feb 2022, n=107)
+https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(22)00037-3
+
 Probiotic Bifidobacterium lactis V9 Regulates the Secretion of Sex Hormones in Polycystic Ovary Syndrome Patients through the Gut-Brain Axis (April 2019) https://msystems.asm.org/content/4/2/e00017-19
 
 Male steroid hormones: http://www.asbmb.org/asbmbtoday/asbmbtoday_article.aspx?id=48671
