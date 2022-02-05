@@ -63,6 +63,8 @@ Review, 2017: Gut Microbiota, Immune System, and Bone https://link.springer.com/
 Review, 2017: From Osteoimmunology to Osteomicrobiology: How the Microbiota and the Immune System Regulate Bone https://link.springer.com/article/10.1007%2Fs00223-017-0321-0
 
 
+Analysis of the associations between the human fecal microbiome and bone density, structure and strength: the MrOS cohort (Feb 2022, N = 831) https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4518
+
 The gut microbiota is a transmissible determinant of skeletal maturation (Jan 2021, mice) https://elifesciences.org/articles/64237
 
 Specific Commensal Bacterium Critically Regulates Gut Microbiota Osteoimmunomodulatory Actions During Normal Post‐Pubertal Skeletal Growth and Maturation (Jan 2020, mice) https://www.eurekalert.org/pub_releases/2020-01/muos-btt012820.php
