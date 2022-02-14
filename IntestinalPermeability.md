@@ -9,15 +9,18 @@ _Short link to this page: http://HumanMicrobiome.info/IntestinalPermeability_
 
 # General:
 
-Review, 2008: Physiological, Pathological, and Therapeutic Implications of Zonulin-Mediated Intestinal Barrier Modulation: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570116/
-
-Review, 2013: Zonulin, regulation of tight junctions, and autoimmune diseases: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384703/
-
-Review, 2017: "Leaky Gut" section: http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1293224 "bacteria may enter the body by endocytosis, which has been observed in the absence of tight junctional damage. Data in various disease states support the hypothesis of microbiota translocation to the blood stream"
+Review, Feb 2022: Gut barrier disruption and chronic disease https://www.sciencedirect.com/science/article/abs/pii/S1043276022000029
 
 Review, Feb 2019: Cellular and Molecular Therapeutic Targets in Inflammatory Bowel Disease—Focusing on Intestinal Barrier Function https://www.mdpi.com/2073-4409/8/2/193/htm 
 
+Review, 2017: "Leaky Gut" section: http://www.tandfonline.com/doi/full/10.1080/19490976.2017.1293224 "bacteria may enter the body by endocytosis, which has been observed in the absence of tight junctional damage. Data in various disease states support the hypothesis of microbiota translocation to the blood stream"
+
 Mucus organisation is shaped by colonic content; a new view (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5561085/ "Our findings reopen the discussion on the nature of the colonic mucus barrier"
+
+Review, 2013: Zonulin, regulation of tight junctions, and autoimmune diseases: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3384703/
+
+Review, 2008: Physiological, Pathological, and Therapeutic Implications of Zonulin-Mediated Intestinal Barrier Modulation: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2570116/
+
 
 &#x200B;
 
