@@ -430,6 +430,8 @@ The composition of human vaginal microbiota transferred at birth affects offspri
 
 Alteration of vaginal microbiota in patients with unexplained recurrent miscarriage (Mar 2019):  https://doi.org/10.3892/etm.2019.7337
 
+Miscarriage may be linked to changes in vaginal bacteria (Jan 2022, n=167) https://www.imperial.ac.uk/news/234036/miscarriage-linked-changes-vaginal-bacteria/ Chromosomally normal miscarriage is associated with vaginal dysbiosis and local inflammation. 
+
 The composition and function of the vaginal microbiota appear to play an important role in pregnancy and fertility treatment outcomes (2018) [[1](https://doi.org/10.1016/j.fertnstert.2018.06.036)]. 
 
 Vaginal bacterial community composition influences pregnancy outcome (2018): https://doi.org/10.1016/j.trsl.2018.12.005
