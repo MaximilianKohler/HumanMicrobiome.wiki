@@ -1780,6 +1780,8 @@ Accelerate Wound Healing via multiple mechanisms [[1](http://journals.plos.org/p
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#more-effects-of-antibiotics](http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics)
 
+Review, 2022: Impact of antibiotics on the human microbiome and consequences for host health https://onlinelibrary.wiley.com/doi/10.1002/mbo3.1260 "we discuss the adverse effects of antibiotics on the gut microbiota and thus host health, and suggest alternative approaches to antibiotic use"
+
 Review, 2018: Fire in the Forest: Adverse Effects of Antibiotics on the Healthy Human Gut Microbiome http://www.ijmedrev.com/article_76662.html "Short-term antibiotic treatment is able to change the richness and diversity of species into a long-term dysbiotic state"
 
 While antibiotic resistance gets all the attention, the damage being done to our host-native microbiomes is arguably as big a threat as climate change, as the damage compounds over generations, and once it's gone you can't get it back. https://archive.ph/eCyB9 - includes the paper "Preserving microbial diversity (Oct 2018)". 
