@@ -1411,6 +1411,8 @@ _Short link to this section_: [HumanMicrobiome.info/Intro#Pancreas](http://Human
 
 Review, Dec 2019: Microbiota in pancreatic health and disease: the next frontier in microbiome research https://www.nature.com/articles/s41575-019-0242-7
 
+Gut Microbiota Regulate Pancreatic Growth, Exocrine Function and Gut Hormones (Feb 2022, mice & prediabetic men) https://diabetesjournals.org/diabetes/article-abstract/doi/10.2337/db21-0382/144608/Gut-Microbiota-Regulate-Pancreatic-Growth-Exocrine
+
 Also see http://HumanMicrobiome.info/Cancer#Pancreatic
 
 
