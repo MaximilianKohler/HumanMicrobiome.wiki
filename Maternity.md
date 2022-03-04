@@ -11,6 +11,7 @@ Main list at http://HumanMicrobiome.info/Intro
 **General** maternity wiki here: https://github.com/MaximilianKohler/Archive/wiki/Maternity
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
+* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Brain-function]]
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Antibiotics]]
 * [[Breastfeeding|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Breastfeeding]]
@@ -28,21 +29,7 @@ Main list at http://HumanMicrobiome.info/Intro
 
 **Key window in early life**: Early, but not late life engraftment of a single dominant Bacteroides strain of non-antibiotic treated IL-10-/- mice was sufficient to restore the development of the gut microbiome, promote immune tolerance, and prevent colitis in IL-10-/- mice that had antibiotic-induced dysbiosis (Jun 2021) https://www.eurekalert.org/pub_releases/2021-06/uocm-rgm060721.php
 
-Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
-
-Research finds potential mechanism linking autism, intestinal inflammation https://medicalxpress.com/news/2021-12-potential-mechanism-linking-autism-intestinal.html Maternal gut bacteria drive intestinal inflammation in offspring with neurodevelopmental disorders by altering the chromatin landscape of CD4+ T cells (Dec 2021, mice)
-
-UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
-
-Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019) https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
-
-The maternal microbiome modulates fetal neurodevelopment in mice (Sep 2020) https://www.nature.com/articles/s41586-020-2745-3 
-
-Virginia Tech scientists find link between microorganisms, early brain development (Dec 2021) https://augustafreepress.com/virginia-tech-scientists-find-link-between-microorganisms-early-brain-development/ Early Influences of Microbiota on White Matter Development in Germ-Free Piglets.
-
 Gut dysbiosis induces the development of pre-eclampsia through bacterial translocation (Jan 2020, n=152 women, and mice) https://gut.bmj.com/content/early/2020/01/02/gutjnl-2019-319101 "This study suggests that the gut microbiome of patients with PE is dysbiotic and contributes to disease pathogenesis"
-
-
 
 The microbiota of the pregnant woman can vertically transmit to the offspring. The neonatal microbiota will affect the newborn’s physiology and future health. Initial colonisation and body site-specific differentiation of the neonatal microbiota may have taken place before birth. (2018): http://gut.bmj.com/content/early/2018/05/14/gutjnl-2018-315988
 
@@ -71,6 +58,27 @@ It is currently unknown whether the womb is sterile or not [[1](http://HumanMicr
 "breastfeeding duration in early life and pre-school dietary lifestyle correlated with the composition and functional competences of the gut microbiota in the children at school age (6–9 years of age). Our work highlights the persistent effects of breastfeeding duration and pre-school dietary lifestyle". Impact of early events and lifestyle on the gut microbiota and metabolic phenotypes in young school-age children (2019): https://doi.org/10.1186/s40168-018-0608-z  
 
 Early life gut microbiota is associated with rapid infant growth in Hispanics from Southern California (Aug 2021, n=132) https://www.tandfonline.com/doi/full/10.1080/19490976.2021.1961203
+
+
+
+
+
+# Brain function:
+
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#Brain-function
+
+Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018): https://news.virginia.edu/content/autism-risk-determined-health-moms-gut-uva-research-reveals - http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
+
+Research finds potential mechanism linking autism, intestinal inflammation https://medicalxpress.com/news/2021-12-potential-mechanism-linking-autism-intestinal.html Maternal gut bacteria drive intestinal inflammation in offspring with neurodevelopmental disorders by altering the chromatin landscape of CD4+ T cells (Dec 2021, mice)
+
+UNC researchers link gut bacteria to infant brain development (2017) [[1](http://www.newsobserver.com/news/technology/article94057167.html), [2](https://www.sciencedaily.com/releases/2017/07/170717220613.htm)].
+
+Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental Outcomes (Mar 2019) https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2728623 "These epidemiologic findings appear to support the hypothesis that early life gut microbiota are associated with neurodevelopmental outcomes in childhood"
+
+The maternal microbiome modulates fetal neurodevelopment in mice (Sep 2020) https://www.nature.com/articles/s41586-020-2745-3 
+
+Virginia Tech scientists find link between microorganisms, early brain development (Dec 2021) https://augustafreepress.com/virginia-tech-scientists-find-link-between-microorganisms-early-brain-development/ Early Influences of Microbiota on White Matter Development in Germ-Free Piglets.
+
 
 
 
