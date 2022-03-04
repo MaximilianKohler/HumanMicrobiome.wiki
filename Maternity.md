@@ -38,6 +38,8 @@ Association of the Infant Gut Microbiome With Early Childhood Neurodevelopmental
 
 The maternal microbiome modulates fetal neurodevelopment in mice (Sep 2020) https://www.nature.com/articles/s41586-020-2745-3 
 
+Virginia Tech scientists find link between microorganisms, early brain development (Dec 2021) https://augustafreepress.com/virginia-tech-scientists-find-link-between-microorganisms-early-brain-development/ Early Influences of Microbiota on White Matter Development in Germ-Free Piglets.
+
 Gut dysbiosis induces the development of pre-eclampsia through bacterial translocation (Jan 2020, n=152 women, and mice) https://gut.bmj.com/content/early/2020/01/02/gutjnl-2019-319101 "This study suggests that the gut microbiome of patients with PE is dysbiotic and contributes to disease pathogenesis"
 
 
