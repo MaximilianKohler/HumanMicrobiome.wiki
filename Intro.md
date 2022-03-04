@@ -171,6 +171,8 @@ Gut microbiome populations are associated with structure-specific changes in whi
 
 "Although the results cannot prove causality, these findings provide evidence for the involvement of infections and the immune system in the etiology of a wide range of mental disorders in children and adolescents" https://theconversation.com/how-childhood-infections-and-antibiotics-may-increase-risks-of-mental-illness-110965 A Nationwide Study in Denmark of the Association Between Treated Infections and the Subsequent Risk of Treated Mental Disorders in Children and Adolescents (Dec 2018). 
 
+Gut microbiome regulates brain development: http://humanmicrobiome.info/Maternity#Brain-function
+
 &#x200B;
 
 Review, Jan 2021: Gut microbiota alteration and modulation in psychiatric disorders: Current evidence on fecal microbiota transplantation https://www.sciencedirect.com/science/article/abs/pii/S0278584621000178 
