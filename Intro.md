@@ -373,6 +373,8 @@ Review, 2018: The Role of Microbiome in Insomnia, Circadian Disturbance and Depr
 
 "FMT not only improves the symptoms of constipation, but also relieves depression" https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-021-03152-2 Effect of fecal microbiota transplantation in patients with slow transit constipation and the relative mechanisms based on the protein digestion and absorption pathway (Dec 2021, n=8)
 
+Fecal Microbiota Transplantation (FMT) as an Adjunctive Therapy for Depression—Case Report (Feb 2022, n=2 women, 50-60 yr old, 30 frozen capsules) https://www.frontiersin.org/articles/10.3389/fpsyt.2022.815422/full "Both improved their depressive symptoms 4 weeks after the transplantation"
+
 The multiple effects of fecal microbiota transplantation on diarrhea-predominant irritable bowel syndrome (IBS-D) patients with anxiety and depression behaviors (Dec 2021, n=18) https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01720-1 "FMT can effectively alleviate the anxiety and depression behaviors of IBS-D patients and reduce the IBS-SSS score"
 
 Faecal microbiota transplantation from patients with depression or healthy individuals into rats modulates mood-related behaviour (Nov 2021) https://www.nature.com/articles/s41598-021-01248-9 "there was no difference in behaviour between FMT-MDD FRL rats and negative controls, indicating that FMT-Healthy FRL rats received beneficial bacteria"
