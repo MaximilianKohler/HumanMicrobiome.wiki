@@ -227,6 +227,8 @@ Review, Feb 2019: The role of the microbiome in immunologic development and its 
 
 Fungi (Malassezia) accelerate pancreatic cancer https://www.nature.com/articles/d41586-019-02892-y. The fungal mycobiome promotes pancreatic oncogenesis via activation of MBL (Oct 2019).
 
+A faecal microbiota signature with high specificity for pancreatic cancer (Mar 2022) https://gut.bmj.com/content/early/2022/01/26/gutjnl-2021-324755
+
 Tumor Microbiome Diversity and Composition Influence Pancreatic Cancer Outcomes (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor"
 
 Gut bacteria determine speed of tumor growth in pancreatic cancer. The population of bacteria in the pancreas increases more than a thousand fold in patients with pancreatic cancer, and becomes dominated by species that prevent the immune system from attacking tumor cells. (2018): https://archive.fo/Ml7dn
