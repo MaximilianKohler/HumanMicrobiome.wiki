@@ -1347,6 +1347,8 @@ Review, 2018: The gut–liver axis and the intersection with the microbiome http
 
 Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical translation:  https://archive.fo/vmNXV
 
+Fecal microbiota transplantation in alcohol-associated acute-on-chronic liver failure: an open-label clinical trial (Mar 2022, n=33, single FMT via naso tube from family member) https://link.springer.com/article/10.1007/s12072-022-10312-z "FMT is safe, improves short-term and medium-term survival, and leads to improvement in clinical severity scores"
+
 Single bacterial strain causes liver damage: Enterobacter cloacae B29 administration induces hepatic damage and subcutaneous fat accumulation in high-fat diet fed mice (2018): http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198262
 
 A Universal Gut-Microbiome-Derived Signature Predicts Cirrhosis (Jun 2020, n=163) https://health.ucsd.edu/news/releases/Pages/2020-06-30-universal-gut-microbiome-derived-signature-predicts-cirrhosis.aspx
