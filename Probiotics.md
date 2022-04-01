@@ -65,6 +65,8 @@ _Short link to this section_: http://HumanMicrobiome.info/Probiotics#Mechanisms
 
 Review, 2019: Mechanisms and immunomodulatory properties of pre- and probiotics https://www.wageningenacademic.com/doi/abs/10.3920/BM2018.0066
 
+Treatment With Multi-Species Probiotics Changes the Functions, Not the Composition of Gut Microbiota in Postmenopausal Women With Obesity: A Randomized, Double-Blind, Placebo-Controlled Study (Mar 2022, n=56 obese, postmenopausal women) https://www.frontiersin.org/articles/10.3389/fcimb.2022.815798/full 
+
 Probiotics can alleviate depression induced by constipation through protecting neuronal health via activation of the AKT signaling pathway (2018): https://link.springer.com/article/10.1007%2Fs11011-018-0269-4
 
 "increased Bacteroidetes to Firmicutes ratio and elevated abundance of the bacterial family S24-7 (Bacteroidetes), which is known to be associated with butyrate and propanoate production. Altered the intestinal metabolic pathways associated with propanoate and butanoate in the mice. Gene ontology analysis also revealed influencing of many physiological functions related to the defense response. The profiles of various genes associated with antimicrobial peptides-, tight junctions-, adherens junctions- and mucus-associated intestinal barrier functions were also drastically altered" (2018, mice): https://academic.oup.com/intimm/advance-article/doi/10.1093/intimm/dxy035/4996080
