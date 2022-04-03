@@ -261,6 +261,14 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#before-the-procedure](ht
 
 Depending on the condition, it **might** be helpful to take an **antibiotic** *(for at least a few days, but they're typically prescribed for 1-2 weeks I believe)* in order to clear out the current microbes so the new ones have an easier time to establish themselves [[1](http://gut.bmj.com/content/66/4/569#sec-25)][[2](http://www.nature.com/mi/journal/vaop/ncurrent/full/mi2016123a.html)][[3](https://doi.org/10.1093/cid/cix511)][[4](http://journal.frontiersin.org/article/10.3389/fmicb.2017.01208/full)][[5](https://doi.org/10.1016/j.cell.2018.08.047)]. But [the evidence for most conditions isn't here yet](https://archive.fo/UQVJ7), and antibiotics can have [a wide range of severe, long term detriments](http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics), and there's quite a bit of other evidence below showing antibiotics before hand are no better or worse. 
 
+**For:**
+
+Strain-resolved analysis in a randomized trial of antibiotic pretreatment and maintenance dose delivery mode with fecal microbiota transplant for ulcerative colitis (Apr 2022, n=22) https://www.nature.com/articles/s41598-022-09307-5 "Of patients who received antibiotic pretreatment, 6 of 11 experienced remission after 6 weeks of treatment, versus 2 of 11 non-pretreated patients. Patients assigned to ABX + arms were pretreated with neomycin, vancomycin and metronidazole 500 mg twice-daily for 5 days, followed by a one-day wash-out period. Patients then underwent colonoscopy. Starting one week later, and over the next six weeks, patients received maintenance doses, 30 capsules weekly, or a 60-mL enema weekly. Donor stool was provided by OpenBiome"
+
+
+
+**Against:**
+
 This 2010 rat study showed antibiotic intake prior to transplantation did not increase establishment of the donor phylotypes. It also showed that broad-spectrum antibiotics do not "wipe everything out, letting you start from a clean slate", but rather antibiotics only temporarily suppress certain types and allow others to increase, but after antibiotic cessation, bacterial load generally returns to the previous state, but diversity seems reduced for the long-term, including after FMT. [[1](https://genome.cshlp.org/content/20/10/1411.long)]. - "Clearly, host factors also play a role in shaping the intestinal microbial ecosystem, and those factors might be also altered by antibiotic intake". "Although this finding makes ecological sense, that antibiotics might be almost as deleterious to the input community as to the endogenous community, is a highly counterintuitive result that should be taken into account in designing future bacteriotherapy protocols". 
 
 A conflicting result using human-to-mouse FMT with and without abx [[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5487471/)], and some discussion on [possible reasons for the difference](https://archive.fo/keTIW). 
