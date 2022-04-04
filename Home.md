@@ -130,6 +130,8 @@ More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiom
 
 Why your doctor’s advice to take all your antibiotics may be wrong: https://archive.fo/qikfW
 
+Is it time to stop counselling patients to “finish the course of antibiotics”? (2017) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5661683/
+
 Shorter (7 day vs 14 day), tailored antibiotic regimens shown effective at treating bacterial infections. 14 day regimens seem to be based on medical tradition rather than on sound scientific evidence (Jun 2020, n=504 adults) https://archive.vn/YRbzO
 
 Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians (Apr 2021) https://www.acpjournals.org/doi/10.7326/M20-7355
