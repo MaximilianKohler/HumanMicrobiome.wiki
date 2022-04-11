@@ -99,6 +99,8 @@ Review, 2021: Reconstruction of intestinal microecology of Type 2 diabetes by fe
 
 Review, 2018: Inflammation and Gut-Brain Axis During Type 2 Diabetes: Focus on the Crosstalk Between Intestinal Immune Cells and Enteric Nervous System https://doi.org/10.3389/fnins.2018.00725
 
+Prospective Study Reveals Host Microbial Determinants of Clinical Response to Fecal Microbiota Transplant Therapy in Type 2 Diabetes Patients (Mar 2022, n=37) https://www.frontiersin.org/articles/10.3389/fcimb.2022.820367/full "Out of 17 T2DM patients, 11 were found to significantly improve T2DM symptoms"
+
 By destroying the mucous membrane in the small intestine and causing a new one to develop, scientists stabilized the blood sugar levels of people with type 2 diabetes. https://www.theguardian.com/society/2018/oct/24/spectacular-diabetes-treatment-could-end-daily-insulin-injections Duodenal Mucosal Resurfacing Elicits Improvement in Glycemic and Hepatic Parameters in Type 2 Diabetes—One-Year Multicenter Study Results (2018): http://diabetes.diabetesjournals.org/content/67/Supplement_1/1137-P
 
 Microbially Produced Imidazole Propionate Impairs Insulin Signaling through mTORC1 (Oct 2018): https://doi.org/10.1016/j.cell.2018.09.055 "Our findings indicate that the microbial metabolite imidazole propionate may contribute to the pathogenesis of type 2 diabetes"
