@@ -1250,6 +1250,8 @@ Norwegian medical researchers have shown that the intestines of IBS patients do 
 
 **Removing fiber** from diet decreases constipation symptoms and increases BM frequency (2012): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3435786/
 
+Antibiotics, gut microbiota, and irritable bowel syndrome: What are the relations? (Mar 2022) https://www.wjgnet.com/1007-9327/full/v28/i12/1204.htm "Extensive research has established that antibacterial therapy induces remarkable shifts in the bacterial community composition that are quite similar to those observed in IBS. This suggestion is further supported by data from cohort and case-control studies, indicating that antibiotic treatment is associated with an increased risk of IBS"
+
 
 
 ---
