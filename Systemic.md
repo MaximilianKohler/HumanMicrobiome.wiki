@@ -19,6 +19,7 @@ Including other body site's microbiomes.
 
 Review, 2020: Intestinal Dysbiosis in, and Enteral Bacterial Therapies for, Systemic Autoimmune Diseases https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655733/
 
+Bacterial sensing via neuronal Nod2 regulates appetite and body temperature (Apr 2022, mice) https://www.science.org/doi/10.1126/science.abj3986 "These findings demonstrate that a direct dialog occurs between the gut microbiota and the brain" https://archive.ph/5GBEi
 
 "These results indicate that the commensal mycobiome may be a crucial factor in gut and systemic immunological disorders, based on systemic diffusion of either cytokines, fungal products or metabolites, or micromycetous translocation" (2018): http://www.mdpi.com/2076-2607/6/1/22/htm 
 
