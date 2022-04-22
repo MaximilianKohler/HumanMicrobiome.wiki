@@ -1174,6 +1174,8 @@ Review, Sep 2017: Systematic Review and Meta-analysis: Fecal Microbiota Transpla
 
 Fecal Transplants Effective (Jun 2016): http://www.hcplive.com/medical-news/fecal-transplants-effective-for-healing-ulcerative-colitis 
 
+Fecal Microbiota Transplantation Ameliorates Active Ulcerative Colitis by Downregulating Pro-inflammatory Cytokines in Mucosa and Serum (Apr 2022, n=27) https://www.frontiersin.org/articles/10.3389/fmicb.2022.818111/full "16 (59.3%) achieved efficacious clinical response and 11 (40.7%) clinical remission"
+
 Lyophilised oral faecal microbiota transplantation for ulcerative colitis (LOTUS): a randomised, double-blind, placebo-controlled trial (Dec 2021, n=35) https://www.thelancet.com/journals/langas/article/PIIS2468-1253(21)00400-3/fulltext "At week 8, eight (53%) of 15 patients in the FMT group were in corticosteroid-free clinical remission with endoscopic remission or response, as were three (15%) of 20 patients in the placebo group"
 
 Efficacy of fecal microbiota therapy in steroid dependent ulcerative colitis: a real world intention-to-treat analysis (Nov 2018, n=345): https://doi.org/10.5217/ir.2018.00089
