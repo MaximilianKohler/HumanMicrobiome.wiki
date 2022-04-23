@@ -164,6 +164,8 @@ Intestinal microbes influence development of thymic lymphocytes in early life (J
 
 Rectal Microbiome Composition Correlates with Humoral Immunity to HIV-1 in Vaccinated Rhesus Macaques (Dec 2019) https://www.eurekalert.org/pub_releases/2019-12/uoc--rmi121219.php - Specific genus decreased after vaccination, and higher levels of certain genus were correlated with weaker or stronger immune responses. 
 
+Smallpox vaccination induces a substantial increase in commensal skin bacteria that promote pathology and influence the host response (Apr 2022, mice) https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1009854 "skin microbiota may provide an adjuvant-like stimulus during vaccination with VACV and influence the host response to vaccination"
+
 
 ## Gut microbiome influence on vaccines:
 
