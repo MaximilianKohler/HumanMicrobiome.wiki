@@ -998,6 +998,8 @@ He then tried to scrub the internet of all evidence exposing him. He got the red
 
 2022-01-19: And again: https://web.archive.org/web/20220119154619/https://old.reddit.com/r/FMTClinics/comments/s773bv/another_person_getting_worse_from_microbiomaorg/ - plus, more retaliation. 
 
+A number of questionable accounts had previously submitted a handful of positive experience reports to /r/FMTClinics, which various users questioned the veracity of. I left them all up *(they're still up, and I've never removed a review from that sub yet)* for people to decide and discuss for themselves. But after some of the users joined in the dishonest pro-Microbioma behavior, they were banned from the sub. 
+
 
 &#x200B;
 
