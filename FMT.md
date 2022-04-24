@@ -983,7 +983,7 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://Hu
 
 [Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but ships stool worldwide. It's run by someone in Spain. Results are not being systematically tracked and reported, and thus, like the other options, it cannot be trusted. 
 
-They make unsupported ["super donor" claims](https://archive.ph/eYDsX), and put up other [seemingly-ungenuine testimonials](https://archive.ph/kbWwq) on their site. The sparse and brief experience reports on Facebook FMT groups have seemed 50/50 positive/negative. 
+They make unsupported ["super donor" claims](https://archive.ph/eYDsX), and put up other [seemingly-ungenuine testimonials](https://archive.ph/kbWwq) on their site. The sparse and brief experience reports on Facebook FMT groups have seemed 50/50 positive/negative *(as of April 2022 it seems about 1/3rd report benefits, 1/3rd report no difference, and 1/3rd get worse)*. 
 
 I am including the following statement because I've seen people spreading baseless claims that have the potential to cause harm, and which have been the complete opposite of my experience and observations:<br>
 [I worked with Microbioma for ~2 years](https://archive.ph/4MNtB#selection-4047.9-4051.0). My personal experience with them was that they are not scientific or knowledgeable. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. Just because someone is willing to provide advice doesn't mean that advice is sound. 
