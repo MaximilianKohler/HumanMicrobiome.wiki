@@ -673,6 +673,8 @@ Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transpl
 
 Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
 
+The fecal microbiota transplantation response differs between patients with severe and moderate irritable bowel symptoms (Apr 2022, n=164) https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2064725 "response rates were higher in Severe-IBS patients than in Moderate-IBS patients"
+
 ---
 
 
