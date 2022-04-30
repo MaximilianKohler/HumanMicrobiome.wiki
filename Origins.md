@@ -257,6 +257,8 @@ Fetal meconium does not have a detectable microbiota before birth (May 2021, n=2
 
 Presence of distinctive microbiome in the first-pass meconium of newborn infants (Sep 2021, n=44) https://www.nature.com/articles/s41598-021-98951-4 "Our results did not support the existence of the placenta and amniotic fluid microbiota in healthy pregnancies. The first-pass meconium samples, formed in utero, appeared to harbor a microbiome that may be explained by perinatal colonization or intrauterine colonization via bacterial extracellular vesicles"
 
+Comprehensive human amniotic fluid metagenomics supports the sterile womb hypothesis (Apr 2022) https://www.nature.com/articles/s41598-022-10869-7
+
 
 
 
