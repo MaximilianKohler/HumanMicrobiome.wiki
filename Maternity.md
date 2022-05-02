@@ -110,6 +110,9 @@ _Short link to this section_: http://HumanMicrobiome.info/Maternity#Antibiotics
 
 Antibiotics for **GBS (Group B Strep)**: https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep
 
+General info on antibiotics: http://humanmicrobiome.info/#Antibiotics
+
+
 This section covers the **lasting, long-term detriments**, especially during early life and pregnancy.
 
 More at: http://HumanMicrobiome.info/Intro#More-effects-of-antibiotics
