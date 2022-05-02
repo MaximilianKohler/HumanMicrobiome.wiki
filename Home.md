@@ -128,6 +128,8 @@ Non-antibiotic drugs promote antibiotic resistance. These accidental bactericide
 
 More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on
 
+&#x200B;
+
 Why your doctor’s advice to take all your antibiotics may be wrong: https://archive.fo/qikfW
 
 Is it time to stop counselling patients to “finish the course of antibiotics”? (2017) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5661683/
@@ -138,7 +140,29 @@ Shorter (7 day vs 14 day), tailored antibiotic regimens shown effective at treat
 
 Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians (Apr 2021) https://www.acpjournals.org/doi/10.7326/M20-7355
 
+&#x200B;
+
 Antibiotics from dentists/for dental work: https://archive.ph/aIshI#selection-1725.0-1725.1
+
+&#x200B;
+
+### Surgery:
+
+Prophylactic antibiotics and caesarean section. (1990) https://www.bmj.com/content/300/6716/2 - says antibiotics aren't always necessary during c-sections. Yet many countries give them out 100% of the time. The article ignores collateral damage done to the human microbiome, but that's not surprising considering it was written in 1990. But I couldn't find one written in the past 10 years.
+
+Antibiotic prophylaxis (2001) https://www.ncbi.nlm.nih.gov/books/NBK6917/ "Controversy exists about the necessity of antibiotic prophylaxis in clean operations. The argument against the prophylaxis is the low wound infection rate of 2% and less. However, it is well recognized that 40% of wound infections occur after clean operations"
+
+WHO 2018 guidelines: https://www.who.int/infection-prevention/publications/ssi-prevention-guidelines/en/ - "A systematic review of 57 studies from both high-income countries and LMICs identified the following factors associated with an increased risk of SSI (surgery site infection) in adjusted analysis: a high body mass index; a severe score according to the US National Nosocomial Infections Surveillance (NNIS) risk index; severe wound class; diabetes; and a prolongation of surgery duration"
+
+Swedish 2010 article mentioning prophylactic antibiotics aren't always given during surgeries, including c-sections, but seems to be advocating for more use of them: https://www.sbu.se/sv/publikationer/vetenskap-och-praxis/antibiotika-ratt-profylax-fore-operation-kan-minska-resistens-och-infektioner/ - only recognized harm of antibiotics is resistance. "Today there are too few studies to safely conclude if antibiotic prophylaxis is cost effective, even if some result point in that direction". 
+
+The cited PDF: Swedish Council on Health Technology Assessment https://translate.google.com/translate?sl=auto&tl=en&js=y&u=https%3A%2F%2Fwww.sbu.se%2Fcontentassets%2Fea33b7102afb40b2ad43fe3d9566b386%2Fantibiotikaprofylax_sammanfattning.pdf says "The scientific evidence is insufficient to assess the effect of antibiotic prophylaxis in several surgical procedures where it is used today. The lack of empirical studies means that there is no evidence for efficacy of antibiotic prophylaxis."
+
+Antibiotics are the main cause of life threatening allergic reactions during surgery (2018): https://doi.org/10.1136/bmj.k2124
+
+
+
+&#x200B;
 
 In a lab, researchers created three new antibiotics that kill C. difficile by preventing the expression of bacterial genes that are important for its survival. This approach — called antisense therapy — allows the drug to kill only C. difficile, unlike many antibiotics that kill multiple forms of bacteria. (2018): http://news.psu.edu/story/523890/2018/06/06/research/killing-bacteria-silencing-genes-may-be-alternative-antibiotics
 
