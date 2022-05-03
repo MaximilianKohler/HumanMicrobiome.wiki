@@ -1521,6 +1521,8 @@ Common medications accumulate in gut bacteria, which may reduce drug effectivene
 
 Gut microbiota and intestinal FXR mediate the clinical benefits of metformin (2018): https://www.nature.com/articles/s41591-018-0222-4 
 
+Gut microbiota specifically mediates the anti-hypercholesterolemic effect of berberine (BBR) and facilitates to predict BBR’s cholesterol-decreasing efficacy in patients (Jul 2021, n=83) https://www.sciencedirect.com/science/article/pii/S2090123221001454
+
 Gut microbiota mediated the therapeutic efficacies and the side effects of prednisone in the treatment of MRL/lpr mice (Sep 2021) https://arthritis-research.biomedcentral.com/articles/10.1186/s13075-021-02620-w
 
 Impact of gut microbiota on drug metabolism: an update for safe and effective use of drugs (2017): https://link.springer.com/article/10.1007%2Fs12272-017-0986-y 
