@@ -399,11 +399,13 @@ Systematic review, April 2019: Probiotics improve glucose and lipid metabolism i
 
 Systematic review, Feb 2019: Probiotics for Preterm Infants - A Systematic Review of Indian Randomized Controlled Trials https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3337888 "We included nine RCTs and a total of 1514 preterm infants. We found a 42% reduction in mortality, 69% reduction in the incidence of definite necrotizing enterocolitis (NEC) and 44% reduction in the rate of late onset sepsis (LOS) in the probiotic group compared to the control group. Significant reduction in the time to full enteral feeds and duration of hospitalization was noted in the probiotic group. Strain selection essential for further research"
 
-Review, Feb 2019: "clinical results on the effects of probiotics on low birth weight (LBW) infant growth are either inconsistent or contradictory with each other" https://doi.org/10.1080/1040841X.2018.1561643
+Systematic review, Oct 2018: Effect of prebiotic and probiotic supplementation on neurodevelopment in preterm very low birth weight infants: findings from a meta-analysis (2018): https://www.nature.com/articles/s41390-018-0211-9 - Limited evidence from RCTs does not demonstrate a difference in neurodevelopmental outcomes between prebiotic/probiotic treated and untreated control groups
 
 Systematic Review, Cochrane, 2018: Maternal probiotic supplementation for prevention of morbidity and mortality in preterm infants https://doi.org/10.1002/14651858.CD012519.pub2 "insufficient evidence"
 
-Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
+Review, Feb 2019: "clinical results on the effects of probiotics on low birth weight (LBW) infant growth are either inconsistent or contradictory with each other" https://doi.org/10.1080/1040841X.2018.1561643
+
+### Benefits:
 
 Administration of Infloran (Bifidobacterium bifidum BB07 and Lactobacillus acidophilus LA37), associated with a significantly decreased risk of NEC and late-onset sepsis in our neonatal unit, and no safety issues. https://medicalxpress.com/news/2019-11-billions-bacteria-boost-gut-health.html. Incidence of necrotising enterocolitis before and after introducing routine prophylactic Lactobacillus and Bifidobacterium probiotics (Oct 2019).
 
@@ -411,11 +413,22 @@ Two probiotic mixtures of bifidobacteria and lactobacilli reduce incidence of NE
 
 Babies who took a L. plantarum ATCC-202195 + FOS synbiotic concoction had a significantly lower risk of developing sepsis—a life-threatening condition where infections trigger body-wide inflammation (2017): https://archive.fo/oJvvP
 
+Probiotic gives long-standing protection against childhood eczema, study finds. https://www.otago.ac.nz/news/news/otago701886.html - Effects of Lactobacillus rhamnosus HN001 in early life on the cumulative prevalence of allergic disease to 11 years (2018): https://doi.org/10.1111/pai.12982
+
+### Harms:
+
+Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
+
 As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
 
-Effect of prebiotic and probiotic supplementation on neurodevelopment in preterm very low birth weight infants: findings from a meta-analysis (2018): https://www.nature.com/articles/s41390-018-0211-9 - Limited evidence from RCTs does not demonstrate a difference in neurodevelopmental outcomes between prebiotic/probiotic treated and untreated control groups
+A new risk factor for neonatal vancomycin-resistant Enterococcus colonisation: bacterial probiotics (Sep 2014, n=210) https://www.tandfonline.com/doi/abs/10.3109/14767058.2014.958462 "Probiotic and vancomycin exposure were significant risk factors for VRE colonisation. The acquisition and transfer of resistance genes of bacteria may be mediated by probiotics. Therefore, the safety of probiotics is a concern and should be investigated further"
 
-Probiotic gives long-standing protection against childhood eczema, study finds. https://www.otago.ac.nz/news/news/otago701886.html - Effects of Lactobacillus rhamnosus HN001 in early life on the cumulative prevalence of allergic disease to 11 years (2018): https://doi.org/10.1111/pai.12982
+Lactobacillus Sepsis following a Laparotomy in a Preterm Infant: A Note of Caution (Mar 2016) https://www.karger.com/Article/Abstract/441965
+
+
+
+
+### Misc:
 
 The recommendations for neonates are essentially the same as adults (2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163616/
 
