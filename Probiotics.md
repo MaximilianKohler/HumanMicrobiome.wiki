@@ -143,7 +143,9 @@ Researchers from the University of Vermont (UVM) have found that a species of gu
 
 L. reuteri exacerbates TLR7-dependent lupus in conventional and germ-free mice (2018): https://doi.org/10.1016/j.chom.2018.11.009
 
-Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): http://www.mdmag.com/medical-news/secondary-prophylaxis-did-not-significantly-reduce-cdi-rates
+Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): https://idsa.confex.com/idsa/2017/webprogram/Paper66294.html
+
+Predictors of Clostridium difficile Infection and Predictive Impact of Probiotic Use in a Diverse Hospital-Wide Cohort (Sep 2018, n=5209) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6321775/ "probiotics were independently predictive of CDI"
 
 "The amount of Bifidobacterium genus in colorectal tissue is associated with an increased risk of anastomotic leakage after resection for colorectal cancer" (Nov 2019, n=256 humans) https://www.sciencedirect.com/science/article/pii/S0960740419300465 Mucosal cancer-associated microbes and anastomotic leakage after resection of colorectal carcinoma.
 
@@ -151,13 +153,13 @@ Probiotics (multi strain) enhance susceptibility of mice to cryptosporidiosis (2
 
 Mothers self-administering probiotics during breastfeeding, as well as directly to their infants, with either random/general probiotics, or BioGaia, resulted in poorer health outcomes and suggests that probiotic exposure during infancy has limited effects on gut microbial composition yet is associated with increased infection later in life. (2018): https://www.nature.com/articles/s41598-018-26423-3
 
+As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
+
 Consuming probiotics as a counterbalance to any antibiotics being taken could delay normal gut bacteria returning to their original state (2018): https://newatlas.com/gut-microbiota-probiotics-effects/56231/
 
 Saccharomyces cerevisiae exacerbated intestinal disease in a mouse model of colitis and increased gut barrier permeability: https://www.ncbi.nlm.nih.gov/pubmed/28275154 
 
 Multi-species, Lactobacillus & Bifidobacteria probiotic causes more deaths than placebo in acute pancreatitis study: https://archive.is/A0088
-
-As density of L. reuteri DSM 17938 (BioGaia) was associated with increased crying time, L. reuteri supplementation may not be an appropriate treatment for all infants with colic. https://www.nature.com/articles/s41598-017-15404-7
 
 Some common genera & species used in probiotics are already elevated in some disease states: (2017) https://academic.oup.com/femsec/article-abstract/doi/10.1093/femsec/fix153/4604777 || (2014) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3911339/
 
