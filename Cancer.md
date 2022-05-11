@@ -7,6 +7,7 @@ _Short link to this page: http://HumanMicrobiome.info/Cancer_
 * [[Breast|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Breast]]
 * [[Cervical|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Cervical]]
 * [[Colorectal|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Colorectal]]
+* [[Esophageal|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Esophageal]]
 * [[Gastric|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Gastric]]
 * [[Genitourinary|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Genitourinary]]
 * [[Leukemia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Leukemia]]
@@ -145,6 +146,9 @@ Two meta-analysis of metagenomes papers discovering predictive and diagnostic ma
 Microbiome Makeup Determines Whether Rats Get Colon Cancer: https://www.alnmag.com/news/2016/07/microbiome-makeup-determines-whether-rats-get-colon-cancer 
 
 
+# Esophageal:
+
+Cross-talk between the microbiome and chronic inflammation in esophageal cancer: potential driver of oncogenesis (May 2022) https://link.springer.com/article/10.1007/s10555-022-10026-6
 
 
 
