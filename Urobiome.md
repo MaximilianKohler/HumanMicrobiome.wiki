@@ -41,6 +41,8 @@ Longitudinal multi-omics analyses link gut microbiome dysbiosis with recurrent u
 
 Gut Microbiota Dysbiosis is an Independent Risk Factor for Development of Urinary Tract Infections in Kidney Transplantation (2018): https://atcmeetingabstracts.com/abstract/gut-microbiota-dysbiosis-is-an-independent-risk-factor-for-development-of-urinary-tract-infections-in-kidney-transplantation/ 
 
+Are Antibiotics the Cause, Not Solution, of Recurrent UTIs? Longitudinal multi-omics analyses link gut microbiome dysbiosis with recurrent urinary tract infections in women (May 2022, n=31) https://www.usnews.com/news/health-news/articles/2022-05-09/are-antibiotics-the-cause-not-solution-of-recurrent-utis
+
 Urinary microbes and postoperative urinary tract infection risk in urogynecologic surgical patients (2018): https://doi.org/10.1007/s00192-018-3767-3 "Postoperative UTI risk appears to be associated with preoperative bladder microbiome composition, where an abundance of L. iners appears to protect against postoperative UTI."
 
 Direct Detection of Tissue-Resident Bacteria and Chronic Inflammation in the Bladder Wall of Postmenopausal Women with Recurrent Urinary Tract Infection (April 2019): https://doi.org/10.1016/j.jmb.2019.04.008 "These data provide conclusive evidence that bacteria invade the human urothelium and suggest that diverse bacterial species and the adaptive immune response play important roles in RUTI in humans" Article: https://www.utdallas.edu/news/research/recurring-urinary-tract-infections-bacteria-2019/
