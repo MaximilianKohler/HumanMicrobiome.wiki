@@ -3,6 +3,8 @@ _Short link to this page: http://HumanMicrobiome.info/Urobiome_
 ---
 
 
+* [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome#urinary-tract--bladder]]
+* [[UTIs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome#urinary-tract-infections]]
 
 
 # Urinary tract & bladder:
