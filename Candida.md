@@ -2,10 +2,22 @@ _Short link to this page: http://HumanMicrobiome.info/Candida_
 
 ---
 
+
+* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#General]]
 * [[Impacts|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Impacts]]
 * [[Overgrowth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Overgrowth]]
 * [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#FMT]]
 * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Probiotics]]
+
+
+# General:
+
+Antibiotics can lead to life-threatening fungal infection because of disruption to the gut microbiome. Long-term antibiotic exposure promotes mortality after systemic fungal infection by driving lymphocyte dysfunction and systemic escape of commensal bacteria (May 2022, mice & humans)
+https://theconversation.com/antibiotics-can-lead-to-life-threatening-fungal-infection-because-of-disruption-to-the-gut-microbiome-new-study-182881
+
+
+
+
 
 # Impacts:
 
