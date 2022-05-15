@@ -129,7 +129,7 @@ Depicting the composition of gut microbiota in a population with varied ethnic o
 
 
 
-# Epigenetics:
+# Gut microbiome regulates epigenetics:
 
 Review, 2013: Microbial genes, brain & behaviour – epigenetic regulation of the gut–brain axis: https://onlinelibrary.wiley.com/doi/full/10.1111/gbb.12109 "To date, there is rapidly increasing evidence for host-microbe interaction on virtually all levels of complexity, ranging from direct cell-to-cell communication to extensive systemic signalling, and involving various organs and organ systems, including the central nervous system. As such, the discovery that differential microbial composition is associated with alterations in behavior and cognition has significantly contributed to establish the microbiota-gut-brain axis as an extension of the well-accepted gut-brain axis concept"
 
@@ -138,6 +138,8 @@ Review, 2017: Host–microbiota interactions: epigenomic regulation https://www.
 Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidant Capacity and Epigenetic Changes: Implications for the Rise in Autism https://doi.org/10.3389/fncel.2018.00256
 
 Perspective, 2019: Epigenetic Regulation at the Interplay Between Gut Microbiota and Host Metabolism https://www.frontiersin.org/articles/10.3389/fgene.2019.00638/full
+
+Microbes Help Orchestrate How the Gut Uses its Genes. Mice without microbes rely on an entirely different set of genes to digest fat. (May 2022) Transcriptional integration of distinct microbial and nutritional signals by the small intestinal epithelium https://today.duke.edu/2022/05/microbes-help-orchestrate-how-gut-uses-its-genes
 
 Diet-Microbiota Interactions Mediate Global Epigenetic Programming in Multiple Host Tissues (2016) https://www.sciencedaily.com/releases/2016/11/161123124256.htm
 
