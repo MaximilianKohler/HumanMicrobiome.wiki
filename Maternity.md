@@ -407,6 +407,8 @@ Review, Feb 2019: "clinical results on the effects of probiotics on low birth we
 
 ### Benefits:
 
+Supplementation with a probiotic mixture accelerates gut microbiome maturation and reduces intestinal inflammation in extremely preterm infants (May 2022, n=57) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(22)00211-6
+
 Administration of Infloran (Bifidobacterium bifidum BB07 and Lactobacillus acidophilus LA37), associated with a significantly decreased risk of NEC and late-onset sepsis in our neonatal unit, and no safety issues. https://medicalxpress.com/news/2019-11-billions-bacteria-boost-gut-health.html. Incidence of necrotising enterocolitis before and after introducing routine prophylactic Lactobacillus and Bifidobacterium probiotics (Oct 2019).
 
 Two probiotic mixtures of bifidobacteria and lactobacilli reduce incidence of NEC in preterm neonates (Oct 2020, n=80) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1826747 Influence of probiotic supplementation on the developing microbiota in human preterm neonates. 
