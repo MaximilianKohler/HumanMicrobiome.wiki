@@ -8,7 +8,7 @@ _Short link to this page_: http://HumanMicrobiome.info/Genetics
   * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#For]]
   * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Against]]
   * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Other]]
-* [[Gut microbiome regulates epigenetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Epigenetics]]
+* [[Gut microbiome regulates epigenetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#gut-microbiome-regulates-epigenetics]]
 
 
 # General:
