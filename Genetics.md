@@ -141,6 +141,8 @@ Perspective, 2019: Epigenetic Regulation at the Interplay Between Gut Microbiota
 
 Microbes Help Orchestrate How the Gut Uses its Genes. Mice without microbes rely on an entirely different set of genes to digest fat. (May 2022) Transcriptional integration of distinct microbial and nutritional signals by the small intestinal epithelium https://today.duke.edu/2022/05/microbes-help-orchestrate-how-gut-uses-its-genes
 
+The Gut Microbiota Modulates Gene Expression in the Kidney (May 2022, mice) https://faseb.onlinelibrary.wiley.com/doi/10.1096/fasebj.2022.36.S1.R2348
+
 Diet-Microbiota Interactions Mediate Global Epigenetic Programming in Multiple Host Tissues (2016) https://www.sciencedaily.com/releases/2016/11/161123124256.htm
 
 Gut microbiota has a widespread and modifiable effect on host gene regulation (2019) https://msystems.asm.org/content/4/5/e00323-18
