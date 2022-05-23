@@ -1023,6 +1023,11 @@ Very very expensive. ~~$15,000 for 10 days of treatment~~. As of 2020 it's now $
 
 People have reported that he promised to provide them donor quality information **after they paid**, and then did not, even once at the FMT retreat. 
 
+More community feedback and warnings:
+* https://web.archive.org/web/20220523024606/https://old.reddit.com/r/fecaltransplant/comments/mqbpqo/jason_klop_fmt_for_autism/
+* https://web.archive.org/web/20220523024632/https://old.reddit.com/r/FMTClinics/comments/mqybg5/fmt_with_jason_klop/
+* https://web.archive.org/web/20220523033727/https://old.reddit.com/r/FMTClinics/comments/uvrbvi/a_few_experiences_warnings_etc_regarding_jason/
+
 Jan 2020 CBC article: https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-1.5420048
 
 Follow up article stating the B.C. Naturopathic Association (BCNA) voted to suspend Klop's membership https://www.cbc.ca/news/canada/british-columbia/bc-naturopath-fecal-transplants-autism-college-response-1.5425909
