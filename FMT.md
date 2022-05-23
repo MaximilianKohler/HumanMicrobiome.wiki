@@ -342,6 +342,8 @@ In cases of bile acid metabolism issues (which can cause a variety of things inc
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#upper-route](http://HumanMicrobiome.info/FMT#upper-route)
 
+Here's a video demonstration https://www.youtube.com/watch?v=89FCAsqC8BY for making capsules. 
+
 Using quick release capsules (Size 000 - largest possible: [1](https://www.amazon.com/s?k=Capsules+Triple+000&ref=nb_sb_noss), [2](https://www.amazon.com//dp/B0013OXB1W)) gets the entire digestive system. Using slow release (enteric coated) capsules still gets most of the small intestine and avoids stomach acids that may reduce some microbe counts. 
 
 For me it seems like with quick release methods, taking small amounts *(maybe 10-15 capsules depending on their size, 1oz or less)* on an empty stomach *(2-3 hours after a meal or 1/2-1 hour before a meal)* first thing in the morning with lots of water is more effective than taking it with a meal. Even when the meals contained prebiotics. This is likely due to various digestive system secretions triggered by meals *(including large amounts of stool)*. Enteric coated capsules could be better, but I don't think an FMT study has done a comparison, nor have I seen anyone else report doing a comparison. I tried double encapsulated, delayed release vegan capsules, and it didn't seem noticeably better. 
