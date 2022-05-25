@@ -523,7 +523,7 @@ Long-term storage of feces at −80 °C versus −20 °C is negligible for 16S r
 
 Interpersonal Variations in Gut Microbiota Profiles Supersedes the Effects of Differing Fecal Storage Conditions (2018) https://www.nature.com/articles/s41598-018-35843-0 "fecal samples can efficiently be stored in −20 °C freezers or in one of the presented storage buffers, without severe alterations in bacterial composition"
 
-Effects of the long-term storage of human fecal microbiota samples collected in RNAlater (2019): https://www.nature.com/articles/s41598-018-36953-5 "Overall, long-term stool storage at -80?°C had only limited effects on the microbiota composition of human feces" 
+Effects of the long-term storage of human fecal microbiota samples collected in RNAlater (2019): https://www.nature.com/articles/s41598-018-36953-5 "Overall, long-term stool storage at -80 °C had only limited effects on the microbiota composition of human feces" 
 
 Freezing changes ratio of Firmicutes to Bacteroides: https://microbiomethod.blogspot.co.uk/2016/11/sampling-storing-and-extracting-dna.html 
 and https://www.ijidonline.com/article/S1201-9712(18)33883-9/abstract Standardization of gut microbiota analysis: Variability in samples taken at different times from single case and the effect of the freezing the sample (2018)
