@@ -1009,11 +1009,11 @@ A number of questionable accounts had previously submitted a handful of positive
 
 &#x200B;
 
-### FMT Solution LLC, Mexico:
+### Jason Klop:
 
-_Short link to this section_: [HumanMicrobiome.info/FMT#fmt-solution-llc-mexico](http://HumanMicrobiome.info/FMT#fmt-solution-llc-mexico)
+_Short link to this section_: http://HumanMicrobiome.info/FMT#Jason-Klop
 
-http://fmtsolution.com. Now also https://novelbiome.com. 
+Previously FMT Solution LLC, Mexico. http://fmtsolution.com. Now he's expanded to numerous locations and also https://novelbiome.com. 
 
 [Jason Klop](https://archive.fo/QmJmC) (naturopath) seems to be the main person running this project right now. Mark Davis (naturopath) was said to be involved at some level previously. 
 
