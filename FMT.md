@@ -815,6 +815,8 @@ Some of these clinics seem to be over-processing the stool. I have not seen any 
 
 I created this sub for people to share their experiences: https://old.reddit.com/r/FMTClinics
 
+**Be very weary about the Facebook groups**. They are riddled with scammers and paid astroturfers. The biggest FMT group is controlled by scammers. And so is another one for "FMT for Autism". The same group of scammers has raided the /r/FMTClinics sub in the past. 
+
 I started up [HumanMicrobes.org](https://www.humanmicrobes.org/) in late 2020 due to the significant deficiencies covered in this wiki section. 
 
 
