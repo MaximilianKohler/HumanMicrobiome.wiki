@@ -1076,6 +1076,28 @@ https://fecalmicrobiotatransplant.wordpress.com
 
 &#x200B;
 
+### Human Microbes:
+
+_Short link to this section_: http://HumanMicrobiome.info/FMT#Human-Microbes
+
+I started up [HumanMicrobes.org](https://www.humanmicrobes.org/) in late 2020 due to the significant deficiencies covered in this wiki section. 
+
+Here's a 10 minute video covering some of my history, goals, motivations, etc.: https://www.youtube.com/watch?v=6wi52tLjCps
+
+As of May 2022, I've screened over 25,000 donor applicants. Including hundreds of college and professional athletes. I'm looking for some very specific criteria that I think represent an eubiotic, unperturbed, curative gut microbiome, and thus would be highly effective for many conditions other than C. diff. Out of 25,000 applicants, there are currently only two that I've deemed promising enough to try. They've been used by a few dozen people now. I didn't benefit from the first one, but did from the second. Others have benefited from both. 
+
+Our donors are higher quality and more affordable than all other sources. Even after a significant recent price increase. 
+
+Other than clinical trials, Human Microbes is the only source that is publicly and systematically tracking and reporting results (see spreadsheet on Recipients page). We've screened the most donors of anyone in the world. We have the highest donor standards that exist anywhere. Up until recently we had the lowest costs (by far) that existed anywhere, but we're still near the lowest, and arguably the lowest since we accept means testing. I would argue that we're run by one of the most knowledgeable people in the world on the gut microbiome, FMT, and human health & development; who also has genuine, desperate interest in improving people's health because I see current society as a dystopia that can only be improved by improving people's health & function.
+
+We have donors of all ages -- I think it's more ideal to match young recipients with young donors.
+
+I think that Professor El-salhy (FMT for IBS study) is the only person in the world who has a donor that rivals the quality of mine. But I'm not done looking for better donors. I will find a good enough donor to cure myself and everyone else. I/we would get to that point much sooner if people weren't wasting tens of thousands (even hundreds of thousands) of dollars on disreputable, low quality sources of FMT, who's owners only care is milking as much money as possible out of desperate uninformed people. 
+
+
+
+&#x200B;
+
 ### ~~Steve Baskin's lastplace.org~~:
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#Steve-Baskins-lastplaceorg](http://HumanMicrobiome.info/FMT#steve-baskins-lastplaceorg)
