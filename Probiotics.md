@@ -384,6 +384,8 @@ Review, 2018: Fermented foods, the gut and mental health: a mechanistic overview
 
 Review, 2016: Probiotic supplementation can positively affect anxiety and depressive symptoms: a systematic review of randomized controlled trials: http://www.sciencedirect.com/science/article/pii/S0271531716301154
 
+Multi-Probiotics ameliorate Major depressive disorder and accompanying gastrointestinal syndromes via serotonergic system regulation (May 2022, n=28) https://www.sciencedirect.com/science/article/pii/S2090123222001151 (Bifidobacterium breve CCFM1025, Bifidobacterium longum CCFM687, and Pediococcus acidilactici CCFM6432)
+
 Bifidobacterium breve CCFM1025 attenuates major depression disorder via regulating gut microbiome and tryptophan metabolism: A randomized clinical trial (Dec 2021, n=45) https://www.sciencedirect.com/science/article/abs/pii/S0889159121006267
 
 Effects of Lactobacillus plantarum PS128 on Children with Autism Spectrum Disorder in Taiwan: A Randomized, Double-Blind, Placebo-Controlled Trial (April 2019): https://www.mdpi.com/2072-6643/11/4/820 "ameliorated opposition/defiance behaviors, and that the total score of SNAP-IV for younger children (aged 712) improved significantly compared with the placebo group. Additionally, several elements were also notably improved"
