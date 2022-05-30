@@ -622,6 +622,8 @@ Heritable components of the human fecal microbiome are associated with visceral 
 
 Gut bacteria can help to predict how the body will respond to fatty foods. Chemical signatures from gut bacteria which show up in urine can be used to predict how the body will respond to a 'junk' diet. (July 2017) https://www.eurekalert.org/pub_releases/2017-07/icl-gbc070417.php
 
+Gut microbiota predicts body fat change following a low-energy diet: a PREVIEW intervention study (May 2022, 2224 adults) https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-022-01053-7
+
 Doctors call for fecal transplant regulation after seeing unexpected results (obesity transfer in people) (Feb 2015): http://www.webmd.com/digestive-disorders/news/20151209/diy-fecal-transplant#4 - http://ofid.oxfordjournals.org/content/2/1/ofv004.full
 
 Transfer of Obesity via the Gut Microbiome is Mediated Specifically through Suppression of Non-Aerobic Resting Metabolism (Apr 2015): https://www.fasebj.org/doi/abs/10.1096/fasebj.29.1_supplement.857.2 || Researchers find it's not just the bacteria that could produce this effect. Transferring just the bacteriophage was sufficient to reduce resting metabolic rate and cause weight gain in control mice (Nov 2015): https://www.sciencedaily.com/releases/2015/12/151214130811.htm
