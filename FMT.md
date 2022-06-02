@@ -792,7 +792,7 @@ List of doctors in the US who do FMT: https://mygijourney.org/c-diff-help/
 
 https://web.archive.org/web/20170515194927/http://thepowerofpoop.com/epatients/where-to-get-fecal-transplant - some entries are outdated/undependable/no longer offering assistance with FMT. 
 
-OpenBiome (stool bank - c.diff only. You can use their site to find doctors): http://slice.mit.edu/2015/10/29/podcast-gross-science/ – http://www.openbiome.org/ | Analysis of OpenBiome's safety and efficacy (2018): https://archive.vn/xkQGU
+OpenBiome (stool bank - c.diff only. You can use their site to find doctors): http://slice.mit.edu/2015/10/29/podcast-gross-science/ – http://www.openbiome.org/ | Analysis of OpenBiome's safety and efficacy (2018): https://maximiliankohler.blogspot.com/2022/04/analysis-of-openbiomes-safety-and.html
 
 ---
 
