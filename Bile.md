@@ -13,6 +13,8 @@ _Short link to this page: http://HumanMicrobiome.info/Bile_
 
 ## Reviews:
 
+Review, 2022: Bile acid coordinates microbiota homeostasis and systemic immunometabolism in cardiometabolic diseases https://www.sciencedirect.com/science/article/pii/S2211383521004834
+
 Review, 2019: Bile salt hydrolases: Gatekeepers of bile acid metabolism and host-microbiome crosstalk in the gastrointestinal tract https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1007581 
 
 Review, 2018: Microbial impact on cholesterol and bile acid metabolism: current status and future prospects http://www.jlr.org/content/early/2018/11/28/jlr.R088989.full.pdf+html
