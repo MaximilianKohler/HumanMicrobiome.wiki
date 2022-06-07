@@ -24,8 +24,6 @@ Review, 2017: The role of microbiota, and probiotics and prebiotics in skin heal
 
 Microbial guardians of skin health (2019): http://science.sciencemag.org/content/363/6424/227 "Here, we focus on Staphylococcus epidermidis as a “poster child” of the skin microbiota to illustrate the remarkable diversity of functions a microbe can exert on skin physiology and health"
 
-&#x200B;
-
 Minor taxa in human skin microbiome contribute to the personal identification (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199947 
 
 Ultraviolet radiation, both UVA and UVB, influences the composition of the skin microbiome (2018): https://doi.org/10.1111/exd.13854
