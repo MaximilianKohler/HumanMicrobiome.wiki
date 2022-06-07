@@ -28,13 +28,19 @@ Microbial guardians of skin health (2019): http://science.sciencemag.org/content
 
 Minor taxa in human skin microbiome contribute to the personal identification (2018): http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199947 
 
-MAVS deficiency induces gut dysbiotic microbiota conferring a proallergic phenotype (mice, 2018): https://doi.org/10.1073/pnas.1722372115 "Collectively, we unveiled an unexpected impact of RIG-I–like signaling on the gut microbiota with consequences on allergic skin disease outcome. Primarily, these data indicate that manipulating the gut microbiota may help in the development of therapeutic strategies for the treatment of human allergic skin pathologies"
-
 Ultraviolet radiation, both UVA and UVB, influences the composition of the skin microbiome (2018): https://doi.org/10.1111/exd.13854
 
 The human skin microbiota is a rich source of bacteriocin producing staphylococci which kill human pathogens. (2018): https://doi.org/10.1093/femsec/fiy241
 
 **Heterogeneity/variability across skin sites**: Microbial and transcriptional differences elucidate atopic dermatitis heterogeneity across skin sites (Oct 2020) https://onlinelibrary.wiley.com/doi/10.1111/all.14606
+
+### Impact of gut microbiome:
+
+MAVS deficiency induces gut dysbiotic microbiota conferring a proallergic phenotype (mice, 2018): https://doi.org/10.1073/pnas.1722372115 "Collectively, we unveiled an unexpected impact of RIG-I–like signaling on the gut microbiota with consequences on allergic skin disease outcome. Primarily, these data indicate that manipulating the gut microbiota may help in the development of therapeutic strategies for the treatment of human allergic skin pathologies"
+
+Intestinal inflammation alters the antigen-specific immune response to a skin commensal (May 2022, mice) https://www.cell.com/cell-reports/fulltext/S2211-1247(22)00666-0
+
+
 
 
 
