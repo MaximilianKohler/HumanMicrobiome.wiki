@@ -590,6 +590,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#impact-factors](http://H
 
 Donor species richness determines FMT success for IBD (2015): https://doi.org/10.1093/ecco-jcc/jjv203 | The taxonomic composition of the donor intestinal microbiota is a major factor influencing the efficacy of faecal microbiota transplantation in therapy refractory ulcerative colitis (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14387/abstract
 
+Systematic review of donor and recipient predictive biomarkers of response to faecal microbiota transplantation in patients with ulcerative colitis (May 2022) https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(22)00269-9/fulltext
+
 Irritable Bowel Syndrome-Like Symptoms Following Fecal Microbiota Transplantation: A Possible Donor-Dependent Complication (2017): https://sci-hub.se/10.1038/ajg.2016.472
 
 One UC/IBD study showed "Stool from one donor appeared to do much better than from the others" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
