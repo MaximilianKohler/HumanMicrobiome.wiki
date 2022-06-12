@@ -194,6 +194,18 @@ _Short link to this section_: [HumanMicrobiome.info#Diet](http://HumanMicrobiome
 
 ***"What we eat becomes who we are."***
 
+Review, 2022: Rethinking healthy eating in light of the gut microbiome https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(22)00222-0
+
+Review, 2020: Current explorations of nutrition and the gut microbiome: a comprehensive evaluation of the review literature https://doi.org/10.1093/nutrit/nuz106
+
+Review, 2017: Gut microbiota functions: metabolism of nutrients and other food components: https://link.springer.com/article/10.1007%2Fs00394-017-1445-8). 
+
+Review, 2018: Mechanisms by which gut microorganisms influence food sensitivities https://www.nature.com/articles/s41575-018-0064-z
+
+Gut immune cells respond directly to nutrients (Apr 2021) https://old.reddit.com/r/HumanMicrobiome/comments/mmojt4/mysterious_immune_cells_change_the_gut_lining_to/
+
+
+
 ## Impacts & limitations:
 
 _Short link to this section_: [HumanMicrobiome.info#impacts--limitations](http://HumanMicrobiome.info#impacts--limitations)
@@ -237,14 +249,6 @@ Diet can impact bacteria's phage production [[1](https://doi.org/10.1016/j.chom.
 Influence of short-term changes in dietary sulfur on the relative abundances of intestinal sulfate-reducing bacteria (Feb 2019): https://doi.org/10.1080/19490976.2018.1559682 "we could not detect a change with dietary treatments. These observations are consistent with re-analysis of two previously published dietary intervention studies"
 
 ---
-
-Review, 2020: Current explorations of nutrition and the gut microbiome: a comprehensive evaluation of the review literature https://doi.org/10.1093/nutrit/nuz106
-
-Review, 2017: Gut microbiota functions: metabolism of nutrients and other food components: https://link.springer.com/article/10.1007%2Fs00394-017-1445-8). 
-
-Review, 2018: Mechanisms by which gut microorganisms influence food sensitivities https://www.nature.com/articles/s41575-018-0064-z
-
-Gut immune cells respond directly to nutrients (Apr 2021) https://old.reddit.com/r/HumanMicrobiome/comments/mmojt4/mysterious_immune_cells_change_the_gut_lining_to/
 
 Western diet regulates immune status and the response to LPS-driven sepsis independent of diet-associated microbiome (2019): https://www.pnas.org/content/116/9/3688 "suggesting that diet may be directly regulating innate immunity"
 
