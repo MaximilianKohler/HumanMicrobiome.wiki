@@ -545,6 +545,8 @@ Role of gut microbiome in posttraumatic stress disorder. The bacteria in your gu
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Schizophrenia-and-bipolar-disorder](http://HumanMicrobiome.info/Intro#Schizophrenia-and-bipolar-disorder)
 
+Review, 2020: The Gut Microbiome and Schizophrenia: The Current State of the Field and Clinical Applications https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00156/full
+
 Review, 2019: The gut microbiota promotes the pathogenesis of schizophrenia via multiple pathways https://www.sciencedirect.com/science/article/pii/S0006291X19303675
 
 Review, 2018: Overview and systematic review of studies of microbiome in schizophrenia and bipolar disorder: http://www.journalofpsychiatricresearch.com/article/S0022-3956(17)31016-6/abstract
