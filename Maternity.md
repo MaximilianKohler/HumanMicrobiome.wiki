@@ -137,6 +137,10 @@ Neonatal antibiotic exposure impairs child growth during the first six years of 
 
 Early life exposure to antibiotics **in utero and through mother’s milk** disrupts beneficial gut bacteria, compromising T-cell development (Feb 2021, mice) https://www.rutgers.edu/news/infant-antibiotic-exposure-can-affect-future-immune-responses-toward-allergies "early-life acquisition of a dysbiotic microbiota has detrimental effects [..] that persist into adulthood" An Antibiotic-Impacted Microbiota Compromises the Development of Colonic Regulatory T Cells and Predisposes to Dysregulated Immune Responses. 
 
+"short-term disruption of gut bacteria makes infant mice more likely to develop pneumonia. It also makes them more likely to die from it. Longer term, continued disruptions to gut bacteria appears to cause permanent immune system damage" https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/ Intestinal commensal bacteria mediate lung mucosal immunity and promote resistance of newborn mice to infection (2017).
+
+Duplicated in newborn rhesus macaques (2022) https://www.science.org/doi/10.1126/scitranslmed.abl3981 The balance between protective and pathogenic immune responses to pneumonia in the neonatal lung is enforced by gut microbiota. "Fecal microbiota transfer was associated with partial correction of the broad immune maladaptations and protection against severe pneumonia"
+
 Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
 
 Implications of intrapartum azithromycin on neonatal microbiota. (2017): https://archive.is/4L6Tj "Infant gut microbiota differed significantly with intrapartum antibiotic prophylaxis exposure", "antibiotic-induced alteration of physiological gut microflora has been shown to last into adulthood".
