@@ -1222,7 +1222,7 @@ Effect of fecal microbiota transplantation in patients with slow transit constip
 
 The multiple effects of fecal microbiota transplantation on diarrhea-predominant irritable bowel syndrome (IBS-D) patients with anxiety and depression behaviors (Dec 2021, n=18) https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01720-1 "FMT can effectively alleviate the anxiety and depression behaviors of IBS-D patients and reduce the IBS-SSS score"
 
-Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/69/5/859 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" - [1 year follow up](https://onlinelibrary.wiley.com/doi/10.1111/nmo.14200).
+Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/69/5/859 "89% response rate in patients who received 60g FMT. The use of a superdonor is necessary for successful FMT" - [1 year follow up](https://onlinelibrary.wiley.com/doi/10.1111/nmo.14200), [3 year follow up](https://www.sciencedirect.com/science/article/pii/S0016508522006254).
 
 Faecal microbiota transplantation versus placebo for moderate-to-severe irritable bowel syndrome: a double-blind, randomised, placebo-controlled, parallel-group, single-centre trial (2018): https://archive.fo/YDfsm
 
