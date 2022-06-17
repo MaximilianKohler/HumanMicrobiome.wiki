@@ -667,6 +667,10 @@ Guts of Fecal Transplant Patients Resemble their Donors' (2016) http://www.hcpli
 
 For IBD: "We now have 4-year data. All 9 patients who went into remission have now relapsed. All but 1 patient chose to undergo FMT again and remission was induced in all but 1 of these patients. Most patients have elected to continue undergoing FMT anywhere between once every 2 weeks to once a month, and most are still in remission with this approach." http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
+ASU autism study 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
+
+Magdy El-Salhy's IBS study: "Most of the IBS patients maintained a response at 1 year after FMT. Moreover, the improvements in symptoms and quality of life increased over time" https://onlinelibrary.wiley.com/doi/10.1111/nmo.14200 | [3 year follow up](https://www.sciencedirect.com/science/article/pii/S0016508522006254).
+
 Intestinal microbiota could transfer host Gut characteristics from pigs to mice [[1](https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-016-0851-z)], but not between mice & zebrafish [[2](http://journal.frontiersin.org/article/10.3389/fmicb.2016.02107/full)]. "Failure of human-to-mouse FMT to recapitulate the precise microbial contents of the human donors" https://sci-hub.se/https://www.nature.com/articles/s41435-018-0024-1 
 
 FMT can transfer not only microbiota but also the donors’ intestinal innate immune status and improved intestinal integrity: http://www.nature.com/articles/srep38599 | But may not completely restore immune function damaged by antibiotics (2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5395657/
