@@ -141,7 +141,7 @@ Early life exposure to antibiotics **in utero and through mother’s milk** disr
 
 "short-term disruption of gut bacteria makes infant mice more likely to develop **pneumonia**. It also makes them more likely to die from it. Longer term, continued disruptions to gut bacteria appears to cause **permanent immune system damage**" https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/ Intestinal commensal bacteria mediate lung mucosal immunity and promote resistance of newborn mice to infection (2017).
 
-The author also comments on the **antibiotics for GBS** issue: *"To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics. A more balanced, more nuanced approach is possible."* —Hitesh Deshmukh, MD, PhD
+The author also criticizes the current **[antibiotics for GBS practices](https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep)**.
 
 Duplicated in newborn rhesus macaques, and suggests **FMT** can be a useful intervention (2022) https://www.science.org/doi/10.1126/scitranslmed.abl3981 The balance between protective and pathogenic immune responses to pneumonia in the neonatal lung is enforced by gut microbiota. "Fecal microbiota transfer was associated with partial correction of the broad immune maladaptations and protection against severe pneumonia"
 
