@@ -1016,7 +1016,7 @@ He then tried to scrub the internet of all evidence exposing him. He got the red
 
 A number of questionable accounts had previously submitted a handful of positive experience reports to /r/FMTClinics, which various users questioned the veracity of. I left them all up *(they're still up, and I've never removed a review from that sub yet)* for people to decide and discuss for themselves. But after some of the users joined in the dishonest & malicious pro-Microbioma behavior, they were banned from the sub. 
 
-The people behind this have now proven themselves to be straight up scammers, going to incredibly unethical lengths to sell their product to ignorant people. By far, they have the most reports of people getting worse. They seem to have overtaken the previous #1 in regards to astroturfing, making & using fake accounts, hiring people to do so, etc.. Yet everything they're doing seems to be entirely effective. So much so that they've been able to further increase their prices due to high demand. 
+The people behind this have now proven themselves to be straight up scammers, going to incredibly unethical lengths to sell their product to ignorant people. By far, they have the most reports of people getting worse. They seem to have overtaken the previous #1 in regards to astroturfing, making & using fake accounts, hiring people to do so, etc.. Yet everything they're doing seems to be entirely effective. So much so that they've been able to further increase their prices due to high demand. People still associating themselves with this outfit have lost all trustworthiness. 
 
 &#x200B;
 
