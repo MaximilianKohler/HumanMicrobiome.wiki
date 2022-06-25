@@ -1316,6 +1316,8 @@ Intestinal Microbiota Distinguish Gout Patients from Healthy Humans: http://www.
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Kidney](http://HumanMicrobiome.info/Intro#Kidney)
 
+Review, Jun 2022: Faecal Microbiota Transplantation and Chronic Kidney Disease https://www.mdpi.com/2072-6643/14/12/2528/htm
+
 Review, 2019: Immunity, microbiota and kidney disease https://www.nature.com/articles/s41581-019-0118-7
 
 Review, 2019: Modulation of the Gut Microbiota by Resistant Starch as a Treatment of Chronic Kidney Diseases: Evidence of Efficacy and Mechanistic Insights: https://doi.org/10.1093/advances/nmy068
