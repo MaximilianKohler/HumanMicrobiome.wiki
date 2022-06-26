@@ -87,6 +87,8 @@ Gut microbiota dysbiosis promotes age-related atrial fibrillation by lipopolysac
 
 Fecal microbiota transplant from aged donor mice affects spatial learning and memory via modulating hippocampal synaptic plasticity- and neurotransmission-related proteins in young recipients (Oct 2020) "In short, the young mice began to behave like older mice, in terms of their cognitive function" https://medicalxpress.com/news/2020-10-poo-transplant-day-secret-eternal.html
 
+Age-associated gut microbiota impairs hippocampus-dependent memory in a vagus-dependent manner (Jun 2022, mice, and human-to-mouse FMT) https://insight.jci.org/articles/view/147700
+
 Young versus aged microbiota transplants to germ-free mice: increased short-chain fatty acids and improved cognitive performance (Sep 2020) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1814107 "We conclude that an aged microbiome alone is sufficient to decrease SCFAs in the host and to produce cognitive decline"
 
 FMT **from elderly people and aged mice** caused significantly more severe cognitive impairment in transplanted young mice than those from young adults and mice. Severing the vagus nerve significantly inhibited the occurrence of cognitive impairment. Two bacteria species also singled out (Jul 2020) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-020-00881-2 The extracellular vesicle of gut microbial Paenalcaligenes hominis is a risk factor for vagus nerve-mediated cognitive impairment.
