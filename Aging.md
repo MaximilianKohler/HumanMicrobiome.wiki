@@ -77,6 +77,8 @@ Researchers studying the gut bacteria of thousands of people around the globe ha
 
 ## FMT:
 
+_Short link to this section_: http://HumanMicrobiome.info/Aging#FMT
+
 Fecal microbiota transfer between young and aged mice reverses hallmarks of the aging gut, eye, and brain (Apr 2022) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01243-w
 
 Fecal microbiota transplantation from young donor mice improves ovarian function in aged mice (May 2022) https://www.sciencedirect.com/science/article/pii/S1673852722001576 "These results suggest that FMT from young donors could be a good choice for delaying ovarian aging"
