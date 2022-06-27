@@ -1,4 +1,3 @@
-# Sleep
 
 _Short link to this page_: http://HumanMicrobiome.info/Sleep
 
