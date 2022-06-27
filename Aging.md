@@ -1,6 +1,6 @@
 # Aging/longevity
 
-_Short link to this page_: [HumanMicrobiome.info/Aging](http://HumanMicrobiome.info/Aging)
+_Short link to this page_: http://HumanMicrobiome.info/Aging
 
 **Summary**: Dysbiosis increases with age, is associated with all the diseases of old age, and seems to play a crucial role in aging itself. FMT from young donors is likely to have anti-aging effects by restoring eubiosis and reducing inflammation. 
 
