@@ -72,6 +72,7 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
   * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
   * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
   * [[Origins|http://HumanMicrobiome.info/Origins]]
+  * [[Sleep|http://HumanMicrobiome.info/Sleep]]
   * [[Systemic (more systemic impacts of the gut microbiome)|http://HumanMicrobiome.info/Systemic]]
 
 
@@ -1919,6 +1920,14 @@ More studies showing long-term negative affects here: http://HumanMicrobiome.inf
 ## Origins:
 
 http://HumanMicrobiome.info/Origins
+
+
+---
+
+## Sleep:
+
+http://HumanMicrobiome.info/Sleep
+
 
 
 ---
