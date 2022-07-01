@@ -40,6 +40,8 @@ Review, 2016: Gut Bifidobacteria Populations in Human Health and Aging: http://j
 
 ## General:
 
+Gut bacterial metabolite promotes neural cell death leading to cognitive decline (Jun 2022, mice and elderly people) https://medicalxpress.com/news/2022-06-gut-bacterial-metabolite-neural-cell.html Gut bacterial isoamylamine promotes age-related cognitive dysfunction by promoting microglial cell death. 
+
 Functional microbiome deficits associated with ageing: Chronological age threshold (Nov 2019, n=83) https://onlinelibrary.wiley.com/doi/10.1111/acel.13063 "synthesis of proteins involved in tryptophan and indole production and the faecal concentrations of these metabolites are directly correlated and progressively decrease with age. An age threshold for a 50% decrease is observed ca. 11–31 years old, and a greater than 90% reduction is observed from the ages of 34–54 years"
 
 Suppression of the gut microbiome ameliorates age-related arterial dysfunction and oxidative stress in mice (Feb 2019): https://doi.org/10.1113/JP277336
