@@ -160,7 +160,12 @@ The intestinal microbiota affect central levels of brain-derived neurotropic fac
 
 The adoptive transfer of behavioral phenotype via the intestinal microbiota: experimental evidence and clinical implications (2013): https://doi.org/10.1016/j.mib.2013.06.004 "raising the possibility of using FMT for disorders of the central nervous system, and prompting caution in the selection of FMT donors"
 
-Fecal Microbiota Transplantation Is a Promising Method to Restore Gut Microbiota Dysbiosis and Relieve Neurological Deficits after Traumatic Brain Injury (Feb 2021, rats) https://www.hindawi.com/journals/omcl/2021/5816837/ "FMT can [..] relieve neurological deficits possibly through the TMA-TMAO-MsrA signaling pathway after TBI"
+**Fecal Microbiota Transplantation** Is a Promising Method to Restore Gut Microbiota Dysbiosis and Relieve Neurological Deficits after Traumatic Brain Injury (Feb 2021, rats) https://www.hindawi.com/journals/omcl/2021/5816837/ "FMT can [..] relieve neurological deficits possibly through the TMA-TMAO-MsrA signaling pathway after TBI"
+
+**Fecal Microbiota Transfer** Attenuates Gut Dysbiosis and Functional Deficits After Traumatic Brain Injury (Jun 2022, mice) https://journals.lww.com/shockjournal/Abstract/2022/06000/Fecal_Microbiota_Transfer_Attenuates_Gut_Dysbiosis.10.aspx
+
+
+---
 
 Correlation between gut microbiota and personality in adults: A cross-sectional study (2017): https://www.sciencedirect.com/science/article/pii/S0889159117305536
 
@@ -176,11 +181,11 @@ Gut microbiome regulates brain development: http://humanmicrobiome.info/Maternit
 
 &#x200B;
 
-Review, Jan 2021: Gut microbiota alteration and modulation in psychiatric disorders: Current evidence on fecal microbiota transplantation https://www.sciencedirect.com/science/article/abs/pii/S0278584621000178 
+Review, Jan 2021: Gut microbiota alteration and modulation in psychiatric disorders: Current evidence on **fecal microbiota transplantation** https://www.sciencedirect.com/science/article/abs/pii/S0278584621000178 
 
-Review, Jan 2021: Fecal Microbiota Transplantation: A New Therapeutic Attempt from the Gut to the Brain https://www.hindawi.com/journals/grp/2021/6699268/
+Review, Jan 2021: **Fecal Microbiota Transplantation**: A New Therapeutic Attempt from the Gut to the Brain https://www.hindawi.com/journals/grp/2021/6699268/
 
-Systematic Review, Jun 2020: Effect of fecal microbiota transplant on symptoms of psychiatric disorders: a systematic review https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-020-02654-5 "There appears to be strong evidence for the treatment and transmission of psychiatric illnesses through FMT"
+Systematic Review, Jun 2020: Effect of **fecal microbiota transplant** on symptoms of psychiatric disorders: a systematic review https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-020-02654-5 "There appears to be strong evidence for the treatment and transmission of psychiatric illnesses through FMT"
 
 Review, 2018: Microbiome—The Missing Link in the Gut-Brain Axis: Focus on Its Role in Gastrointestinal and Mental Health https://www.mdpi.com/2077-0383/7/12/521/htm "mounting data that gut microbiota is the source of a number of neuroactive and immunocompetent substances, which shape the structure and function of brain regions involved in the control of emotions, cognition, and physical activity"
 
