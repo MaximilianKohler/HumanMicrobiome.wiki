@@ -1178,6 +1178,8 @@ A role for bacterial urease in gut dysbiosis and Crohn’s disease. Bacterial (E
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#ulcerative-colitis](http://HumanMicrobiome.info/Intro#ulcerative-colitis)
 
+Review, Jun 2022: Efficacy of Fecal Microbiota Transplantation in the Treatment of Active Ulcerative Colitis: A Systematic Review and Meta-Analysis of Double-Blind Randomized Controlled Trials https://academic.oup.com/ibdjournal/advance-article-abstract/doi/10.1093/ibd/izac135/6619552 "Clinical remission or response and endoscopic remission or response were significantly higher in patients who received FMT compared with placebo without any differences in serious or specific adverse events."
+
 Review, Jun 2016: Fecal Microbiota Transplantation for Ulcerative Colitis: A Systematic Review and Meta-Analysis: http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0157259
 
 Review, Sep 2017: Systematic Review and Meta-analysis: Fecal Microbiota Transplantation for Treatment of Active Ulcerative Colitis: https://academic.oup.com/ibdjournal/article/23/10/1702/4791645 Pooled rate of clinical remission in all 4 trials was 42.1% in the group receiving donor FMT and 22.6% in those receiving control. | Discussion with one of the authors in 2018: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
