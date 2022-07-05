@@ -32,7 +32,11 @@ The human skin microbiota is a rich source of bacteriocin producing staphylococc
 
 **Heterogeneity/variability across skin sites**: Microbial and transcriptional differences elucidate atopic dermatitis heterogeneity across skin sites (Oct 2020) https://onlinelibrary.wiley.com/doi/10.1111/all.14606
 
+&#x200B;
+
 ### Impact of gut microbiome:
+
+Probiotic Bacteria Induce a ‘Glow of Health’ (mice) ([2013](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053867)), ([2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4354898/)). 
 
 MAVS deficiency induces gut dysbiotic microbiota conferring a proallergic phenotype (mice, 2018): https://doi.org/10.1073/pnas.1722372115 "Collectively, we unveiled an unexpected impact of RIG-I–like signaling on the gut microbiota with consequences on allergic skin disease outcome. Primarily, these data indicate that manipulating the gut microbiota may help in the development of therapeutic strategies for the treatment of human allergic skin pathologies"
 
@@ -41,7 +45,7 @@ Intestinal inflammation alters the antigen-specific immune response to a skin co
 
 
 
-
+&#x200B;
 
 # Acne:
 
