@@ -548,6 +548,8 @@ For IBD: "my colleagues and I used both fresh and frozen stool in our study, and
 
 Effects of Different Treatment of Fecal Microbiota Transplantation Techniques on Treatment of Ulcerative Colitis in Rats (Jul 2021, 10% glycerol) https://www.frontiersin.org/articles/10.3389/fmicb.2021.683234/full "FMT is a feasible method for treating UC, with frozen FMT having a superior therapeutic effect than that of fresh FMT" 
 
+A Systematic Review and Meta-Analysis of Randomized Controlled Trials of Fecal Microbiota Transplantation for the Treatment of Inflammatory Bowel Disease (Jun 2022) https://www.hindawi.com/journals/ecam/2022/8266793/ "higher clinical remission for fresh fecal FMT (40.9%) than that for frozen fecal FMT (32.2%)"
+
 
 
 ### Dose:
