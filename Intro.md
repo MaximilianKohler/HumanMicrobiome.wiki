@@ -1110,6 +1110,8 @@ Extracellular vesicles from symbiotic vaginal lactobacilli inhibit HIV-1 infecti
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#IBD](http://HumanMicrobiome.info/Intro#IBD)
 
+Review, 2022: A Systematic Review and Meta-Analysis of Randomized Controlled Trials of Fecal Microbiota Transplantation for the Treatment of Inflammatory Bowel Disease https://www.hindawi.com/journals/ecam/2022/8266793/ "Conclusion. FMT is a safe, effective, and well-tolerated therapy. Studies have found that fresh fecal microbiota transplant can increase clinical remission rates"
+
 Gaps in knowledge and future directions for the use of faecal microbiota transplant in the treatment of inflammatory bowel disease (Nov 2019) https://journals.sagepub.com/doi/10.1177/1756284819891038
 
 Recent Research on Fecal Microbiota Transplantation in Inflammatory Bowel Disease Patients (Q&A with Monika Fischer, MD. Gastroenterol Hepatol, Jan 2019) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6423689/ | Similar one from 2018 with one of the authors: http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
@@ -1122,9 +1124,9 @@ Review, 2017: Gut microbiota in the pathogenesis of inflammatory bowel disease: 
 
 Review, 2016: The association between the gut microbiota and the inflammatory bowel disease activity: a systematic review and meta-analysis: http://www.tandfonline.com/doi/full/10.1080/00365521.2016.1216587
 
-Inflammatory Bowel Disease Outcomes Following Fecal Microbiota Transplantation for Recurrent C. difficile Infection (Nov 2020, n=50, Crohn’s and UC) https://academic.oup.com/ibdjournal/advance-article-abstract/doi/10.1093/ibd/izaa283/5957723 "This prospective trial assessing FMT in IBD-CDI patients suggests IBD outcomes are better than reported in retrospective studies. Among the Crohn’s disease cohort, 73.3% (11 of 15) had IBD improvement. Among the ulcerative colitis cohort, 62% (22 of 34) had IBD improvement."
+Inflammatory Bowel Disease Outcomes Following **Fecal Microbiota Transplantation** for Recurrent C. difficile Infection (Nov 2020, n=50, Crohn’s and UC) https://academic.oup.com/ibdjournal/advance-article-abstract/doi/10.1093/ibd/izaa283/5957723 "This prospective trial assessing FMT in IBD-CDI patients suggests IBD outcomes are better than reported in retrospective studies. Among the Crohn’s disease cohort, 73.3% (11 of 15) had IBD improvement. Among the ulcerative colitis cohort, 62% (22 of 34) had IBD improvement."
 
-Fecal microbiota transplantation results in bacterial strain displacement in patients with inflammatory bowel diseases (Oct 2019) https://febs.onlinelibrary.wiley.com/doi/abs/10.1002/2211-5463.12744 "3 days after FMT, 11 out of 15 recipients were in remission"
+**Fecal microbiota transplantation** results in bacterial strain displacement in patients with inflammatory bowel diseases (Oct 2019) https://febs.onlinelibrary.wiley.com/doi/abs/10.1002/2211-5463.12744 "3 days after FMT, 11 out of 15 recipients were in remission"
 
 "In a population-based study, we found infection within the first year of life to be associated with a diagnosis of IBD. This might be due to use of antibiotics or a physiologic defect at a critical age for gut microbiome development." (Feb 2019) https://www.gastrojournal.org/article/S0016-5085(19)30374-9/fulltext
 
