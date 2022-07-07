@@ -790,6 +790,20 @@ Scalp bacterial shift in Alopecia areata (April 2019): https://journals.plos.org
 
 Upcoming FMT clinical trial for hair loss (Aug 2019, Hong Kong): https://www.belgraviacentre.com/blog/would-you-have-a-poo-transplant-to-regrow-hair-loss
 
+**Probiotics:**
+
+Do Kimchi and Cheonggukjang Probiotics as a Functional Food Improve Androgenetic Alopecia? A Clinical Pilot Study (Aug 2019) https://wjmh.org/DOIx.php?id=10.5534/wjmh.180119 "a kimchi and cheonggukjang probiotic product could promote hair growth and reverse hair loss without associated adverse effects such as diarrhea"
+
+The effect of Lactobacillus plantarum hydrolysates promoting VEGF production on vascular growth and hair growth of C57BL/6 mice (Apr 2019) https://link.springer.com/article/10.1186/s40543-019-0178-0
+
+Therapeutic, Prophylactic, and Functional Use of Probiotics: A Current Perspective (Sep 2020) https://www.frontiersin.org/articles/10.3389/fmicb.2020.562048/full - see Androgenetic Alopecia section. "various preclinical and clinical interventions model studies pointed out a potential therapeutic role of probiotic supplementations against androgenetic alopecia"
+
+Probiotic Bacteria Induce a ‘Glow of Health’ (2013) https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0053867 "Eating probiotic yogurt triggered epithelial follicular anagen-phase shift with sebocytogenesis resulting in thick lustrous fur due to a bacteria-triggered interleukin-10-dependent mechanism" | Probiotic ‘glow of health’: it’s more than skin deep (2014) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4354898/ 
+
+
+
+
+
 
 
 ### Lupus:
