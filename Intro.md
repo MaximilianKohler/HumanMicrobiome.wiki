@@ -337,7 +337,9 @@ Review, 2018: Early Disruption of the Microbiome Leading to Decreased Antioxidan
 
 Review, 2016: Gut Microbiota and Autism: Key Concepts and Findings: http://link.springer.com/article/10.1007%2Fs10803-016-2960-9
 
-Fecal Microbiota Transplantation Relieves Gastrointestinal and Autism Symptoms by Improving the Gut Microbiota in an Open-Label Study (Oct 2021, n=40) https://old.reddit.com/r/HumanMicrobiome/comments/qo26v6/fecal_microbiota_transplantation_relieves/hjk3wjb/ One Donor. Two routes of administration. 1x/week, 4 weeks. Neither vancomycin nor proton pump inhibitors (PPIs) was given before FMT.
+Beneficial Effects of Repeated Washed Microbiota Transplantation in Children With Autism (Jun 2022) https://www.frontiersin.org/articles/10.3389/fped.2022.928785/full "significantly improved ASD and GI symptoms and sleep disorders in children with ASD, and reduced systemic inflammation"
+
+Fecal Microbiota Transplantation Relieves Gastrointestinal and Autism Symptoms by Improving the Gut Microbiota in an Open-Label Study (Oct 2021, n=40) https://web.archive.org/web/20220709204449/https://old.reddit.com/r/HumanMicrobiome/comments/qo26v6/fecal_microbiota_transplantation_relieves/ One Donor. Two routes of administration. 1x/week, 4 weeks. Neither vancomycin nor proton pump inhibitors (PPIs) was given before FMT.
 
 ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0225-7 | 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
 
