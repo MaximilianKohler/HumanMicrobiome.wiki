@@ -125,6 +125,8 @@ Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://
 
 "A majority of preterm neonates receive antibiotics after birth without clear evidence to guide this practice" (Jan 2021, n=98) https://www.nature.com/articles/s41598-021-80982-6 - The REASON study is the first trial to randomize symptomatic preterm neonates to receive or not receive antibiotics in the first 48 hours after birth. These results suggest early antibiotic use may impact the gut-brain axis with the potential for consequences in early life development. Antibiotics and the developing intestinal microbiome, metabolome and inflammatory environment in a randomized trial of preterm infants. 
 
+Antibiotic exposure prevents acquisition of beneficial metabolic functions in the preterm infant gut microbiome (Jul 2022, n=68) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01300-4 "Our findings may provide a mechanistic explanation for the known associations between antibiotic use and adverse outcomes in preterm infants"
+
 Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
 
 Maternal antimicrobial use at delivery has a stronger impact than mode of delivery on bifidobacterial colonization in infants: a pilot study (2018): https://www.nature.com/articles/s41372-018-0172-1
