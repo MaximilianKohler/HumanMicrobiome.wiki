@@ -261,6 +261,8 @@ Gut microbiota from persons with attention-deficit/hyperactivity disorder affect
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#ALS](http://HumanMicrobiome.info/Intro#ALS)
 
+Washed microbiota transplantation stopped the deterioration of amyotrophic lateral sclerosis: the first case report and narrative review (Jun 2022) http://www.jbr-pub.org.cn/article/doi/10.7555/JBR.36.20220088 
+
 Potential roles of gut microbiome and metabolites in modulating ALS in mice (July 2019) https://www.nature.com/articles/s41586-019-1443-5 "In humans, we identify distinct microbiome and metabolite configurations"
 
 Rebalancing gut microbiome lengthens survival in mouse model of ALS. Target Intestinal Microbiota to Alleviate Disease Progression in Amyotrophic Lateral Sclerosis (2017) https://www.sciencedaily.com/releases/2017/01/170129084234.htm
