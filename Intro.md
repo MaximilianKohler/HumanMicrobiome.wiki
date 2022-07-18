@@ -1246,6 +1246,8 @@ https://archive.fo/eMV7m
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#FMT-for-IBS](http://HumanMicrobiome.info/Intro#FMT-for-IBS)
 
+Fecal microbiota transplantation in the treatment of irritable bowel syndrome: a single-center prospective study in Japan (Jul 2022, n=17) https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-022-02408-5 "about 60% of Japanese patients with IBS showed improvement in both the IBS-SI and BSFS, without severe side effects"
+
 Effect of fecal microbiota transplantation in patients with slow transit constipation and the relative mechanisms based on the protein digestion and absorption pathway (Dec 2021, n=8) https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-021-03152-2 "clinical improvement reached 62.5% and rates of patients’ clinical remission achieved 75% after the 3rd treatment"
 
 The multiple effects of fecal microbiota transplantation on diarrhea-predominant irritable bowel syndrome (IBS-D) patients with anxiety and depression behaviors (Dec 2021, n=18) https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01720-1 "FMT can effectively alleviate the anxiety and depression behaviors of IBS-D patients and reduce the IBS-SSS score"
