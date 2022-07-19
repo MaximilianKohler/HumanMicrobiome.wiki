@@ -70,6 +70,8 @@ Altered bile acid profile associates with cognitive impairment in **Alzheimer's*
 
 Gut Microbiota Dysbiosis Is Associated with Elevated Bile Acids in **Parkinson’s** Disease (Jan 2021, n=28) https://www.mdpi.com/2218-1989/11/1/29/htm
 
+First evidence that patients with fibromyalgia show different amounts and species of bile-metabolizing gut bacteria, as well as different concentrations of bile acids in the blood (May 2022) https://medicalxpress.com/news/2022-07-secret-fibromyalgia-microbiome.html "Our findings show a strong relationship between patient microbiome composition, bile acids and the severity of **fibromyalgia** symptoms"
+
 
 
 Interpersonal Gut Microbiome Variation Drives Susceptibility and Resistance to **Cholera** Infection. Colonization resistance is mediated through the **bile salt hydrolase** enzyme activity. Microbiome-dependent infection resistance can be restored through co-transplantation (Jun 2020) https://news.ucr.edu/articles/2020/06/29/microbiome-confers-resistance-cholera
