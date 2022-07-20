@@ -103,6 +103,8 @@ Eczema-associated bacteria may be kept in check by a different microbe https://w
 
 # Psoriasis: 
 
+Review, Jul 2022: Gut Microbiota in Psoriasis https://www.mdpi.com/2072-6643/14/14/2970/htm
+
 Review, Nov 2020: Gut–Brain–Skin Axis in Psoriasis: A Review https://link.springer.com/article/10.1007/s13555-020-00466-9
 
 Review, Jul 2020: The cutaneous and intestinal microbiome in psoriatic disease https://www.sciencedirect.com/science/article/abs/pii/S1521661620304332
