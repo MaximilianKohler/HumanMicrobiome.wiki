@@ -18,7 +18,6 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 * [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
   * [[Treatment length|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Treatment-length]]
   * [[Upper vs lower routes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-vs-lower-routes]]
-    * [[Regarding safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Regarding-safety]]
   * [[Before the procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#before-the-procedure]]
   * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
   * [[Upper route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-route]]
@@ -30,6 +29,7 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
     * [[Frequency|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Frequency]]
   * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
   * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
+  * [[Safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Safety]]
   * [[Autologous|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Autologous]]
 * [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
 * [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#SIBO]]
@@ -215,42 +215,13 @@ Lower endoscopic delivery of freeze-dried intestinal microbiota results in more 
 
 March 2021 study showed that both routes together was more effective than either-or: https://www.dldjournalonline.com/article/S1590-8658(21)00090-6/fulltext
 
-For worries about SIBO see the SIBO section below. 
-
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
-### Regarding safety: 
+For worries about SIBO see the SIBO section below. 
 
-_Short link to this section_: [HumanMicrobiome.info/FMT#regarding-safety](http://HumanMicrobiome.info/FMT#regarding-safety)
+Some links and discussion regarding route and method safety: https://archive.is/JRWmc - https://archive.is/0fNsW
 
-Some links and discussion: https://archive.is/JRWmc - https://archive.is/0fNsW
-
-Feb 2022: Adverse events in fecal microbiota transplantation: a systematic review and meta-analysis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922263/
-
-Jan 2022: Fecal Microbiota Transplant for Clostridioides Difficile Infection Is Safe and Efficacious in an Immunocompromised Cohort https://link.springer.com/article/10.1007%2Fs10620-021-07347-x
-
-Aug 2021: Systematic review with meta-analysis: encapsulated faecal microbiota transplantation – evidence for clinical efficacy https://journals.sagepub.com/doi/10.1177/17562848211041004 "Encapsulated FMT is an effective and safe treatment of rCDI, with cure rates comparable to FMT delivered through other routes"
-
-Jul 2021: Adverse events of fecal microbiota transplantation: a meta-analysis of high-quality studies https://pubmed.ncbi.nlm.nih.gov/34815646/
-
-Jan 2021: Oral Fecal Microbiota Transplant Capsules Are Safe and Effective for Recurrent Clostridioides difficile Infection
-A Systematic Review and Meta-Analysis https://journals.lww.com/jcge/Abstract/9000/Oral_Fecal_Microbiota_Transplant_Capsules_Are_Safe.97483.aspx "We found an overall efficacy of 82.1% with a low rate of serious adverse events"
-
-Nov 2020: Systematic review: the global incidence of faecal microbiota transplantation‐related adverse events from 2000 to 2020 https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.16148
-
-Oct 2020: AGA releases largest real-world report on safety and effectiveness of fecal microbiota transplantation (FMT). Ninety percent of patients tracked in the AGA FMT National Registry were cured of C. difficile infection with few serious side effects. https://gastro.org/press-releases/aga-releases-largest-real-world-report-on-safety-and-effectiveness-of-fecal-microbiota-transplantation-fmt-2/
-
-Jan 2019: Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation. https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
-
-Adverse events in faecal microbiota transplant: a review of the literature (2015): https://doi.org/10.1016/j.jhin.2015.10.024
-
-The long-term effects of faecal microbiota transplantation for gastrointestinal symptoms and general health in patients with recurrent Clostridium difficile infection (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14443/abstract
-
-Two documented cases of aspiration pneumonia occurred during upper gastrointestinal tract endoscopy. Similar cases have been identified by other authors (Mar 2019): https://journals.sagepub.com/doi/10.1177/2050640619839918
-
-For IBD: "My colleagues and I have now followed a small number of IBD patients undergoing FMT over 4 years, and no safety concerns have been found" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
-
-Long-term impact of fecal transplantation in healthy volunteers (Dec 2019, n=3, 15 capsules 2 days in a row, 22g total) "one volunteer developed a fever (102F), with shivers and tachycardia of 102 per minute on the day after administration" https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-019-1689-y - Comment/opinion: these are very common symptoms after FMT, and not a major concern. 
+For more, see "Safety" section below.
 
 
 &#x200B;
@@ -686,6 +657,48 @@ Fecal Calprotectin and Fecal Indole Predicts Outcome of Fecal Microbiota Transpl
 Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
 
 The fecal microbiota transplantation response differs between patients with severe and moderate irritable bowel symptoms (Apr 2022, n=164) https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2064725 "response rates were higher in Severe-IBS patients than in Moderate-IBS patients"
+
+
+---
+
+
+
+## Safety:
+
+_Short link to this section_: [HumanMicrobiome.info/FMT#Safety](http://HumanMicrobiome.info/FMT#Safety)
+
+
+
+Feb 2022: Adverse events in fecal microbiota transplantation: a systematic review and meta-analysis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922263/
+
+Jan 2022: Fecal Microbiota Transplant for Clostridioides Difficile Infection Is Safe and Efficacious in an Immunocompromised Cohort https://link.springer.com/article/10.1007%2Fs10620-021-07347-x
+
+Aug 2021: Systematic review with meta-analysis: encapsulated faecal microbiota transplantation – evidence for clinical efficacy https://journals.sagepub.com/doi/10.1177/17562848211041004 "Encapsulated FMT is an effective and safe treatment of rCDI, with cure rates comparable to FMT delivered through other routes"
+
+Jul 2021: Adverse events of fecal microbiota transplantation: a meta-analysis of high-quality studies https://pubmed.ncbi.nlm.nih.gov/34815646/
+
+Jan 2021: Oral Fecal Microbiota Transplant Capsules Are Safe and Effective for Recurrent Clostridioides difficile Infection
+A Systematic Review and Meta-Analysis https://journals.lww.com/jcge/Abstract/9000/Oral_Fecal_Microbiota_Transplant_Capsules_Are_Safe.97483.aspx "We found an overall efficacy of 82.1% with a low rate of serious adverse events"
+
+Nov 2020: Systematic review: the global incidence of faecal microbiota transplantation‐related adverse events from 2000 to 2020 https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.16148
+
+Oct 2020: AGA releases largest real-world report on safety and effectiveness of fecal microbiota transplantation (FMT). Ninety percent of patients tracked in the AGA FMT National Registry were cured of C. difficile infection with few serious side effects. https://gastro.org/press-releases/aga-releases-largest-real-world-report-on-safety-and-effectiveness-of-fecal-microbiota-transplantation-fmt-2/
+
+Jan 2019: Systematic review with meta‐analysis: review of donor features, procedures and outcomes in 168 clinical studies of faecal microbiota transplantation. https://onlinelibrary.wiley.com/doi/abs/10.1111/apt.15116 "Overall adverse event incidence was <1%, mostly GI‐related. Adverse event rates did not differ significantly between routes of FMT administration or indication"
+
+Adverse events in faecal microbiota transplant: a review of the literature (2015): https://doi.org/10.1016/j.jhin.2015.10.024
+
+The long-term effects of faecal microbiota transplantation for gastrointestinal symptoms and general health in patients with recurrent Clostridium difficile infection (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14443/abstract
+
+Two documented cases of aspiration pneumonia occurred during upper gastrointestinal tract endoscopy. Similar cases have been identified by other authors (Mar 2019): https://journals.sagepub.com/doi/10.1177/2050640619839918
+
+For IBD: "My colleagues and I have now followed a small number of IBD patients undergoing FMT over 4 years, and no safety concerns have been found" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
+
+Long-term impact of fecal transplantation in healthy volunteers (Dec 2019, n=3, 15 capsules 2 days in a row, 22g total) "one volunteer developed a fever (102F), with shivers and tachycardia of 102 per minute on the day after administration" https://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-019-1689-y - Comment/opinion: these are very common symptoms after FMT, and not a major concern. 
+
+
+
+
 
 ---
 
