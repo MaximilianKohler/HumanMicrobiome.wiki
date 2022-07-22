@@ -631,9 +631,22 @@ According to their safety publications, OpenBiome has at least 1 donor with a 10
 
 Donor matching vs niches. Opinion on article titled "Could Donor Matching Help Fecal Transplants to Work Better?" Study: MHC variation sculpts individualized microbial communities that control susceptibility to enteric infection (2015) https://web.archive.org/web/20220722024349/https://old.reddit.com/r/HumanMicrobiome/comments/bk75aw/donor_matching_vs_niches_opinion_on_article/ - https://archive.ph/fjmkK 
 
+Recipient factors in faecal microbiota transplantation: one stool does not fit all (Apr 2021) https://www.nature.com/articles/s41575-021-00441-5 - https://archive.ph/HNnE2#selection-2641.12-2641.13 - their abstract and conclusions are nowhere near as bold as their title. I don't disagree with their abstract and conclusion at all. But I would object to their "one stool does not fit all" title, since that is far from being proven, and will not be till someone tests the type of donor I've been advocating & searching for for years. 
+
+
 A new compatibility test for donor selection for faecal microbiota transplantation in ulcerative colitis (Jan 2017) https://academic.oup.com/ecco-jcc/article/11/suppl_1/S480/2961722  
 
 The interplay of gut microbiota between donors and recipients determines the efficacy of fecal microbiota transplantation (Jul 2022) https://www.tandfonline.com/doi/full/10.1080/19490976.2022.2100197 
+
+The trans-kingdom battle between donor and recipient gut microbiome influences fecal microbiota transplantation outcome (Oct 2020) https://www.nature.com/articles/s41598-020-75162-x 
+
+Microbial Strain Engraftment, Persistence and Replacement after Fecal Microbiota Transplantation (Sep 2020) https://web.archive.org/web/20220722025942/https://old.reddit.com/r/HumanMicrobiome/comments/w4zfbm/microbial_strain_engraftment_persistence_and/
+
+**Evidence opposing the need for sex-matching:**
+
+Fecal Microbiota Transplantation Reduces Symptoms in Some Patients With Irritable Bowel Syndrome with Predominant Abdominal Bloating: Short- and Long-Term Results from a Placebo-Controlled Randomized Trial (Jul 2020, n=62) https://web.archive.org/web/20220722030302/https://old.reddit.com/r/HumanMicrobiome/comments/hthco8/fecal_microbiota_transplantation_reduces_symptoms/
+
+
 
 
 
