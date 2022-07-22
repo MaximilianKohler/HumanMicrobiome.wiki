@@ -571,6 +571,9 @@ Irritable Bowel Syndrome-Like Symptoms Following Fecal Microbiota Transplantatio
 
 One UC/IBD study showed "Stool from one donor appeared to do much better than from the others" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
+
+---
+
 &#x200B;
 
 Supporting evidence for [young](http://HumanMicrobiome.info/aging) **athletes being better donors**: 
@@ -623,6 +626,18 @@ According to their safety publications, OpenBiome has at least 1 donor with a 10
 ---
 
 
+### Donor-recipient matching:
+
+Donor matching vs niches. Opinion on article titled "Could Donor Matching Help Fecal Transplants to Work Better?" Study: MHC variation sculpts individualized microbial communities that control susceptibility to enteric infection (2015) https://web.archive.org/web/20220722024349/https://old.reddit.com/r/HumanMicrobiome/comments/bk75aw/donor_matching_vs_niches_opinion_on_article/ - https://archive.ph/fjmkK 
+
+A new compatibility test for donor selection for faecal microbiota transplantation in ulcerative colitis (Jan 2017) https://academic.oup.com/ecco-jcc/article/11/suppl_1/S480/2961722  
+
+The interplay of gut microbiota between donors and recipients determines the efficacy of fecal microbiota transplantation (Jul 2022) https://www.tandfonline.com/doi/full/10.1080/19490976.2022.2100197 
+
+
+
+
+&#x200B;
 
 ## Outcomes:
 
