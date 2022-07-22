@@ -28,6 +28,7 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
     * [[Dose|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Dose]]
     * [[Frequency|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Frequency]]
   * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
+    * [[Donor-recipient matching|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#donor-recipient-matching]]
   * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
   * [[Safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Safety]]
   * [[Autologous|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Autologous]]
