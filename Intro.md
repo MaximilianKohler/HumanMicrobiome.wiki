@@ -1387,6 +1387,8 @@ Review, 2018: The gut–liver axis and the intersection with the microbiome http
 
 Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical translation:  https://archive.fo/vmNXV
 
+Effect of Fecal Microbiota Transplantation on Non-Alcoholic Fatty Liver Disease: A Randomized Clinical Trial (Jul 2022, n=75) https://www.frontiersin.org/articles/10.3389/fcimb.2022.759306/full "FMT could successfully improve the therapeutic effects on patients with NAFLD, and its clinical efficacy was higher in lean NAFLD than in obese NAFLD patients"
+
 Fecal microbiota transplantation in alcohol-associated acute-on-chronic liver failure: an open-label clinical trial (Mar 2022, n=33, single FMT via naso tube from family member) https://link.springer.com/article/10.1007/s12072-022-10312-z "FMT is safe, improves short-term and medium-term survival, and leads to improvement in clinical severity scores"
 
 Long-term Outcomes of Stool Transplant in Alcohol-associated Hepatitis—Analysis of Clinical Outcomes, Relapse, Gut Microbiota and Comparisons with Standard Care (Jan 2022, n=61) https://www.jcehepatology.com/article/S0973-6883(22)00001-9/fulltext "healthy donor FMT is associated with significantly lesser ascites, infections, encephalopathy, and alcohol relapse (with a trend toward higher survival rates) than SoC"
