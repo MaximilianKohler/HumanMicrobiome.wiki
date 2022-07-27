@@ -564,6 +564,8 @@ For UC/IBD: "As for the frequency of FMT administration, once a week seemed to w
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#impact-factors](http://HumanMicrobiome.info/FMT#impact-factors)
 
+Microbial determinants of effective donors in faecal microbiota transplantation for UC (Jul 2022) https://gut.bmj.com/content/early/2022/07/25/gutjnl-2022-327742 "Donor microbiota stability and species evenness were identified as novel metrics that were associated with therapeutic efficacy in UC, beyond individual microbial species or metabolites" 
+
 Donor species richness determines FMT success for IBD (2015): https://doi.org/10.1093/ecco-jcc/jjv203 | The taxonomic composition of the donor intestinal microbiota is a major factor influencing the efficacy of faecal microbiota transplantation in therapy refractory ulcerative colitis (2017): http://onlinelibrary.wiley.com/doi/10.1111/apt.14387/abstract
 
 Systematic review of donor and recipient predictive biomarkers of response to faecal microbiota transplantation in patients with ulcerative colitis (May 2022) https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(22)00269-9/fulltext
