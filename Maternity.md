@@ -135,6 +135,8 @@ Maternal antimicrobial use at delivery has a stronger impact than mode of delive
 
 Association Between Use of Multiple Classes of Antibiotic in Infancy and Allergic Disease in Childhood (Dec 2019, n=798,426) https://www.cnn.com/2019/12/20/health/antibiotics-allergies-children-study/index.html "all commonly prescribed antibiotics during infancy are associated with subsequent diagnosis of allergic disease. The risk was lowest for sulfonamides and highest for penicillin"
 
+Early Antibiotic Exposure Linked To Lifelong Asthma And Allergies In Mice (Jul 2022) https://www.iflscience.com/early-antibiotic-exposure-linked-to-lifelong-asthma-and-allergies-in-mice-64675 Influence of the early-life gut microbiota on the immune responses to an inhaled allergen.
+
 Neonatal antibiotic exposure impairs child growth during the first six years of life by perturbing intestinal microbial colonization (Jan 2021, n=12,422) https://medicalxpress.com/news/2021-01-neonatal-antibiotic-growth-boys.html
 
 Early life exposure to antibiotics **in utero and through mother’s milk** disrupts beneficial gut bacteria, compromising T-cell development (Feb 2021, mice) https://www.rutgers.edu/news/infant-antibiotic-exposure-can-affect-future-immune-responses-toward-allergies "early-life acquisition of a dysbiotic microbiota has detrimental effects [..] that persist into adulthood" An Antibiotic-Impacted Microbiota Compromises the Development of Colonic Regulatory T Cells and Predisposes to Dysregulated Immune Responses. 
