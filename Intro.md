@@ -345,6 +345,8 @@ Fecal Microbiota Transplantation Relieves Gastrointestinal and Autism Symptoms b
 
 ASU 10 week FMT trial shows improvements (2017): https://autism.asu.edu/ - https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0225-7 | 2 year follow up sees nearly 50% reduction in symptoms (April 2019): https://asunow.asu.edu/20190409-discoveries-autism-symptoms-reduced-nearly-50-percent-two-years-after-fecal-transplant
 
+"Fecal microbiota transplant (FMT) via gavage from autistic children donors to mice, led to the colonization of ASD-like microbiota and autistic behaviors" (Jul 2022) https://medicalxpress.com/news/2022-07-evidence-hints-role-gut-microbiota.html Modifications of Behavior and Inflammation in Mice Following Transplant with Fecal Microbiota from Children with Autism.
+
 Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders and Their Modulation after Microbiota Transfer Therapy (Oct 2020) https://msphere.asm.org/content/5/5/e00314-20 "Our results provide evidence that changes in metabolites are one mechanism of the gut-brain connection mediated by the gut microbiota and offer plausible clinical evidence for a promising autism treatment and biomarkers"
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a result of microflora-associated calibration of gestational IL-17a (inflammatory molecule interleukin-17a) responses" (2018):  https://archive.fo/qKW3a - Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018) http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
