@@ -239,6 +239,8 @@ Depending on the condition, it **might** be helpful to take an **antibiotic** *(
 
 Strain-resolved analysis in a randomized trial of antibiotic pretreatment and maintenance dose delivery mode with fecal microbiota transplant for ulcerative colitis (Apr 2022, n=22) https://www.nature.com/articles/s41598-022-09307-5 "Of patients who received antibiotic pretreatment, 6 of 11 experienced remission after 6 weeks of treatment, versus 2 of 11 non-pretreated patients. Patients assigned to ABX + arms were pretreated with neomycin, vancomycin and metronidazole 500 mg twice-daily for 5 days, followed by a one-day wash-out period. Patients then underwent colonoscopy. Starting one week later, and over the next six weeks, patients received maintenance doses, 30 capsules weekly, or a 60-mL enema weekly. Donor stool was provided by OpenBiome"
 
+Identification of clinical and ecological determinants of strain engraftment after fecal microbiota transplantation using metagenomics (Aug 2022) https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(22)00254-3 "comprehensive fecal metagenome analysis of 14 FMT trials, involving five pathologies and >250 individuals. Donor strain engraftment was enhanced through antibiotic pretreatment and bowel lavage"
+
 
 
 **Against:**
