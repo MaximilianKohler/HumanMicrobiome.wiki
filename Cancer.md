@@ -178,6 +178,8 @@ Gastrointestinal microbial populations can distinguish pediatric and adolescent 
 
 Review, 2017: The gut microbiome and liver cancer: mechanisms and clinical translation: https://archive.fo/vmNXV
 
+Imbalanced gut microbiota fuels hepatocellular carcinoma development by shaping the hepatic inflammatory microenvironment (Jul 2022, mice & humans) https://www.nature.com/articles/s41467-022-31312-5 "This phenotype is transmissible via fecal microbiota transfer and reversible upon antibiotic treatment"
+
 Bile Acids, the Microbiome, Immunity, and Liver Tumors (2018): https://www.nejm.org/doi/10.1056/NEJMcibr1807106 Bile acids affect the expression of a chemokine ligand by liver sinusoidal endothelial cells, which in turn affects the extent to which a type of natural killer cell is present in and diminishes the burden of hepatocellular carcinomas in a mouse model of the disease.
 
 Study finds gut microbiome can control antitumor immune function in liver. "if you treat mice with antibiotics and thereby deplete certain bacteria, you can change the composition of immune cells of the liver [due to bile acid changes], affecting tumor growth in the liver" (2018): https://archive.fo/8RsAE
