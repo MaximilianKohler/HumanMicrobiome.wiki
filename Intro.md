@@ -1594,7 +1594,7 @@ General Anesthesia Alters the Diversity and Composition of the Intestinal Microb
 
 Anesthesia and surgery induce age-dependent changes in behaviors and microbiota (Jan 2020, mice) https://www.aging-us.com/article/102736/text 
 
-Wide range of drugs affect growth of gut microbes (2018): https://www.theguardian.com/science/2018/mar/19/wide-range-of-drugs-affect-gut-microbes-not-just-antibiotics and promote antibiotic resistance: https://www.economist.com/news/science-and-technology/21738985-they-may-also-though-be-source-new-antibiotics-non-antibiotic-drugs-promote 
+Wide range of drugs affect growth of gut microbes (2018): https://www.theguardian.com/science/2018/mar/19/wide-range-of-drugs-affect-gut-microbes-not-just-antibiotics and promote antibiotic resistance [[1](https://www.economist.com/news/science-and-technology/21738985-they-may-also-though-be-source-new-antibiotics-non-antibiotic-drugs-promote)][[2](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01314-y)].  
 
 A key ingredient in common antidepressants such as Prozac could be causing antibiotic resistance https://www.uq.edu.au/news/article/2018/09/antidepressants-may-cause-antibiotic-resistance - Antidepressant fluoxetine induces multiple antibiotics resistance in Escherichia coli via ROS-mediated mutagenesis (2018): https://doi.org/10.1016/j.envint.2018.07.046 - maybe not relevant at the dosages studied: https://archive.fo/mXawg - https://web.archive.org/web/20180909020317/https://old.reddit.com/r/science/comments/9e51no/study_finds_antidepressants_may_cause_antibiotic/ 
 
