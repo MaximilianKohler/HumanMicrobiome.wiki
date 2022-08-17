@@ -111,6 +111,9 @@ Age-Associated Microbial Dysbiosis Promotes Intestinal Permeability, Systemic In
 
 ‘Young poo’ makes aged fish live (40%) longer. The gut microbes of young killifish can extend the lifespans of older fish – hinting at the microbiome’s role in aging (2017): http://www.nature.com/news/young-poo-makes-aged-fish-live-longer-1.21770 
 
+Young fecal transplantation mitigates the toxicity of perfluorobutanesulfonate and potently refreshes the reproductive endocrine system in aged recipients (Jul 2022, zebrafish) https://www.sciencedirect.com/science/article/pii/S0160412022003452
+
+
 
 
 
