@@ -624,6 +624,8 @@ Saliva may have beneficial impacts [[1](http://www.nature.com/ismej/journal/vaop
 
 Sterile fecal filtrate is effective for treating c.diff (implicating phages): https://archive.is/gY07m
 
+Comparative effects of fresh and sterile fecal microbiota transplantation in an experimental animal model of necrotizing enterocolitis (Jan 2022) https://www.jpedsurg.org/article/S0022-3468(21)00844-7/fulltext "Fresh and sterile FMT effectively reduced the inflammatory response, oxidative damage, and histological alterations in the gut and brain compared to an experimental NEC model"
+
 May 2017, OpenBiome presented data on donor efficacy factors and pediatric access at DDW. The nonprofit stool bank shared data from a 1,413 patient cohort of fecal transplant recipients and research from 14 abstracts at Digestive Disease Week. http://www.openbiome.org/press-releases/2017/5/23/openbiome-presented-data-on-donor-efficacy-factors-and-pediatric-access-at-ddw
 
 According to their safety publications, OpenBiome has at least 1 donor with a 100% efficacy rate after more than 100 patients, while most of their other donors seem to be around 80%. This supports the notion that donor quality is the most important factor: https://archive.fo/py71w
