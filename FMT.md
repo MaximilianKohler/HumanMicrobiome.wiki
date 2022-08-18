@@ -669,6 +669,8 @@ Not all donor microbes colonize the recipient. Two studies in March 2019 looked 
 
 Precise quantification of bacterial strains after fecal microbiota transplantation delineates long-term engraftment and explains outcomes (Sep 2021) https://www.nature.com/articles/s41564-021-00966-0 
 
+Exploration of Potential Gut Microbiota-Derived Biomarkers to Predict the Success of Fecal Microbiota Transplantation in Ulcerative Colitis: A Prospective Cohort in Korea (Nov 2021, n=10) https://www.gutnliver.org/journal/view.html?doi=10.5009/gnl210369 "nonresponder group had a higher rate of preservation of donor microbiota, underscoring that engraftment degrees are not one of the major drivers for the success of FMT"
+
 Recipient viromes resembled those of their donors for up to 12 months. Tracking individual bacteriophage colonisation revealed that engraftment of individual bacteriophages was dependent on specific donor-recipient pairings. Specifically, multiple recipients from a single donor displayed highly individualised virus colonisation patterns  ([2018](https://doi.org/10.1186/s40168-018-0598-x)).
 
 Bacteriophages are associated with FMT treatment outcome [[2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5868238/)][[2019](https://www.tandfonline.com/doi/abs/10.1080/19490976.2019.1586037)].
