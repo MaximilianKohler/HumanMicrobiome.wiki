@@ -123,6 +123,8 @@ Lactobacillus casei CCFM419 attenuated type 2 diabetes via gut microbiota depend
 
 Targeting gut microbiota: Lactobacillus alleviated type 2 diabetes via inhibiting LPS secretion and activating GPR43 pathway [rats]: http://www.sciencedirect.com/science/article/pii/S1756464617305492 - [Full study via sci-hub](https://sci-hub.cc/http://www.sciencedirect.com/science/article/pii/S1756464617305492). 
 
+Gut Microbiome Composition Is Predictive of Incident Type 2 Diabetes in a Population Cohort of 5,572 Finnish Adults (Jan 2022) https://diabetesjournals.org/care/article/45/4/811/141052/Gut-Microbiome-Composition-Is-Predictive-of
+
 The association of type II diabetes with gut microbiota composition: http://www.sciencedirect.com/science/article/pii/S0882401017308045
 
 Systematic review assessing the effectiveness of dietary intervention on gut microbiota in adults with type 2 diabetes (2018): https://link.springer.com/article/10.1007%2Fs00125-018-4632-0 "Dietary intervention was found to modulate the gut microbiota and improve glucose control in individuals with type 2 diabetes." 
