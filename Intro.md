@@ -158,11 +158,16 @@ Neuron destruction processes in the brain could be triggered by proteins produce
 
 The intestinal microbiota affect central levels of brain-derived neurotropic factor and behavior in mice: https://www.gastrojournal.org/article/S0016-5085(11)00607-X/fulltext
 
+
+**FMT:**
+
 The adoptive transfer of behavioral phenotype via the intestinal microbiota: experimental evidence and clinical implications (2013): https://doi.org/10.1016/j.mib.2013.06.004 "raising the possibility of using FMT for disorders of the central nervous system, and prompting caution in the selection of FMT donors"
 
 **Fecal Microbiota Transplantation** Is a Promising Method to Restore Gut Microbiota Dysbiosis and Relieve Neurological Deficits after Traumatic Brain Injury (Feb 2021, rats) https://www.hindawi.com/journals/omcl/2021/5816837/ "FMT can [..] relieve neurological deficits possibly through the TMA-TMAO-MsrA signaling pathway after TBI"
 
 **Fecal Microbiota Transfer** Attenuates Gut Dysbiosis and Functional Deficits After Traumatic Brain Injury (Jun 2022, mice) https://journals.lww.com/shockjournal/Abstract/2022/06000/Fecal_Microbiota_Transfer_Attenuates_Gut_Dysbiosis.10.aspx
+
+Fecal microbiota transplantation can improve cognition in patients with cognitive decline and Clostridioides difficile infection (Aug 2022, n=10) https://www.aging-us.com/article/204230/text
 
 
 ---
