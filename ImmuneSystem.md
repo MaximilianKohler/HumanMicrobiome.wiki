@@ -171,6 +171,8 @@ Smallpox vaccination induces a substantial increase in commensal skin bacteria t
 
 ## Gut microbiome influence on vaccines:
 
+Review, 2022: Impact of the Host Microbiome on Vaccine Responsiveness: Lessons Learned and Future Perspective https://pubs.acs.org/doi/10.1021/acs.biochem.2c00309
+
 Review, 2020: The Impact of the Microbiome on Immunity to Vaccination in Humans https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(20)30355-3
 
 Review, 2018: The influence of the intestinal microbiome on vaccine responses https://www.sciencedirect.com/science/article/pii/S0264410X18305632
