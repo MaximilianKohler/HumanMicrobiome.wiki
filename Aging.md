@@ -13,6 +13,8 @@ _Short link to this page_: http://HumanMicrobiome.info/Aging
 
 ## Reviews:
 
+Review, 2022: A gut-centric view of aging: Do intestinal epithelial cells contribute to age-associated microbiota changes, inflammaging, and immunosenescence? https://onlinelibrary.wiley.com/doi/10.1111/acel.13700
+
 Review, 2018: The role of the gut microbiome during host ageing https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6051225/  "Recent work in model organisms has revealed for the first time that gut microbes can modulate ageing, opening new questions and opportunities to uncover novel ageing-modulating mechanisms and to design anti-ageing interventions by targeting the gut microbiota"
 
 Review, 2018: The Gut Microbiota and Healthy Aging: A Mini-Review https://www.karger.com/Article/FullText/490615
