@@ -80,6 +80,8 @@ Probiotic yeast may offer an effective treatment for drug-resistant fungal infec
 
 Inhibition of Candida albicans morphogenesis by chitinase from Lactobacillus rhamnosus GG (Feb 2019): https://www.nature.com/articles/s41598-019-39625-0 "we found that the closely related taxa L. rhamnosus, L. casei and L. paracasei showed stronger activity against Candida hyphae formation compared to other Lactobacillus species tested"
 
+Human gut bifidobacteria inhibit the growth of the opportunistic fungal pathogen Candida albicans (Aug 2022, in vitro) https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiac095/6675808 B. adolescentis in particular. "increasing the pH of both bacterial supernatants and mixtures of fermentation acids reduced their anti-Candida effects, indicating a combinatorial effect of prevailing pH and fermentation acids"
+
 2018: https://cfsremission.com/2018/05/28/candida-and-probiotics/ <br>
 2019: https://cfsremission.com/2019/10/25/candida-what-studies-find - probiotics and herbs.
 
