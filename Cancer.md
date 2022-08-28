@@ -224,6 +224,9 @@ Periodontal pathogens are a risk factor of oral cavity squamous cell carcinoma, 
 
 Oral microbial dysbiosis and its performance in predicting oral cancer (Jul 2020, n=116) https://academic.oup.com/carcin/article-abstract/doi/10.1093/carcin/bgaa062/5867492 "our analyses reveal signatures and functions of oral microbiota related to oral cancer"
 
+Oral Microbiota from Periodontitis Promote Oral Squamous Cell Carcinoma Development via γδ T Cell Activation (Aug 2022)
+https://journals.asm.org/doi/10.1128/msystems.00469-22
+
 
 
 
