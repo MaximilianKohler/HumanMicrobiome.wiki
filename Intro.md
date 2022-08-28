@@ -621,6 +621,7 @@ Review, 2018: Insights into the role of gut microbiota in obesity: pathogenesis,
 
 Review, 2018: Importance of gut microbiota in obesity https://www.nature.com/articles/s41430-018-0306-8 "the increase in fat mass is not only due to a more efficient harvest of energy, but also the microbiota participates in changes in endotoxemia, bowel permeability, insulin resistance, hormonal environment, expression of genes regulating lipogenesis, interaction with bile acids, as well as changes in the proportion of brown adipose tissue, and effects associated with the use of drugs such as metformin"
 
+
 Host Genetic Background and Gut Microbiota Contribute to Differential Metabolic Responses to High Fructose Consumption in Mice (2018): https://doi.org/10.1101/439786
 
 A single genetic change in gut bacteria alters host metabolism via microbial enzymes impacting bile metabolism (2018): https://www.eurekalert.org/pub_releases/2018-07/e-asg071718.php
@@ -632,6 +633,9 @@ The gut microbiota regulates white adipose tissue inflammation and obesity via a
 Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (Jan 2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
 
 Study suggests bacteria in the gut has a greater influence on body fat compared to diet. Dissecting the role of the gut microbiota and diet on visceral fat mass accumulation (Jul 2019, 1760 female twins) https://www.kcl.ac.uk/news/bacteria-influence-body-fat-compared-to-diet
+
+Human gut microbiota after bariatric surgery alters intestinal morphology and glucose absorption in mice independently of obesity (Aug 2022)
+https://gut.bmj.com/content/early/2022/08/25/gutjnl-2022-328185
 
 Adenovirus 36 and Obesity: An Overview (2015): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517116/ 
 
