@@ -34,7 +34,7 @@ HLA alleles associated with risk of ankylosing spondylitis and rheumatoid arthri
 
 Gut microbiota composition in colorectal cancer patients is genetically regulated (Jul 2022, n=93) https://www.nature.com/articles/s41598-022-15230-6
 
-Gut microbiome influenced by host's genetics, shows new study in mice. Researchers have found that gut bacteria in mice co-evolve with their hosts. https://www.sciencedaily.com/releases/2022/08/220824103045.htm Key features of the genetic architecture and evolution of host-microbe interactions revealed by high-resolution genetic mapping of the mucosa-associated gut microbiome in hybrid mice (Jul 2022)
+Gut microbiome influenced by host's genetics. Gut bacteria in mice co-evolve with their hosts. https://www.sciencedaily.com/releases/2022/08/220824103045.htm Key features of the genetic architecture and evolution of host-microbe interactions revealed by high-resolution genetic mapping of the mucosa-associated gut microbiome in hybrid mice (Jul 2022)
 
 Genetically determined hypertensive phenotype affects gut microbiota composition, but not vice versa (Mar 2021, rats) https://journals.lww.com/jhypertension/Abstract/2021/09000/Genetically_determined_hypertensive_phenotype.7.aspx
 
