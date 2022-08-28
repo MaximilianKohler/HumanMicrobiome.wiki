@@ -121,6 +121,8 @@ Review, 2018: Role of Gut Microbiota in the Development and Treatment of Colorec
 
 Faecal microbiota transplantation, a promising way to treat colorectal cancer (2019, commentary) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6945199/ Gut microbiota from colorectal cancer patients enhances the progression of intestinal adenoma in Apcmin/+ mice. 
 
+A new study suggests that Clostridioides difficile is responsible for certain colorectal cancers (Aug 2022) https://scitechdaily.com/johns-hopkins-doctors-discover-that-a-common-infection-may-cause-cancer/ Human Colon Cancer–Derived Clostridioides difficile Strains Drive Colonic Tumorigenesis in Mice 
+
 Editing of the gut microbiota reduces carcinogenesis in mouse models of colitis-associated colorectal cancer (Jul 2019) https://www.utsouthwestern.edu/newsroom/articles/year-2019/precision-editing-gut-bacteria.html "The most significant finding in this study is that manipulating the intestinal microbiome is sufficient to affect the development of tumors"
 
 Gut bacteria identified in colorectal cancer patients promote tumourigenesis via butyrate secretion (Sep 2021) https://www.nature.com/articles/s41467-021-25965-x
