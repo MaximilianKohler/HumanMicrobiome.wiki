@@ -66,6 +66,8 @@ Review, 2017: Microbiota: Diet can protect against type 1 diabetes: http://www.n
 
 Fecal microbiota transplantation treatment for type 1 diabetes mellitus with malnutrition: a case report (Aug 2022) https://journals.sagepub.com/doi/10.1177/20406223221117449 "nausea and vomiting were significantly relieved. In addition, constipation, nutritional status, and blood glucose control (fasting blood glucose, HbA1c) gradually improved"
 
+Fecal microbiota transplantation treatment of autoimmune-mediated type 1 diabetes mellitus (Aug 2022, n=2) https://www.frontiersin.org/articles/10.3389/fimmu.2022.930872/full "Our results suggest that FMT is an effective treatment for autoimmune T1DM"
+
 Faecal microbiota transplantation halts progression of human new-onset type 1 diabetes in a randomised controlled trial (Oct 2020, n=20) https://gut.bmj.com/content/early/2020/10/25/gutjnl-2020-322630 Three autologous or allogenic (healthy donor) FMTs over a period of 4 months, 12 month follow up.
 
 Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
