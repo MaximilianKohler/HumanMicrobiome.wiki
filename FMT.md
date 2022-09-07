@@ -705,6 +705,7 @@ The fecal microbiota transplantation response differs between patients with seve
 _Short link to this section_: [HumanMicrobiome.info/FMT#Safety](http://HumanMicrobiome.info/FMT#Safety)
 
 
+Sep 2022: The Global Incidence of Adverse Events Associated with Fecal Microbiota Transplantation in Children over the Past 20 Years: A Systematic Review and Meta-Analysis https://onlinelibrary.wiley.com/doi/10.1111/jgh.15996 "Adverse events related to FMT in children are mostly mild to moderate, of short duration, and self-limiting. Therefore, the use of FMT in children is safe and worthy of widespread promotion. There was no difference in the incidence of adverse events between the upper and lower gastrointestinal tracts"
 
 Feb 2022: Adverse events in fecal microbiota transplantation: a systematic review and meta-analysis https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922263/
 
