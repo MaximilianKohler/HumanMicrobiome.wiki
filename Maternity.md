@@ -470,6 +470,9 @@ Vaginal dysbiosis in pregnancy associates with risk of emergency caesarean secti
 
 The composition of human vaginal microbiota transferred at birth affects offspring health in a mouse model (Nov 2021) https://www.sciencedaily.com/releases/2022/01/220127104217.htm 
 
+Heritable vaginal bacteria influence immune tolerance and relate to early-life markers of allergic sensitization in infancy (Aug 2022, n=356)
+https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(22)00256-7
+
 Alteration of vaginal microbiota in patients with unexplained recurrent miscarriage (Mar 2019):  https://doi.org/10.3892/etm.2019.7337
 
 Miscarriage may be linked to changes in vaginal bacteria (Jan 2022, n=167) https://www.imperial.ac.uk/news/234036/miscarriage-linked-changes-vaginal-bacteria/ Chromosomally normal miscarriage is associated with vaginal dysbiosis and local inflammation. 
