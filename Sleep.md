@@ -39,6 +39,10 @@ Light-entrained and brain-tuned circadian circuits regulate ILC3s and gut homeos
 
 The circadian clock regulates the diurnal levels of microbial short-chain fatty acids and their rhythmic effects on colon contractility in mice (2018): https://onlinelibrary.wiley.com/doi/10.1111/apha.13193
 
+Transplanted gut bacteria causes cardiovascular changes in mice (Aug 2022) https://www.eurekalert.org/news-releases/963863 Gut microbiota mediate vascular dysfunction in a murine model of sleep apnea: effect of probiotics
+
+
+
 ---
 
 Search results for "sleep": https://old.reddit.com/r/HumanMicrobiome/search?q=sleep&restrict_sr=on&sort=relevance&t=all
