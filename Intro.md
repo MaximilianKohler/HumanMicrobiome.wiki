@@ -356,6 +356,8 @@ Distinct Fecal and Plasma Metabolites in Children with Autism Spectrum Disorders
 
 Autism Risk Determined by Health of Mom’s Gut, UVA Research Reveals. "as a result of microflora-associated calibration of gestational IL-17a (inflammatory molecule interleukin-17a) responses" (2018):  https://archive.fo/qKW3a - Cutting Edge: Critical Roles for Microbiota-Mediated Regulation of the Immune System in a Prenatal Immune Activation Model of Autism (2018) http://www.jimmunol.org/content/early/2018/06/29/jimmunol.1701755
 
+Altered gut microbiota correlates with behavioral problems but not gastrointestinal symptoms in individuals with autism (Sep 2022, n=113) https://www.sciencedirect.com/science/article/pii/S0889159122003713
+
 Research finds potential mechanism linking autism, intestinal inflammation https://medicalxpress.com/news/2021-12-potential-mechanism-linking-autism-intestinal.html Maternal gut bacteria drive intestinal inflammation in offspring with neurodevelopmental disorders by altering the chromatin landscape of CD4+ T cells (Dec 2021, mice)
 
 Correlation of Gut Microbiome Between ASD Children and Mothers and Potential Biomarkers for Risk Assessment (Apr 2019) https://www.sciencedirect.com/science/article/pii/S1672022919300634 "The identified patterns of mother–child gut microbiome profiles may be important for assessing risks during the early stage and planning of personalized treatment and prevention of ASD via microbiota modulation"
