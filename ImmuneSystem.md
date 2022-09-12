@@ -69,6 +69,8 @@ Antigen-presenting ILC3 regulate T cell–dependent IgA responses to colonic muc
 
 # Impact of gut microbiome on immune system:
 
+Review, 2022: The early-life gut microbiome and vaccine efficacy https://www.thelancet.com/journals/lanmic/article/PIIS2666-5247(22)00185-9/fulltext
+
 Review, 2018: Systemic instruction of cell-mediated immunity by the intestinal microbiome https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290979/ "In this commentary, we highlight some key studies that are beginning to broadly examine the different mechanisms by which the gastrointestinal microbiome can impact the systemic immune compartment"
 
 Review, 2018: Aspects of Gut Microbiota and Immune System Interactions in Infectious Diseases, Immunopathology, and Cancer https://doi.org/10.3389/fimmu.2018.01830 
