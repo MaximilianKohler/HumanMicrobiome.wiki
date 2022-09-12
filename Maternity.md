@@ -151,6 +151,8 @@ Duplicated in newborn rhesus macaques, and suggests **FMT** can be a useful inte
 
 &#x200B;
 
+Antibiotics given in infancy may have adverse impact on adult gut health (Sep 2022, mice) https://medicalxpress.com/news/2022-09-antibiotics-infancy-adverse-impact-adult.html Neonatal antibiotics have long term sex-dependent effects on the enteric nervous system
+
 Antibiotic exposure before or during pregnancy was associated with increased risk of childhood hospitalized infections (2018): https://doi.org/10.1093/ije/dyx272
 
 Implications of intrapartum azithromycin on neonatal microbiota. (2017): https://archive.is/4L6Tj "Infant gut microbiota differed significantly with intrapartum antibiotic prophylaxis exposure", "antibiotic-induced alteration of physiological gut microflora has been shown to last into adulthood".
