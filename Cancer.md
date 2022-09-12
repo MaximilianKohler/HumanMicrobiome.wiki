@@ -24,6 +24,7 @@ _Short link to this page: http://HumanMicrobiome.info/Cancer_
   * [[Drugs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Drugs]]
   * [[Fecal Microbiota Transplant|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Fecal-Microbiota-Transplant]]
   * [[Immunotherapy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Immunotherapy]]
+  * [[Radiotherapy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Radiotherapy]]
   * [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Probiotics]]
 
 
@@ -328,6 +329,14 @@ Review, 2018: The intimate relationship between gut microbiota and cancer immuno
 Anticancer immunotherapy by CTLA-4 blockade relies on the gut microbiota (2015): https://doi.org/10.1126/science.aad1329
 
 Microbes Meet Cancer. Understanding cancer’s relationship with the human microbiome could transform immune-modulating therapies: http://www.the-scientist.com/?articles.view/articleNo/45616/title/Microbes-Meet-Cancer/ 
+
+
+
+## Radiotherapy:
+
+Gut microbiota modulate radiotherapy-associated antitumor immune responses against hepatocellular carcinoma Via STING signaling (Sep 2022, mice & 24 patients) https://www.tandfonline.com/doi/full/10.1080/19490976.2022.2119055
+
+
 
 
 
