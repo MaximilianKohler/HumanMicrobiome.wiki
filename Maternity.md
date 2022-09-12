@@ -304,6 +304,8 @@ _Short link to this section_: http://HumanMicrobiome.info/Maternity#c-section-vs
 
 Time to consider the risks of caesarean delivery for long term child health (2015): https://doi.org/10.1136/bmj.h2410
 
+Opinion, Sep 2022: Crucial nuances in understanding (mis)associations between the neonatal microbiome and Cesarean delivery https://www.cell.com/trends/molecular-medicine/fulltext/S1471-4914(22)00185-X
+
 Review, 2018: Dysbiosis in Children Born by Caesarean Section https://www.karger.com/Article/FullText/492168 "Microbial dysbiosis caused by Caesarean-section delivery has been associated with an increased risk of conditions such as asthma, obesity, food allergies, type 1 diabetes (T1D), systemic connective tissue disorders, juvenile arthritis, inflammatory bowel disease (IBD), and leukemia." 
 
 **Vaginal seeding**: Swabbing cesarean-born babies with vaginal fluids potentially unsafe and unnecessary. "this difference is most likely caused by **antibiotics** administered to mothers delivering by C-section rather than not being exposure to vaginal microbes". https://medicalxpress.com/news/2018-05-swabbing-cesarean-born-babies-vaginal-fluids.html | A Critical Review of the Bacterial Baptism Hypothesis and the Impact of Cesarean Delivery on the Infant Microbiome (Review, 2018): https://www.frontiersin.org/articles/10.3389/fmed.2018.00135/full
