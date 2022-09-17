@@ -216,6 +216,8 @@ Lower endoscopic delivery of freeze-dried intestinal microbiota results in more 
 
 March 2021 study showed that both routes together was more effective than either-or: https://www.dldjournalonline.com/article/S1590-8658(21)00090-6/fulltext
 
+Sep 2022, meta-analysis - "Our results provide further support for administering FMT by combined routes" https://web.archive.org/web/20220917205431/https://old.reddit.com/r/HumanMicrobiome/comments/xgkmk2/two_slightly_conflicting_fmt_meta_analyses/
+
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
 For worries about SIBO see the SIBO section below. 
@@ -666,6 +668,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#Outcomes](http://HumanMi
 FMT changes to gut microbiome last long-term [[1](https://doi.org/10.1186/s12916-016-0698-z)][[2](https://medicalxpress.com/news/2017-06-donor-microbes-persist-years-fecal.html)][[3](https://www.sciencenews.org/article/gut-microbes-autism-symptoms)]
 
 Not all donor microbes colonize the recipient. Two studies in March 2019 looked at which ones colonized [[1](https://www.nature.com/articles/s41467-019-09267-x)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214085)]. Similar [2021 study](https://pubmed.ncbi.nlm.nih.gov/33531405/) looking at Long-Term (6 months) Bacterial and Fungal Dynamics. [2020 study](https://www.gastrojournal.org/article/S0016-5085(20)35116-7/abstract) finds 38% of FMT-driven changes were strain replacements. 
+
+Another 2 slightly conflicting meta-analyses in Sep 2022 looking at engraftment outcomes and more https://web.archive.org/web/20220917205431/https://old.reddit.com/r/HumanMicrobiome/comments/xgkmk2/two_slightly_conflicting_fmt_meta_analyses/
 
 Precise quantification of bacterial strains after fecal microbiota transplantation delineates long-term engraftment and explains outcomes (Sep 2021) https://www.nature.com/articles/s41564-021-00966-0 
 
