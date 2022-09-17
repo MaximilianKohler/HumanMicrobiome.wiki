@@ -358,7 +358,7 @@ Local stores (arts & crafts like [Michaels](https://www.michaels.com/mother%27s-
 That's a two handed method that might require a [capsule holding tray](https://capsuline.com/collections/accessories-supplies/purpose_capsule-filling). Make sure the tray matches the sizes of your capsules. 
 
 
-If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water and use a straw to drink the liquid. 
+If you can stomach it you can skip the capsules and just straight up swallow the poop. As a plus side, unhealthy poop is going to be a lot more repugnant (some support: [[1](https://www.sciencedirect.com/science/article/pii/S1542356517312016)][[2](https://academic.oup.com/cid/advance-article-abstract/doi/10.1093/cid/ciy383/5040327)]). And if the stool is too soft it will melt the capsules anyway. You could also add water/saline and use a straw to drink the liquid. 
 
 In ASU's 2017 FMT Autism study they used the oral route (filtered out most of the large particles so no taste, and then mixed it in with liquids that the patients drank) in some patients and rectal in others and found no differences.
 
@@ -378,7 +378,7 @@ Donor poops in ziplock bag
 
 ![ziplock bag image](https://assets.wired.com/photos/w_220/wp-content/uploads/2015/04/Wired_ziploc_0242.jpg?w=100)
 
-Distilled/filtered water or saline is added *(you can eyeball the amount. Make it watery enough to flow through the colon easily)*, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended *(so stool doesn't get stuck)* turkey baster:
+Saline is added *(you can eyeball the amount. Make it watery enough to flow through the colon easily)*, mix gently (so as not to oxygenate the liquid) with hand from outside the bag, do enema *(enema, not colonoscopy - IE: only needs to go in an inch or so)* with wide-ended *(so stool doesn't get stuck)* turkey baster:
 
 ![wide-ended turkey baster image](https://images-eu.ssl-images-amazon.com/images/I/31J2Ox0pWaL._SL500_AC_SS350_.jpg)
 
@@ -394,7 +394,7 @@ Look at an image of the colon:
 
 ![image of the colon](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blausen_0603_LargeIntestine_Anatomy.png/300px-Blausen_0603_LargeIntestine_Anatomy.png) 
 
-to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: 
+to understand which positions to lie in afterwards to get it to flow through the whole colon. Adding enough water/saline to make it flow easy is important. The more you can elevate your hips at first, the better. An inversion table works great. You can also do yoga-type positions like this: 
 
 ![positions image](http://sacdt.com/blog/wp-content/uploads/2014/03/IMG_0694.jpeg?w=200)
 
