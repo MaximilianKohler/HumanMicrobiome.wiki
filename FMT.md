@@ -212,6 +212,8 @@ With the oral route, some people have concerns about stomach acids & bile killin
 
 [March 2020 systematic review of c. diff](https://link.springer.com/article/10.1007%2Fs10620-020-06185-7) concludes FMT cure rates were colonoscopy 94.8%, capsule 92.1%, enema 87.2%, and NGT/NDT (naso tube) 78.1%.
 
+[Sep 2022 analysis of 269 patients](https://www.cghjournal.org/article/S1542-3565(22)00880-1/pdf) concluded "FMT using freeze dried capsules has a similar safety and effectiveness profile compared to colo-FMT, without the procedural risks of colonoscopy"
+
 Lower endoscopic delivery of freeze-dried intestinal microbiota results in more rapid and efficient engraftment than oral administration (Feb 2021, 27 c. diff patients) https://www.nature.com/articles/s41598-021-84152-6
 
 March 2021 study showed that both routes together was more effective than either-or: https://www.dldjournalonline.com/article/S1590-8658(21)00090-6/fulltext
