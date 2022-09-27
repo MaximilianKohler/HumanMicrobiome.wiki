@@ -909,6 +909,8 @@ Bacterial butyrate prevents atherosclerosis by maintaining gut barrier function 
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#stroke-and-transient-ischemic-attack](http://HumanMicrobiome.info/Intro#stroke-and-transient-ischemic-attack)
 
+Review, 2022: The effect of fecal microbiota transplantation on stroke outcomes: A systematic review https://www.strokejournal.org/article/S1052-3057(22)00421-9/fulltext "manipulating gut microbiota via FMT can be a possible therapeutic approach for treatment of stroke and recovery of post-stroke complications"
+
 Review, 2020: The Gut Ecosystem: A Critical Player in Stroke https://link.springer.com/article/10.1007%2Fs12017-020-08633-z
 
 Review, 2016: The Gut Microbiome as Therapeutic Target in Central Nervous System Diseases: Implications for Stroke: https://link.springer.com/article/10.1007/s13311-016-0475-x - "Transplantation of balanced microbiota after cerebral ischemia improved stroke outcome"
