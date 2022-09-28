@@ -250,6 +250,8 @@ Review, Jan 2022: The Role of Gut Microbiota-Brain Axis in Pathophysiology of AD
 
 Review, Jun 2020: "The purpose of this review is to evaluate the most recent literature on the role of the gut microbiome in ADHD" https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00623/full Current Limitations for the Assessment of the Role of the Gut Microbiome for Attention Deficit Hyperactivity Disorder (ADHD).
 
+A case report of improvement on ADHD symptoms after fecal microbiota transplantation with gut microbiome profiling pre- and post-procedure (Sep 2022) https://www.tandfonline.com/doi/abs/10.1080/03007995.2022.2129232
+
 Gut microbiota signature in treatment-naïve attention-deficit/hyperactivity disorder (n=200, Jul 2021) https://www.nature.com/articles/s41398-021-01504-6 
 
 ADHD-originating in the gut? The emergence of a new explanatory model (2018): https://doi.org/10.1016/j.mehy.2018.08.022
