@@ -122,6 +122,10 @@ Review, 2018: Role of Gut Microbiota in the Development and Treatment of Colorec
 
 Faecal microbiota transplantation, a promising way to treat colorectal cancer (2019, commentary) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6945199/ Gut microbiota from colorectal cancer patients enhances the progression of intestinal adenoma in Apcmin/+ mice. 
 
+Replacing laboratory mice's gut microbiomes with the microbial communities of their wild counterparts alters the lab animals' immune systems and boosts their resistance to colorectal cancer development and influenza (2018) https://aacrjournals.org/cancerdiscovery/article/8/1/6/112824/Wild-Microbiome-Stems-Tumorigenesis-in-Lab 
+
+Mycobacterium potentiates protection from colorectal cancer by gut microbial alterations (Oct 2022, mice) https://onlinelibrary.wiley.com/doi/10.1111/imm.13586 "using a fecal microbiota transplantation and a comparison between separate housing and cohousing, we demonstrated that the gut microbiota is involved in the protective effects"
+
 A new study suggests that Clostridioides difficile is responsible for certain colorectal cancers (Aug 2022) https://scitechdaily.com/johns-hopkins-doctors-discover-that-a-common-infection-may-cause-cancer/ Human Colon Cancer–Derived Clostridioides difficile Strains Drive Colonic Tumorigenesis in Mice 
 
 Editing of the gut microbiota reduces carcinogenesis in mouse models of colitis-associated colorectal cancer (Jul 2019) https://www.utsouthwestern.edu/newsroom/articles/year-2019/precision-editing-gut-bacteria.html "The most significant finding in this study is that manipulating the intestinal microbiome is sufficient to affect the development of tumors"
@@ -301,17 +305,13 @@ Chemotherapy-driven dysbiosis in the intestinal microbiome. (2015): https://www.
 
 ## Fecal Microbiota Transplant:
 
+*(there's more in other sections on this page)*
+
 Review, Jun 2020: Gut Microbiome Modulation Via Fecal Microbiota Transplant to Augment Immunotherapy in Patients with Melanoma or Other Cancers https://link.springer.com/article/10.1007/s11912-020-00913-y "We review emerging evidence regarding the impact of gut microbes on antitumor immunity, and ongoing efforts to translate this in clinical trials"
 
 Mayo Clinic study shows FMT is safe in cancer patients: https://www.youtube.com/watch?v=8_RWsL_2Foo
 
 Fecal Transplant Heals Colitis [in 2 cancer patients] Caused by Immunotherapy (2018): https://www.the-scientist.com/news-opinion/fecal-transplant-heals-colitis-caused-by-immuno-65074
-
-Replacing laboratory mice's gut microbiomes with the microbial communities of their wild counterparts alters the lab animals' immune systems and boosts their resistance to colorectal cancer development and influenza http://cancerdiscovery.aacrjournals.org/content/early/2017/11/14/2159-8290.CD-NB2017-162 
-
-Pancreatic cancer: "fecal microbiota transplants (FMT) from long-term survivors prompted immune response and stifled tumors in a mouse model of the disease by altering the bacteria on the tumor" (Aug 2019) https://www.mdanderson.org/newsroom/bacteria-on-tumors-influences-immune-response-and-survival-of-pa.h00-159305412.html Tumor Microbiome Diversity and Composition Influence Pancreatic Cancer Outcomes. 
-
-Faecal microbiota transplantation, a promising way to treat colorectal cancer (2019, commentary) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6945199/ Gut microbiota from colorectal cancer patients enhances the progression of intestinal adenoma in Apcmin/+ mice. 
 
 
 
