@@ -14,6 +14,7 @@ Main list at http://HumanMicrobiome.info/Intro
 * [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Brain-function]]
 * [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
 * [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Antibiotics]]
+  * [[GBS (Group B Strep)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#GBS]]
 * [[Breastfeeding|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Breastfeeding]]
 * [[C-section vs Vaginal birth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#c-section-vs-vaginal-birth]]
 * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Diet]]
@@ -108,10 +109,11 @@ http://HumanMicrobiome.info/Probiotics#Allergies
 
 _Short link to this section_: http://HumanMicrobiome.info/Maternity#Antibiotics
 
-Antibiotics for **GBS (Group B Strep)**: https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep
-
 General info on antibiotics: http://humanmicrobiome.info/#Antibiotics
 
+[Analytical approach to antibiotics](https://web.archive.org/web/20221003122639/https://old.reddit.com/r/HumanMicrobiome/comments/xui1sf/clarifying_my_position_on_antibiotics_for_the/). 
+
+&#x200B;
 
 This section covers the **lasting, long-term detriments**, especially during early life and pregnancy.
 
@@ -121,7 +123,7 @@ More at: http://HumanMicrobiome.info/Intro#More-effects-of-antibiotics
 
 Review, 2018: Antibiotics in early life: dysbiosis and the damage done: https://doi.org/10.1093/femsre/fuy018
 
-&#x200B;
+
 
 "A majority of preterm neonates receive antibiotics after birth without clear evidence to guide this practice" (Jan 2021, n=98) https://www.nature.com/articles/s41598-021-80982-6 - The REASON study is the first trial to randomize symptomatic preterm neonates to receive or not receive antibiotics in the first 48 hours after birth. These results suggest early antibiotic use may impact the gut-brain axis with the potential for consequences in early life development. Antibiotics and the developing intestinal microbiome, metabolome and inflammatory environment in a randomized trial of preterm infants. 
 
@@ -143,9 +145,7 @@ Early life exposure to antibiotics **in utero and through mother’s milk** disr
 
 &#x200B;
 
-"short-term disruption of gut bacteria makes infant mice more likely to develop **pneumonia**. It also makes them more likely to die from it. Longer term, continued disruptions to gut bacteria appears to cause **permanent immune system damage**" https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/ Intestinal commensal bacteria mediate lung mucosal immunity and promote resistance of newborn mice to infection (2017).
-
-The author also criticizes the current **[antibiotics for GBS practices](https://github.com/MaximilianKohler/Archive/wiki/Maternity#gbs-group-b-strep)**.
+"short-term disruption of gut bacteria makes infant mice more likely to develop **pneumonia**. It also makes them more likely to die from it. Longer term, continued disruptions to gut bacteria appears to cause **permanent immune system damage**" https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/ Intestinal commensal bacteria mediate lung mucosal immunity and promote resistance of newborn mice to infection (2017). The author also criticizes the current antibiotics for GBS practices.
 
 Duplicated in newborn rhesus macaques, and suggests **FMT** can be a useful intervention (2022) https://www.science.org/doi/10.1126/scitranslmed.abl3981 The balance between protective and pathogenic immune responses to pneumonia in the neonatal lung is enforced by gut microbiota. "Fecal microbiota transfer was associated with partial correction of the broad immune maladaptations and protection against severe pneumonia"
 
@@ -242,10 +242,31 @@ Maternal peripartum antibiotic exposure and the risk of postpartum depression (2
 
 &#x200B;
 
+## GBS:
+
+_Short link to this section_: http://HumanMicrobiome.info/Maternity#GBS
+
+**Group-B Strep**. 
+
+Current (April 2019) evidence does not support antibiotics for GBS:
+
+Group B streptococcal screening, intrapartum antibiotic prophylaxis, and neonatal early-onset infection rates in an Australian local health district: 2006-2016 (April 2019): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214295 "Seven of 10 term babies with EOGBS were born to mothers who screened negative. No change was detected in rates of neonatal early-onset group B streptococcal infection (EOGBS) over time and no difference in EOGBS in babies of screened and unscreened populations. Limitations of universal screening suggest alternatives be considered."
+
+Intrapartum antibiotics for known maternal Group B streptococcal colonization (2014): https://www.cochrane.org/CD007467/PREG_intrapartum-antibiotics-known-maternal-group-b-streptococcal-colonization "giving antibiotics is not supported by conclusive evidence, no clear differences in newborn deaths"
+
+The 2019 US guidelines ignored those systematic reviews & new evidence, and downplayed the harms of antibiotics: https://archive.vn/EUpRv
+
+2017 article: https://evidencebasedbirth.com/groupbstrep/
+
+2008 Swedish article says antibiotics should only be given for GBS under certain conditions: https://www.dagensmedicin.se/artiklar/2019/03/01/tumme-upp-for-antidot-och-sglt-hammare/ 
+
+[Dr Martin Blaser](https://cabm.rutgers.edu/person/martin-j-blaser) and [others](https://scienceblog.cincinnatichildrens.org/excessive-antibiotic-use-in-newborns-can-permanently-damage-lungs-defenses-study-raises-questions-about-how-antibiotics-are-prescribed/) have criticized the extreme and harmful approach of *"[To prevent infection in one infant, we are exposing 200 infants to the unwanted effects of antibiotics](https://web.archive.org/web/20220612224215/https://old.reddit.com/r/collapse/comments/bat7ml/while_antibiotic_resistance_gets_all_the/). A more balanced, more nuanced approach is possible."*
+
+Waterbirth and GBS (2010) https://pubmed.ncbi.nlm.nih.gov/21322437/ "low-risk women who give birth in water may have a far lower rate of newborn GBS than women who have a dry birth"
 
 
 
-
+&#x200B;
 
 # Breastfeeding:
 
