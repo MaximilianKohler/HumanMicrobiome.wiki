@@ -312,6 +312,8 @@ This [2021 study](https://web.archive.org/web/20211109131609/https://old.reddit.
 
 In cases of bile acid metabolism issues (which can cause a variety of things including diarrhea), a certain donor was able to correct/greatly improve that without doing anything special, when other donors had no impact. Donor quality seems to be the #1 factor for everything. 
 
+Fecal Microbiota Transplantation Combined with a Low FODMAP Diet for the Treatment of Irritable Bowel Syndrome with Predominant Diarrhea (Sep 2022) https://www.hindawi.com/journals/omcl/2022/5121496/ "LFD enhanced the efficacy of FMT, increased the gut microbial diversity after FMT, and strengthened the inhibitory effect of FMT on conditional pathogens"
+
 &#x200B;
 
 ---
