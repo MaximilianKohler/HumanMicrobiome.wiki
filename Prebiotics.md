@@ -180,11 +180,15 @@ FODMAPs, but not gluten, elicit modest symptoms of irritable bowel syndrome: a d
 
 Adult celiac disease with persistent IBS-type symptoms: a pilot study of an adjuvant FODMAP diet (2021, n=25) https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8514221/ "first study to demonstrate that an adjunct LFD is an effective dietary treatment for concurrent IBS in adult CD patients with biopsy-confirmed remission"
 
+Unfermented β-fructan fibers fuel inflammation in select inflammatory bowel disease patients (Sep 2022) https://www.gastrojournal.org/article/S0016-5085(22)01150-7/fulltext
+
 Prebiotic Supplementation Following Ileocecal Resection in a Murine Model is Associated With a Loss of Microbial Diversity and Increased Inflammation (2017): https://academic.oup.com/ibdjournal/article/24/1/101/4757510
 
 Sialic acid (acidic oligosaccharides) may contribute to cancer formation: https://archive.is/Ag7r7
 
 Both FOS & inulin can feed opportunistic microbes & worsen SIBO symptoms for some people: http://fixyourgut.com/dont-recommend-use-foss-improving-gut-health/
+
+
 
 ### Butyrate:
 
