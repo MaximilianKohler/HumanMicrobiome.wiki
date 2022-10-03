@@ -255,6 +255,8 @@ Consumption of a Fermented Milk Product Containing Bifidobacterium lactis CNCM I
 
 Yogurt improves insulin resistance and liver fat in obese women with nonalcoholic fatty liver disease and metabolic syndrome: a randomized controlled trial (May 2019, n=100) https://academic.oup.com/ajcn/article-abstract/109/6/1611/5499357
 
+Fermented-food diet increases microbiome diversity and decreases markers of inflammation (2021) https://www.cell.com/cell/fulltext/S0092-8674(21)00754-6 Gut-microbiota-targeted diets modulate human immune status.
+
 &#x200B;
 
 ### Kefir:
