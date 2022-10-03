@@ -232,7 +232,7 @@ Oral microbial dysbiosis and its performance in predicting oral cancer (Jul 2020
 Oral Microbiota from Periodontitis Promote Oral Squamous Cell Carcinoma Development via γδ T Cell Activation (Aug 2022)
 https://journals.asm.org/doi/10.1128/msystems.00469-22
 
-
+Streptococcus mutans promotes tumor progression in oral squamous cell carcinoma (2022) https://www.jcancer.org/v13p3358.htm
 
 
 # Pancreatic:
