@@ -287,6 +287,8 @@ People with amyotrophic lateral sclerosis (ALS) have an altered composition of t
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Alzheimers](http://HumanMicrobiome.info/Intro#Alzheimers)
 
+Perspective, Sep 2022: Scientists have proposed a new mechanistic model (AD2) for Alzheimer's, looking at it not as a brain disease, but as a chronic autoimmune condition that attacks the brain. https://www.sciencedaily.com/releases/2022/09/220927111332.htm Alzheimer's disease as an innate autoimmune disease (AD2): A new molecular paradigm. 
+
 Review, Sep 2021: Analysis the Link between Periodontal Diseases and Alzheimer’s Disease: A Systematic Review. "The current review suggests an association between periodontal disease and Alzheimer’s disease. The treatment of periodontal disease could be a way to explore Alzheimer’s disease prevention"
 
 Review, Mar 2019: The Role of Gut Microbiota in Pathogenesis of Alzheimer's Disease https://onlinelibrary.wiley.com/doi/abs/10.1111/jam.14264
@@ -783,6 +785,8 @@ Trans-maternal Helicobacter pylori exposure reduces allergic airway inflammation
 _Short link to this section_: [HumanMicrobiome.info/Intro#Autoimmunity](http://HumanMicrobiome.info/Intro#Autoimmunity)
 
 Re-framing the Theory of Autoimmunity in the Era of the Microbiome: Persistent Pathogens, Autoantibodies, and Molecular Mimicry (2018): http://www.discoverymedicine.com/Amy-D-Proal/2018/06/autoimmunity-in-era-of-microbiome-persistent-pathogens-autoantibodies-molecular-mimicry/ - The theory of autoimmunity was developed at a time when the human body was regarded as largely sterile. Antibodies in patients with chronic inflammatory disease could consequently not be tied to persistent human pathogens. The concept of the "autoantibody" was created to reconcile this phenomenon. This calls for a paradigm shift in autoimmune disease treatment. 
+
+Perspective, Sep 2022: Scientists have proposed a new mechanistic model (AD2) for Alzheimer's, looking at it not as a brain disease, but as a chronic autoimmune condition that attacks the brain. https://www.sciencedaily.com/releases/2022/09/220927111332.htm Alzheimer's disease as an innate autoimmune disease (AD2): A new molecular paradigm. 
 
 Review, 2022: Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis https://www.frontiersin.org/articles/10.3389/fimmu.2022.944387/full "FMT in the treatment of autoimmune diseases is effective and relatively safe, and it is expected to be used as a method to induce remission of active autoimmune diseases"
 
