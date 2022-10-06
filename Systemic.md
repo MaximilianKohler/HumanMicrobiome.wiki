@@ -64,6 +64,8 @@ Review, 2017: Gut Microbiota, Immune System, and Bone https://link.springer.com/
 Review, 2017: From Osteoimmunology to Osteomicrobiology: How the Microbiota and the Immune System Regulate Bone https://link.springer.com/article/10.1007%2Fs00223-017-0321-0
 
 
+Fecal microbiota transplantation ameliorates bone loss in mice with ovariectomy-induced osteoporosis via modulating gut microbiota and metabolic function (Sep 2022) https://www.sciencedirect.com/science/article/pii/S2214031X22000791
+
 Analysis of the associations between the human fecal microbiome and bone density, structure and strength: the MrOS cohort (Feb 2022, N = 831) https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4518 "Our findings bolster the view that the gut microbiome is associated with clinically important measures of bone health"
 
 The gut microbiota is a transmissible determinant of skeletal maturation (Jan 2021, mice) https://elifesciences.org/articles/64237
