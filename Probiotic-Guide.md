@@ -4,7 +4,9 @@ _Short link to this page_: [HumanMicrobiome.info/Probiotic-Guide](http://HumanMi
 
 ---
 
-**What is the best probiotic**? There is none. It varies from person to person based on each person's unique gut microbiome. 
+### What is the best probiotic? 
+
+There is none. It varies from person to person based on each person's unique gut microbiome. But there are some guidelines and hints to help you choose. 
 
 ---
 
