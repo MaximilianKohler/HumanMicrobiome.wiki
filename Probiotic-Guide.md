@@ -218,6 +218,8 @@ I would recommend introducing each product one at a time (for a few days each) s
 
 **This is the "anti-constipation" or "disruptor/bulldozer" category**. The primary mode of "anti-constipation" effects is increasing stool frequency and softness. This can be accompanied with other unwanted side effects though, such as bloating & gas. So these are not necessarily a "cure for constipation". 
 
+Fermented foods are wide-ranging, and cheese vs sauerkraut, for example, can have opposite effects. With many cheeses being constipating and sauerkraut being a disrupter. 
+
 Similar to the soil bacteria **warning,** I have not only found these to typically be harmful to myself, but I've seen a number of reports of people taking these multi-strain, high CFU count products and reporting that it caused them "[SIBO](https://archive.fo/mXDok)", fatigue, and other detrimental side effects. However, just like with the soil bacteria products, some people will benefit from these and it's not completely known who or why. See the (incomplete) "harmful impacts" section here: http://HumanMicrobiome.info/Probiotics
 
 
