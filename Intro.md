@@ -1129,6 +1129,8 @@ Review, 2016: Microbiome alterations in HIV infection a review: http://onlinelib
 
 Fecal microbiota transplantation in HIV: A pilot placebo-controlled study (Feb 2021, n=30) https://archive.vn/SScWt capsules (OpenBiome) or placebo for 8 weeks.
 
+Gut bacteria may contribute to susceptibility to HIV infection, UCLA-led research suggests (Sep 2022, n=55) https://www.uclahealth.org/news/gut-bacteria-may-contribute-susceptibility-hiv-infection Gut dysbiosis and inflammatory blood markers precede HIV with limited changes after early seroconversion
+
 Changes in gastrointestinal microbial communities influence HIV-specific CD8+ T-cell responsiveness to immune checkpoint blockade (Aug 2020, n=56, Openbiome) https://journals.lww.com/aidsonline/Abstract/2020/08010/Changes_in_gastrointestinal_microbial_communities.3.aspx
 
 Gut microbiota from high-risk men who have sex with men drive immune activation in gnotobiotic mice and in vitro HIV infection (April 2019): 
