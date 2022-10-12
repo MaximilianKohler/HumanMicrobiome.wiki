@@ -12,9 +12,11 @@ Review, Jan 2019: Impact of Gut Microbiota on Host Glycemic Control https://www.
 
 Review, 2018: The Role of Gut Microbiota in Obesity and Type 2 and Type 1 Diabetes Mellitus: New Insights into “Old” Diseases http://www.mdpi.com/2076-3271/6/2/32/htm 
 
-[Review, Dec 2017] Gut Microbiota Dysbiosis Drives and Implies Novel Therapeutic Strategies for Diabetes Mellitus and Related Metabolic Diseases https://www.frontiersin.org/articles/10.3389/fimmu.2017.01882/full
+Review, Dec 2017 Gut Microbiota Dysbiosis Drives and Implies Novel Therapeutic Strategies for Diabetes Mellitus and Related Metabolic Diseases https://www.frontiersin.org/articles/10.3389/fimmu.2017.01882/full
 
-[Review, Dec 2017] Microbial Regulation of Glucose Metabolism and Insulin Resistance: http://www.mdpi.com/2073-4425/9/1/10/htm
+Review, Dec 2017 Microbial Regulation of Glucose Metabolism and Insulin Resistance: http://www.mdpi.com/2073-4425/9/1/10/htm
+
+FMT: Washed microbiota transplantation improves patients with high blood glucose in South China (Sep 2022, n=195) https://www.frontiersin.org/articles/10.3389/fendo.2022.985636/full
 
 Altered Gut Microbiota Activate and Expand Insulin B15-23-Reactive CD8+ T-Cells (Feb 2019) "In mice with low incidence of autoimmune diabetes, broad-spectrum antibiotic treatment led to male mice developing accelerated diabetes" http://diabetes.diabetesjournals.org/content/early/2019/02/18/db18-0487
 
