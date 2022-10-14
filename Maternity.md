@@ -446,6 +446,8 @@ Review, Feb 2019: "clinical results on the effects of probiotics on low birth we
 
 ### Benefits:
 
+Probiotics added to maternal nutrition affect ınfantile colic symptoms and fecal microbiota profile: a single-blind randomized controlled study (Sep 2022, n=31) https://e-cep.org/journal/view.php?doi=10.3345/cep.2022.00766 "Infants whose mothers were supplemented with Actiregularis for 15 days showed a decreased frequency and intensity of crying as well as a significantly increased bacterial diversity in the stools"
+
 Supplementation with a probiotic mixture accelerates gut microbiome maturation and reduces intestinal inflammation in extremely preterm infants (May 2022, n=57) https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(22)00211-6
 
 Administration of Infloran (Bifidobacterium bifidum BB07 and Lactobacillus acidophilus LA37), associated with a significantly decreased risk of NEC and late-onset sepsis in our neonatal unit, and no safety issues. https://medicalxpress.com/news/2019-11-billions-bacteria-boost-gut-health.html. Incidence of necrotising enterocolitis before and after introducing routine prophylactic Lactobacillus and Bifidobacterium probiotics (Oct 2019).
