@@ -871,6 +871,8 @@ Multiple reviews connecting cardiovascular disease to the gut microbiome:  https
 
 Gut intraepithelial T cells calibrate metabolism and accelerate cardiovascular disease (2019): https://www.nature.com/articles/s41586-018-0849-9 "Integrin β7− mice that lack natural IELs are metabolically hyperactive and, when fed a high-fat and high-sugar diet, are resistant to obesity, hypercholesterolaemia, hypertension, diabetes and atherosclerosis"
 
+A gut bacterium tackles atherosclerosis (Oct 2022) https://www.nature.com/articles/s42255-022-00648-z Gut Parabacteroides merdae protects against cardiovascular damage by enhancing branched-chain amino acid catabolism https://www.nature.com/articles/s42255-022-00649-y
+
 Gut microbiota composition explains more variance in the host cardiometabolic risk than genetic ancestry (2018): https://www.biorxiv.org/content/early/2018/08/17/394726
 
 Individual variations in cardiovascular-disease-related protein levels are driven by genetics and gut microbiome (2018): https://doi.org/10.1038/s41588-018-0224-7 "This study provides important evidence for a joint genetic and microbial effect in cardiovascular disease and provides directions for future applications in personalized medicine"
