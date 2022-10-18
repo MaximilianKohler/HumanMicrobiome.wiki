@@ -63,7 +63,7 @@ If you cannot find a participating doctor, the tests can be ordered directly (ha
 
 For the **stool testing** portion you can use https://www.mymedlab.com or https://mylabsforlife.com to get the [Diagnostic Solutions **GI Map**](https://www.diagnosticsolutionslab.com/tests/gi-map) test. In the EU you can try https://ifu-wolfhagen.de/ or https://smartnutrition.co.uk/ to get the GI Map. 
 
-If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf), it has all of the required stool tests and most of the "specific situations" stool tests listed in the EU guidelines. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. If you get this test through a provider you need to specifically ask them to check off on the order the "beta-lactamase resistance" section, or "Antibiotic Resistance Genes, genotypes". Mymedlab said "when you receive your kit, you can make the change on the requisition form". 
+If you look at their [Sample Report](https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report.pdf), it has all of the required stool tests and most of the "specific situations" stool tests listed in the EU guidelines. The donor will need to create an account on mymedlab and share the login info with you so you can order/pay for the test. If you get this test through a provider you need to specifically ask them to check off on the order the "beta-lactamase resistance" section, or "Antibiotic Resistance Genes, genotypes". Mymedlab said "when you receive your kit, you can make the change on the requisition form". 
 
 **Blood testing** can typically be done at a free STD clinic. https://gettested.cdc.gov/
 
