@@ -461,7 +461,7 @@ Here's an [example report from BioScreen](https://archive.is/6uljJ), which goes 
 
 Example report from [Genova's GI Effects](https://www.gdx.net/core/sample-reports/gi-effects-2200-sample-report.pdf). 
 
-Example report from [Diagnostic Solutions GI Map](https://www.diagnosticsolutionslab.com/tests/gi-map): https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report_ARs.pdf - this one seems very useful. 
+Example report from [Diagnostic Solutions GI Map](https://www.diagnosticsolutionslab.com/tests/gi-map): https://www.diagnosticsolutionslab.com/sites/default/files/GI-MAP-Sample-Report.pdf - this one seems very useful. 
 
 Directlabs.com has a variety of tests: https://store.directlabs.com/ - https://directlabs.com/specialty-labs - The "Comprehensive Digestive Stool Analysis 2.0™ (CDSA 2.0)-Genova Kit" is probably the most useful one from them. 
 
