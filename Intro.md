@@ -1286,6 +1286,8 @@ https://archive.fo/eMV7m
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#FMT-for-IBS](http://HumanMicrobiome.info/Intro#FMT-for-IBS)
 
+Pre-Antibiotic Treatment Followed by Prolonged Repeated Faecal Microbiota Transplantation Improves Symptoms and Quality of Life in Patients with Irritable Bowel Syndrome: An Observational Australian Clinical Experience (Oct 2022, n=60) https://www.hindawi.com/journals/grp/2022/6083896/
+
 Fecal microbiota transplantation relieves abdominal bloating in children with functional gastrointestinal disorders via modulating the gut microbiome and metabolome (Oct 2022, n=12) https://onlinelibrary.wiley.com/doi/10.1111/1751-2980.13135 "Abdominal bloating was relieved in all pediatric FGID patients by FMT at 8 weeks. Pain and diarrhea improved"
 
 Fecal microbiota transplantation in the treatment of irritable bowel syndrome: a single-center prospective study in Japan (Jul 2022, n=17) https://bmcgastroenterol.biomedcentral.com/articles/10.1186/s12876-022-02408-5 "about 60% of Japanese patients with IBS showed improvement in both the IBS-SI and BSFS, without severe side effects"
