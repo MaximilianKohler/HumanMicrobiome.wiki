@@ -287,6 +287,8 @@ People with amyotrophic lateral sclerosis (ALS) have an altered composition of t
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Alzheimers](http://HumanMicrobiome.info/Intro#Alzheimers)
 
+Review, Oct 2022: Intestinal Flora Affect Alzheimer's Disease by Regulating Endogenous Hormones https://link.springer.com/article/10.1007/s11064-022-03784-w
+
 Perspective, Sep 2022: Scientists have proposed a new mechanistic model (AD2) for Alzheimer's, looking at it not as a brain disease, but as a chronic autoimmune condition that attacks the brain. https://www.sciencedaily.com/releases/2022/09/220927111332.htm Alzheimer's disease as an innate autoimmune disease (AD2): A new molecular paradigm. 
 
 Review, Sep 2021: Analysis the Link between Periodontal Diseases and Alzheimer’s Disease: A Systematic Review. "The current review suggests an association between periodontal disease and Alzheimer’s disease. The treatment of periodontal disease could be a way to explore Alzheimer’s disease prevention"
@@ -1697,6 +1699,8 @@ Impact of genetics on the microbiome: http://HumanMicrobiome.info/Genetics
 ## Hormones:
 
 _Short link to this section_: [HumanMicrobiome.info/Intro#Hormones](http://HumanMicrobiome.info/Intro#Hormones)
+
+Review, 2022: Intestinal Flora Affect Alzheimer's Disease by Regulating Endogenous Hormones https://link.springer.com/article/10.1007/s11064-022-03784-w
 
 Review, 2018: Gut Microbiota and the Neuroendocrine System: https://link.springer.com/article/10.1007%2Fs13311-017-0600-5 - "the gut microbiota is the body’s major neuroendocrine system that controls various body processes in response to stress, the hypothalamic–pituitary–adrenal (HPA) axis"
 
