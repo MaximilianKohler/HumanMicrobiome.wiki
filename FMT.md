@@ -564,6 +564,8 @@ We then compared four different strategies based on the frequency of FMT over fo
 
 For UC/IBD: "As for the frequency of FMT administration, once a week seemed to work in our study. The efficacy was similar in the Australian studies, in which FMT was performed 5 times a week for 8 weeks. Therefore, I think that FMT definitely needs to be given more than once, probably repeatedly over at least 6 weeks, unlike with C difficile infection" http://www.gastroenterologyandhepatology.net/archives/may-2018/update-on-fecal-microbiota-transplantation-in-patients-with-inflammatory-bowel-disease/
 
+Personal experience: With the best donors I used it seemed like I needed a daily dose for a long period of time. Recently [I tested a 1x/week dose and was not impressed](https://web.archive.org/web/20221101144334/https://old.reddit.com/r/FMTClinics/comments/uase7j/humanmicrobesorg_donor_flrs1997_addressing_ibsd/). It might be ok for a maintenance dose, but not more than that. 
+
 ---
 
 
