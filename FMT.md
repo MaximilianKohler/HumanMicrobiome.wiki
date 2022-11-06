@@ -202,7 +202,7 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#upper-vs-lower-routes](h
 
 *Upper, also known as "top down" or oral, can be done directly, or via capsules, or via naso tube.* 
 
-*Lower/rectal route, can be done via retention enema, or colonoscopy.* 
+*Lower/rectal route, can be done via deep retention enema, or colonoscopy.* 
 
 Lower-only is possibly inferior to capsules because it only gets the colon, which is a small part of the entire digestive system. 
 
@@ -219,6 +219,8 @@ Lower endoscopic delivery of freeze-dried intestinal microbiota results in more 
 March 2021 study showed that both routes together was more effective than either-or: https://www.dldjournalonline.com/article/S1590-8658(21)00090-6/fulltext
 
 Sep 2022, meta-analysis - "Our results provide further support for administering FMT by combined routes" https://web.archive.org/web/20220917205431/https://old.reddit.com/r/HumanMicrobiome/comments/xgkmk2/two_slightly_conflicting_fmt_meta_analyses/
+
+The Efficacy of Faecal Microbiota Transplant and Rectal Bacteriotherapy in Patients with Recurrent Clostridioides difficile Infection: A Retrospective Cohort Study (Oct 2022, n=343) https://www.mdpi.com/2073-4409/11/20/3272/htm "FMT capsules were more effective than both FMT enema and RBT; 79.9% in the FMT capsule group, 53.3% in the FMT enema group, and 61.8% in the RBT group"
 
 OpenBiome, the main US stool bank (c.diff only) offers all 3 methods (enema, naso tube, capsules): http://www.openbiome.org/fmtcapsules/ - http://www.openbiome.org/clinical-guidance
 
