@@ -447,6 +447,8 @@ Here are [examples of the same stool sample sequenced by two different companies
 
 Nonsensical results like [this](https://archive.is/VVfpa) are common. And these two studies [[1](http://journal.frontiersin.org/article/10.3389/fmicb.2016.01643/full)][[2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134802)] explain why. Essentially, many people's stools are not uniform, thus depending on which part of the stool you sample, you'll get different results. Thus homogenizing the stool prior to sampling will give more consistent results, but also changes the proportions of the results. This is likely a major problem with uBiome for instance, who use a swab method rather than whole stool. 
 
+Nov 2022: The GI Map Test is INACCURATE?! https://www.youtube.com/watch?v=SElE18L0MqA - video detailing major issues with the GI Map and other similar tests, such as GI360 by DDI, and GI Effects.
+
 Various companies that do it: ubiome, genova, American Gut, viome, uBiota, doctor's data, bioscreen. Here's a [comparison of the different microbes each test for](https://cfsremission.files.wordpress.com/2018/04/comparelabs.pdf).
 
 Analysis of Viome: https://microbiomedigest.com/2019/04/25/a-review-of-the-recent-viome-preprint/
