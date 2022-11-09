@@ -1358,13 +1358,17 @@ Review, 2016: How the microbiota shapes rheumatic diseases: https://www.nature.c
 
 Review, 2016: Microbiota and Arthritis: Correlations or Cause? https://www.ncbi.nlm.nih.gov/pubmed/26814405 - http://www.medscape.com/viewarticle/858691_1 - http://www.medscape.com/viewarticle/858691_3 
 
+
 Fecal microbiota transplantation for rheumatoid arthritis: A case report (Dec 2020) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869316/ "As far as we know, this is the first reported case that used FMT to treat RA successfully"
+
 
 The Microbiome in Pediatric Rheumatic Diseases (2016): http://www.the-rheumatologist.org/article/microbiome-pediatric-rheumatic-diseases/ 
 
 A single bacterium restores the microbiome dysbiosis to protect bones from destruction in a rat model of rheumatoid arthritis (July 2019). L. casei (ATCC334). https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0719-1
 
 Two rheumatoid arthritis–specific autoantigens correlate microbial immunity with autoimmune responses in joints. In rheumatoid arthritis (RA), immunological triggers at mucosal sites, such as the gut microbiota, may promote autoimmunity that affects joints. **(plus many more in comments)**:  https://archive.fo/NOdCX#selection-789.0-789.1
+
+"findings demonstrate a mechanism of RA pathogenesis through which a specific intestinal strain of bacteria can drive systemic autoantibody generation and joint-centered antibody deposition and immune activation" (Oct 2022) https://www.science.org/doi/10.1126/scitranslmed.abn5166 Clonal IgA and IgG autoantibodies from individuals at risk for rheumatoid arthritis identify an arthritogenic strain of Subdoligranulum.
 
 Oregon study suggests some gut microbes may be keystones of health. "The inflammatory response in the third fish was completely controlled by the low-abundance species" (2015): https://around.uoregon.edu/content/oregon-study-suggests-some-gut-microbes-may-be-keystones-health - https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(15)00419-9
 
