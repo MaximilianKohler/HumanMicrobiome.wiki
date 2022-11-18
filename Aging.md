@@ -124,6 +124,8 @@ Young fecal transplantation mitigates the toxicity of perfluorobutanesulfonate a
 
 ## Microbial signatures:
 
+Toward an improved definition of a healthy microbiome for healthy aging (Nov 2022) https://www.nature.com/articles/s43587-022-00306-9 "increasing uniqueness and diversity are features of an aging–host microbiome in general (especially for the Westernized populations), but not necessarily a signature of a putatively beneficial microbiome" https://archive.ph/Fw7NF#selection-2693.12-2697.0
+
 Gut microbiome pattern reflects healthy ageing and predicts survival in humans (Feb 2021, n>9000) https://www.nature.com/articles/s42255-021-00348-0
 
 Comparative analysis of the gut microbiota in centenarians and young adults shows a common signature across genotypically non-related populations (Feb 2019): https://www.sciencedirect.com/science/article/pii/S0047637418302057 "Akkermansia, Alistipes, and Ruminococcoaceae D16 as signature taxa of longevity"
