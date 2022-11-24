@@ -1962,17 +1962,23 @@ Encourage spread of c.diff to people who haven't taken antibiotics (2016): https
 
 Reduces gut diversity of housemates who haven’t taken antibiotics: http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0187-9 Microbial diversity in individuals and their household contacts following typical antibiotic courses (2016). 
 
-Negative impact on the phageome; low doses can make phages go extinct by making bacteria resistant to them (2016): https://archive.is/lHdQG 
-
-Alter and deplete the virome (DNA viruses, RNA viruses, phages, 2019): https://archive.fo/9W9Ke
-
 In antibiotics-treated mice, serotonin, tryptophan hydroxylase 1, and secondary bile acids levels were decreased: https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-016-1105-4 Antibiotics-induced depletion of mice microbiota induces changes in host serotonin biosynthesis and intestinal motility (2017). 
 
 Depletion of the gut microbiome by antibiotics impairs the body's ability to eliminate toxins like [arsenic](https://www.nature.com/articles/s41467-018-07803-9) and [mercury](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1600-0773.1981.tb00903.x).
 
+
+### Virome:
+
+Negative impact on the phageome; low doses can make phages go extinct by making bacteria resistant to them (2016): https://archive.is/lHdQG 
+
+Alter and deplete the virome (DNA viruses, RNA viruses, phages, 2019): https://archive.fo/9W9Ke
+
+Impact of antibiotic perturbation on fecal viral communities in mice (2022) https://academic.oup.com/g3journal/advance-article/doi/10.1093/g3journal/jkac293/6839982 "Viral community composition only partially recovered. Compositional shifts in the virome and bacteriome were highly correlated, suggesting that the loss of specific phages may contribute to prolonged dysregulation of the bacterial community composition"
+
+
 &#x200B;
 
-**Damage immune system**:
+### Damage immune system:
 
 Antibiotic-Induced Changes to the Host Metabolic Environment Inhibit Drug Efficacy and Alter Immune Function (2017): https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(17)30455-9 - https://newatlas.com/antibiotics-counteract-immune-system/52457/
 
