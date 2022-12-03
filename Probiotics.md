@@ -141,6 +141,8 @@ Pathogenic relevance of Lactobacillus: a retrospective review of over 200 cases 
 
 Researchers from the University of Vermont (UVM) have found that a species of gut microbiome bacteria called Lactobacillus reuteri—which is commonly used in probiotics— can increase disease severity in a mouse model of multiple sclerosis (MS), but only in genetically susceptible animals (2020) https://www.genengnews.com/news/role-of-gut-microbiome-in-multiple-sclerosis-depends-on-genetic-makeup-study-in-mice-suggests/
 
+Lactobacillus reuteri tryptophan metabolism promotes host susceptibility to CNS autoimmunity (Nov 2022, mice) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01408-7 "In summary, we find that metabolism of dietary tryptophan by specific gut commensal microbes such as L. reuteri can unexpectedly promote experimental autoimmune disease."
+
 L. reuteri exacerbates TLR7-dependent lupus in conventional and germ-free mice (2018): https://doi.org/10.1016/j.chom.2018.11.009
 
 Probiotics associated with a higher rate of c.diff recurrence (Oct 2017): https://idsa.confex.com/idsa/2017/webprogram/Paper66294.html
