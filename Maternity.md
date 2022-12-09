@@ -387,7 +387,7 @@ Maternal diet during pregnancy is related with the infant stool microbiome in a 
 
 Mom's Diet Right Before Pregnancy Can Alter Baby's Genes: http://www.npr.org/sections/health-shots/2014/04/29/307787984/moms-diet-right-before-pregnancy-can-alter-babys-genes 
 
-Gut microbiomes of mouse pups are permanently altered when moms are fed a low-fiber diet while nursing. (Dec 2022) https://www.eurekalert.org/news-releases/972806 Maternal fiber deprivation alters microbiota in offspring, resulting in low-grade inflammation and predisposition to obesity
+Maternal fiber deprivation alters microbiota in offspring, resulting in low-grade inflammation and predisposition to obesity (Dec 2022, mice) https://www.eurekalert.org/news-releases/972806 
 
 
 Pregnant women who fast for Ramadan risk damage to their babies[[1](http://www.independent.co.uk/life-style/health-and-families/health-news/pregnant-women-who-fast-for-ramadan-risk-damage-to-their-babies-study-finds-2010055.html)][[2](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1144209)][[3](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1898462)]. 
