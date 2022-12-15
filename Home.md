@@ -116,19 +116,24 @@ Tributyltin (TBT) [[1](https://www.sciencedirect.com/science/article/pii/S138266
 
 _Short link to this section_: [HumanMicrobiome.info#Antibiotics](http://HumanMicrobiome.info#Antibiotics)
 
-IV vs oral, which is more harmful: https://archive.is/9QV89
+**IV vs oral**, which is more harmful: https://archive.is/9QV89
 
-Many studies showing long-term damage: http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics
+Many studies showing **long-term damage**: http://HumanMicrobiome.info/Intro#more-effects-of-antibiotics
 
 Responses are individualized [[1](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0725-3)][[2](https://www.nature.com/articles/s41522-019-0103-8)]. [2020 study finds 21 bacterial species associated with ecological recovery post antibiotic therapy](https://www.nature.com/articles/s41559-020-1236-0). 
 
 Some evidence suggests you shouldn't give antibiotics while the target is nutrient starved [[1](https://www.eurekalert.org/pub_releases/2018-06/pues-tik062918.php)][[2](https://www.acsh.org/news/2018/01/11/spoonful-baking-soda-helps-antibiotics-go-down-12387)][[3](http://www.contagionlive.com/news/maple-syrup-extract-enhances-the-potency-of-certain-antibiotics)]. 
 
-Non-antibiotic drugs promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
+**Non-antibiotic drugs** promote antibiotic resistance. These accidental bactericides included proton-pump inhibitors such as omeprazole, calcium-channel blockers, antihistamines, painkillers and antipsychotics. (2018): https://archive.fo/VrGM7
+
+**Natural antimicrobials** like Oil of Oregano and Iodine are broad-spectrum, and thus _not_ safer than prescription abx. https://web.archive.org/web/20221215121451/https://old.reddit.com/r/healthdiscussion/comments/9zh1gg/high_dose_iodine_is_extremely_harmful_to_the_gut/
 
 More via "antibiotics" flair in sidebar: https://old.reddit.com/r/humanmicrobiome/search?q=flair%3A%27Antibiotics%27&sort=new&restrict_sr=on
 
+
 &#x200B;
+
+### Abx course:
 
 Why your doctor’s advice to take all your antibiotics may be wrong: https://archive.fo/qikfW
 
@@ -140,13 +145,21 @@ Shorter (7 day vs 14 day), tailored antibiotic regimens shown effective at treat
 
 Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians (Apr 2021) https://www.acpjournals.org/doi/10.7326/M20-7355
 
-&#x200B;
 
-Antibiotics from dentists/for dental work: https://archive.ph/aIshI#selection-1725.0-1725.1
 
 &#x200B;
 
-### Surgery:
+### Abx dentistry:
+
+Antibiotics for dental work; no evidence they help, yet dentists are randomly giving them out: https://www.washingtonpost.com/national/health-science/did-his-artificial-hips-put-him-at-risk-of-infection-when-he-saw-the-dentist/2016/10/07/1a0d4b54-60a5-11e6-9d2f-b1a3564181a1_story.html 
+
+Most preventive antibiotics prescribed by dentists are unnecessary (2019) https://today.uic.edu/most-preventive-antibiotics-prescribed-by-dentists-are-unnecessary
+
+
+
+&#x200B;
+
+### Abx surgery:
 
 Prophylactic antibiotics and caesarean section. (1990) https://www.bmj.com/content/300/6716/2 - says antibiotics aren't always necessary during c-sections. Yet many countries give them out 100% of the time. The article ignores collateral damage done to the human microbiome, but that's not surprising considering it was written in 1990. But I couldn't find one written in the past 10 years.
 
@@ -163,6 +176,8 @@ Antibiotics are the main cause of life threatening allergic reactions during sur
 
 
 &#x200B;
+
+### Abx misc:
 
 In a lab, researchers created three new antibiotics that kill C. difficile by preventing the expression of bacterial genes that are important for its survival. This approach — called antisense therapy — allows the drug to kill only C. difficile, unlike many antibiotics that kill multiple forms of bacteria. (2018): http://news.psu.edu/story/523890/2018/06/06/research/killing-bacteria-silencing-genes-may-be-alternative-antibiotics
 
