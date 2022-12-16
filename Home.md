@@ -189,6 +189,8 @@ In a Poor Kenyan Community, Cheap Antibiotics Fuel Deadly Drug-Resistant Infecti
 
 Antibiotics and the developing intestinal microbiome, metabolome and inflammatory environment in a randomized trial of preterm infants (Jan 2021, n=98) https://www.nature.com/articles/s41598-021-80982-6 "A majority of preterm neonates receive antibiotics after birth without clear evidence to guide this practice"
 
+GBS (Group-B Strep): http://humanmicrobiome.info/Maternity#GBS
+
 
 
 
@@ -219,8 +221,6 @@ Swedish 2010 article mentioning prophylactic antibiotics aren't always given dur
 The cited PDF: Swedish Council on Health Technology Assessment https://translate.google.com/translate?sl=auto&tl=en&js=y&u=https%3A%2F%2Fwww.sbu.se%2Fcontentassets%2Fea33b7102afb40b2ad43fe3d9566b386%2Fantibiotikaprofylax_sammanfattning.pdf says "The scientific evidence is insufficient to assess the effect of antibiotic prophylaxis in several surgical procedures where it is used today. The lack of empirical studies means that there is no evidence for efficacy of antibiotic prophylaxis."
 
 Antibiotics are the main cause of life threatening allergic reactions during surgery (2018): https://doi.org/10.1136/bmj.k2124
-
-GBS (Group-B Strep): http://humanmicrobiome.info/Maternity#GBS
 
 
 
