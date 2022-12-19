@@ -16,7 +16,7 @@ Review, Dec 2017 Gut Microbiota Dysbiosis Drives and Implies Novel Therapeutic S
 
 Review, Dec 2017 Microbial Regulation of Glucose Metabolism and Insulin Resistance: http://www.mdpi.com/2073-4425/9/1/10/htm
 
-FMT: Washed microbiota transplantation improves patients with high blood glucose in South China (Sep 2022, n=195) https://www.frontiersin.org/articles/10.3389/fendo.2022.985636/full
+**FMT**: Washed microbiota transplantation improves patients with high blood glucose in South China (Sep 2022, n=195) https://www.frontiersin.org/articles/10.3389/fendo.2022.985636/full
 
 Altered Gut Microbiota Activate and Expand Insulin B15-23-Reactive CD8+ T-Cells (Feb 2019) "In mice with low incidence of autoimmune diabetes, broad-spectrum antibiotic treatment led to male mice developing accelerated diabetes" http://diabetes.diabetesjournals.org/content/early/2019/02/18/db18-0487
 
@@ -66,13 +66,29 @@ Review, 2018: Modulation of the immune system by the gut microbiota in the devel
 
 Review, 2017: Microbiota: Diet can protect against type 1 diabetes: http://www.ncbi.nlm.nih.gov/pubmed/28422177 
 
+
+### T1 FMT:
+
+Fecal microbiota transplantation treatment of autoimmune-mediated type 1 diabetes: A systematic review (Dec 2022) https://www.frontiersin.org/articles/10.3389/fcimb.2022.1075201/full
+
 Fecal microbiota transplantation treatment for type 1 diabetes mellitus with malnutrition: a case report (Aug 2022) https://journals.sagepub.com/doi/10.1177/20406223221117449 "nausea and vomiting were significantly relieved. In addition, constipation, nutritional status, and blood glucose control (fasting blood glucose, HbA1c) gradually improved"
 
 Fecal microbiota transplantation treatment of autoimmune-mediated type 1 diabetes mellitus (Aug 2022, n=2) https://www.frontiersin.org/articles/10.3389/fimmu.2022.930872/full "Our results suggest that FMT is an effective treatment for autoimmune T1DM"
 
 Faecal microbiota transplantation halts progression of human new-onset type 1 diabetes in a randomised controlled trial (Oct 2020, n=20) https://gut.bmj.com/content/early/2020/10/25/gutjnl-2020-322630 Three autologous or allogenic (healthy donor) FMTs over a period of 4 months, 12 month follow up.
 
+
+### T1 Antibiotics:
+
 Single Course of Antibiotics Early in Life May Increase Type 1 Diabetes Risk (2018): https://www.genengnews.com/gen-news-highlights/single-course-of-antibiotics-early-in-life-may-increase-type-1-diabetes-risk/81256065 - https://doi.org/10.7554/eLife.37816 
+
+A study from the Aalto University finds that environmental factors such as the prevalence of antibiotics are part of what makes Finns the most likely in the world to contract Type I diabetes: http://yle.fi/uutiset/osasto/news/finnish_study_connects_infants_intestinal_microbes_to_childhood_diabetes/9530493 
+
+Antibiotic-mediated gut microbiome perturbation accelerates development of type 1 diabetes in mice: http://www.nature.com/articles/nmicrobiol2016140 
+
+
+
+&#x200B;
 
 Clostridial Butyrate Biosynthesis Enzymes Are Significantly Depleted in the Gut Microbiota of Nonobese Diabetic Mice (2018). https://msphere.asm.org/content/3/5/e00492-18 "results support a model for gut microbiota influence on T1D development involving bacterium-produced metabolites as butyrate"
 
@@ -84,9 +100,6 @@ Yale study shows that gut microbes could trigger type 1 diabetes: http://www.dia
 
 Italian 2017 study ties inflammation, gut bacteria to type 1 diabetes: http://www.upi.com/Health_News/2017/01/19/Study-ties-inflammation-gut-bacteria-to-type-1-diabetes/3631484859891/ 
 
-A study from the Aalto University finds that environmental factors such as the prevalence of antibiotics are part of what makes Finns the most likely in the world to contract Type I diabetes: http://yle.fi/uutiset/osasto/news/finnish_study_connects_infants_intestinal_microbes_to_childhood_diabetes/9530493 
-
-Antibiotic-mediated gut microbiome perturbation accelerates development of type 1 diabetes in mice: http://www.nature.com/articles/nmicrobiol2016140 
 
 Multi-omic characteristics of the gut microbiome in individuals with T1DM compared to healthy relatives show a greater influence of microbes rather than genetics of T1DM. This study identifies the expression of T1DM-associated microbial functions to distinct taxa: http://www.gutmicrobiotaforhealth.com/en/integrated-multi-omics-study-human-gut-microbiome-four-families-multiple-cases-type-1-diabetes/
 
@@ -105,7 +118,13 @@ Review, 2021: Reconstruction of intestinal microecology of Type 2 diabetes by fe
 
 Review, 2018: Inflammation and Gut-Brain Axis During Type 2 Diabetes: Focus on the Crosstalk Between Intestinal Immune Cells and Enteric Nervous System https://doi.org/10.3389/fnins.2018.00725
 
+
+### T2 FMT:
+
 Prospective Study Reveals Host Microbial Determinants of Clinical Response to Fecal Microbiota Transplant Therapy in Type 2 Diabetes Patients (Mar 2022, n=37) https://www.frontiersin.org/articles/10.3389/fcimb.2022.820367/full "Out of 17 T2DM patients, 11 were found to significantly improve T2DM symptoms"
+
+
+&#x200B;
 
 By destroying the mucous membrane in the small intestine and causing a new one to develop, scientists stabilized the blood sugar levels of people with type 2 diabetes. https://www.theguardian.com/society/2018/oct/24/spectacular-diabetes-treatment-could-end-daily-insulin-injections Duodenal Mucosal Resurfacing Elicits Improvement in Glycemic and Hepatic Parameters in Type 2 Diabetes—One-Year Multicenter Study Results (2018): http://diabetes.diabetesjournals.org/content/67/Supplement_1/1137-P
 
@@ -136,3 +155,5 @@ The association of type II diabetes with gut microbiota composition: http://www.
 Systematic review assessing the effectiveness of dietary intervention on gut microbiota in adults with type 2 diabetes (2018): https://link.springer.com/article/10.1007%2Fs00125-018-4632-0 "Dietary intervention was found to modulate the gut microbiota and improve glucose control in individuals with type 2 diabetes." 
 
 Diabetes-Associated Alterations in the Cecal Microbiome and Metabolome are **Independent of Diet or Environment** in the UC Davis Type 2-Diabetes Mellitus Rat Model (2018): https://www.physiology.org/doi/abs/10.1152/ajpendo.00203.2018 
+
+&#x200B;
