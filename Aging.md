@@ -83,6 +83,8 @@ Researchers studying the gut bacteria of thousands of people around the globe ha
 
 _Short link to this section_: http://HumanMicrobiome.info/Aging#FMT
 
+Gut microbiota of the young ameliorates physical fitness of the aged in mice (Dec 2022) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01386-w "young-derived gut microbiota rejuvenates the physical fitness of the aged by altering the microbial composition of the gut and gene expression in muscle and skin"
+
 Regular fecal microbiota transplantation to Senescence Accelerated Mouse-Prone 8 (SAMP8) mice delayed the aging of locomotor and exploration ability by rejuvenating the gut microbiota (Oct 2022) https://www.frontiersin.org/articles/10.3389/fnagi.2022.991157/full "FMT from younger donors can delay aging-related declines in locomotor and exploration ability in mice"
 
 Fecal microbiota transfer between young and aged mice reverses hallmarks of the aging gut, eye, and brain (Apr 2022) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01243-w
