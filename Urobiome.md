@@ -37,6 +37,8 @@ Alterations in the Urinary Microbiota Are Associated With **Cesarean Delivery** 
 
 ## Urinary Tract Infections:
 
+A Case of Successful Treatment of Recurrent Urinary Tract Infection by Extended-Spectrum β-Lactamase Producing Klebsiella pneumoniae Using Oral Lyophilized Fecal Microbiota Transplant (Dec 2022) https://www.liebertpub.com/doi/10.1089/mdr.2022.0031
+
 Are Antibiotics the Cause, Not Solution, of Recurrent UTIs? (May 2022, n=31) https://www.usnews.com/news/health-news/articles/2022-05-09/are-antibiotics-the-cause-not-solution-of-recurrent-utis Longitudinal multi-omics analyses link gut microbiome dysbiosis with recurrent urinary tract infections in women https://www.nature.com/articles/s41564-022-01107-x 
 
 "Recent evidence supports a role for the gut as a source for UTIs. We identify bacterial taxa associated with decreased risk for Enterobacteriaceae bacteriuria and Enterobacteriaceae UTI in kidney transplant recipients, which supports future studies on modulating the gut microbiota as a novel treatment for preventing UTIs" (Aug 2020) https://www.tandfonline.com/doi/full/10.1080/19490976.2020.1805281
