@@ -15,6 +15,7 @@ _Short link to this page: http://HumanMicrobiome.info/Cancer_
 * [[Lung|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Lung]]
 * [[Myeloma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Myeloma]]
 * [[Oral|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Oral]]
+* [[Ovarian|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Ovarian]]
 * [[Pancreatic|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Pancreatic]]
 * [[Prostate|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Prostate]]
 * [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Cancer#Misc]]
@@ -233,6 +234,13 @@ Oral Microbiota from Periodontitis Promote Oral Squamous Cell Carcinoma Developm
 https://journals.asm.org/doi/10.1128/msystems.00469-22
 
 Streptococcus mutans promotes tumor progression in oral squamous cell carcinoma (2022) https://www.jcancer.org/v13p3358.htm
+
+
+
+# Ovarian:
+
+Akkermansia supplementation reverses the tumor-promoting effect of the fecal microbiota transplantation in ovarian cancer (Dec 2022) https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01789-2 "FMT from patients with OC promotes tumor development in OC-bearing mice."
+
 
 
 # Pancreatic:
