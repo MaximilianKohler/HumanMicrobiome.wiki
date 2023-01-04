@@ -28,17 +28,27 @@ A reasonable situation to use aFMT would be if you are in great health, have goo
 ---
 
 * ### Question 3: 
+
 What can I do generally to try and **maintain or develop** a healthy gut microbiome?
 
 * ### Answer: 
-When targeting the gut microbiome we all have the same few options:
+
+For development and prevention:
+
+1. Avoid unnecessary antibiotic use [[1](http://humanmicrobiome.info/#Antibiotics)], and C-sections [[1](http://HumanMicrobiome.info/Maternity)]. 
+2. Breastfeed for as long as possible [[1](http://HumanMicrobiome.info/Maternity)]. 
+3. Eat a healthy, whole foods diet [[1](http://humanmicrobiome.info/#Diet)]. 
+4. Exercise [[1](http://humanmicrobiome.info/FMT#impact-factors)]. 
+5. Sleep well [[1](http://HumanMicrobiome.info/Sleep)]. 
+
+For improving once impaired:
 
 1. [Personalized diet (via elimination diet) and fasting](http://HumanMicrobiome.info#Diet). 
 2. [Probiotic experimentation](http://HumanMicrobiome.info/Probiotic-Guide). 
 3. [FMT](http://HumanMicrobiome.info/FMT). 
 
 
-The current microbiome science generally supports a diet high in a variety of fibrous whole foods, however, there is large person to person variation based on each person's unique gut microbiome. 
+The current microbiome science generally supports a diet high in a variety of fibrous whole foods, however, there is large person to person variation based on each person's unique gut microbiome [[1](http://humanmicrobiome.info/#Diet)]. 
 
 For FMT, help push for high quality donor availability [[1](https://old.reddit.com/r/fecaltransplant/comments/ax9vxe/another_letter_to_the_nih_and_fda_cancer_patients/)][[2](https://archive.fo/I3wSb#selection-2007.56-2007.57)]. 
 
@@ -46,7 +56,7 @@ And/or help take things into our own hands [[1](https://web.archive.org/web/2022
 
 &#x200B;
 
-Nearly everything you do/ingest (including exercise and sleep) will impact the gut microbiome though, so things like herbs/[supplements](https://examine.com) are of course another thing that can be experimented with. But results will vary significantly from person to person. 
+Nearly everything you do/ingest (including exercise and sleep) will impact the gut microbiome though, so things like herbs/supplements are of course another thing that can be experimented with. But results will vary significantly from person to person. 
 
 One such option is Serum-Derived Bovine Immunoglobulin/protein isolate. EnteraGram: http://cfsremission.com/2018/09/23/enteragam-another-medical-food/
 
