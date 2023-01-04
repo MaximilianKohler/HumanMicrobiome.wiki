@@ -26,7 +26,7 @@ _Short link to this page_: http://HumanMicrobiome.info/Probiotics
 
 # General:
 
-Intro/guide for probiotic supplementation: http://HumanMicrobiome.info/Probiotic-Guide - additional links here.
+**Intro/guide for probiotic supplementation**: http://HumanMicrobiome.info/Probiotic-Guide - additional links here.
 
 Review, 2019: Probiotics in Extraintestinal Diseases: Current Trends and New Directions https://www.mdpi.com/2072-6643/11/4/788/htm
 
