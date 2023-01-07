@@ -27,6 +27,9 @@ Review, 2014: Helicobacter pylori: A Beneficial Gastric Pathogen? https://www.nc
 
 Review, 2014: Helicobacter pylori: beneficial for most? https://www.tandfonline.com/doi/full/10.1586/egh.11.69 
 
+
+&#x200B;
+
 Covered in "Missing Microbes". The original scientist who infected himself actually cleared the infection prior to taking the antibiotic. And it was shown later that the antibiotic he took was not effective by itself against h. pylori. Associated with stomach cancer, but eliminating it leads to GERD. Protective against asthma. https://www.nytimes.com/2011/11/01/health/scientist-examines-possible-link-between-antibiotics-and-obesity.html 
 
 The Bacterium Disappearing From Our Stomachs. A primer on the gut bacterium Helicobacter pylori, and the controversy surrounding it. 
