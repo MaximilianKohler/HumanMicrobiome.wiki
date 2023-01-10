@@ -303,11 +303,19 @@ Review, 2016: Alzheimer’s disease and gut microbiota: http://link.springer.com
 
 Review, 2016: Role of gut microbiota and nutrients in amyloid formation and pathogenesis of Alzheimer disease: http://nutritionreviews.oxfordjournals.org/content/74/10/624
 
+### FMT: 
+
+Fecal Microbiota Transplantation Reduces Pathology and Improves Cognition in a Mouse Model of Alzheimer’s Disease (Dec 2022) https://www.mdpi.com/2073-4409/12/1/119
+
 Transfer of a healthy microbiota reduces amyloid and tau pathology in an Alzheimer’s disease animal model (Aug 2019) https://gut.bmj.com/content/early/2019/08/29/gutjnl-2018-317431 "results indicate that microbiota-mediated intestinal and systemic immune aberrations contribute to the pathogenesis of AD"
 
 Cognitive function improvement after fecal microbiota transplantation in Alzheimer’s dementia patient: a case report (Jul 2021) https://www.tandfonline.com/doi/full/10.1080/03007995.2021.1957807
 
 Rapid improvement in Alzheimer’s disease symptoms following fecal microbiota transplantation: a case report (Jun 2020) https://journals.sagepub.com/doi/10.1177/0300060520925930
+
+
+
+&#x200B;
 
 Corroboration of a Major Role for Herpes Simplex Virus Type 1 in Alzheimer’s Disease (2018): https://www.frontiersin.org/articles/10.3389/fnagi.2018.00324/full
 
