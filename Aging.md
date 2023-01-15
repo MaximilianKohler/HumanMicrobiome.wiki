@@ -83,6 +83,8 @@ Researchers studying the gut bacteria of thousands of people around the globe ha
 
 _Short link to this section_: http://HumanMicrobiome.info/Aging#FMT
 
+Fecal microbiota transplantation from young mice rejuvenates aged hematopoietic stem cells by suppressing inflammation (Jan 2023) https://ashpublications.org/blood/article-abstract/doi/10.1182/blood.2022017514/494137/Fecal-microbiota-transplantation-from-young-mice
+
 Gut microbiota of the young ameliorates physical fitness of the aged in mice (Dec 2022) https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01386-w "young-derived gut microbiota rejuvenates the physical fitness of the aged by altering the microbial composition of the gut and gene expression in muscle and skin"
 
 Regular fecal microbiota transplantation to Senescence Accelerated Mouse-Prone 8 (SAMP8) mice delayed the aging of locomotor and exploration ability by rejuvenating the gut microbiota (Oct 2022) https://www.frontiersin.org/articles/10.3389/fnagi.2022.991157/full "FMT from younger donors can delay aging-related declines in locomotor and exploration ability in mice"
