@@ -16,7 +16,6 @@ _Short link to this page_: http://HumanMicrobiome.info
 
 * [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#General]]
   * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Things-which-are-detrimental]]
-* [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Antibiotics]]
 * [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Antimicrobial-peptides]]
 * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Diet]]
   * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Impacts--limitations]]
