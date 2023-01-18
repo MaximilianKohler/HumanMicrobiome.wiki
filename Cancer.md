@@ -239,7 +239,11 @@ Streptococcus mutans promotes tumor progression in oral squamous cell carcinoma 
 
 # Ovarian:
 
-Akkermansia supplementation reverses the tumor-promoting effect of the fecal microbiota transplantation in ovarian cancer (Dec 2022) https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01789-2 "FMT from patients with OC promotes tumor development in OC-bearing mice."
+Akkermansia supplementation reverses the tumor-promoting effect of the fecal microbiota transplantation in ovarian cancer (Dec 2022) https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01789-2 "FMT from patients with OC promotes tumor development in OC-bearing mice"
+
+Researchers link ovarian cancer to bacteria colonization in microbiome (Jan 2023, n=64) https://medicalxpress.com/news/2023-01-link-ovarian-cancer-bacteria-colonization.html Diagnostic and prognostic potential of the microbiome in ovarian cancer treatment response.
+
+
 
 
 
