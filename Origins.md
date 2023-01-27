@@ -259,6 +259,8 @@ Presence of distinctive microbiome in the first-pass meconium of newborn infants
 
 Comprehensive human amniotic fluid metagenomics supports the sterile womb hypothesis (Apr 2022) https://www.nature.com/articles/s41598-022-10869-7
 
+Jan 2023 perspective: Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies https://www.nature.com/articles/s41586-022-05546-8
+
 
 
 
