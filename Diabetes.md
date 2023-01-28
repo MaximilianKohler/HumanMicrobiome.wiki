@@ -123,6 +123,8 @@ Review, 2018: Inflammation and Gut-Brain Axis During Type 2 Diabetes: Focus on t
 
 Prospective Study Reveals Host Microbial Determinants of Clinical Response to Fecal Microbiota Transplant Therapy in Type 2 Diabetes Patients (Mar 2022, n=37) https://www.frontiersin.org/articles/10.3389/fcimb.2022.820367/full "Out of 17 T2DM patients, 11 were found to significantly improve T2DM symptoms"
 
+Fecal microbiota transplantation reverses insulin resistance in type 2 diabetes: A randomized, controlled, prospective study (Jan 2023, n=31) https://www.frontiersin.org/articles/10.3389/fcimb.2022.1089991/full
+
 
 &#x200B;
 
