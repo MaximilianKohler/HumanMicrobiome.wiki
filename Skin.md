@@ -109,6 +109,8 @@ Review, Nov 2020: Gut–Brain–Skin Axis in Psoriasis: A Review https://link.sp
 
 Review, Jul 2020: The cutaneous and intestinal microbiome in psoriatic disease https://www.sciencedirect.com/science/article/abs/pii/S1521661620304332
 
+Intestinal dysbiosis exacerbates the pathogenesis of psoriasis-like phenotype through changes in fatty acid metabolism (Jan 2023, mice) https://www.nature.com/articles/s41392-022-01219-0
+
 Crucial Role of Microbiota in Experimental Psoriasis Revealed by a Gnotobiotic Mouse Model (Feb 2019): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6394148/ "The present findings provide evidence that intestinal and skin microbiota directly regulates imiquimod-induced skin inflammation (IISI) and emphasizes the importance of microbiota in the pathogenesis of psoriasis"
 
 Intestinal microbiota profiling and predicted metabolic dysregulation in psoriasis patients (2018): https://doi.org/10.1111/exd.13786
