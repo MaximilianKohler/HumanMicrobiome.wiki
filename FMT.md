@@ -501,6 +501,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#Freezing](http://HumanMi
 
 Fresh Versus Frozen Stool for Fecal Microbiota Transplantation—Assessment by Multimethod Approach Combining Culturing, Flow Cytometry, and Next-Generation Sequencing (Jul 2022) https://www.frontiersin.org/articles/10.3389/fmicb.2022.872735/full *"unknown fraction becoming the dominant one, with an average contribution of 57.47% per sample. It will be very interesting to uncover what this unknown fraction is (e.g., bacterial spores), as this may change our conclusions (if these are spores, the viability could be even higher after freezing). Our results clearly show that whole stool freezing without any cryoprotectants has a great impact on the cultivability and biodiversity of the bacterial community, and possibly also on the viability of bacterial cells."*
 
+[El-Salhy's highly effective 2019 IBS FMT trial](https://gut.bmj.com/content/69/5/859) had the donor store the stool in their home -20°C freezer. They were then slow thawed at 4°C for 2 days before transplantation.
+
 Long-term storage of feces at −80 °C versus −20 °C is negligible for 16S rRNA amplicon profiling of the equine bacterial microbiome (Mar 2021, 4 years) https://peerj.com/articles/10837/ "adding to accumulating evidence indicating that standard domestic freezers are both economical and effective for microbiome research"
 
 4-7 size 00 non-coated gelatine capsules, with no glycerol, stored in regular freezer was still effective for c. diff after a year (Jun 2021) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213398/
