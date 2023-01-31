@@ -183,6 +183,8 @@ _Short link to this section_: [HumanMicrobiome.info/FMT#treatment-length](http:/
 
 Length is unknown and depends on the condition being treated, procedure quality, and donor quality. For IBS for example, as little as one enema has been reported to be effective for some people, but others with IBS report needing many more over many months. For the recent ASU autism study [[1](https://autism.asu.edu/),[2](http://www.readcube.com/articles/10.1186/s40168-016-0225-7)] daily oral FMTs were done over a period of 10 weeks, and gradual improvements were seen throughout, which suggests that 10 weeks or longer might be necessary in some cases. However, there were many procedure & donor deficiencies in their study, so treatment length should decrease if one is able to rectify those deficiencies. 
 
+[El-Salhy's highly effective 2019 IBS FMT trial](https://gut.bmj.com/content/69/5/859) only did a single 30-60g dose to the distal duodenum via the working channel of a gastroscope.
+
 For CDI (Clostridium difficile infection): "A single FMT was needed in 30 (52.6%) patients, 2 FMTs in 16 (28.1%) patients, 3 FMTs in 4 patients (7%), and 4–5 FMTs in 2 (3.5%) patients to achieve clinical cure" (2016) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5479393/
 
 Sep 2020 (n=54) study showing 2 consecutive FMTs achieves 98% cure rate for C. diff, and cites other studies showing more FMTs = higher cure rates: https://link.springer.com/article/10.1007/s40121-020-00339-w
@@ -556,7 +558,7 @@ Purified fecal matter had lower rates of adverse events vs crude fecal matter. N
 
 Increasing the Dose and/or Repeating Faecal Microbiota Transplantation (FMT) Increases the Response in Patients with Irritable Bowel Syndrome (IBS) (June 2019) https://www.mdpi.com/2072-6643/11/6/1415/htm
 
-Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/early/2019/12/18/gutjnl-2019-319630 "89% response rate in patients who received **60g FMT**. The response to FMT increased with the dose (30g vs 60g). The use of a superdonor is necessary for successful FMT"
+Efficacy of faecal microbiota transplantation for patients with irritable bowel syndrome in a randomised, double-blind, placebo-controlled study (Dec 2019, n=165) https://gut.bmj.com/content/69/5/859 "89% response rate in patients who received **60g FMT**. The response to FMT increased with the dose (30g vs 60g). The use of a superdonor is necessary for successful FMT"
 
 
 
