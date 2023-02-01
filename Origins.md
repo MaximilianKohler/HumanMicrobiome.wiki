@@ -18,6 +18,8 @@ _Short link to this page: http://HumanMicrobiome.info/Origins_
 
 # General:
 
+Review, 2023: Microbial transmission, colonisation and succession: from pregnancy to infancy https://gut.bmj.com/content/early/2023/01/30/gutjnl-2022-328970
+
 Review, 2015: On the origin of species: Factors shaping the establishment of infant's gut microbiota: http://onlinelibrary.wiley.com/doi/10.1002/bdrc.21113/full 
 
 Strain inheritance and neonatal gut microbiota development: A meta-analysis (Feb 2021) https://www.sciencedirect.com/science/article/pii/S1438422121000126
