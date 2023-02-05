@@ -16,7 +16,7 @@ http://www.openbiome.org/s/The-OpenBiome-Quality-Safety-Program.pdf
 
 The gut microbiome impacts/regulates the entire body, is [shaped by genetics, and affects genetic expression](http://HumanMicrobiome.info/Genetics). Happiness, intelligence, & athleticism are some of the best signs. Younger is typically better since [dysbiosis increases with age, and is looking to be the cause of most diseases associated with aging, including aging itself](http://HumanMicrobiome.info/Aging). The ultimate donor is probably something like a 2-18 year old Michael Jordan, or a guy like this who is both physically and mentally very fit: 
 
-[[ https://i.imgur.com/JXM5asg.jpg | height = 300px ]]
+[[ https://user-images.githubusercontent.com/3606996/216846426-6d7e2dee-5b32-482c-ba06-cea420e05c1a.png | height = 300px ]]
 
 Keep in mind there are numerous highly accomplished athletes who wouldn't qualify. And there are many unaccomplished athletes, and even non-athletes, who would. 
 
