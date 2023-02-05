@@ -17,63 +17,63 @@ See this [testing section](http://HumanMicrobiome.info#Testing) for examples of 
 
 ## Table of Contents:
 
-* [[General articles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#General-articles]]
-* [[Aging/longevity|http://HumanMicrobiome.info/Aging]]
-* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Brain-function]]
-  * [[ADHD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ADHD]]
-  * [[ALS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ALS]]
-  * [[Alzheimer’s|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alzheimers]]
-  * [[Autism|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autism]]
-  * [[Depression and anxiety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Depression-and-anxiety]]
-  * [[Dementia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Dementia]]
-  * [[Multiple sclerosis (MS)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Multiple-sclerosis-ms]]
-  * [[Parkinsons|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Parkinsons]]
-  * [[PTSD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD]]
-  * [[Schizophrenia and bipolar|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Schizophrenia-and-bipolar-disorder]]
+* [General articles](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#General-articles)
+* [Aging/longevity](http://HumanMicrobiome.info/Aging)
+* [Brain function](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Brain-function)
+  * [ADHD](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ADHD)
+  * [ALS](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#ALS)
+  * [Alzheimer’s](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alzheimers)
+  * [Autism](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autism)
+  * [Depression and anxiety](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Depression-and-anxiety)
+  * [Dementia](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Dementia)
+  * [Multiple sclerosis (MS)](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Multiple-sclerosis-ms)
+  * [Parkinsons](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Parkinsons)
+  * [PTSD](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#PTSD)
+  * [Schizophrenia and bipolar](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Schizophrenia-and-bipolar-disorder)
 
-* [[Obesity & diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet]]
-* [[Other conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions]]
-  * [[Allergy|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy]]
-  * [[Autoimmunity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autoimmunity]]
-    * [[Alopecia|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alopecia]]
-    * [[Lupus|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Lupus]]
-  * [[Cardiovascular|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cardiovascular]]
-  * [[Cancer|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cancer]]
-  * [[CFS/ME|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME]]
-  * [[Celiac|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Celiac]]
-  * [[C.Diff|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CDiff]]
-  * [[Diabetes|http://HumanMicrobiome.info/Diabetes]]
-  * [[HIV|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#HIV]]
-  * [[IBD|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBD]]
-    * [[Crohns|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Crohns]]
-    * [[Ulcerative Colitis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Ulcerative-Colitis]]
-  * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBS]]
-  * [[Inflammation & arthritis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Inflammation--arthritis]]
-  * [[Kidney|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney]]
-  * [[Liver|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver]]
-  * [[Microbiota Control of Malaria, Dengue, and Zika|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika]]
-  * [[Pancreas|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Pancreas]]
-  * [[Skin|http://HumanMicrobiome.info/Skin]]
-  * [[Urinary tract & bladder|http://HumanMicrobiome.info/Urobiome]]
-  * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina]]
+* [Obesity & diet](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#obesity--diet)
+* [Other conditions](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Other-conditions)
+  * [Allergy](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Allergy)
+  * [Autoimmunity](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Autoimmunity)
+    * [Alopecia](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Alopecia)
+    * [Lupus](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Lupus)
+  * [Cardiovascular](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cardiovascular)
+  * [Cancer](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Cancer)
+  * [CFS/ME](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CFSME)
+  * [Celiac](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Celiac)
+  * [C.Diff](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#CDiff)
+  * [Diabetes](http://HumanMicrobiome.info/Diabetes)
+  * [HIV](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#HIV)
+  * [IBD](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBD)
+    * [Crohns](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Crohns)
+    * [Ulcerative Colitis](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Ulcerative-Colitis)
+  * [IBS](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#IBS)
+  * [Inflammation & arthritis](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Inflammation--arthritis)
+  * [Kidney](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Kidney)
+  * [Liver](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Liver)
+  * [Microbiota Control of Malaria, Dengue, and Zika](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#microbiota-control-of-malaria-dengue-and-zika)
+  * [Pancreas](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Pancreas)
+  * [Skin](http://HumanMicrobiome.info/Skin)
+  * [Urinary tract & bladder](http://HumanMicrobiome.info/Urobiome)
+  * [Vagina](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Vagina)
 
 
 
-* [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc]]:
-  * [[Bile|http://HumanMicrobiome.info/Bile]]
-  * [[Drugs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Drugs]]
-  * [[Fecal Microbiota Transplants (FMT)|http://HumanMicrobiome.info/FMT]]
-  * [[Genetics|http://HumanMicrobiome.info/Genetics]]
-  * [[Hormones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones]]
-  * [[Immune system|http://HumanMicrobiome.info/ImmuneSystem]]
-  * [[Intestinal Permeability|http://HumanMicrobiome.info/IntestinalPermeability]]
-  * [[Translocation and Blood microbiome|http://HumanMicrobiome.info/Translocation]]
-  * [[Maternity|http://HumanMicrobiome.info/Maternity]]
-  * [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms]]
-  * [[More effects of antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics]]
-  * [[Origins|http://HumanMicrobiome.info/Origins]]
-  * [[Sleep|http://HumanMicrobiome.info/Sleep]]
-  * [[Systemic (more systemic impacts of the gut microbiome)|http://HumanMicrobiome.info/Systemic]]
+* [Misc](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Misc):
+  * [Bile](http://HumanMicrobiome.info/Bile)
+  * [Drugs](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Drugs)
+  * [Fecal Microbiota Transplants (FMT)](http://HumanMicrobiome.info/FMT)
+  * [Genetics](http://HumanMicrobiome.info/Genetics)
+  * [Hormones](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Hormones)
+  * [Immune system](http://HumanMicrobiome.info/ImmuneSystem)
+  * [Intestinal Permeability](http://HumanMicrobiome.info/IntestinalPermeability)
+  * [Translocation and Blood microbiome](http://HumanMicrobiome.info/Translocation)
+  * [Maternity](http://HumanMicrobiome.info/Maternity)
+  * [Mechanisms](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#Mechanisms)
+  * [More effects of antibiotics](https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Intro#more-effects-of-antibiotics)
+  * [Origins](http://HumanMicrobiome.info/Origins)
+  * [Sleep](http://HumanMicrobiome.info/Sleep)
+  * [Systemic (more systemic impacts of the gut microbiome)](http://HumanMicrobiome.info/Systemic)
 
 
 
