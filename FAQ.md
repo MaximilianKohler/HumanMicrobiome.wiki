@@ -4,7 +4,7 @@ _Short link to this page_: http://HumanMicrobiome.info/FAQ
 
 &#x200B;
 
-* ### Question 1: 
+### Question 1: 
 
 What can I do to **restore my gut microbiome** after taking antibiotics (_or after any other type of major perturbation_)?
 
@@ -32,7 +32,7 @@ And/or help take things into our own hands [[1](https://web.archive.org/web/2022
 
 ---
 
-* ### Question 2: 
+### Question 2: 
 
 What about **autologous FMT**? Freeze my stool before antibiotics then use it for FMT afterwards?
 
@@ -47,7 +47,7 @@ A reasonable situation to use aFMT would be if you are in great health, have goo
 
 ---
 
-* ### Question 3: 
+### Question 3: 
 
 What can I do generally to try and **maintain or develop** a healthy gut microbiome?
 
@@ -64,7 +64,7 @@ What can I do generally to try and **maintain or develop** a healthy gut microbi
 
 ---
 
-* ### Question 4: 
+### Question 4: 
 
 I heard **probiotics** don't generally colonize and thus **prebiotics** are better. Is this true?
 
@@ -77,7 +77,7 @@ Most current probiotics do not colonize, but they have a variety of other mechan
 
 ---
 
-* ### Question 5: 
+### Question 5: 
 
 Do you need to take **pre**biotics with **pro**biotics?
 
