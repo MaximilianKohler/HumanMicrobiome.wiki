@@ -1,14 +1,14 @@
 # H. pylori (Helicobacter pylori)
 
-_Short link to this page: http://HumanMicrobiome.info/H-Pylori_
+_Short link to this page: https://HumanMicrobiome.info/H-Pylori_
 
 ---
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/H-Pylori#General]]
-* [[Harmful|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/H-Pylori#Harmful]]
-* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/H-Pylori#FMT]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/H-Pylori#Probiotics]]
+* [[General|https://HumanMicrobiome.info/H-Pylori#general]]
+* [[Harmful|https://HumanMicrobiome.info/H-Pylori#harmful]]
+* [[FMT|https://HumanMicrobiome.info/H-Pylori#fmt]]
+* [[Probiotics|https://HumanMicrobiome.info/H-Pylori#probiotics]]
 
 
 # General:
