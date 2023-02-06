@@ -1,9 +1,9 @@
 
-_Short link to this page_: http://HumanMicrobiome.info/Sleep
+_Short link to this page_: https://HumanMicrobiome.info/Sleep
 
 
-* [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Sleep#Reviews]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Sleep#general]]
+* [[Reviews|https://HumanMicrobiome.info/Sleep#reviews]]
+* [[General|https://HumanMicrobiome.info/Sleep#general]]
 
 
 # Reviews:
