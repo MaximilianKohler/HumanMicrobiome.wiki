@@ -1,14 +1,14 @@
-_Short link to this page_: http://HumanMicrobiome.info/Antibiotics
+_Short link to this page_: https://HumanMicrobiome.info/Antibiotics
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#General]]
-* [[Course|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Course]]
-* [[Rates|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Rates]]
-* [[Overuse|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Overuse]]
-  * [[Dentistry|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Dentistry]]
-  * [[Surgery|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Surgery]]
-* [[Harms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Harms]]
-* [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Antibiotics#Misc]]
+* [[General|https://HumanMicrobiome.info/Antibiotics#General]]
+* [[Course|https://HumanMicrobiome.info/Antibiotics#Course]]
+* [[Rates|https://HumanMicrobiome.info/Antibiotics#Rates]]
+* [[Overuse|https://HumanMicrobiome.info/Antibiotics#Overuse]]
+  * [[Dentistry|https://HumanMicrobiome.info/Antibiotics#Dentistry]]
+  * [[Surgery|https://HumanMicrobiome.info/Antibiotics#Surgery]]
+* [[Harms|https://HumanMicrobiome.info/Antibiotics#Harms]]
+* [[Misc|https://HumanMicrobiome.info/Antibiotics#Misc]]
 
 
 
