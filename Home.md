@@ -2,7 +2,7 @@ Welcome to the Human Microbiome wiki!
 
 _Short link to this page_: http://HumanMicrobiome.info
 
-[About, and related forums](https://github.com/MaximilianKohler/HumanMicrobiome). 
+[About, and related forums](http://HumanMicrobiome.info/About). 
 
 [Intro page](http://HumanMicrobiome.info/Intro). 
 
@@ -14,25 +14,24 @@ _Short link to this page_: http://HumanMicrobiome.info
 
 ## On this page:
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#General]]
-  * [[Things which are detrimental|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Things-which-are-detrimental]]
-* [[Antimicrobial peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Antimicrobial-peptides]]
-* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Diet]]
-  * [[Impacts & limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Impacts--limitations]]
-  * [[Whole food > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Whole-food--processed]]
-  * [[Variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Variation-from-person-to-person]]
-  * [[Protein & fat|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Protein--fat]]
+* [[General|https://HumanMicrobiome.info#General]]
+  * [[Things which are detrimental|https://HumanMicrobiome.info#Things-which-are-detrimental]]
+* [[Antimicrobial peptides|https://HumanMicrobiome.info#Antimicrobial-peptides]]
+* [[Diet|https://HumanMicrobiome.info#Diet]]
+  * [[Impacts & limitations|https://HumanMicrobiome.info#Impacts--limitations]]
+  * [[Whole food > processed|https://HumanMicrobiome.info#Whole-food--processed]]
+  * [[Variation from person to person|https://HumanMicrobiome.info#Variation-from-person-to-person]]
+  * [[Protein & fat|https://HumanMicrobiome.info#Protein--fat]]
   * [[Prebiotics|http://HumanMicrobiome.info/Prebiotics]]
-* [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Fungi]]
+* [[Fungi|https://HumanMicrobiome.info#Fungi]]
   * [[Candida|http://HumanMicrobiome.info/Candida]]
 * [[Probiotics|http://HumanMicrobiome.info/Probiotics]]
-* [[Testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Testing]]
-  * [[Limitations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#limitations]]
-  * [[Commercial testing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#commercial-testing]]
-  * [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#SIBO]]
-* [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Viruses]]
-  * [[Bacteriophages (phages)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki#Bacteriophages-phages]]
-
+* [[Testing|https://HumanMicrobiome.info#Testing]]
+  * [[Limitations|https://HumanMicrobiome.info#limitations]]
+  * [[Commercial testing|https://HumanMicrobiome.info#commercial-testing]]
+  * [[SIBO|https://HumanMicrobiome.info#SIBO]]
+* [[Viruses|https://HumanMicrobiome.info#Viruses]]
+  * [[Bacteriophages (phages)|https://HumanMicrobiome.info#Bacteriophages-phages]]
 
 
 # General:
