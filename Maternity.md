@@ -1,4 +1,4 @@
-_Short link to this page_: http://HumanMicrobiome.info/Maternity
+_Short link to this page_: https://HumanMicrobiome.info/Maternity
 
 # Summary: 
 
@@ -6,21 +6,21 @@ The health, diet, and [genetics](http://HumanMicrobiome.info/Genetics) of the pa
 
 Paywalls can be bypassed with [Sci-hub](https://en.wikipedia.org/wiki/Sci-Hub). 
 
-Main list at http://HumanMicrobiome.info/Intro
+Main list at https://HumanMicrobiome.info/Intro
 
 **General** maternity wiki here: https://github.com/MaximilianKohler/Archive/wiki/Maternity
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#General]]
-* [[Brain function|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Brain-function]]
-* [[Allergy & asthma|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Allergy--asthma]]
-* [[Antibiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Antibiotics]]
-  * [[GBS (Group B Strep)|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#GBS]]
-* [[Breastfeeding|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Breastfeeding]]
-* [[C-section vs Vaginal birth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#c-section-vs-vaginal-birth]]
-* [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Diet]]
-* [[Obesity|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Obesity]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Probiotics]]
-* [[Vaginal Microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Maternity#Vaginal-Microbiome]]
+* [[General|https://HumanMicrobiome.info/Maternity#general]]
+* [[Brain function|https://HumanMicrobiome.info/Maternity#brain-function]]
+* [[Allergy & asthma|https://HumanMicrobiome.info/Maternity#allergy--asthma]]
+* [[Antibiotics|https://HumanMicrobiome.info/Maternity#antibiotics]]
+  * [[GBS (Group B Strep)|https://HumanMicrobiome.info/Maternity#gbs]]
+* [[Breastfeeding|https://HumanMicrobiome.info/Maternity#breastfeeding]]
+* [[C-section vs Vaginal birth|https://HumanMicrobiome.info/Maternity#c-section-vs-vaginal-birth]]
+* [[Diet|https://HumanMicrobiome.info/Maternity#diet]]
+* [[Obesity|https://HumanMicrobiome.info/Maternity#obesity]]
+* [[Probiotics|https://HumanMicrobiome.info/Maternity#probiotics]]
+* [[Vaginal Microbiome|https://HumanMicrobiome.info/Maternity#vaginal-microbiome]]
 
 # General:
 
