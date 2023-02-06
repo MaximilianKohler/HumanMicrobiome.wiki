@@ -15,9 +15,9 @@ _Short link to this page_: http://HumanMicrobiome.info
 ## On this page:
 
 * [[General|https://HumanMicrobiome.info#general]]
-  * [[Things which are detrimental|https://HumanMicrobiome.info#things-which-are-detrimental]]
+  * [[Things which are detrimental|https://HumanMicrobiome.info#things-which-are-Detrimental]]
 * [[Antimicrobial peptides|https://HumanMicrobiome.info#antimicrobial-peptides]]
-* [[Diet|https://HumanMicrobiome.info#diET]]
+* [[Diet|https://HumanMicrobiome.info#diet]]
   * [[Impacts & limitations|https://HumanMicrobiome.info#impacts--limitations]]
   * [[Whole food > processed|https://HumanMicrobiome.info#whole-food--processed]]
   * [[Variation from person to person|https://HumanMicrobiome.info#variation-from-person-to-person]]
