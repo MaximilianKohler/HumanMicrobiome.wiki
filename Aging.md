@@ -1,15 +1,15 @@
 # Aging/longevity
 
-_Short link to this page_: http://HumanMicrobiome.info/Aging
+_Short link to this page_: https://HumanMicrobiome.info/Aging
 
 **Summary**: Dysbiosis increases with age, is associated with all the diseases of old age, and seems to play a crucial role in aging itself. FMT from young donors is likely to have anti-aging effects by restoring eubiosis and reducing inflammation. 
 
-* [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Reviews]]
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#general]]
-* [[Age Prediction|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Age-Prediction]]
-* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#FMT]]
-* [[Microbial signatures|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Microbial-signatures]]
-* [[Peptides|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Aging#Peptides]]
+* [[Reviews|https://HumanMicrobiome.info/Aging#Reviews]]
+* [[General|https://HumanMicrobiome.info/Aging#general]]
+* [[Age Prediction|https://HumanMicrobiome.info/Aging#Age-Prediction]]
+* [[FMT|https://HumanMicrobiome.info/Aging#FMT]]
+* [[Microbial signatures|https://HumanMicrobiome.info/Aging#Microbial-signatures]]
+* [[Peptides|https://HumanMicrobiome.info/Aging#Peptides]]
 
 ## Reviews:
 
