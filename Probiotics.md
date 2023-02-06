@@ -1,27 +1,27 @@
-_Short link to this page_: http://HumanMicrobiome.info/Probiotics
+_Short link to this page_: https://HumanMicrobiome.info/Probiotics
 
 *Work in progress, [feel free to help improve it](https://github.com/MaximilianKohler/HumanMicrobiome/issues)!*
 
 ---
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#general]]
-* [[Mechanisms|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mechanisms]]
-  * [[Interplay with immune system|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Interplay-with-immune-system]]
-* [[Via rectal enema|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Via-rectal-enema]]
-* [[Harms/safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Harmssafety]]
-* [[Fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Fermented-foods]]
-  * [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Benefits]]
-  * [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Detriments]]
-* [[Conditions|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Conditions]]
-  * [[Allergies|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Allergies]]
-  * [[C. Difficile|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#C-difficile]]
-  * [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#IBS]]
-  * [[Lactose tolerance|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Lactose-tolerance]]
-  * [[Mental health|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Mental-health]]
-  * [[Vagina|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Vagina]]
-  * [[Weight|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Weight]]
-  * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Other]]
-* [[Strain-specific|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotics#Strain-specific]]
+* [[General|https://HumanMicrobiome.info/Probiotics#general]]
+* [[Mechanisms|https://HumanMicrobiome.info/Probiotics#mechanisms]]
+  * [[Interplay with immune system|https://HumanMicrobiome.info/Probiotics#interplay-with-immune-system]]
+* [[Via rectal enema|https://HumanMicrobiome.info/Probiotics#via-rectal-enema]]
+* [[Harms/safety|https://HumanMicrobiome.info/Probiotics#harmssafety]]
+* [[Fermented foods|https://HumanMicrobiome.info/Probiotics#fermented-foods]]
+  * [[Benefits|https://HumanMicrobiome.info/Probiotics#benefits]]
+  * [[Detriments|https://HumanMicrobiome.info/Probiotics#detriments]]
+* [[Conditions|https://HumanMicrobiome.info/Probiotics#conditions]]
+  * [[Allergies|https://HumanMicrobiome.info/Probiotics#allergies]]
+  * [[C. Difficile|https://HumanMicrobiome.info/Probiotics#c-difficile]]
+  * [[IBS|https://HumanMicrobiome.info/Probiotics#ibs]]
+  * [[Lactose tolerance|https://HumanMicrobiome.info/Probiotics#lactose-tolerance]]
+  * [[Mental health|https://HumanMicrobiome.info/Probiotics#mental-health]]
+  * [[Vagina|https://HumanMicrobiome.info/Probiotics#vagina]]
+  * [[Weight|https://HumanMicrobiome.info/Probiotics#seight]]
+  * [[Other|https://HumanMicrobiome.info/Probiotics#other]]
+* [[Strain-specific|https://HumanMicrobiome.info/Probiotics#strain-specific]]
 
 
 # General:
