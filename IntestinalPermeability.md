@@ -1,11 +1,11 @@
-_Short link to this page: http://HumanMicrobiome.info/IntestinalPermeability_
+_Short link to this page: https://HumanMicrobiome.info/IntestinalPermeability_
 
 ---
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#General]]
-* [[In diseases|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#In-diseases]]
-* [[Modulation|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#Modulation]]
-* [[Diagnostics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/IntestinalPermeability#Diagnostics]]
+* [[General|https://HumanMicrobiome.info/IntestinalPermeability#general]]
+* [[In diseases|https://HumanMicrobiome.info/IntestinalPermeability#in-diseases]]
+* [[Modulation|https://HumanMicrobiome.info/IntestinalPermeability#modulation]]
+* [[Diagnostics|https://HumanMicrobiome.info/IntestinalPermeability#diagnostics]]
 
 # General:
 
