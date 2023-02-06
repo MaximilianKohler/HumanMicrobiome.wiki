@@ -129,31 +129,31 @@ BBC Two: [firm links between a person’s individual response to food, and to th
 
 Microbiome-driven allergic lung inflammation is ameliorated by short-chain fatty acids: https://www.nature.com/mi/journal/vaop/ncurrent/full/mi201775a.html
 
-Cravings for high-calorie foods may be switched off by inulin http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/newssummary/news_1-7-2016-10-31-12.
+Cravings for high-calorie foods may be switched off by inulin http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/newssummary/news_1-7-2016-10-31-12
 
-Supplementation of oligofructose, but not sucralose, decreases high-fat diet induced body weight gain in mice http://onlinelibrary.wiley.com/doi/10.1002/mnfr.201600716/abstract.
+Supplementation of oligofructose, but not sucralose, decreases high-fat diet induced body weight gain in mice http://onlinelibrary.wiley.com/doi/10.1002/mnfr.201600716/abstract
 
 [Prevent the Development of Hypertension and Heart Failure in DOCA-Salt Hypertensive Mice](https://archive.fo/pmI7D).
 
-Prevent intestinal dysbiosis and obesity-associated metabolic disorders in obese individuals http://www.sciencedirect.com/science/article/pii/S2352396417300233.
+Prevent intestinal dysbiosis and obesity-associated metabolic disorders in obese individuals http://www.sciencedirect.com/science/article/pii/S2352396417300233
 
-scFOS significantly reduced anxiety scores, increased fecal Bifidobacteria, and improved IBS http://onlinelibrary.wiley.com/doi/10.1111/nmo.12911/full.
+scFOS significantly reduced anxiety scores, increased fecal Bifidobacteria, and improved IBS http://onlinelibrary.wiley.com/doi/10.1111/nmo.12911/full
 
 [GOS helps with lactose intolerance](https://archive.fo/hLmYq).
 
-Resistant starches improve insulin sensitivity http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0230-5.
+Resistant starches improve insulin sensitivity http://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0230-5
 
-Butyrate restores HFD induced adaptations in brain function and metabolism in mid-adult obese mice http://www.nature.com/ijo/journal/vaop/naam/abs/ijo201752a.html#aff1. 
+Butyrate restores HFD induced adaptations in brain function and metabolism in mid-adult obese mice http://www.nature.com/ijo/journal/vaop/naam/abs/ijo201752a.html#aff1
 
-The HDAC inhibitor, sodium butyrate, stimulates neurogenesis in the ischemic brain https://www.ncbi.nlm.nih.gov/pubmed/19549282.
+The HDAC inhibitor, sodium butyrate, stimulates neurogenesis in the ischemic brain https://www.ncbi.nlm.nih.gov/pubmed/19549282
 
-Inonotus obliquus [mushroom] polysaccharide (IOP) regulates gut microbiota composition and diversity to a healthy profile in mice with chronic pancreatitis. http://amb-express.springeropen.com/articles/10.1186/s13568-017-0341-1.
+Inonotus obliquus [mushroom] polysaccharide (IOP) regulates gut microbiota composition and diversity to a healthy profile in mice with chronic pancreatitis. http://amb-express.springeropen.com/articles/10.1186/s13568-017-0341-1
 
 Dietary Prebiotics (lactoferrin & milk fat globule membrane) and Bioactive Milk Fractions Improve NREM Sleep, Enhance REM Sleep Rebound and Attenuate the Stress-Induced Decrease in Diurnal Temperature and Gut Microbial Alpha Diversity http://journal.frontiersin.org/article/10.3389/fnbeh.2016.00240/full
 
-Prebiotics (FOS+GOS) Have Anxiolytic and Antidepressant-like Effects and Reverse the Impact of Chronic Stress in Mice http://www.sciencedirect.com/science/article/pii/S0006322317300422.
+Prebiotics (FOS+GOS) Have Anxiolytic and Antidepressant-like Effects and Reverse the Impact of Chronic Stress in Mice http://www.sciencedirect.com/science/article/pii/S0006322317300422
 
-Inulin-type fructans improve endothelial dysfunction http://gut.bmj.com/content/early/2017/04/04/gutjnl-2016-313316.
+Inulin-type fructans improve endothelial dysfunction http://gut.bmj.com/content/early/2017/04/04/gutjnl-2016-313316
 
 
 
