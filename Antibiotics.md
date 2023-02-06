@@ -1,14 +1,14 @@
 _Short link to this page_: https://HumanMicrobiome.info/Antibiotics
 
 
-* [[General|https://HumanMicrobiome.info/Antibiotics#General]]
-* [[Course|https://HumanMicrobiome.info/Antibiotics#Course]]
-* [[Rates|https://HumanMicrobiome.info/Antibiotics#Rates]]
-* [[Overuse|https://HumanMicrobiome.info/Antibiotics#Overuse]]
-  * [[Dentistry|https://HumanMicrobiome.info/Antibiotics#Dentistry]]
-  * [[Surgery|https://HumanMicrobiome.info/Antibiotics#Surgery]]
-* [[Harms|https://HumanMicrobiome.info/Antibiotics#Harms]]
-* [[Misc|https://HumanMicrobiome.info/Antibiotics#Misc]]
+* [[General|https://HumanMicrobiome.info/Antibiotics#general]]
+* [[Course|https://HumanMicrobiome.info/Antibiotics#course]]
+* [[Rates|https://HumanMicrobiome.info/Antibiotics#rates]]
+* [[Overuse|https://HumanMicrobiome.info/Antibiotics#overuse]]
+  * [[Dentistry|https://HumanMicrobiome.info/Antibiotics#dentistry]]
+  * [[Surgery|https://HumanMicrobiome.info/Antibiotics#surgery]]
+* [[Harms|https://HumanMicrobiome.info/Antibiotics#harms]]
+* [[Misc|https://HumanMicrobiome.info/Antibiotics#misc]]
 
 
 
