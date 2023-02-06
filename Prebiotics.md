@@ -108,17 +108,17 @@ Anecdotally, in myself, I have no problems with foods high in prebiotics, but pu
 
 "results reveal that not all fermentable fibers are equally capable of stimulating SCFA production, and they highlight the importance of the composition of an individual’s microbiota in determining whether or not they respond to a specific dietary supplement" (Jan 2019, n=174). Dynamics of Human Gut Microbiota and Short-Chain Fatty Acids in Response to Dietary Interventions with Three Fermentable Fibers: https://mbio.asm.org/content/10/1/e02566-18
 
-[The same diet has very different effects on each microbiota’s membership and function, which may in turn explain interindividual differences in response to a dietary ingredient](http://msystems.asm.org/content/1/5/e00098-16).
+The same diet has very different effects on each microbiota’s membership and function, which may in turn explain interindividual differences in response to a dietary ingredient http://msystems.asm.org/content/1/5/e00098-16
 
-[Responses to dietary supplementation with resistant starch \(unmodified potato starch\) varies wildly](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x).
+Responses to dietary supplementation with resistant starch (unmodified potato starch) varies wildly https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0178-x
 
-[Healthy subjects differentially respond to dietary capsaicin correlating with the specific gut enterotypes](http://press.endocrine.org/doi/10.1210/jc.2016-2786).
+Healthy subjects differentially respond to dietary capsaicin correlating with the specific gut enterotypes http://press.endocrine.org/doi/10.1210/jc.2016-2786
 
 Variation depending on age [[1](https://archive.fo/WBpGc)][[2](http://www.sciencedirect.com/science/article/pii/S0045653517309207)].
 
-[Variation on impact of polyphenol supplementation in men vs women](https://www.nature.com/ejcn/journal/vaop/ncurrent/full/ejcn201789a.html). 
+Variation on impact of polyphenol supplementation in men vs women https://www.nature.com/ejcn/journal/vaop/ncurrent/full/ejcn201789a.html
 
-[Inter-individual differences determine the outcome of wheat bran colonization by the human gut microbiome](http://onlinelibrary.wiley.com/doi/10.1111/1462-2920.13819/full).
+Inter-individual differences determine the outcome of wheat bran colonization by the human gut microbiome http://onlinelibrary.wiley.com/doi/10.1111/1462-2920.13819/full
 
 BBC Two: [firm links between a person’s individual response to food, and to the gut bacteria that they have](http://www.bbc.co.uk/programmes/articles/2lw8qKp7NFf7N7mhbXmsY34/why-do-some-people-put-on-weight-and-not-others-and-can-we-change-it).
 
