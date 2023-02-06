@@ -1,19 +1,19 @@
-_Short link to this page: http://HumanMicrobiome.info/Prebiotics_
+_Short link to this page: https://HumanMicrobiome.info/Prebiotics_
 
 ---
 
 **Prebiotics: [a substrate that is selectively utilized by host microorganisms conferring a health benefit](https://archive.fo/DfON6)**.
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#general]]
-* [[Synbiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Synbiotics]]
-* [[Resistant starch|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Resistant-starch]]
-* [[SCFAs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#SCFAs]]
-* [[FOS vs Inulin|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#FOS-vs-Inulin]]
-* [[Whole foods > processed|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Whole-foods--processed]]
-* [[Significant variation from person to person|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Significant-variation-from-person-to-person]]
-* [[Benefits|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Benefits]]
-* [[Detriments|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Prebiotics#Detriments]]
+* [[General|https://HumanMicrobiome.info/Prebiotics#general]]
+* [[Synbiotics|https://HumanMicrobiome.info/Prebiotics#synbiotics]]
+* [[Resistant starch|https://HumanMicrobiome.info/Prebiotics#resistant-starch]]
+* [[SCFAs|https://HumanMicrobiome.info/Prebiotics#scfas]]
+* [[FOS vs Inulin|https://HumanMicrobiome.info/Prebiotics#fos-vs-inulin]]
+* [[Whole foods > processed|https://HumanMicrobiome.info/Prebiotics#whole-foods--processed]]
+* [[Significant variation from person to person|https://HumanMicrobiome.info/Prebiotics#significant-variation-from-person-to-person]]
+* [[Benefits|https://HumanMicrobiome.info/Prebiotics#benefits]]
+* [[Detriments|https://HumanMicrobiome.info/Prebiotics#detriments]]
 
 
 # General:
