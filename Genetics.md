@@ -1,14 +1,14 @@
-_Short link to this page_: http://HumanMicrobiome.info/Genetics
+_Short link to this page_: https://HumanMicrobiome.info/Genetics
 
 ---
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#General]]
-* [[Impact of genetics on the microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#impact-of-genetics-on-the-microbiome]]
-  * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#For]]
-  * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Against]]
-  * [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#Other]]
-* [[Gut microbiome regulates epigenetics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Genetics#gut-microbiome-regulates-epigenetics]]
+* [[General|https://HumanMicrobiome.info/Genetics#general]]
+* [[Impact of genetics on the microbiome|https://HumanMicrobiome.info/Genetics#impact-of-genetics-on-the-microbiome]]
+  * [[For|https://HumanMicrobiome.info/Genetics#for]]
+  * [[Against|https://HumanMicrobiome.info/Genetics#against]]
+  * [[Other|https://HumanMicrobiome.info/Genetics#other]]
+* [[Gut microbiome regulates epigenetics|https://HumanMicrobiome.info/Genetics#gut-microbiome-regulates-epigenetics]]
 
 
 # General:
