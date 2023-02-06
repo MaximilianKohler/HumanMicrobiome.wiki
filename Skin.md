@@ -1,14 +1,14 @@
-_Short link to this page: http://HumanMicrobiome.info/Skin_
+_Short link to this page: https://HumanMicrobiome.info/Skin_
 
 ---
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#General]]
-* [[Acne|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Acne]]
-* [[Dermatitis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Dermatitis]]
-* [[Eczema|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Eczema]]
-* [[Psoriasis|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Psoriasis]]
-* [[Vitiligo|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Skin#Vitiligo]]
+* [[General|https://HumanMicrobiome.info/Skin#general]]
+* [[Acne|https://HumanMicrobiome.info/Skin#acne]]
+* [[Dermatitis|https://HumanMicrobiome.info/Skin#dermatitis]]
+* [[Eczema|https://HumanMicrobiome.info/Skin#eczema]]
+* [[Psoriasis|https://HumanMicrobiome.info/Skin#psoriasis]]
+* [[Vitiligo|https://HumanMicrobiome.info/Skin#vitiligo]]
 
 # General:
 
