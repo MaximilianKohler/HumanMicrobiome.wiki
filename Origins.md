@@ -1,19 +1,19 @@
-_Short link to this page: http://HumanMicrobiome.info/Origins_
+_Short link to this page: https://HumanMicrobiome.info/Origins_
 
 ---
 
 **Summary/opinion**: Much of the microbiome is heritable, but it's not entirely clear how it gets passed to the infant. 
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#General]]
-* [[Body site origins|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Body-Site-Origins]]
-  * [[Breast milk|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Breast-milk]]
-  * [[Delivery mode|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Delivery-mode]]
-* [[Viruses|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Viruses]]
-* [[Fungi|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Fungi]]
-* [[Placental microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Placental-microbiome]]
-  * [[For|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#For]]
-  * [[Against|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Origins#Against]]
+* [[General|https://HumanMicrobiome.info/Origins#general]]
+* [[Body site origins|https://HumanMicrobiome.info/Origins#body-site-origins]]
+  * [[Breast milk|https://HumanMicrobiome.info/Origins#breast-milk]]
+  * [[Delivery mode|https://HumanMicrobiome.info/Origins#delivery-mode]]
+* [[Viruses|https://HumanMicrobiome.info/Origins#viruses]]
+* [[Fungi|https://HumanMicrobiome.info/Origins#fungi]]
+* [[Placental microbiome|https://HumanMicrobiome.info/Origins#placental-microbiome]]
+  * [[For|https://HumanMicrobiome.info/Origins#for]]
+  * [[Against|https://HumanMicrobiome.info/Origins#against]]
 
 
 # General:
