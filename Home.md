@@ -15,7 +15,7 @@ _Short link to this page_: http://HumanMicrobiome.info
 ## On this page:
 
 * [[General|https://HumanMicrobiome.info#general]]
-  * [[Things which are detrimental|https://HumanMicrobiome.info#things-which-are-Detrimental]]
+  * [[Things which are detrimental|https://HumanMicrobiome.info#things-which-are-detrimental]]
 * [[Antimicrobial peptides|https://HumanMicrobiome.info#antimicrobial-peptides]]
 * [[Diet|https://HumanMicrobiome.info#diet]]
   * [[Impacts & limitations|https://HumanMicrobiome.info#impacts--limitations]]
