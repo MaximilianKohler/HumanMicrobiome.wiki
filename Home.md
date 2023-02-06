@@ -14,24 +14,24 @@ _Short link to this page_: http://HumanMicrobiome.info
 
 ## On this page:
 
-* [[General|https://HumanMicrobiome.info#General]]
-  * [[Things which are detrimental|https://HumanMicrobiome.info#Things-which-are-detrimental]]
-* [[Antimicrobial peptides|https://HumanMicrobiome.info#Antimicrobial-peptides]]
-* [[Diet|https://HumanMicrobiome.info#Diet]]
-  * [[Impacts & limitations|https://HumanMicrobiome.info#Impacts--limitations]]
-  * [[Whole food > processed|https://HumanMicrobiome.info#Whole-food--processed]]
-  * [[Variation from person to person|https://HumanMicrobiome.info#Variation-from-person-to-person]]
-  * [[Protein & fat|https://HumanMicrobiome.info#Protein--fat]]
+* [[General|https://HumanMicrobiome.info#general]]
+  * [[Things which are detrimental|https://HumanMicrobiome.info#things-which-are-detrimental]]
+* [[Antimicrobial peptides|https://HumanMicrobiome.info#antimicrobial-peptides]]
+* [[Diet|https://HumanMicrobiome.info#diet]]
+  * [[Impacts & limitations|https://HumanMicrobiome.info#impacts--limitations]]
+  * [[Whole food > processed|https://HumanMicrobiome.info#whole-food--processed]]
+  * [[Variation from person to person|https://HumanMicrobiome.info#variation-from-person-to-person]]
+  * [[Protein & fat|https://HumanMicrobiome.info#protein--fat]]
   * [[Prebiotics|http://HumanMicrobiome.info/Prebiotics]]
-* [[Fungi|https://HumanMicrobiome.info#Fungi]]
+* [[Fungi|https://HumanMicrobiome.info#fungi]]
   * [[Candida|http://HumanMicrobiome.info/Candida]]
 * [[Probiotics|http://HumanMicrobiome.info/Probiotics]]
-* [[Testing|https://HumanMicrobiome.info#Testing]]
+* [[Testing|https://HumanMicrobiome.info#testing]]
   * [[Limitations|https://HumanMicrobiome.info#limitations]]
   * [[Commercial testing|https://HumanMicrobiome.info#commercial-testing]]
-  * [[SIBO|https://HumanMicrobiome.info#SIBO]]
-* [[Viruses|https://HumanMicrobiome.info#Viruses]]
-  * [[Bacteriophages (phages)|https://HumanMicrobiome.info#Bacteriophages-phages]]
+  * [[SIBO|https://HumanMicrobiome.info#sibo]]
+* [[Viruses|https://HumanMicrobiome.info#viruses]]
+  * [[Bacteriophages (phages)|https://HumanMicrobiome.info#bacteriophages-phages]]
 
 
 # General:
