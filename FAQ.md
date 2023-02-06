@@ -10,7 +10,7 @@ What can I do to **restore my gut microbiome** after taking antibiotics (_or aft
 
 * ### Answer: 
 
-The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) and a [healthy, whole foods diet](http://HumanMicrobiome.info#Diet) (which *can* include [prebiotics](http://HumanMicrobiome.info/Prebiotics) and fasting). 
+The standard options are [probiotics](http://HumanMicrobiome.info/Probiotics) and a [healthy, whole foods diet](http://HumanMicrobiome.info#diet) (which *can* include [prebiotics](http://HumanMicrobiome.info/Prebiotics) and fasting). 
 
 The current microbiome science generally supports a diet high in a variety of fibrous whole foods, however, there is large person to person variation based on each person's unique gut microbiome. And thus diet may need to be personalized (via elimination diet). 
 
@@ -53,9 +53,9 @@ What can I do generally to try and **maintain or develop** a healthy gut microbi
 
 * ### Answer: 
 
-1. Avoid unnecessary antibiotic use [[1](http://humanmicrobiome.info/#Antibiotics)], and C-sections [[1](http://HumanMicrobiome.info/Maternity)]. 
+1. Avoid unnecessary antibiotic use [[1](http://humanmicrobiome.info/#antibiotics)], and C-sections [[1](http://HumanMicrobiome.info/Maternity)]. 
 2. Breastfeed for as long as possible [[1](http://HumanMicrobiome.info/Maternity)]. 
-3. Eat a healthy, whole foods diet [[1](http://humanmicrobiome.info/#Diet)]. 
+3. Eat a healthy, whole foods diet [[1](http://humanmicrobiome.info/#diet)]. 
 4. Exercise [[1](http://humanmicrobiome.info/FMT#impact-factors)]. 
 5. Sleep well [[1](http://HumanMicrobiome.info/Sleep)]. 
 6. Avoid various environmental pollutants as much as possible [[1](http://humanmicrobiome.info/#things-which-are-detrimental)]. 
