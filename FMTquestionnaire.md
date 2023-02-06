@@ -1,8 +1,8 @@
-_Short link to this page_: [HumanMicrobiome.info/FMTquestionnaire](http://HumanMicrobiome.info/FMTquestionnaire)
+_Short link to this page_: [HumanMicrobiome.info/FMTquestionnaire](https://HumanMicrobiome.info/FMTquestionnaire)
 
 &#x200B;
 
-Virtually everything you need to know about FMT: http://HumanMicrobiome.info/FMT
+Virtually everything you need to know about FMT: https://HumanMicrobiome.info/FMT
 
 Check the **intro** page to understand the importance of these questions, and for lots of info on the microbiome: http://HumanMicrobiome.info/Intro
 
@@ -34,8 +34,8 @@ Babies/toddlers might work but are a bit more risky since it's harder to judge t
 
 
 
-* [[Questionnaire for an adult donor|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire#questionnaire-for-an-adult-donor]]
-* [[Questionnaire for a child donor|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMTquestionnaire#questionnaire-for-a-child-donor]]
+* [[Questionnaire for an adult donor|https://HumanMicrobiome.info/FMTquestionnaire#questionnaire-for-an-adult-donor]]
+* [[Questionnaire for a child donor|https://HumanMicrobiome.info/FMTquestionnaire#questionnaire-for-a-child-donor]]
 
 
 
