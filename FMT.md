@@ -1,6 +1,6 @@
 # Fecal Microbiota Transplants (FMT)
 
-_Short link to this page_: http://HumanMicrobiome.info/FMT
+_Short link to this page_: https://HumanMicrobiome.info/FMT
 
 &#x200B;
 
@@ -14,28 +14,30 @@ You can use the sidebar flair here to browse FMT studies, and more: https://old.
 
 ## Table of Contents:
 
-* [[Screening|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Screening]]
-* [[Procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Procedure]]
-  * [[Treatment length|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Treatment-length]]
-  * [[Upper vs lower routes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-vs-lower-routes]]
-  * [[Before the procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#before-the-procedure]]
-  * [[Diet|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Diet]]
-  * [[Upper route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#upper-route]]
-  * [[Lower route|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#lower-route]]
-* [[Scientific info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Scientific-info]]
-  * [[Methodology/procedure|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Methodologyprocedure]]
-    * [[Freezing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Freezing]]
-    * [[Dose|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Dose]]
-    * [[Frequency|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Frequency]]
-  * [[Impact factors|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Impact-factors]]
-    * [[Donor-recipient matching|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#donor-recipient-matching]]
-  * [[Outcomes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Outcomes]]
-  * [[Safety|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Safety]]
-  * [[Autologous|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Autologous]]
-* [[General FMT articles & videos|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#general-fmt-articles--videos]]
-* [[SIBO|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#SIBO]]
-* [[FMT Clinics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#FMT-Clinics]]
-* [[Experiences|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/FMT#Experiences]]
+
+* [[Screening|https://HumanMicrobiome.info/FMT#screening]]
+* [[Procedure|https://HumanMicrobiome.info/FMT#procedure]]
+  * [[Treatment length|https://HumanMicrobiome.info/FMT#treatment-length]]
+  * [[Upper vs lower routes|https://HumanMicrobiome.info/FMT#upper-vs-lower-routes]]
+  * [[Before the procedure|https://HumanMicrobiome.info/FMT#before-the-procedure]]
+  * [[Diet|https://HumanMicrobiome.info/FMT#diet]]
+  * [[Upper route|https://HumanMicrobiome.info/FMT#upper-route]]
+  * [[Lower route|https://HumanMicrobiome.info/FMT#lower-route]]
+* [[Scientific info|https://HumanMicrobiome.info/FMT#scientific-info]]
+  * [[Methodology/procedure|https://HumanMicrobiome.info/FMT#methodologyprocedure]]
+    * [[Freezing|https://HumanMicrobiome.info/FMT#freezing]]
+    * [[Dose|https://HumanMicrobiome.info/FMT#dose]]
+    * [[Frequency|https://HumanMicrobiome.info/FMT#frequency]]
+  * [[Impact factors|https://HumanMicrobiome.info/FMT#impact-factors]]
+    * [[Donor-recipient matching|https://HumanMicrobiome.info/FMT#donor-recipient-matching]]
+  * [[Outcomes|https://HumanMicrobiome.info/FMT#outcomes]]
+  * [[Safety|https://HumanMicrobiome.info/FMT#safety]]
+  * [[Autologous|https://HumanMicrobiome.info/FMT#autologous]]
+* [[General FMT articles & videos|https://HumanMicrobiome.info/FMT#general-fmt-articles--videos]]
+* [[SIBO|https://HumanMicrobiome.info/FMT#sibo]]
+* [[FMT Clinics|https://HumanMicrobiome.info/FMT#fmt-clinics]]
+* [[Experiences|https://HumanMicrobiome.info/FMT#experiences]]
+
 
 
 
