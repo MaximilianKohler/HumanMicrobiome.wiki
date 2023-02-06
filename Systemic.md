@@ -1,4 +1,4 @@
-_Short link to this page: http://HumanMicrobiome.info/Systemic_
+_Short link to this page: https://HumanMicrobiome.info/Systemic_
 
 ---
 
@@ -6,13 +6,13 @@ _Short link to this page: http://HumanMicrobiome.info/Systemic_
 Including other body site's microbiomes. 
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#General]]
-* [[Bones|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Bones]]
-* [[Eyes|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Eyes]]
-* [[Lungs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Lungs]]
-* [[Muscles|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Muscles]]
-* [[Wound healing|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#wound-healing]]
-* [[Other|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Systemic#Other]]
+* [[General|https://HumanMicrobiome.info/Systemic#general]]
+* [[Bones|https://HumanMicrobiome.info/Systemic#bones]]
+* [[Eyes|https://HumanMicrobiome.info/Systemic#eyes]]
+* [[Lungs|https://HumanMicrobiome.info/Systemic#lungs]]
+* [[Muscles|https://HumanMicrobiome.info/Systemic#muscles]]
+* [[Wound healing|https://HumanMicrobiome.info/Systemic#wound-healing]]
+* [[Other|https://HumanMicrobiome.info/Systemic#other]]
 
 
 # General:
