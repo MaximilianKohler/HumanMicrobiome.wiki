@@ -1,4 +1,4 @@
-_Short link to this page: http://HumanMicrobiome.info/Bile_
+_Short link to this page: https://HumanMicrobiome.info/Bile_
 
 ---
 
@@ -6,10 +6,10 @@ _Short link to this page: http://HumanMicrobiome.info/Bile_
 
 ---
 
-* [[Reviews|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile#Reviews]]
-* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile#FMT]]
-* [[IBS|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile#IBS]]
-* [[Misc|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Bile#Misc]]
+* [[Reviews|https://HumanMicrobiome.info/Bile#reviews]]
+* [[FMT|https://HumanMicrobiome.info/Bile#fmt]]
+* [[IBS|https://HumanMicrobiome.info/Bile#ibs]]
+* [[Misc|https://HumanMicrobiome.info/Bile#misc]]
 
 ## Reviews:
 
