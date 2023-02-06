@@ -1,6 +1,6 @@
 # Guide to probiotics. 
 
-_Short link to this page_: [HumanMicrobiome.info/Probiotic-Guide](http://HumanMicrobiome.info/Probiotic-Guide)
+_Short link to this page_: [HumanMicrobiome.info/Probiotic-Guide](https://HumanMicrobiome.info/Probiotic-Guide)
 
 ---
 
@@ -14,14 +14,14 @@ If you find this overwhelming, just try the probiotics in the "recommendations" 
 
 ## Outline:
 
-* [[Intro|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#intro]]
-* [[Strain identifiers|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#strain-identifiers]]
-* [[Spore formers and soil-based|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#spore-formers-soil-based-bacteria]]
-* [[Variability|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#variability]]
-* [[Recommendations|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#recommendations]]
-* [[High CFU counts, multi-strain probiotics, fermented foods|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#high-cfu-counts-multi-strain-probiotics-home-ferments-like-sauerkraut-yogurt-and-kefir]]
-* [[Additional citations/info|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#some-additional-citationsinfo]]
-* [[List of source of strains|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Probiotic-Guide#list-of-source-of-strains]]
+* [[Intro|https://HumanMicrobiome.info/Probiotic-Guide#intro]]
+* [[Strain identifiers|https://HumanMicrobiome.info/Probiotic-Guide#strain-identifiers]]
+* [[Spore formers and soil-based|https://HumanMicrobiome.info/Probiotic-Guide#spore-formers-soil-based-bacteria]]
+* [[Variability|https://HumanMicrobiome.info/Probiotic-Guide#variability]]
+* [[Recommendations|https://HumanMicrobiome.info/Probiotic-Guide#recommendations]]
+* [[High CFU counts, multi-strain probiotics, fermented foods|https://HumanMicrobiome.info/Probiotic-Guide#high-cfu-counts-multi-strain-probiotics-home-ferments-like-sauerkraut-yogurt-and-kefir]]
+* [[Additional citations/info|https://HumanMicrobiome.info/Probiotic-Guide#some-additional-citationsinfo]]
+* [[List of source of strains|https://HumanMicrobiome.info/Probiotic-Guide#list-of-source-of-strains]]
 
 
 **Since some people are still having trouble, here are the main takeaways**:
