@@ -1,10 +1,10 @@
-_Short link to this page: http://HumanMicrobiome.info/Urobiome_
+_Short link to this page: https://HumanMicrobiome.info/Urobiome_
 
 ---
 
 
-* [[Urinary tract & bladder|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome#urinary-tract--bladder]]
-* [[UTIs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Urobiome#urinary-tract-infections]]
+* [[Urinary tract & bladder|https://HumanMicrobiome.info/Urobiome#urinary-tract-bladder]]
+* [[UTIs|https://HumanMicrobiome.info/Urobiome#urinary-tract-infections]]
 
 
 # Urinary tract & bladder:
