@@ -1,13 +1,13 @@
-_Short link to this page: http://HumanMicrobiome.info/Candida_
+_Short link to this page: https://HumanMicrobiome.info/Candida_
 
 ---
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#General]]
-* [[Impacts|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Impacts]]
-* [[Overgrowth|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Overgrowth]]
-* [[FMT|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#FMT]]
-* [[Probiotics|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Candida#Probiotics]]
+* [[General|https://HumanMicrobiome.info/Candida#general]]
+* [[Impacts|https://HumanMicrobiome.info/Candida#impacts]]
+* [[Overgrowth|https://HumanMicrobiome.info/Candida#overgrowth]]
+* [[FMT|https://HumanMicrobiome.info/Candida#fmt]]
+* [[Probiotics|https://HumanMicrobiome.info/Candida#probiotics]]
 
 
 # General:
