@@ -1,14 +1,14 @@
-_Short link to this page: http://HumanMicrobiome.info/Translocation_
+_Short link to this page: https://HumanMicrobiome.info/Translocation_
 
 ---
 
 
 
-* [[General|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#General]]
-* [[Blood microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Blood-microbiome]]
-* [[Brain microbiome|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Brain-microbiome]]
-* [[Cerebrospinal fluid|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Cerebrospinal-Fluid]]
-* [[Intervertebral discs|https://github.com/MaximilianKohler/HumanMicrobiome/wiki/Translocation#Intervertebral-discs-IVD]]
+* [[General|https://HumanMicrobiome.info/Translocation#general]]
+* [[Blood microbiome|https://HumanMicrobiome.info/Translocation#blood-microbiome]]
+* [[Brain microbiome|https://HumanMicrobiome.info/Translocation#brain-microbiome]]
+* [[Cerebrospinal fluid|https://HumanMicrobiome.info/Translocation#cerebrospinal-fluid]]
+* [[Intervertebral discs|https://HumanMicrobiome.info/Translocation#intervertebral-discs-ivd]]
 
 
 # General:
