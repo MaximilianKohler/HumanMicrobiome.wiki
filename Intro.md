@@ -11,7 +11,7 @@ Research in the area of the microbiome is growing rapidly in recent years due to
 
 This means that many long standing positions are being debunked, and even much of what you read (here or elsewhere) can become quickly outdated. 
 
-See this [testing section](http://HumanMicrobiome.info#Testing) for examples of current status/limitations of detecting & identifying human microbes. 
+See this [testing section](http://HumanMicrobiome.info/Testing) for examples of current status/limitations of detecting & identifying human microbes. 
 
 ---
 
