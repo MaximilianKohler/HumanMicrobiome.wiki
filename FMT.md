@@ -1068,12 +1068,12 @@ According to a patient, the cost in 2021 is $11,500. Includes Vancomycin 10 days
 
 _Short link to this section_: [HumanMicrobiome.info/FMT#microbiomaorg](http://HumanMicrobiome.info/FMT#microbiomaorg)
 
-[Microbioma.org](https://microbioma.org/en/home-eng/) is not a clinic, but ships stool worldwide. It's run by someone in Spain, but now seems to have multiple people backing/profiting off of it. Results are not being systematically tracked and reported, and thus, like the other options, it cannot be trusted. 
+[Microbioma.org](https://web.archive.org/web/20230111180526/https://microbioma.org/en/home-eng/) is not a clinic, but ships stool worldwide. It's run by someone in Spain, but now seems to have numerous people backing/profiting off of it. Results are not being tracked and reported, and thus, like most other options, it cannot be trusted. 
 
-They make unsupported ["super donor" claims](https://archive.ph/eYDsX), and put up other [seemingly-ungenuine testimonials](https://archive.ph/kbWwq) on their site. The sparse and brief experience reports on Facebook FMT groups have seemed 50/50 positive/negative *(Update as of April 2022 it seems about 1/3rd report benefits, 1/3rd report no difference, and 1/3rd get worse)*. 
+They make unsupported ["super donor" claims](https://archive.ph/eYDsX), and put up other [seemingly-ungenuine testimonials](https://archive.ph/kbWwq) on their site. The sparse and brief experience reports on Facebook FMT groups have seemed 50/50 positive/negative *(Update as of April 2022 it seems about 1/3rd report benefits, 1/3rd report no difference, and 1/3rd get worse)*. Some experiences & reviews are listed on https://forum.humanmicrobiome.info/forums/fmt-clinics-experiences-reviews/.
 
 I am including the following statement because I've seen people spreading baseless claims that have the potential to cause harm, and which have been the complete opposite of my experience and observations:<br>
-I worked/volunteered with Microbioma for ~2 years [[1](https://archive.ph/9Uy6w)][[2](https://archive.ph/4MNtB#selection-4047.9-4051.0)]. My personal experience with them was that they are not scientific or knowledgeable. They had the platform, and I had the expertise. I helped set up the English version of the website, and ran the North America portion independently. I put my own money, and hundreds of hours, into finding & screening donors. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. Just because someone is willing to provide advice doesn't mean that advice is sound. 
+> I worked/volunteered with Microbioma for ~2 years [[1](https://forum.humanmicrobiome.info/threads/microbioma-org-full-history-and-review.96/)][[2](https://archive.ph/4MNtB#selection-4047.9-4051.0)]. My personal experience with them was that they are not scientific or knowledgeable. They had the platform, and I had the knowledge & expertise. I helped set up the English version of the website, and ran the North America portion independently. I put my own money, and hundreds of hours, into finding & screening donors. I had the option to use their donor for free, due to the 2 years of volunteer work I did for them, but declined to do so due to the above issues. Just because someone is willing to provide advice doesn't mean that advice is sound.
 
 2021-07-20 update: [Microbioma.org WARNING. "Ivan Watson" alias of the person running it, has resorted to blatant lies in order to sell his product](https://web.archive.org/web/20210722074424/https://old.reddit.com/r/FMTClinics/comments/ookj1c/microbiomaorg_warning_ivan_watson_alias_of_the/). - [Archived](https://archive.ph/NDOYe). Direct [link to album](https://lensdump.com/a/ZzE4D). Album [link at another host](https://imgbox.com/g/occHsBDA6L).
 
@@ -1087,9 +1087,14 @@ He then tried to scrub the internet of all evidence exposing him. He got the red
 
 2022-01-19: And again: https://web.archive.org/web/20220119154619/https://old.reddit.com/r/FMTClinics/comments/s773bv/another_person_getting_worse_from_microbiomaorg/ - plus, more retaliation. 
 
+More info at https://forum.humanmicrobiome.info/threads/microbioma-org-full-history-and-review.96/ - including someone who previously posted false attacks admitting that Microbioma is paying & incentivizing people to do it. 
+
 A number of questionable accounts had previously submitted a handful of positive experience reports to /r/FMTClinics, which various users questioned the veracity of. I left them all up *(they're still up, and I've never removed a review from that sub yet)* for people to decide and discuss for themselves. But after some of the users joined in the dishonest & malicious pro-Microbioma behavior, they were banned from the sub. 
 
-The people behind this have now proven themselves to be straight up scammers, going to incredibly unethical lengths to sell their product to ignorant people. By far, they have the most reports of people getting worse. They seem to have overtaken the previous #1 in regards to astroturfing, making & using fake accounts, hiring people to do so, etc.. Yet everything they're doing seems to be entirely effective. So much so that they've been able to further increase their prices due to high demand. People still associating themselves with this outfit have lost all credibility. 
+The people behind this have now proven themselves to be straight up scammers, going to incredibly unethical lengths to sell their product to ignorant people. By far, they have the most reports of people getting worse. They seem to have overtaken the previous #1 in regards to astroturfing, making & using fake accounts, hiring people to do so, etc.. Yet everything they're doing seems to be entirely effective. So much so that they've been able to further increase their prices due to high demand. Anyone still associating themselves with this outfit has lost all credibility. 
+
+"Sue Pa" seems to be a ringleader and has been acting like Ivan's alt account ever since he was exposed to be a serial liar. Her behavior has been completely irrational ever since she popped up on the scene, and she's had a dozen accounts banned on reddit. 
+
 
 &#x200B;
 
